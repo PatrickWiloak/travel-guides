@@ -1,8 +1,9 @@
 # travel-guides ("Nobler Travel", working title)
 
-Nobler Works free travel guides: ranked "Top 50 things to do in <city>" pages, ads later. Started 2026-12-06. Prod-only static site; **not deployed yet** (planned: GitHub Pages + Route 53 CNAME in NW, like forbidden-knowledge).
+Nobler Works free travel guides: ranked "Top 50 things to do in <city>" pages, ads later. Started 2026-12-06. Prod-only static site at **travel.noblerworks.com** (GitHub Pages from `gh-pages`, Route 53 CNAME in NW -> patrickwiloak.github.io; public repo). "Nobler Travel" stays the brand; an own domain may come later (change `site.json` url).
 
 - One guide = one `content/<slug>.json`; `python3 scripts/build.py` writes `dist/` (gitignored). The build fails on a wrong item count, missing field or unknown cost tier, and warns on any item without a photo or hours.
+- Deploy: `ship travel-guides -- scripts/deploy-pages.sh` (builds, refuses on incomplete items, pushes gh-pages, verifies live index.html, pings IndexNow + Search Console via `scripts/seo/`, a stamped copy of the engineering-standards template).
 - Look matches gitGood (black, Geist, green accent, particle background, pill filters, light/dark toggle); keep it that way.
 - Visit facts: research rows with sources in `research/<slug>/*.json` -> `scripts/merge_research.py <slug>` (low confidence gets "unconfirmed" on its hours). Never type a price or hour without a source row.
 - Photos: `scripts/fetch_images.py` (Wikimedia Commons, PD/CC0/CC BY/CC BY-SA only, credits in `content/<slug>.images.json`; `image: "File:..."` overrides a bad lead image), then `~/.cache/motion-studio-venv/bin/python scripts/optimize_images.py`. Look at each photo: Wikipedia lead images are sometimes floor plans or the wrong place. Wikipedia rate-limits (429) bursts; wait and rerun.

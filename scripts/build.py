@@ -322,13 +322,13 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     (DIST / "index.html").write_text(home_page(guides))
-    urls = ["/"]
+    urls = [("/", max(g["checked"] for g in guides))]
     gaps = []
     for g in guides:
         path, doc = guide_page(g, guides)
         (DIST / g["slug"]).mkdir()
         (DIST / g["slug"] / "index.html").write_text(doc)
-        urls.append(path)
+        urls.append((path, g["checked"]))
         src = ROOT / "site" / "img" / g["slug"]
         if src.exists():
             shutil.copytree(src, DIST / "img" / g["slug"])
@@ -338,8 +338,15 @@ def main():
                 gaps.append(f"{g['slug']} #{i} {it['name']}: no {' or '.join(miss)}")
     base = SITE["url"].rstrip("/")
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                      + "".join(f"  <url><loc>{base}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+                                      + "".join(f"  <url><loc>{base}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+    # GitHub Pages: custom domain, no Jekyll, a 404 page; IndexNow proves the site with a key file.
+    (DIST / "CNAME").write_text(base.split("://", 1)[1] + "\n")
+    (DIST / ".nojekyll").write_text("")
+    (DIST / "404.html").write_text(page(f"Page not found | {SITE['brand']}", "Page not found.", "/404.html",
+        '<section class="hero"><h1>Page not found</h1><p class="sub"><a href="/">Back to all guides</a></p></section>', guides))
+    key = json.loads((ROOT / "scripts" / "seo" / "notify-search-engines.config.json").read_text())["indexNowKey"]
+    (DIST / f"{key}.txt").write_text(key)
     print(f"built {len(guides)} guide(s), {sum(len(g['items']) for g in guides)} items -> {DIST}")
     if gaps:
         print(f"WARNING: {len(gaps)} item(s) incomplete:\n  " + "\n  ".join(gaps))

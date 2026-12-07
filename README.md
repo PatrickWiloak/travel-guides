@@ -8,3 +8,7 @@ python3 -m http.server 8765 --directory dist # preview at http://127.0.0.1:8765/
 ```
 
 Add a city: copy `content/rome.json` to `content/<slug>.json`, write 50 checked items, build.
+
+Live at https://travel.noblerworks.com. Publish with `ship travel-guides -- scripts/deploy-pages.sh` (`--dry-run` builds only).
+
+Photos are from Wikimedia Commons under their own licenses (credited on each card and in `content/*.images.json`).
