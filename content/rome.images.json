@@ -1,0 +1,352 @@
+{
+ "Colosseum": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "FeaturedPics"
+ },
+ "Vatican Museums and the Sistine Chapel": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling_02_(brightened).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Antoine Taveneaux"
+ },
+ "St. Peter's Basilica": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alvesgaspar"
+ },
+ "Pantheon": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Roman Forum": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Wolfgang Moroder"
+ },
+ "Trevi Fountain": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Borghese Gallery": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Apollo_and_Daphne_(Bernini)_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Architas"
+ },
+ "Trastevere at night": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Jensens"
+ },
+ "Palatine Hill": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lil Herodotus"
+ },
+ "Piazza Navona": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Climb St. Peter's dome": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Diliff"
+ },
+ "Castel Sant'Angelo": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "Spanish Steps": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Arnaud 25"
+ },
+ "Baths of Caracalla": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla,_facing_Caldarium.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ethan Doyle White"
+ },
+ "Cycle the Appian Way": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "Santa Maria Maggiore": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Archbasilica of St. John Lateran": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Giovanni_in_Laterano_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Villa Borghese and the Pincio Terrace": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Terrazza_del_Pincio_(46397854832).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Sonse"
+ },
+ "The Jewish Ghetto": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ViaRuaInGhettoByRoeslerFranz.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Ettore Roesler Franz"
+ },
+ "Campo de' Fiori": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Myrabella"
+ },
+ "Gianicolo Hill": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Janiculum.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown"
+ },
+ "Ostia Antica": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_place_des_corporations_(Ostia_Antica)_(5900530118).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jean-Pierre Dalbéra from Paris, France"
+ },
+ "Tivoli: Villa d'Este and Hadrian's Villa": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_Deste_park_Rometta_2011_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Karelj"
+ },
+ "Palazzo Massimo (National Roman Museum)": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boxer_of_Quirinal_(Mys_from_Taranto)_-_Lateral_View.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "Santa Maria in Trastevere": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01_Santa_Maria_in_Trastevere_Facade.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "NateBergin"
+ },
+ "Imperial Forums and Trajan's Markets": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercati_di_Traiano_-_Roma.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NikonZ7II"
+ },
+ "Vittoriano terraces": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vittoriano_Altare_della_Patria_2013-09-16.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Max_Ryazanov"
+ },
+ "Galleria Doria Pamphilj": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Doria_Pamphilj.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Fiat 500e"
+ },
+ "San Luigi dei Francesi": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Gleb Simonov"
+ },
+ "Piazza del Popolo and Santa Maria del Popolo": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Roma_(Rome).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Apaleutos25"
+ },
+ "Sant'Ignazio and its painted dome": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Sant%27Ignazio_di_Loyola.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Fiat 500e"
+ },
+ "Largo di Torre Argentina": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Curia_of_Pompey.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sotamies"
+ },
+ "Capuchin Crypt": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rom,_Santa_Maria_Immacolata_a_Via_Veneto,_Krypta_der_Kapuziner_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dnalor 01"
+ },
+ "Ara Pacis and the Mausoleum of Augustus": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_(SW).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rabax63"
+ },
+ "Circus Maximus": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CircusMaximusSO.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rabax63"
+ },
+ "Parco degli Acquedotti": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parco_degli_Acquedotti_Roma.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maurizio Moro5153"
+ },
+ "Mouth of Truth": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Et%C3%A0_imperiale,_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale,_detta_bocca_della_verit%C3%A0,_collocata_qui_nel_1632.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Sailko"
+ },
+ "Street art in Ostiense and Garbatella": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roma_Garbatella_teatro_Palladium.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Blackcat"
+ },
+ "The Pope's Sunday Angelus": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_-_Vatican_City_-_DSC00638.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Daderot"
+ },
+ "Eat the four Roman pastas": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Javier Somoza"
+ },
+ "A gelato and supplì crawl": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Suppl%C3%AC.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "FrederikBianko"
+ },
+ "Capitoline Museums": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Marcus_Aurelius_in_Musei_Capitolini.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "The Christian catacombs": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Catacombe_di_San_Callisto_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Mister No"
+ },
+ "Basilica di San Clemente": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Clemente_al_Laterano_-_interno.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ninfamania"
+ },
+ "Eat in Testaccio": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Testaccio_-_nuovo_mercato_P1040527.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lalupa"
+ },
+ "Aventine Keyhole and Orange Garden": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dal_giardino_degli_aranci_-_tutta_roma.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "user:Lalupa"
+ },
+ "Monti": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_Madonna_dei_Monti_-_La_fontana.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Galzu"
+ },
+ "Centrale Montemartini": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Centrale_Montemartini_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Briner2306"
+ },
+ "Quartiere Coppedè": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arco_Quartiere_copped%C3%A8.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "Domus Aurea": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dome_Octogonal_Room_Aurea_04_2024_7977.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mariordo"
+ }
+}

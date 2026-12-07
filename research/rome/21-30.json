@@ -1,0 +1,102 @@
+[
+ {
+  "n": 21,
+  "address": "Pincio Terrace, Piazzale Napoleone I, 00197 Roma",
+  "hours": "Park daily from about 6:30-8:30; gates close about 17:00-19:00 in Nov-Feb, up to 20:00-22:00 in summer",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "https://turismoroma.it/it/luoghi/villa-borghese",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "address": "Jewish Museum of Rome and Great Synagogue, Via Catalana, 00186 Roma",
+  "hours": "Streets always open. Jewish Museum (winter) Sun-Thu 10:00-16:00, Fri 9:00-14:00; longer Feb-Sep; closed Saturdays and Jewish holidays",
+  "price": "Streets free; Jewish Museum and synagogue tour €12, students under 25 €6, children up to 10 free",
+  "booking": "Not needed",
+  "url": "https://museoebraico.roma.it/en/",
+  "source": "https://museoebraico.roma.it/en/information/ ; https://museoebraico.roma.it/en/rates-2/",
+  "confidence": "high"
+ },
+ {
+  "n": 23,
+  "address": "Piazza Campo de' Fiori, 00186 Roma",
+  "hours": "Market Mon-Sat about 7:00-14:00; closed Sundays; the square is always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "https://www.timeout.com/rome/things-to-do/best-markets-in-rome",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "address": "Mercato di Testaccio, Via Lorenzo Ghiberti, 00153 Roma",
+  "hours": "Mon-Sat 7:00-15:30 (some stalls shorter); closed Sundays",
+  "price": "Free to browse",
+  "booking": "Not needed",
+  "url": "https://www.mercatoditestaccio.it/",
+  "source": "https://www.mercatoditestaccio.it/info/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "address": "Piazza dei Cavalieri di Malta, 00153 Roma (Orange Garden: Piazza Pietro d'Illiria)",
+  "hours": "Keyhole any time; Orange Garden daily 7:00-18:00 in winter, to 20:00-21:00 in summer",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "https://turismoroma.it/it/luoghi/parco-savello-o-giardino-degli-aranci",
+  "confidence": "medium"
+ },
+ {
+  "n": 26,
+  "address": "Piazzale Giuseppe Garibaldi, 00165 Roma",
+  "hours": "Always open; cannon fires daily at 12:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "https://www.turismoroma.it/en/page/janiculum-hill-cannon",
+  "confidence": "high"
+ },
+ {
+  "n": 27,
+  "address": "Viale dei Romagnoli 717, 00119 Roma",
+  "hours": "Tue-Sun; winter (to end Feb) 8:30-16:30, summer to 19:00; ticket office closes 1 h earlier; closed Mondays",
+  "price": "€18 (valid 8 days); €2 EU 18-25; under 18 free; free first Sunday of the month",
+  "booking": "Recommended",
+  "url": "https://ostiaantica.cultura.gov.it/",
+  "source": "https://www.coopculture.it/en/products/ticket-for-archaeological-area-of-ostia-antica/",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "address": "Villa d'Este, Piazza Trento 5, 00019 Tivoli",
+  "hours": "Villa d'Este daily (Mondays from 14:00), about 8:45-17:15 in winter; Hadrian's Villa daily; closed 1 Jan and 25 Dec",
+  "price": "€15 each; €2 EU 18-25; under 18 free; free first Sunday of the month",
+  "booking": "Recommended",
+  "url": "https://villae.cultura.gov.it/",
+  "source": "https://villae.cultura.gov.it/en/opening-time-and-tickets/ ; https://www.coopculture.it/en/products/ticket-for-villa-deste/",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "address": "Largo di Villa Peretti 2, 00185 Roma",
+  "hours": "Tue-Sun 9:00-19:00 (last entry 18:00); closed Mondays, 25 Dec, 1 Jan",
+  "price": "€15 (covers all National Roman Museum sites for a week); €2 EU 18-25; under 18 free; free first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://museonazionaleromano.beniculturali.it/",
+  "source": "https://museonazionaleromano.beniculturali.it/en/opening-hours-and-tickets/ ; https://cultura.gov.it/luogo/museo-nazionale-romano-palazzo-massimo",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "address": "Piazza di Santa Maria in Trastevere, 00153 Roma",
+  "hours": "Daily about 7:30-20:30; no sightseeing during Mass",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "https://www.museionline.info/roma-musei-e-monumenti/basilica-di-santa-maria-in-trastevere ; https://turismoroma.it/it/luoghi/basilica-di-santa-maria-trastevere",
+  "confidence": "low"
+ }
+]

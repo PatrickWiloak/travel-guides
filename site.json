@@ -1,8 +1,8 @@
 {
-  "brand": "Nobler Travel",
-  "brand_html": "Nobler <span>Travel</span>",
-  "url": "https://travel.noblerworks.com",
-  "tagline": "Free city guides, ranked",
-  "home_intro": "Going somewhere? Here are the best things to do, ranked, with the tickets, timing and tips that matter. Free, no sign-up.",
-  "footer": "A free guide from <a href=\"https://noblerworks.com\">Nobler Works</a>. Researched with AI assistance and checked against official sources on the date shown on each guide. Prices and opening rules change, so confirm before you go."
+ "brand": "Nobler Travel",
+ "brand_html": "<b>Nobler</b>Travel",
+ "url": "https://travel.noblerworks.com",
+ "tagline": "Free city guides, ranked",
+ "home_intro": "Going somewhere? Here are the best things to do, ranked, with the tickets, timing and tips that matter. Free, no sign-up.",
+ "footer": "Free, ranked city guides from Nobler Works. Researched with AI assistance and checked against official sources on the date shown on each guide. Photos from Wikimedia Commons, credited on each photo. Prices and hours change, so confirm before you go."
 }

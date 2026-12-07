@@ -2,7 +2,10 @@
 
 Nobler Works free travel guides: ranked "Top 50 things to do in <city>" pages, ads later. Started 2026-12-06. Prod-only static site; **not deployed yet** (planned: GitHub Pages + Route 53 CNAME in NW, like forbidden-knowledge).
 
-- One guide = one `content/<slug>.json`; `python3 scripts/build.py` writes `dist/` (gitignored). The build fails on a wrong item count, missing field or unknown cost tier.
+- One guide = one `content/<slug>.json`; `python3 scripts/build.py` writes `dist/` (gitignored). The build fails on a wrong item count, missing field or unknown cost tier, and warns on any item without a photo or hours.
+- Look matches gitGood (black, Geist, green accent, particle background, pill filters, light/dark toggle); keep it that way.
+- Visit facts: research rows with sources in `research/<slug>/*.json` -> `scripts/merge_research.py <slug>` (low confidence gets "unconfirmed" on its hours). Never type a price or hour without a source row.
+- Photos: `scripts/fetch_images.py` (Wikimedia Commons, PD/CC0/CC BY/CC BY-SA only, credits in `content/<slug>.images.json`; `image: "File:..."` overrides a bad lead image), then `~/.cache/motion-studio-venv/bin/python scripts/optimize_images.py`. Look at each photo: Wikipedia lead images are sometimes floor plans or the wrong place. Wikipedia rate-limits (429) bursts; wait and rerun.
 - Brand, URL and footer live in `site.json` only, so a rename is one file.
 - Every item is a factual claim: check prices, fees and booking rules against an official source and bump `checked`. Prefer durable facts (cost tiers, "book ahead") over exact hours.
 - Rank for a first-time visitor; cross-references say "number N", so re-check them after reordering.

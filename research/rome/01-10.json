@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "address": "Piazza del Colosseo 1, 00184 Roma",
+  "hours": "Winter (to 28 Feb 2027) 8:30-16:30, last entry 15:30; summer to 19:15; closed 25 Dec and 1 Jan",
+  "price": "€18 (24 h, includes Roman Forum and Palatine); €2 EU 18-24; free first Sunday of the month",
+  "booking": "Required",
+  "url": "https://colosseo.it/en/opening-times-and-tickets/",
+  "source": "https://colosseo.it/en/opening-times-and-tickets/ ; https://colosseo.it/biglietti/colosseo-foro-romano-palatino/",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "address": "Viale Vaticano, 00165 Roma (museum entrance)",
+  "hours": "Mon-Sat 8:00-20:00, last entry 18:00; closed Sundays except the last Sunday of the month (9:00-14:00, free); closed 8, 25 and 26 Dec 2026",
+  "price": "€20 at the door, €25 online (skips the line); €22 at the door from 1 Jan 2027; reduced €10; under 7 free",
+  "booking": "Recommended",
+  "url": "https://www.museivaticani.va/",
+  "source": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html ; https://www.museivaticani.va/content/museivaticani/en/info/orari-musei-vaticani.html",
+  "confidence": "high"
+ },
+ {
+  "n": 3,
+  "address": "Piazza San Pietro, 00120 Vatican City",
+  "hours": "Winter (to 28 Mar 2027) 7:00-19:00; summer 7:00-20:00; may close Wednesday mornings for the papal audience",
+  "price": "Free (dome extra, see number 11)",
+  "booking": "Not needed",
+  "url": "https://www.basilicasanpietro.va/en.html",
+  "source": "https://www.basilicasanpietro.va/en/opening-hours ; https://www.basilicasanpietro.va/en/entering-the-basilica",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "address": "Piazza della Rotonda, 00186 Roma",
+  "hours": "Daily 9:00-19:00, last entry 18:30",
+  "price": "€7 (since July 2026); €2 ages 18-25; free under 18 and first Sunday of the month",
+  "booking": "Recommended",
+  "url": "https://cultura.gov.it/luogo/pantheon",
+  "source": "https://cultura.gov.it/luogo/pantheon ; https://www.museiitaliani.it/musei/33f77159-0acd-40c4-8524-701f33aae108",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "address": "Largo della Salara Vecchia 5/6, 00186 Roma (main entrance)",
+  "hours": "Winter (to 28 Feb 2027) 9:00-16:30, last entry 15:30; summer to about 19:15; closed 25 Dec and 1 Jan",
+  "price": "Included in the €18 Colosseum ticket; Forum Pass SUPER (Forum and Palatine only) €18",
+  "booking": "Recommended",
+  "url": "https://colosseo.it/en/opening-times-and-tickets/",
+  "source": "https://colosseo.it/en/opening-times-and-tickets/ ; https://colosseo.it/biglietti/forum-pass-super/",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "address": "Piazza di Trevi, 00187 Roma",
+  "hours": "Square always open. Basin area (ticketed) Mon and Fri 11:30-22:00, other days 9:00-22:00, last entry 21:00; free outside those hours",
+  "price": "€2 for the basin area (since Feb 2026); free under 6; free view from the square",
+  "booking": "Not needed",
+  "url": "https://fontanaditrevi.roma.it/en",
+  "source": "https://fontanaditrevi.roma.it/en ; https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "address": "Piazzale Scipione Borghese 5, 00197 Roma",
+  "hours": "Tue-Sun 9:00-19:00 in 2-hour timed slots, last entry 17:45; closed Mondays, 25 Dec, 1 Jan",
+  "price": "€16 + €2 booking fee (€11 for the last slot); €2 EU 18-25; under 18 free (booking fee still applies)",
+  "booking": "Required",
+  "url": "https://galleriaborghese.cultura.gov.it/",
+  "source": "https://galleriaborghese.cultura.gov.it/visita/info-biglietti/",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "address": "Piazza di Santa Maria in Trastevere, 00153 Roma",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "public neighbourhood",
+  "confidence": "high"
+ },
+ {
+  "n": 9,
+  "address": "Via di San Gregorio 30, 00186 Roma (Palatine entrance)",
+  "hours": "Winter (to 28 Feb 2027) 9:00-16:30, last entry 15:30; summer to about 19:15",
+  "price": "Included in the €18 Colosseum ticket or the €18 Forum Pass SUPER",
+  "booking": "Recommended",
+  "url": "https://colosseo.it/en/opening-times-and-tickets/",
+  "source": "https://colosseo.it/en/opening-times-and-tickets/",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "address": "Piazza Navona, 00186 Roma",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": null,
+  "source": "public square",
+  "confidence": "high"
+ }
+]
