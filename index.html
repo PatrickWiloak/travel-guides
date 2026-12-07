@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-mode="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>try{var m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch(_){}</script>
+<title>Nobler Travel: Free city guides, ranked</title><meta name="description" content="Going somewhere? Here are the best things to do, ranked, with the tickets, timing and tips that matter. Free, no sign-up."><link rel="canonical" href="https://travel.noblerworks.com/">
+<meta property="og:type" content="article"><meta property="og:title" content="Nobler Travel: Free city guides, ranked"><meta property="og:description" content="Going somewhere? Here are the best things to do, ranked, with the tickets, timing and tips that matter. Free, no sign-up."><meta property="og:url" content="https://travel.noblerworks.com/">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M16 5l5 11-5 11-5-11z' fill='%2322c55e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet"><style>
+:root,[data-mode=dark]{--bg:#000;--fg:#fff;--fg2:rgba(255,255,255,.7);--fg3:rgba(255,255,255,.55);--panel:#000;--panel-h:#0a0a0a;--border:#1a1a1a;--border-h:#333;--surface:#111;--surface2:#1a1a1a;
+--accent:#22c55e;--accent-text:#22c55e;--accent-on:#000;--tint:rgba(34,197,94,.1);--tint2:rgba(34,197,94,.2);--glow:rgba(34,197,94,.35);color-scheme:dark}
+[data-mode=light]{--bg:#fff;--fg:#0f172a;--fg2:rgba(15,23,42,.7);--fg3:rgba(15,23,42,.65);--panel:#fff;--panel-h:#f8fafc;--border:#e2e8f0;--border-h:#cbd5e1;--surface:#f1f5f9;--surface2:#e2e8f0;
+--accent-text:#137036;--tint:rgba(34,197,94,.1);--tint2:rgba(34,197,94,.18);--glow:rgba(34,197,94,.25);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+p a,.prose a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2px}
+#bg{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.page{position:relative;z-index:1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+header.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand b{color:var(--accent);font-weight:700}
+nav.main{display:flex;gap:20px;margin-left:auto;font-size:15px}
+nav.main a{color:var(--fg)}nav.main a:hover,nav.main a.on{color:var(--accent-text)}
+.mode{width:26px;height:26px;border-radius:50%;background:var(--accent);border:0;cursor:pointer;box-shadow:0 0 12px var(--glow)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px Geist,sans-serif;border-radius:10px;padding:10px 16px;border:1px solid var(--border-h);background:transparent;color:var(--fg);cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent-text)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-on);box-shadow:0 0 18px var(--glow)}
+.btn.primary:hover{filter:brightness(1.08);color:var(--accent-on)}
+/* hero */
+.hero{padding:64px 0 28px;text-align:center}
+.crumbs{font:500 13px "Geist Mono",monospace;color:var(--fg3);letter-spacing:.04em;text-transform:uppercase}
+.crumbs a:hover{color:var(--accent-text)}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:14px 0 10px}
+h1 .g{color:var(--accent)}
+.sub{color:var(--accent-text);font-size:clamp(18px,2.4vw,22px);font-weight:500;margin:0 0 14px}
+.lede{color:var(--fg2);max-width:720px;margin:0 auto 18px;font-size:17px}
+.checks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;color:var(--fg3);font-size:15px;margin:0;padding:0;list-style:none}
+.checks li::before{content:"✓ ";color:var(--accent)}
+.checks b{color:var(--fg);font-weight:600}
+/* quick facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:34px 0}
+.fact{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px}
+.fact h3{margin:0 0 4px;font:500 12px "Geist Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-text)}
+.fact p{margin:0;color:var(--fg2);font-size:14.5px;line-height:1.5}
+/* filters */
+.filters{position:sticky;top:68px;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:14px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-bottom:1px solid var(--border)}
+.filters .lbl{color:var(--fg3);font-size:14px;margin-right:4px}
+.pill{font:500 14px Geist,sans-serif;border:1px solid var(--border-h);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 13px;cursor:pointer;transition:all .15s}
+.pill small{color:var(--fg3);font-size:12px;margin-left:2px}
+.pill:hover{border-color:var(--accent)}
+.pill[aria-pressed=true]{background:var(--tint2);border-color:var(--accent);color:var(--accent-text)}
+.count{color:var(--fg3);font-size:14px;margin:16px 0 0}
+/* items */
+ol.list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:20px}
+.item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:border-color .2s,box-shadow .2s;scroll-margin-top:140px}
+.item:hover{border-color:var(--border-h)}
+.item.top3{border-color:color-mix(in srgb,var(--accent) 55%,var(--border))}
+.item.top3:hover{box-shadow:0 0 28px var(--tint2)}
+.media{position:relative;background:var(--surface);min-height:260px}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--fg3);font-size:14px}
+.rank{position:absolute;top:14px;left:14px;min-width:46px;height:46px;padding:0 10px;border-radius:999px;background:var(--accent);color:#000;font:800 20px Geist,sans-serif;display:grid;place-items:center;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.credit{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 6px;font-size:11px;color:rgba(255,255,255,.8);background:linear-gradient(transparent,rgba(0,0,0,.7));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.credit a{text-decoration:underline}
+.body{padding:22px 24px 22px}
+.feat{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--accent-text);background:var(--tint);border:1px solid var(--tint2);padding:2px 10px;border-radius:999px;margin-bottom:10px}
+.item h2{font-size:24px;line-height:1.2;letter-spacing:-.015em;margin:0 0 10px;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.tags li{font-size:12.5px;color:var(--fg2);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:1px 10px}
+.tags li.c{color:var(--accent-text);border-color:var(--tint2);background:var(--tint)}
+.why{color:var(--fg2);margin:0 0 14px}
+dl.info{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0 0 14px;padding:14px;border-radius:12px;background:var(--surface);border:1px solid var(--border);font-size:14.5px}
+dl.info dt{font:500 11.5px "Geist Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3);padding-top:3px}
+dl.info dd{margin:0;color:var(--fg)}
+.tip{border-left:3px solid var(--accent);background:var(--tint);border-radius:0 10px 10px 0;padding:10px 14px;font-size:14.5px;color:var(--fg2);margin:0 0 16px}
+.tip b{color:var(--accent-text)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.actions .btn{font-size:14px;padding:8px 14px}
+/* home */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:30px 0 10px}
+.card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
+.card:hover{border-color:var(--accent);box-shadow:0 0 28px var(--tint2)}
+.card .img{aspect-ratio:16/9;background:var(--surface) center/cover}
+.card .t{padding:16px 18px}
+.card h2{margin:0 0 2px;font-size:22px;font-weight:700}
+.card p{margin:0;color:var(--fg3);font-size:14px}
+.soon{border-style:dashed;display:grid;place-items:center;min-height:120px;color:var(--fg3)}
+/* footer */
+footer{border-top:1px solid var(--border);margin-top:64px;padding:36px 0 48px;font-size:14px;color:var(--fg3)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer h3{color:var(--fg);font-size:14px;font-weight:600;margin:0 0 10px}
+footer a:hover{color:var(--accent-text)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+[hidden]{display:none!important}
+@media (max-width:820px){.mode{margin-left:auto}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.filters::-webkit-scrollbar{display:none}.filters .lbl{display:none}.pill{flex:none}.item{grid-template-columns:1fr}.media{min-height:0;aspect-ratio:16/10}nav.main{display:none}footer .cols{grid-template-columns:1fr}.filters{top:68px}}
+</style></head>
+<body><canvas id="bg" aria-hidden="true"></canvas><div class="page">
+<header class="top"><div class="wrap"><a class="brand" href="/"><b>Nobler</b>Travel</a><nav class="main" aria-label="Guides"><a href="/rome/">Rome</a></nav>
+<button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark"></button></div></header>
+<main class="wrap"><section class="hero"><div class="crumbs">Free travel guides</div>
+<h1>Going somewhere? <span class="g">Start here.</span></h1>
+<p class="sub">Free city guides, ranked</p><p class="lede">Going somewhere? Here are the best things to do, ranked, with the tickets, timing and tips that matter. Free, no sign-up.</p>
+<ul class="checks"><li>Ranked lists</li><li>Hours and prices</li><li>Google Maps links</li><li>Free, no sign-up</li></ul></section>
+<div class="cards"><a class="card" href="/rome/"><div class="img" style="background-image:url(/img/rome/1.jpg)"></div><div class="t"><h2>Rome</h2><p>Italy · Top 50 things to do, ranked</p></div></a><div class="card soon">More cities coming soon</div></div></main>
+<footer><div class="wrap cols"><div><a class="brand" href="/"><b>Nobler</b>Travel</a><p>Free, ranked city guides from Nobler Works. Researched with AI assistance and checked against official sources on the date shown on each guide. Photos from Wikimedia Commons, credited on each photo. Prices and hours change, so confirm before you go.</p></div>
+<div><h3>Guides</h3><ul><li><a href="/rome/">Top 50 in Rome</a></li></ul></div>
+<div><h3>More from Nobler Works</h3><ul><li><a href="https://gitgood.dev">gitGood.dev</a></li><li><a href="https://semantix.chat">Semantix</a></li><li><a href="https://noblerworks.com">noblerworks.com</a></li></ul></div></div></footer>
+</div><script>
+(()=>{const c=document.getElementById('bg'),x=c.getContext('2d');if(!x)return;const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,P=[],m={x:-1e3,y:-1e3},raf=0,run=false;const A='#22c55e';
+function size(){W=c.width=innerWidth;H=c.height=innerHeight}
+function init(){size();const n=Math.max(24,Math.min(110,Math.round(W*H/(1920*1080)*110)));P=[];
+for(let i=0;i<n;i++){const l=i<n*.22?0:i<n*.56?1:2,k=[.3,.6,1][l];P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.6*k,vy:(Math.random()-.5)*.6*k,
+s:l===0?Math.random()*4+2:l===1?Math.random()*2.5+1:Math.random()*1.5+.5,o:l===0?Math.random()*.13+.03:l===1?Math.random()*.2+.07:Math.random()*.33+.13,
+w:Math.random()<.15?'#fff':A,p:Math.random()*6.28,ps:Math.random()*.025+.008,l})}}
+function draw(t){x.clearRect(0,0,W,H);const light=document.documentElement.dataset.mode==='light';
+for(const p of P){if(!R){p.p+=p.ps;const dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx,dy),r=80+p.l*27;if(d<r&&d>0){const f=(r-d)/r*(.3+p.l*.2);p.vx+=dx/d*f*.08;p.vy+=dy/d*f*.08}
+p.vx*=.985;p.vy*=.985;p.x+=p.vx+Math.sin(t*1.5+p.y*.008)*(.1+p.l*.1);p.y+=p.vy+Math.cos(t*1.2+p.x*.008)*(.1+p.l*.1);
+if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;if(p.y<-20)p.y=H+20;if(p.y>H+20)p.y=-20}
+const s=p.s*(.25*Math.sin(p.p)+1),o=p.o*(.7+.3*Math.sin(p.p))*(light?.8:1);x.fillStyle=light&&p.w==='#fff'?'#0f172a':p.w;
+x.globalAlpha=o*.15;x.beginPath();x.arc(p.x,p.y,s*3,0,6.28);x.fill();x.globalAlpha=o;x.beginPath();x.arc(p.x,p.y,s,0,6.28);x.fill()}
+const L=P.filter(p=>p.l>0);x.strokeStyle=A;x.lineWidth=.8;
+for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<107){x.globalAlpha=(1-d/107)*.17;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+x.globalAlpha=1}
+let t=0;function loop(){t+=.008;draw(t);raf=requestAnimationFrame(loop)}
+function start(){if(run||R)return;run=true;loop()}function stop(){run=false;cancelAnimationFrame(raf)}
+init();addEventListener('resize',()=>{size();if(R)draw(0)});addEventListener('mousemove',ev=>{m={x:ev.clientX,y:ev.clientY}});
+const go=()=>{if(R){draw(0);return}if(!document.hidden)start();document.addEventListener('visibilitychange',()=>document.hidden?stop():start())};
+const idle=()=>('requestIdleCallback'in window?requestIdleCallback(go,{timeout:3000}):setTimeout(go,1200));document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})})();
+document.querySelector('.mode')?.addEventListener('click',()=>{const d=document.documentElement,n=d.dataset.mode==='light'?'dark':'light';d.dataset.mode=n;try{localStorage.setItem('mode',n)}catch(_){}});
+</script></body></html>
