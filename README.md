@@ -12,3 +12,7 @@ Add a city: copy `content/rome.json` to `content/<slug>.json`, write 50 checked 
 Live at https://travel.noblerworks.com. Publish with `ship travel-guides -- scripts/deploy-pages.sh` (`--dry-run` builds only).
 
 Photos are from Wikimedia Commons under their own licenses (credited on each card and in `content/*.images.json`).
+
+## License
+
+Text, data and code: all rights reserved, see [LICENSE](LICENSE). Photos keep their own licenses.

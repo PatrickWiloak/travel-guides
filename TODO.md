@@ -11,6 +11,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [ ] Rome low-confidence rows to confirm on official sites: Santa Maria del Popolo hours, Santa Maria in Trastevere hours (both marked "unconfirmed" on the page)
 - [x] 2026-12-07 Address: travel.noblerworks.com to start (Pat); "Nobler Travel" kept as the brand, own domain maybe later
 - [x] 2026-12-07 Live at https://travel.noblerworks.com (gh-pages, HTTPS enforced, Route 53 CNAME in NW); IndexNow + Search Console notified
+- [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [ ] Next guides (one per session, all 50 items checked): Paris, London, Barcelona, New York, Florence, Lisbon, Tokyo
 - [ ] OG image per guide (1200x630; today og:image is item 1's photo)
 - [ ] Ads: only after ~10 guides and real traffic; decide network then (AdSense needs a consent banner for EU visitors)
