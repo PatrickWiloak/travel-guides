@@ -5,3 +5,7 @@ __pycache__/
 .local-ci-pass.json
 # Local CI pass cache (scripts/check-ci-local.mjs) - per-machine, never committed
 .local-ci-cache.json
+
+# Test run output (scripts/test.sh)
+.cache-coverage/
+.pytest_cache/

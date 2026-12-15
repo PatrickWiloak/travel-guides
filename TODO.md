@@ -16,3 +16,8 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [ ] OG image per guide (1200x630; today og:image is item 1's photo)
 - [ ] Ads: only after ~10 guides and real traffic; decide network then (AdSense needs a consent banner for EU visitors)
 - [ ] 2027-02-06 Judge: Search Console impressions for the first guides, 60 days after launch. Near zero? Rethink before writing more.
+
+## Tests (2026-12-14)
+- [x] 2026-12-14 pytest suite for scripts/*.py (`scripts/test.sh`, 67 tests), 100% line+branch floor in pyproject.toml, runs in the pre-push gate
+- [ ] 2026-12-14 Bug: merge_research.py:24 reorder guard reads `r["item"]`, but research rows carry `name` (31-40.json) or nothing, so it never runs; xfail in tests/test_merge_research.py
+- [ ] 2026-12-14 Bug: build.py:204 JSON-LD is raw json.dumps in `<script>`; a `</script>` in item text breaks the page (escape `<` as `<`); xfail in tests/test_build.py

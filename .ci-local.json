@@ -1,7 +1,30 @@
 {
-  "_comment": "The gate is the site build, which fails on a wrong item count, missing field or unknown cost tier. (2026-12-14: the ship train gates only through this hook; this repo had none, so every push went out unchecked.)",
-  "skip": ["typecheck","lint","test","build","audit"],
+  "_comment": "The gate is the site build, which fails on a wrong item count, missing field or unknown cost tier. (2026-12-14: the ship train gates only through this hook; this repo had none, so every push went out unchecked.) 2026-12-14: + the pytest suite (scripts/test.sh) with its coverage floor in pyproject.toml (100% lines + branches, the measured actual; never lower it). The package lane's test stays skipped: there is no package.json, the suite is the extraStep.",
+  "skip": [
+    "typecheck",
+    "lint",
+    "test",
+    "build",
+    "audit"
+  ],
   "extraSteps": [
-    { "label": "build", "cmd": "python3 scripts/build.py", "mode": "block", "inputs": ["."], "timeoutMin": 10 }
+    {
+      "label": "build",
+      "cmd": "python3 scripts/build.py",
+      "mode": "block",
+      "inputs": [
+        "."
+      ],
+      "timeoutMin": 10
+    },
+    {
+      "label": "test",
+      "cmd": "scripts/test.sh",
+      "mode": "block",
+      "inputs": [
+        "."
+      ],
+      "timeoutMin": 10
+    }
   ]
 }

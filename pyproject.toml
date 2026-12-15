@@ -1,0 +1,14 @@
+# Test + coverage config only; this repo is scripts, not a package (scripts/test.sh runs uv --no-project).
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider --strict-markers --cov=scripts --cov-branch --cov-report=term-missing"
+xfail_strict = true
+
+[tool.coverage.run]
+source = ["scripts"]
+data_file = ".cache-coverage/.coverage"
+
+[tool.coverage.report]
+# Floor = the measured actual (2026-12-14: 100% lines + branches over scripts/*.py). Never lower it.
+fail_under = 100
+show_missing = true

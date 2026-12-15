@@ -1,0 +1,34 @@
+"""scripts/optimize_images.py: shrink site/img/** to <=900px progressive JPEGs, in place."""
+import pytest
+
+PIL = pytest.importorskip("PIL")  # scripts/test.sh always provides Pillow; this only guards a bare run
+from PIL import Image  # noqa: E402
+
+from conftest import run_script  # noqa: E402
+
+
+def test_resizes_converts_and_is_idempotent(fake_root, capsys, monkeypatch):
+    img = fake_root / "site" / "img" / "rome"
+    img.mkdir(parents=True)
+    Image.new("RGB", (1800, 1200), "red").save(img / "1.jpg", quality=95)
+    Image.new("RGBA", (400, 300), (0, 255, 0, 128)).save(img / "2.png")
+    Image.new("RGB", (1000, 500), "blue").save(img / "3.webp")
+    (img / "credits.txt").write_text("not an image")
+
+    run_script("optimize_images", fake_root, monkeypatch=monkeypatch)
+
+    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt"]
+    with Image.open(img / "1.jpg") as a:
+        assert a.size == (900, 600) and a.format == "JPEG" and a.info.get("progressive") == 1
+    with Image.open(img / "2.jpg") as c:
+        assert c.size == (400, 300) and c.mode == "RGB"  # small images keep their size
+    with Image.open(img / "3.jpg") as d:
+        assert d.size == (900, 450)
+    assert capsys.readouterr().out.startswith("images: ")
+
+    before = {p.name: p.read_bytes() for p in img.glob("*.jpg")}
+    run_script("optimize_images", fake_root, monkeypatch=monkeypatch)
+    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt"]
+    for name, data in before.items():
+        with Image.open(img / name) as again:
+            assert again.size == Image.open(__import__("io").BytesIO(data)).size
