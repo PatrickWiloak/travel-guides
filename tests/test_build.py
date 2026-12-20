@@ -165,10 +165,6 @@ def test_guide_page_photos_credit_licence_and_og_image():
     assert first["url"] == "https://travel.noblerworks.com/testville/#1"
 
 
-@pytest.mark.xfail(strict=True, reason=(
-    "BUG scripts/build.py:204 - the JSON-LD block is json.dumps() output dropped raw into "
-    "<script type=application/ld+json>; json.dumps does not escape '<', so an item 'why' (or name) "
-    "containing '</script>' ends the script element early and the rest renders as page HTML."))
 def test_jsonld_cannot_close_its_script_tag():
     g = guide()
     g["items"][0]["why"] = "Ends here </script><b>injected</b>"

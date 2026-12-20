@@ -201,7 +201,9 @@ items.forEach(li=>{const show=f==='all'||(f==='free'?li.dataset.cost==='Free':li
 
 def page(title, description, path, body, guides, jsonld=None, script="", og_image=None):
     url = SITE["url"].rstrip("/") + path
-    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    # "<" escaped so text containing "</script>" cannot end the block early (JSON parsers read \u003c as "<")
+    ld_json = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c") if jsonld else ""
+    ld = f'<script type="application/ld+json">{ld_json}</script>' if jsonld else ""
     og = f'<meta property="og:image" content="{e(SITE["url"].rstrip("/") + og_image)}">' if og_image else ""
     nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path == "/" + g["slug"] + "/" else ""}>{e(g["city"])}</a>' for g in guides)
     guide_links = "".join(f'<li><a href="/{g["slug"]}/">Top {len(g["items"])} in {e(g["city"])}</a></li>' for g in guides)

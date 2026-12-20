@@ -64,11 +64,6 @@ def test_item_name_mismatch_refuses(root):
     assert "hours" not in content(root)["items"][0]  # nothing written
 
 
-@pytest.mark.xfail(strict=True, reason=(
-    "BUG scripts/merge_research.py:24 - the reorder guard reads r['item'], but the research rows "
-    "carry no 'item' key (research/rome/31-40.json names the place under 'name', the other four "
-    "files not at all), so the documented 'a reorder can't misfile a fact' check never runs on "
-    "real data and a re-merge after reordering silently files facts on the wrong item."))
 def test_name_key_mismatch_refuses(root):
     write_json(root / "research" / "testville" / "01.json", [{"n": 1, "name": "Place 2", "hours": "x"}])
     with pytest.raises(SystemExit):

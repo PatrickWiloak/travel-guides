@@ -2,7 +2,7 @@
 """Merge checked visit facts from research/<slug>/*.json into content/<slug>.json.
 
 Research files are JSON arrays of {n, address, hours, price, booking, url, source, confidence}
-(n = rank at research time; the item name is checked so a reorder can't misfile a fact).
+(n = rank at research time; an optional `name` (or `item`) must equal the item's name, so a reorder can't misfile a fact).
 Low-confidence hours get "(unconfirmed; check before you go)" appended. Sources stay in research/.
 
 Usage: python3 scripts/merge_research.py rome
@@ -21,7 +21,7 @@ def main(slug):
     for f in sorted((ROOT / "research" / slug).glob("*.json")):
         for r in json.loads(f.read_text()):
             it = g["items"][r["n"] - 1]
-            want = r.get("item") or it["name"]
+            want = r.get("item") or r.get("name") or it["name"]
             if want != it["name"]:
                 sys.exit(f"{f.name} #{r['n']}: research is for '{want}', item is '{it['name']}'")
             for k in ("address", "hours", "price", "booking", "url"):
