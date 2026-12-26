@@ -213,7 +213,7 @@ dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2p
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:30px 0 10px}
 .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
 .card:hover{border-color:var(--accent);box-shadow:0 0 28px var(--tint2)}
-.card .img{aspect-ratio:16/9;background:var(--surface) center/cover}
+.card .img{aspect-ratio:16/9;background:var(--surface) 50% 15%/cover}
 .card .t{padding:16px 18px}
 .card h2{margin:0 0 2px;font-size:22px;font-weight:700}
 .card p{margin:0;color:var(--fg3);font-size:14px}
@@ -319,7 +319,7 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
     og = f'<meta property="og:image" content="{e(SITE["url"].rstrip("/") + og_image)}">' if og_image else ""
     nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path.startswith("/" + g["slug"] + "/") else ""}>{e(g["city"])}</a>' for g in guides)
     guide_links = "".join(f'<li><a href="{u}">{e(t)}</a></li>' for g in guides
-                          for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + [(u, f"{g['city']}: {t.lower()}" if t.startswith("What") else t) for u, t in subpages(g)])
+                          for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + [(u, f"{g['city']}: {t.lower()}" if t.startswith("What") else t) for u, t in subpages(g) if path.startswith(f"/{g['slug']}/")])
     return f"""<!doctype html>
 <html lang="en" data-mode="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{MODE_BOOT}
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}">

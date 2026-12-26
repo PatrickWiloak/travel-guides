@@ -248,6 +248,14 @@ def test_booking_page_groups_places_by_need():
     assert "1 need a booking and 1 are easier with one" in doc and "og:image" not in doc
 
 
+def test_footer_lists_extra_pages_only_for_the_current_guide():
+    here, other = {**rich(), "_images": {}}, {**rich(slug="elsewhere", city="Elsewhere"), "_images": {}}
+    _, doc = build.book_page(here, [here, other])
+    foot = doc.split("<footer>")[1]
+    assert 'href="/testville/itinerary/"' in foot and 'href="/elsewhere/"' in foot and "/elsewhere/itinerary/" not in foot
+    assert "/itinerary/" not in build.home_page([here, other]).split("<footer>")[1]
+
+
 def test_booking_page_leaves_out_empty_groups():
     g = {**guide(n=1), "_images": {"Place 1": {"file": "1.jpg"}}}
     g["items"][0].update(booking="Recommended", book_how="Online")
