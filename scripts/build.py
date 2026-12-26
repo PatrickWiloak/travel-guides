@@ -27,7 +27,7 @@ DIST = ROOT / "dist"
 SITE = json.loads((ROOT / "site.json").read_text())
 
 REQUIRED = ("name", "cat", "area", "time", "cost", "why", "tip")
-CURRENCIES = "€£$"
+CURRENCIES = {"€": ("10", "30"), "£": ("10", "30"), "$": ("10", "30"), "¥": ("1,500", "5,000")}  # price-tier limits
 BOOKING = ("Required", "Recommended", "Not needed")
 
 BOOK_AHEAD = ("Required", "Recommended")
@@ -43,7 +43,8 @@ e = html.escape
 def costs(g):
     """{tier: label} in the guide's currency, e.g. "££" -> "£10-30"."""
     c = g.get("currency", "€")
-    return {"Free": "Free", c: f"Up to {c}10", c * 2: f"{c}10-30", c * 3: f"Over {c}30"}
+    low, high = CURRENCIES[c]
+    return {"Free": "Free", c: f"Up to {c}{low}", c * 2: f"{c}{low}-{high}", c * 3: f"Over {c}{high}"}
 
 
 def fail(msg):

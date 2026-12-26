@@ -416,3 +416,8 @@ def test_real_content_passes_validation_and_renders(tmp_path, monkeypatch, capsy
         for src in re.findall(r'<img src="(/img/[^"]+)"', doc):
             assert (REPO / "site" / src.lstrip("/")).exists(), src
         assert doc.count('<li class="item') == len(g["items"]) == g.get("count", 50)
+
+
+def test_yen_price_tiers():
+    assert build.costs({"currency": "¥"}) == {
+        "Free": "Free", "¥": "Up to ¥1,500", "¥¥": "¥1,500-5,000", "¥¥¥": "Over ¥5,000"}
