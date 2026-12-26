@@ -6,6 +6,7 @@ Nobler Works free travel guides: ranked "Top 50 things to do in <city>" pages, a
 - Deploy: `ship travel-guides -- scripts/deploy-pages.sh` (builds, refuses on incomplete items, pushes gh-pages, verifies live index.html, pings IndexNow + Search Console via `scripts/seo/`, a stamped copy of the engineering-standards template).
 - Look matches gitGood (black, Geist, green accent, particle background, pill filters, light/dark toggle); keep it that way.
 - Visit facts: research rows with sources in `research/<slug>/*.json` -> `scripts/merge_research.py <slug>` (low confidence gets "unconfirmed" on its hours). Never type a price or hour without a source row.
+- `"draft": true` keeps an unfinished guide off the site (`build.py --drafts` previews it); remove it once all 50 photos are checked.
 - Each guide also builds `/<slug>/itinerary/` (from `plans`: exact item names per day) and `/<slug>/book-ahead/` (from `booking` + `book_how`). `currency` (€, £, $ or ¥) sets the price tiers.
 - `checked` = the day every fact in the guide was checked (shown to visitors); `updated` = last edit (sitemap only).
 - `closed_mon` (true/false) drives the "Open Mondays" filter; the build fails if the hours look like a Monday closing and it isn't set. "Book ahead" = booking Required or Recommended.

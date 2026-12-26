@@ -538,7 +538,8 @@ def home_page(guides):
 
 
 def main():
-    guides = load_guides()
+    every = load_guides()  # drafts are validated too, but built only with --drafts
+    guides = [g for g in every if not g.get("draft") or "--drafts" in sys.argv]
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
@@ -577,6 +578,8 @@ def main():
     key = json.loads((ROOT / "scripts" / "seo" / "notify-search-engines.config.json").read_text())["indexNowKey"]
     (DIST / f"{key}.txt").write_text(key)
     print(f"built {len(guides)} guide(s), {sum(len(g['items']) for g in guides)} items -> {DIST}")
+    if len(guides) < len(every):
+        print("drafts left out: " + ", ".join(g["slug"] for g in every if g not in guides))
     if gaps:
         print(f"WARNING: {len(gaps)} item(s) incomplete:\n  " + "\n  ".join(gaps))
     dated = dated_facts(guides, date.today())

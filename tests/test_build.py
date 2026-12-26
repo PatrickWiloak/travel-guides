@@ -411,8 +411,10 @@ def test_real_content_passes_validation_and_renders(tmp_path, monkeypatch, capsy
     for p in (REPO / "content").glob("*.json"):
         if "." in p.stem:
             continue
-        doc = (tmp_path / "dist" / p.stem / "index.html").read_text()
         g = json.loads(p.read_text())
+        if g.get("draft"):
+            continue
+        doc = (tmp_path / "dist" / p.stem / "index.html").read_text()
         for src in re.findall(r'<img src="(/img/[^"]+)"', doc):
             assert (REPO / "site" / src.lstrip("/")).exists(), src
         assert doc.count('<li class="item') == len(g["items"]) == g.get("count", 50)
@@ -421,3 +423,17 @@ def test_real_content_passes_validation_and_renders(tmp_path, monkeypatch, capsy
 def test_yen_price_tiers():
     assert build.costs({"currency": "¥"}) == {
         "Free": "Free", "¥": "Up to ¥1,500", "¥¥": "¥1,500-5,000", "¥¥¥": "Over ¥5,000"}
+
+
+def test_a_draft_stays_off_the_site_until_asked_for(b, fake_root, capsys, monkeypatch):
+    photo = {"Place 1": {"file": "1.jpg", "artist": "A", "license": "CC0", "source": "s"}}
+    put(fake_root, guide(n=1), photo)
+    put(fake_root, guide(slug="draftville", n=1, draft=True))
+    b.main()
+    out = capsys.readouterr().out
+    assert "drafts left out: draftville" in out and "WARNING" not in out
+    assert not (fake_root / "dist" / "draftville").exists()
+    assert "draftville" not in (fake_root / "dist" / "index.html").read_text() + (fake_root / "dist" / "sitemap.xml").read_text()
+    monkeypatch.setattr(b.sys, "argv", ["build.py", "--drafts"])
+    b.main()
+    assert (fake_root / "dist" / "draftville" / "index.html").exists()
