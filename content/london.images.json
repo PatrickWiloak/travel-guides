@@ -341,5 +341,12 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "Bex Walton"
+ },
+ "Natural History Museum": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_front_facade_2025_dllu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel Lu"
  }
 }
