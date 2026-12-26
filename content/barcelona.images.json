@@ -19,5 +19,292 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "ChristianSchd"
+ },
+ "Gothic Quarter": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Carrer_del_Bisbe.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Llull"
+ },
+ "La Pedrera (Casa Milà)": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Santa Maria del Mar": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_%E2%80%93_Main_fa%C3%A7ade_(perspective_corrected).png",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Original photograph: Urga Derivative work: Hendrik Manuels Stoops Lugo (2026-12-19)"
+ },
+ "Montserrat": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Abbey_of_Montserrat_02.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bernard Gagnon"
+ },
+ "Sant Pau Art Nouveau Site": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hospital_Sant_Pau,_main_facade.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Picasso Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museu_Picasso_Barcelona.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "uayebt"
+ },
+ "National Art Museum of Catalonia (MNAC)": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museu_nacional_d%27art_de_catalunya_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jvhertum"
+ },
+ "El Born": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Carrer_dels_Agullers.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Axelv"
+ },
+ "Tapas and cava at El Xampanyet": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cava_(9382956111).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "cyclonebill from Copenhagen, Denmark"
+ },
+ "Barcelona Cathedral": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fernando"
+ },
+ "Bunkers del Carmel (Turó de la Rovira)": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rutes_Hist%C3%B2riques_a_Horta-Guinard%C3%B3-cases_torres_carena_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Districte d'Horta Guinardó"
+ },
+ "La Boqueria": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_(la_Boqueria)_-_Entrance.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Didier Descouens"
+ },
+ "Palau Güell": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palau_G%C3%BCell,_Antoni_Gaudi,_Barcelona_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Joan Miró Foundation": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Joan_Mir%C3%B3_i_l%27Objecte_2016.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Kippelboy"
+ },
+ "Passeig de Gràcia": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Spain_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "GeoTravellers"
+ },
+ "Gràcia": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:397_Casa_Seat_i_Mandarin_Oriental_Residences,_pg._de_Gr%C3%A0cia_109-111_(Barcelona).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Enric"
+ },
+ "Roman Barcelona under Plaça del Rei (MUHBA)": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palau_Reial_Major_2574.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C messier"
+ },
+ "Montaditos at Quimet & Quimet": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TapasenBarcelona.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Elemaki"
+ },
+ "Montjuïc Castle and cable car": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castell_de_Montjuic_-_Fossat_entrada_-_Barcelona_(Catalonia).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": ":Puigalder"
+ },
+ "Casa Vicens": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gaud%C3%AD_-_Casa_Vicens.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Canaan"
+ },
+ "Girona": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Girona_des_de_l_aire_edited.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Patronat de Turisme Costa Brava Pirineu de Girona"
+ },
+ "Spotify Camp Nou and Barça Museum": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Oh-Barcelona.com from Barcelona, Spain"
+ },
+ "Ciutadella Park": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ciutadella_Park_fountain.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bernard Gagnon"
+ },
+ "Magic Fountain of Montjuïc": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Font_M%C3%A0gica_-_2016.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Avda"
+ },
+ "Sitges": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sitges_-_Ansicht_4.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Werner Lang (Wela49)"
+ },
+ "Tibidabo": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Temple_del_Sagrat_Cor_vist_des_de_la_Talaia_del_Tibidabo.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jordiferrer"
+ },
+ "Paella at 7 Portes": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jan Harenburg"
+ },
+ "Barcelona Pavilion (Mies van der Rohe)": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion,_Barcelona,_2010.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Ashley Pomeroy at English Wikipedia"
+ },
+ "Pedralbes Monastery": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pedralbes1.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "No machine-readable author provided. Airunp assumed (based on copyright claims)."
+ },
+ "Tarragona": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FP_Tarragona_Cathedral_2026_-_Amphitheatre.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fernando"
+ },
+ "Gaudí Crypt at Colònia Güell": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cripta_G%C3%BCell02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Canaan"
+ },
+ "Hot chocolate at Granja Viader": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||"
+ },
+ "Temple of Augustus": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Columnas_Templo_de_Augusto_Barcelona.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jesús Arpón"
+ },
+ "Santa Maria del Pi": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Pi_3091.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C messier"
+ },
+ "MACBA and El Raval": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Museu_d%27Art_Contemporani_de_Barcelona_(MACBA).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Zarateman"
+ },
+ "El Born Cultural Center": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercat_del_Born_(Barcelona)_-_7.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "Maritime Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Drassanes_de_Barcelona.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Pere López"
+ },
+ "Labyrinth Park of Horta": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parc_del_Laberint_d%27Horta_Barcelona_1.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Till F. Teenck"
+ },
+ "Refugi 307 air-raid shelter": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_bombing_(1938).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Italian Airforce"
+ },
+ "Carretera de les Aigües": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BCN02.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "No machine-readable author provided. SergiL assumed (based on copyright claims)."
+ },
+ "CosmoCaixa Science Museum": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CosmoCaixa_building.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jirka Dl"
  }
 }

@@ -320,5 +320,33 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Joe Mabel"
+ },
+ "Studio Museum in Harlem": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Studio_Museum_in_Harlem,_Nov_2025.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "19h00s"
+ },
+ "Trinity Church and Wall Street": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trinity_Church_-_Wall_Street,_New_York,_NY,_USA_-_August_19,_2015_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Giorgio Galeotti"
+ },
+ "Brooklyn Botanic Garden": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BBG_cherry_esplanade.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dave Allen"
+ },
+ "New York Transit Museum": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_Transit_Museum_Court_Street_platform.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Marcin Wichary"
  }
 }
