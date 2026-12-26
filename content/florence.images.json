@@ -292,5 +292,47 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Diego Delso"
+ },
+ "Eat a bistecca alla fiorentina": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina-01.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "mike packard"
+ },
+ "Try lampredotto at a tripe stand": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lampredotto_Sandwich.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "William Held"
+ },
+ "Orsanmichele": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orsanmichele,_Florence,_northwest_corner.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Armin Kleiner"
+ },
+ "Officina Profumo-Farmaceutica di Santa Maria Novella": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Opfsmn-salagrande.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Mir95ko"
+ },
+ "La Specola": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Specola,_sala_degli_scheletri_04.JPG",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "sailko"
+ },
+ "Medici villas of Castello and Petraia": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_di_Castello_garden.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "SiefkinDR"
  }
 }
