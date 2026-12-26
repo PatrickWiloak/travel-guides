@@ -1,0 +1,23 @@
+{
+ "Sagrada Família": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ProtoplasmaKid"
+ },
+ "Park Güell": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "essetefano"
+ },
+ "Casa Batlló": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ChristianSchd"
+ }
+}

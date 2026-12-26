@@ -585,7 +585,8 @@
    "hours": "Wed, Thu and Sun 11:00-18:00, Fri-Sat 11:00-21:00; closed Mondays and Tuesdays",
    "price": "$16 adult, $9 senior or student suggested, free 16 and under (2026 price); free on Sundays",
    "booking": "Not needed",
-   "url": "https://www.studiomuseum.org/visit"
+   "url": "https://www.studiomuseum.org/visit",
+   "image": "File:Studio Museum in Harlem, Nov 2025.jpg"
   },
   {
    "name": "Trinity Church and Wall Street",
@@ -601,7 +602,8 @@
    "hours": "Church and churchyard daily 8:30-16:00; may close for weather or construction",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://trinitychurchnyc.org/visit-history"
+   "url": "https://trinitychurchnyc.org/visit-history",
+   "image": "File:Trinity Church - Wall Street, New York, NY, USA - August 19, 2015 - panoramio.jpg"
   },
   {
    "name": "Flushing food courts",
@@ -699,7 +701,8 @@
    "hours": "To 15 Jan 2027 Tue-Sun 10:00-15:30; 16 Jan-28 Feb to 16:30; longer from March. Closed Mondays except some holidays, 25 Dec and 1 Jan",
    "price": "$22 adult, $16 senior or student, free under 12; about $1.70 more online. Pay what you wish daily to 15 Jan 2027 and on winter weekdays (Tue-Fri, Nov-Feb)",
    "booking": "Not needed",
-   "url": "https://www.bbg.org/visit/hours"
+   "url": "https://www.bbg.org/visit/hours",
+   "image": "File:BBG cherry esplanade.jpg"
   },
   {
    "name": "Dia Beacon",
@@ -797,7 +800,8 @@
    "hours": "Wed-Sun 10:00-16:00; closed Mondays, Tuesdays and major holidays",
    "price": "$15 adult, $10 ages 2-17 and seniors (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.nytransitmuseum.org/"
+   "url": "https://www.nytransitmuseum.org/",
+   "image": "File:New York Transit Museum Court Street platform.jpg"
   },
   {
    "name": "Storm King Art Center",

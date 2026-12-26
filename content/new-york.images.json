@@ -74,7 +74,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "Fcb981 ; Eric Baetscher (attribution required)"
+  "artist": "Fcb981 and Eric Baetscher"
  },
  "Top of the Rock": {
   "file": "12.jpg",
@@ -102,7 +102,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "(User:Wgreaves)"
+  "artist": "Wgreaves"
  },
  "Greenwich Village and Washington Square Park": {
   "file": "16.jpg",
@@ -228,6 +228,97 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Grand_Crosby_jeh_crop.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Jim.henderson; cropped by Beyond My Ken (talk) 05:00, 19 June 2011 (UTC)"
+  "artist": "Jim.henderson, cropped by Beyond My Ken"
+ },
+ "Flushing food courts": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_World_Mall_Main_Street_Entrance.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Morgan695"
+ },
+ "The Morgan Library & Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Morgan_Library_%26_Museum,_New_York_2017_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Intrepid Museum": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Intrepid_Museum_(49052290092).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ajay Suresh from New York, NY, USA"
+ },
+ "Governors Island": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Governors_Island_from_One_World_Observatory_2017.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Antony-22"
+ },
+ "A Yankees game": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_overhead_2010.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "vtravelled.com"
+ },
+ "Dia Beacon": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Diabeacon_2006.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Rolf Müller"
+ },
+ "Green-Wood Cemetery": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Green-Wood_Cemetery_gate_(53784p)_cropped.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rhododendrites"
+ },
+ "Roosevelt Island Tramway": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roosevelt_Island_tramcar_2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Autopilot"
+ },
+ "Cathedral of St. John the Divine": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_St._John_the_Divine_(52009407636).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Arthur Avenue in the Bronx": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arthur_Avenue_between_184th_and_186th_Street_in_the_Bronx,_New_York_City_001_crop.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Leonard J. DeFrancisci"
+ },
+ "Storm King Art Center": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Storm_King_Art_Center_views_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ɱ"
+ },
+ "Cold Spring and the Bull Hill hike": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cold_Spring_New_York_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Arwcheek"
+ },
+ "Louis Armstrong House Museum": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_House_02_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joe Mabel"
  }
 }
