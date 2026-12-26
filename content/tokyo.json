@@ -2,7 +2,6 @@
  "slug": "tokyo",
  "city": "Tokyo",
  "country": "Japan",
- "draft": true,
  "currency": "¥",
  "title": "Top 50 Things to Do in Tokyo, Ranked",
  "description": "The 50 best things to do in Tokyo, ranked for a first trip: temples, Shibuya, teamLab and sumo, then the gardens, food and day trips many visitors miss. Tickets, timing and tips for each.",
@@ -61,7 +60,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.gotokyo.org/en/spot/86/index.html"
+   "url": "https://www.gotokyo.org/en/spot/86/index.html",
+   "image": "File:Shibuya Crossing 2018 Shibuya Crossing Cropped.jpg"
   },
   {
    "name": "Meiji Jingu",
@@ -109,7 +109,8 @@
    "hours": "Each shop sets its own hours; liveliest 9:00-13:00. Many shops close on Sundays, national holidays and some Wednesdays",
    "price": "No entry charge; you pay stall by stall",
    "booking": "Not needed",
-   "url": "https://www.tsukiji.or.jp/english/"
+   "url": "https://www.tsukiji.or.jp/english/",
+   "image": "File:Mercado de pescado de Tokio 14.jpg"
   },
   {
    "name": "Shibuya Sky",
@@ -143,7 +144,8 @@
    "price": "Dynamic: about ¥3,800 adult, ages 4-12 ¥1,500, under 4 free; Premium Pass with priority entry ¥12,000",
    "booking": "Required",
    "book_how": "Buy a timed ticket on the official site: tickets are not sold at the venue. You can change the date or time up to three times until two hours before entry, but there are no refunds.",
-   "url": "https://www.teamlab.art/e/planets/"
+   "url": "https://www.teamlab.art/e/planets/",
+   "image": "File:Photos at teamlab planets tokyo.jpg"
   },
   {
    "name": "Golden Gai and Omoide Yokocho",
@@ -159,7 +161,8 @@
    "hours": "Each bar sets its own; Omoide Yokocho many from about 17:00, Golden Gai mostly from about 20:00",
    "price": "Free to walk through; many bars add a seating charge, commonly ¥200-1,000 a person",
    "booking": "Not needed",
-   "url": "https://www.gotokyo.org/en/spot/62/index.html"
+   "url": "https://www.gotokyo.org/en/spot/62/index.html",
+   "image": "File:Omoide yokocho 2024 various 02.jpg"
   },
   {
    "name": "Shinjuku Gyoen",
@@ -191,7 +194,8 @@
    "hours": "November to February 9:00-16:00, 15 April to August to 18:00, in between to 16:30 or 17:00 (last entry 30 min before); closed Mondays and Fridays (open on most national holidays, then closed Tuesday after a Monday holiday) and 28 December to 3 January",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.kunaicho.go.jp/en/visit/event/higashigyoen/"
+   "url": "https://www.kunaicho.go.jp/en/visit/event/higashigyoen/",
+   "image": "File:Fujimi-yagura 1 by Don Ramey Logan.jpg"
   },
   {
    "name": "Akihabara",
@@ -223,7 +227,8 @@
    "hours": "Streets always open; shops set their own hours (Omotesando Hills 11:00-20:00)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.gotokyo.org/en/spot/48/index.html"
+   "url": "https://www.gotokyo.org/en/spot/48/index.html",
+   "image": "File:Takeshita Street in December 2018.jpg"
   },
   {
    "name": "Yanaka",
@@ -290,7 +295,8 @@
    "price": "From January 2027: chair seats ¥3,000-13,000; box seats from about ¥9,500 a person, sold by the box",
    "booking": "Required",
    "book_how": "2027 general sales open about a month ahead: 10 April for May and 7 August for September. January is listed as sold out, and same-day tickets are only sold if seats are left.",
-   "url": "https://www.sumo.or.jp/En/"
+   "url": "https://www.sumo.or.jp/En/",
+   "image": "File:Aki basho dohyō-iri on Sept. 28 2014.jpg"
   },
   {
    "name": "Ueno Park",
@@ -421,7 +427,8 @@
    "hours": "Daily 10:00-20:00; closed 1 January 2027 and occasional days",
    "price": "Free to look; you pay per item",
    "booking": "Not needed",
-   "url": "https://cp.mistore.jp/global/en/shinjuku.html"
+   "url": "https://cp.mistore.jp/global/en/shinjuku.html",
+   "image": "File:Depachika.jpg"
   },
   {
    "name": "Tokyo Metropolitan Government Building",
@@ -519,7 +526,8 @@
    "hours": "Most shops from 10:30 or 11:00 to about 22:30; Rokurinsha 7:30-23:00 with a short morning break; hours change at New Year",
    "price": "Pay per bowl; prices are posted at each shop",
    "booking": "Not needed",
-   "url": "https://www.tokyoeki-1bangai.co.jp/street/ramen/en/"
+   "url": "https://www.tokyoeki-1bangai.co.jp/street/ramen/en/",
+   "image": "File:Rokurinsha @ Tokyo Ramen Street (11403237603).jpg"
   },
   {
    "name": "Mount Takao",
@@ -535,7 +543,8 @@
    "hours": "Trails always open; cable car from 8:00, last departure about 17:15 in winter, later in summer; special timetable around New Year",
    "price": "Trails free; cable car or lift ¥490 one way, ¥980 round trip; train from Shinjuku ¥430 each way",
    "booking": "Not needed",
-   "url": "https://www.takaotozan.co.jp/"
+   "url": "https://www.takaotozan.co.jp/",
+   "image": "File:Mount Takao - Yakuo-in Temple (9409445148).jpg"
   },
   {
    "name": "Toyosu Market",
@@ -728,7 +737,8 @@
    "hours": "Daily 6:00-17:00; temple office 8:00-15:00",
    "price": "Free; cat figurines from about ¥500 (prices were revised in June 2026)",
    "booking": "Not needed",
-   "url": "https://gotokuji.jp/en/"
+   "url": "https://gotokuji.jp/en/",
+   "image": "File:Gotokuji Temple (25157733895).jpg"
   },
   {
    "name": "Odaiba",
@@ -761,7 +771,8 @@
    "price": "1-Day Passport ¥8,900-11,900 depending on the date (January 2027)",
    "booking": "Required",
    "book_how": "Date-specific tickets go on sale online at 14:00 Japan time on the same date two months ahead. Sold-out dates sometimes reopen without notice. No refunds.",
-   "url": "https://www.tokyodisneyresort.jp/en/tds/"
+   "url": "https://www.tokyodisneyresort.jp/en/tds/",
+   "image": "File:Mt Prometheus at Tokyo DisneySea.jpg"
   },
   {
    "name": "Books and curry in Jimbocho",

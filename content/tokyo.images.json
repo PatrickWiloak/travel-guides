@@ -6,13 +6,6 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "artist": "Akonnchiroll"
  },
- "Shibuya Crossing and Hachiko": {
-  "file": "2.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "David Kernan"
- },
  "Meiji Jingu": {
   "file": "3.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg",
@@ -26,13 +19,6 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Wiiii"
- },
- "Tsukiji Outer Market": {
-  "file": "5.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:2018_Tsukiji_fish_market.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Kakidai"
  },
  "Shibuya Sky": {
   "file": "6.jpg",
@@ -48,26 +34,12 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Kakidai"
  },
- "Imperial Palace East Gardens": {
-  "file": "10.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Seimon_Ishibashi.JPG",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Kakidai"
- },
  "Akihabara": {
   "file": "11.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Sotokanda,_Akihabara_Electric_Town_at_night_20231114.png",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "artist": "Phineyes"
- },
- "Takeshita Street and Omotesando": {
-  "file": "12.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:JRE-Harajuku-Station-07.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Rs1421"
  },
  "Yanaka": {
   "file": "13.jpg",
@@ -151,7 +123,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hamarikyu_Garden_as_seen_from_Shiodome.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Unknown"
+  "artist": "Chris 73"
  },
  "Tokyo Tower": {
   "file": "27.jpg",
@@ -173,20 +145,6 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "663highland"
- },
- "Slurp through Tokyo Ramen Street": {
-  "file": "30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E9%A7%85%E4%BB%98%E8%BF%91%E3%81%AE%E3%81%A4%E3%81%91%E9%BA%BA.jpg",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "加茂川の民2"
- },
- "Mount Takao": {
-  "file": "31.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Mount_Takao_20051023.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "Ans~jawiki at Japanese Wikipedia"
  },
  "Toyosu Market": {
   "file": "32.jpg",
@@ -235,7 +193,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Koishikawa_Korakuen_060607.jpg",
   "license": "CC BY-SA 2.5",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-  "artist": "No machine-readable author provided. Abrahami assumed (based on copyright claims)."
+  "artist": "Abrahami"
  },
  "Daikanyama and Nakameguro": {
   "file": "39.jpg",
@@ -264,13 +222,6 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Wiiii"
- },
- "Gotokuji, the lucky cat temple": {
-  "file": "43.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Gotokuji.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Akonnchiroll"
  },
  "Odaiba": {
   "file": "44.jpg",
@@ -312,6 +263,90 @@
   "source": "https://commons.wikimedia.org/wiki/File:Nakano_broadway_entrance.JPG",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "User:Kentin"
+  "artist": "Kentin"
+ },
+ "Shibuya Crossing and Hachiko": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_2018_Shibuya_Crossing_Cropped.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kakidai"
+ },
+ "Tsukiji Outer Market": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_pescado_de_Tokio_14.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ProtoplasmaKid"
+ },
+ "teamLab Planets": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Photos_at_teamlab_planets_tokyo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sasa0403"
+ },
+ "Golden Gai and Omoide Yokocho": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Omoide_yokocho_2024_various_02.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Nesnad"
+ },
+ "Imperial Palace East Gardens": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fujimi-yagura_1_by_Don_Ramey_Logan.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Don Ramey Logan"
+ },
+ "Takeshita Street and Omotesando": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Takeshita_Street_in_December_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Intforce"
+ },
+ "A day at the sumo": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aki_basho_dohy%C5%8D-iri_on_Sept._28_2014.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Jeffrey Pauletto"
+ },
+ "Graze a department store food hall": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Depachika.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "ayustety"
+ },
+ "Slurp through Tokyo Ramen Street": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rokurinsha_@_Tokyo_Ramen_Street_(11403237603).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Guilhem Vellut from Annecy, France"
+ },
+ "Mount Takao": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Takao_-_Yakuo-in_Temple_(9409445148).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Rob Young from United Kingdom"
+ },
+ "Gotokuji, the lucky cat temple": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gotokuji_Temple_(25157733895).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Laika ac from UK"
+ },
+ "Tokyo DisneySea": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_Prometheus_at_Tokyo_DisneySea.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Louiemantia"
  }
 }

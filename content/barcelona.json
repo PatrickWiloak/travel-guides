@@ -2,7 +2,6 @@
  "slug": "barcelona",
  "city": "Barcelona",
  "country": "Spain",
- "draft": true,
  "currency": "€",
  "title": "Top 50 Things to Do in Barcelona, Ranked",
  "description": "The 50 best things to do in Barcelona, ranked for a first trip: Gaudí first, then the old city, museums, food, viewpoints and day trips. Tickets, timing and tips for each.",
@@ -129,7 +128,8 @@
    "price": "€20 self-guided; €24 guided or with audio guide; under 10 free (2026 price)",
    "booking": "Recommended",
    "book_how": "Choose a time slot online; buying at the box office adds a small fee per ticket. If guided tours are full, the self-guided visit is cheaper and sees the hall too.",
-   "url": "https://www.palaumusica.cat/en"
+   "url": "https://www.palaumusica.cat/en",
+   "image": "File:Palau de la Música - Escenari.JPG"
   },
   {
    "name": "Santa Maria del Mar",
@@ -273,7 +273,8 @@
    "hours": "Battery area daily 9:00-17:30 in winter, 9:00-19:30 in summer (city notice from 2023; check); small museum rooms open only a few hours a week",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.barcelona.cat/museuhistoria/en/heritages/museum-spaces/turo-de-la-rovira"
+   "url": "https://www.barcelona.cat/museuhistoria/en/heritages/museum-spaces/turo-de-la-rovira",
+   "image": "File:Rutes Històriques a Horta-Guinardó-barrquisme 03.jpg"
   },
   {
    "name": "La Boqueria",
@@ -352,7 +353,8 @@
    "address": "Plaça de la Vila de Gràcia, 08012 Barcelona",
    "hours": "Always open; busiest in the evening",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Barcelona Gràcia 091 (8338757104).jpg"
   },
   {
    "name": "Barceloneta Beach",
@@ -368,7 +370,8 @@
    "hours": "Always open; lifeguards in the bathing season (peak season was 30 May to 13 Sep in 2026, 10:30-19:30)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches/barceloneta-beach"
+   "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches/barceloneta-beach",
+   "image": "File:Barceloneta - Barcelona 01.jpg"
   },
   {
    "name": "Roman Barcelona under Plaça del Rei (MUHBA)",
@@ -498,7 +501,8 @@
    "hours": "Always open; some work zones until early 2027 (inauguration festival planned 13-14 Feb 2027)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.barcelona.cat/larambla/en"
+   "url": "https://www.barcelona.cat/larambla/en",
+   "image": "File:La Rambla - panoramio (1).jpg"
   },
   {
    "name": "Bombas at La Cova Fumada",
@@ -513,7 +517,8 @@
    "address": "Carrer del Baluard 56, 08003 Barcelona",
    "hours": "Mon-Fri about 9:00-15:00, also Thu-Fri 18:00-20:00, Sat 9:00-13:00; closed Sundays (unconfirmed)",
    "price": "Pay per plate; check the board",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:La Cova Fumada.jpg"
   },
   {
    "name": "Magic Fountain of Montjuïc",
@@ -611,7 +616,8 @@
    "hours": "Oct-Mar Tue-Fri 10:00-14:00, Sat-Sun 10:00-17:00, holidays 10:00-14:00; longer in summer; tickets sold until an hour before closing; closed Mondays, 25 Dec and 1 Jan",
    "price": "€5.20; reduced €3.70; under 16 free; free Sun from 15:00 and first Sunday of the month (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.monestirpedralbes.barcelona/en"
+   "url": "https://www.monestirpedralbes.barcelona/en",
+   "image": "File:Monasterio de Pedralbes (52220560900).jpg"
   },
   {
    "name": "Tarragona",
@@ -723,7 +729,8 @@
    "hours": "Food market Mon-Sat 8:00-20:30; Sunday book market about 8:30-14:00",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://guia.barcelona.cat/en/detall/mercat-dominical-de-sant-antoni_99400322549.html"
+   "url": "https://guia.barcelona.cat/en/detall/mercat-dominical-de-sant-antoni_99400322549.html",
+   "image": "File:Mercat de Sant Antoni Reformat.jpg"
   },
   {
    "name": "El Born Cultural Center",
@@ -755,7 +762,8 @@
    "hours": "Mon, Wed, Fri and Sat 9:00-20:00; auction Mon, Wed and Fri from about 8:00",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://encantsbarcelona.com/"
+   "url": "https://encantsbarcelona.com/",
+   "image": "File:Barcelona - Els Encants Nous (Novembre 2013) 04.jpg"
   },
   {
    "name": "Maritime Museum",
@@ -804,7 +812,8 @@
    "price": "€3.50, or included in the €7.30 MUHBA ticket (2026 price)",
    "booking": "Required",
    "book_how": "Places are limited and must be booked ahead with the city history museum (MUHBA), online or on +34 93 256 21 22. There is one English tour a day; if it is full, the Spanish one follows an hour later.",
-   "url": "https://www.barcelona.cat/museuhistoria/en/heritages/els-espais-del-muhba/muhba-refugi-307"
+   "url": "https://www.barcelona.cat/museuhistoria/en/heritages/els-espais-del-muhba/muhba-refugi-307",
+   "image": "File:01 Refugio 307.JPG"
   },
   {
    "name": "Carretera de les Aigües",
@@ -820,7 +829,8 @@
    "hours": "Always open; go in daylight",
    "price": "Free (public transport fare to get there)",
    "booking": "Not needed",
-   "url": "https://meet.barcelona.cat/en/discover-barcelona/districts/sarria-sant-gervasi/passeig-de-les-aigues"
+   "url": "https://meet.barcelona.cat/en/discover-barcelona/districts/sarria-sant-gervasi/passeig-de-les-aigues",
+   "image": "File:Carretera de les aigües.JPG"
   },
   {
    "name": "CosmoCaixa Science Museum",

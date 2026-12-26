@@ -25,7 +25,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "artist": "Unknown"
+  "artist": "Osvaldo Gago"
  },
  "Belém Tower": {
   "file": "5.jpg",
@@ -47,13 +47,6 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "Mon Œil"
- },
- "Calouste Gulbenkian Museum": {
-  "file": "10.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:FCG_Calouste_Gulbenkian_Logo.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Fundação Calouste Gulbenkian"
  },
  "Tram 28": {
   "file": "11.jpg",
@@ -97,13 +90,6 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "Deensel"
  },
- "Portas do Sol and Santa Luzia viewpoints": {
-  "file": "18.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Igreja_de_Santa_Luzia_(Lisbon)_44.jpg",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Kent Wang"
- },
  "Time Out Market": {
   "file": "19.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Drinks_at_Mercado_da_Ribeira_(Lissabon_2016)_(26003375942).jpg",
@@ -137,7 +123,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lisboa-Entrada_no_Bairro_Alto-20140917.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Daniel VILLAFRUELA."
+  "artist": "Daniel Villafruela"
  },
  "Rossio and the Church of São Domingos": {
   "file": "24.jpg",
@@ -160,13 +146,6 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "Kent Wang"
  },
- "Miradouro de São Pedro de Alcântara": {
-  "file": "27.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Convento_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_8063.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "João Carvalho"
- },
  "National Coach Museum": {
   "file": "28.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Antigo_Picadeiro_Real.jpg",
@@ -188,19 +167,12 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "Kent Wang"
  },
- "Seafood at Cervejaria Ramiro": {
-  "file": "31.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Pollicipes_pollicipes.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Hans Hillewaert"
- },
  "Fado Museum": {
   "file": "32.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Museu_do_Fado_Lisbon_Portugal_01.png",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "pt:Usuário:nemracc"
+  "artist": "nemracc"
  },
  "Feira da Ladra flea market": {
   "file": "33.jpg",
@@ -208,13 +180,6 @@
   "license": "Public domain",
   "license_url": "",
   "artist": "Carlos Luis M C da Cruz"
- },
- "LX Factory": {
-  "file": "34.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:25_De_Abril_Bridge_(226290561)_(cropped).jpeg",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Mike"
  },
  "Ajuda Palace and the Royal Treasure": {
   "file": "35.jpg",
@@ -293,13 +258,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "69joehawkins"
  },
- "A bifana at As Bifanas do Afonso": {
-  "file": "48.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Porto-style_Bifana_sandwich_with_egg.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Siliconred"
- },
  "Casa Fernando Pessoa": {
   "file": "49.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Casa_Fernando_Pessoa.jpg",
@@ -313,5 +271,82 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "Bex Walton from London, England"
+ },
+ "Praça do Comércio and the Rua Augusta Arch": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_King_Jos%C3%A9_I_with_Arco_Triunfal_da_Rua_Augusta_45.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Miradouro da Senhora do Monte": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panoramic_View_from_Miradouro_da_Senhora_do_Monte_in_Lisbon_(54742879994).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Dale Cruse"
+ },
+ "Calouste Gulbenkian Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Calouste_Gulbenkian_Museum_Exterior_89.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "National Museum of Ancient Art": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mnaa,_ultimo_piano_01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Sailko"
+ },
+ "Portas do Sol and Santa Luzia viewpoints": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lisbao-Miradouro_Santa_Luzia.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Hansfotos"
+ },
+ "Miradouro de São Pedro de Alcântara": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lisbon-MiradouroSPedroAlcantara.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bernt Rostad from Oslo, Norway"
+ },
+ "Seafood at Cervejaria Ramiro": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cervejaria_Ramiro_(42079848325).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Kent Wang from London, United Kingdom"
+ },
+ "LX Factory": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cobblestone_Lane_and_Water_Tower_View_at_LX_Factory,_Lisbon_(54712988968).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Dale Cruse"
+ },
+ "Mouraria": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Beco_dos_Tr%C3%AAs_Engenhos,_Mouraria.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Tiago Vasconcelos"
+ },
+ "Príncipe Real": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Juniper_tree_arbor_(49822131848).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Filip Maljković from Belgrade, Serbia"
+ },
+ "A bifana at As Bifanas do Afonso": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bifana_on_a_plate.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Alberto González"
  }
 }

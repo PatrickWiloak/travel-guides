@@ -39,7 +39,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_%E2%80%93_Main_fa%C3%A7ade_(perspective_corrected).png",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Original photograph: Urga Derivative work: Hendrik Manuels Stoops Lugo (2026-12-19)"
+  "artist": "Urga, edited by Hendrik Manuels Stoops Lugo"
  },
  "Montserrat": {
   "file": "8.jpg",
@@ -90,13 +90,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Fernando"
  },
- "Bunkers del Carmel (Turó de la Rovira)": {
-  "file": "15.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Rutes_Hist%C3%B2riques_a_Horta-Guinard%C3%B3-cases_torres_carena_01.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Districte d'Horta Guinardó"
- },
  "La Boqueria": {
   "file": "16.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_(la_Boqueria)_-_Entrance.jpg",
@@ -125,13 +118,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "GeoTravellers"
  },
- "Gràcia": {
-  "file": "20.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:397_Casa_Seat_i_Mandarin_Oriental_Residences,_pg._de_Gr%C3%A0cia_109-111_(Barcelona).jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Enric"
- },
  "Roman Barcelona under Plaça del Rei (MUHBA)": {
   "file": "22.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Palau_Reial_Major_2574.jpg",
@@ -151,7 +137,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Castell_de_Montjuic_-_Fossat_entrada_-_Barcelona_(Catalonia).jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": ":Puigalder"
+  "artist": "Puigalder"
  },
  "Casa Vicens": {
   "file": "25.jpg",
@@ -214,14 +200,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion,_Barcelona,_2010.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Ashley Pomeroy at English Wikipedia"
- },
- "Pedralbes Monastery": {
-  "file": "36.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Pedralbes1.jpg",
-  "license": "CC BY-SA 2.5",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-  "artist": "No machine-readable author provided. Airunp assumed (based on copyright claims)."
+  "artist": "Ashley Pomeroy"
  },
  "Tarragona": {
   "file": "37.jpg",
@@ -242,7 +221,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||"
+  "artist": "UggBoy♥UggGirl"
  },
  "Temple of Augustus": {
   "file": "40.jpg",
@@ -286,25 +265,88 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
   "artist": "Till F. Teenck"
  },
- "Refugi 307 air-raid shelter": {
-  "file": "48.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_bombing_(1938).jpg",
-  "license": "Public domain",
-  "license_url": "",
-  "artist": "Italian Airforce"
- },
- "Carretera de les Aigües": {
-  "file": "49.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:BCN02.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "No machine-readable author provided. SergiL assumed (based on copyright claims)."
- },
  "CosmoCaixa Science Museum": {
   "file": "50.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:CosmoCaixa_building.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Jirka Dl"
+ },
+ "Palau de la Música Catalana": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palau_de_la_M%C3%BAsica_-_Escenari.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Josep Renalias"
+ },
+ "Gràcia": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Gr%C3%A0cia_091_(8338757104).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Alain Rouiller"
+ },
+ "Barceloneta Beach": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barceloneta_-_Barcelona_01.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ronny Siegel"
+ },
+ "La Rambla": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Rambla_-_panoramio_(1).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jens Cederskjold"
+ },
+ "Pedralbes Monastery": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Pedralbes_(52220560900).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Philipp Ramseier from Schweiz"
+ },
+ "Sant Antoni Market": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercat_de_Sant_Antoni_Reformat.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "L736E"
+ },
+ "Els Encants Flea Market": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Els_Encants_Nous_(Novembre_2013)_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jahidalgoaloy"
+ },
+ "Refugi 307 air-raid shelter": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01_Refugio_307.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Farisori"
+ },
+ "Bunkers del Carmel (Turó de la Rovira)": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rutes_Hist%C3%B2riques_a_Horta-Guinard%C3%B3-barrquisme_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Districte d'Horta Guinardó"
+ },
+ "Bombas at La Cova Fumada": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Cova_Fumada.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Cataleirxs"
+ },
+ "Carretera de les Aigües": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carretera_de_les_aig%C3%BCes.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carles Masats"
  }
 }
