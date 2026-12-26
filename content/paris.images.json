@@ -334,5 +334,19 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Ardfern"
+ },
+ "Seine cruise after dark": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eiffel_From_The_Seine_(73436519).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Brian O Rourke"
+ },
+ "Fondation Louis Vuitton": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Foundation,_foyer.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gerda Arendt"
  }
 }
