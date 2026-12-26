@@ -29,3 +29,8 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] 2026-12-14 pytest suite for scripts/*.py (`scripts/test.sh`, 67 tests), 100% line+branch floor in pyproject.toml, runs in the pre-push gate
 - [x] 2026-12-14 Bug: merge_research.py:24 reorder guard never ran. ✅ 2026-12-20 guard reads `name` too; 4 research names in rome/31-40.json aligned to item names; xfail removed (other 4 files carry no name, guard skips them)
 - [x] 2026-12-14 Bug: build.py:204 JSON-LD could be closed by `</script>` in item text. ✅ 2026-12-20 `<` escaped as `\u003c`; xfail removed (no `<` in Rome content, so no live change)
+- [ ] Drafts New York, Barcelona, Lisbon, Tokyo (2026-12-26): text and facts done; photos to fetch and check, then remove `"draft": true`
+- [ ] New York: confirm Katz's and Joe's hours, Village Vanguard price, Statue of Liberty crown price, SUMMIT price; Apollo reopening and Breakneck Ridge in 2027
+- [ ] Barcelona: official pages conflict on Santa Maria del Mar price, Casa Batlló last entry, MACBA free Saturday start, Maritime Museum winter hours; El Xampanyet, Quimet & Quimet, La Cova Fumada hours are third-party
+- [ ] Lisbon: confirm Rua Augusta Arch is open and its price, Tile Museum reopening, 2027 Sintra prices, Oceanário opening time, Estufa Fria price
+- [ ] Tokyo: confirm Shibuya Sky price and closures, Ghibli Museum 2027 closures, Sengakuji hours, Kanda Matsuya prices
