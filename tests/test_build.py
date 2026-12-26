@@ -427,7 +427,9 @@ def test_yen_price_tiers():
 
 def test_a_draft_stays_off_the_site_until_asked_for(b, fake_root, capsys, monkeypatch):
     photo = {"Place 1": {"file": "1.jpg", "artist": "A", "license": "CC0", "source": "s"}}
-    put(fake_root, guide(n=1), photo)
+    ready = guide(n=1)
+    ready["items"][0]["hours"] = "Always open"
+    put(fake_root, ready, photo)
     put(fake_root, guide(slug="draftville", n=1, draft=True))
     b.main()
     out = capsys.readouterr().out
