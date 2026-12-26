@@ -7,7 +7,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 ## Launch (2026-12-06)
 - [x] 2026-12-06 Site generator + Rome Top 50 (fees checked: Pantheon €7 since 2026-07, Trevi basin €2 since 2026-02). Local only.
 - [x] 2026-12-06 gitGood look; a licensed photo per item (50, credited); address, hours, price, booking for all 50 from official sources (research/rome/)
-- [x] 2026-12-26 Rome page: compact phone list, combinable filters kept in the URL (free, book ahead, open Mondays, area, category), sun/moon icon, "Report a mistake" links (GitHub issues), RECHECK list for dated facts. Not deployed yet.
+- [x] 2026-12-26 Rome page: compact phone list, combinable filters kept in the URL (free, book ahead, open Mondays, area, category), sun/moon icon, "Report a mistake" links (email to admin@noblerworks.com), RECHECK list for dated facts. Not deployed yet.
 - [x] 2026-12-26 Rome #2 Vatican Museums: 2027 prices (€22 door, €27 online) and January closing days from the official site
 - [ ] 2027-03-01 Rome: winter hours end (Colosseum/Forum 28 Feb, St. Peter's 28 Mar); re-check hours and bump `checked`
 - [ ] Rome low-confidence row to confirm on the official site: Santa Maria del Popolo hours (marked "unconfirmed" on the page)

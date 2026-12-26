@@ -305,10 +305,10 @@ apply();hash();addEventListener('hashchange',hash)})();
 """
 
 
-def report_url(where):
-    """A prefilled GitHub issue; `where` names the guide and place."""
-    return SITE["report_url"] + "?" + urllib.parse.urlencode(
-        {"title": f"Mistake: {where}", "body": "What is wrong, and where can we check it (a link helps)?\n\n"}, quote_via=urllib.parse.quote)
+def report_link(where):
+    """A prefilled email; `where` names the guide and place."""
+    return f"mailto:{SITE['report_email']}?" + urllib.parse.urlencode(
+        {"subject": f"Mistake: {where}", "body": "What is wrong, and where can we check it (a link helps)?\r\n\r\n"}, quote_via=urllib.parse.quote)
 
 
 def page(title, description, path, body, guides, jsonld=None, script="", og_image=None):
@@ -331,7 +331,7 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 <header class="top"><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav class="main" aria-label="Guides"><details><summary>Cities</summary><div class="menu">{nav}</div></details></nav>
 <button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark">{MODE_ICONS}</button></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_url(title))}" rel="noopener nofollow" target="_blank">Report a mistake</a></p></div>
+<footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_link(title))}">Report a mistake</a></p></div>
 <div><h3>Guides</h3><ul>{guide_links}</ul></div>
 <div><h3>More from Nobler Works</h3><ul><li><a href="https://gitgood.dev">gitGood.dev</a></li><li><a href="https://semantix.chat">Semantix</a></li><li><a href="https://noblerworks.com">noblerworks.com</a></li></ul></div></div></footer>
 </div><script>{BG_JS}{script}</script></body></html>
@@ -487,7 +487,7 @@ def guide_page(g, guides):
 <ul class="tags"><li class="c">{e(it['cat'])}</li><li>{e(it['area'])}</li><li>{e(tiers[it['cost']])}</li>{'<li>Book ahead</li>' if it.get('booking') in BOOK_AHEAD else ''}</ul>
 <div class="more" id="d{i}"><p class="why">{e(it['why'])}</p><dl class="info">{info}</dl>
 <div class="tip"><b>Tip:</b> {link_numbers(e(it['tip']))}</div><div class="actions">{''.join(acts)}</div>
-<a class="report" href="{e(report_url(f"{g['city']}, {it['name']}"))}" rel="noopener nofollow" target="_blank">Report a mistake</a></div></div></li>""")
+<a class="report" href="{e(report_link(f"{g['city']}, {it['name']}"))}">Report a mistake</a></div></div></li>""")
 
     extra = "".join(f'<a class="btn" href="{u}">{e(t)}</a>' for u, t in subs)
     extra = f'<div class="subs">{extra}</div>' if extra else ""

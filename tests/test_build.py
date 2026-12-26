@@ -214,7 +214,7 @@ def test_filter_data_comes_from_the_item_fields():
 
 def test_report_link_names_the_place():
     _, doc = render(guide())
-    assert "/issues/new?title=Mistake%3A%20Testville%2C%20Place%202&amp;body=" in doc
+    assert "mailto:admin@noblerworks.com?subject=Mistake%3A%20Testville%2C%20Place%202&amp;body=" in doc
 
 
 def test_small_photo_offered_only_when_it_exists(b, fake_root):
