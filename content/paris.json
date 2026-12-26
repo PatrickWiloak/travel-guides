@@ -309,7 +309,8 @@
    "hours": "Daily, day and evening departures; check the operator for the day's timetable",
    "price": "Vedettes du Pont Neuf €15 online, €17 on site; Bateaux-Mouches €17 online, €20 on site (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.vedettesdupontneuf.com/cruises/"
+   "url": "https://www.vedettesdupontneuf.com/cruises/",
+   "image": "File:Un Bateau Mouche.jpg"
   },
   {
    "name": "Père Lachaise Cemetery",
@@ -470,7 +471,8 @@
    "hours": "Daily 8:00-20:30 Oct-Mar, 8:00-22:30 Apr-Sep",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.domaine-palais-royal.fr/visiter/informations-pratiques"
+   "url": "https://www.domaine-palais-royal.fr/visiter/informations-pratiques",
+   "image": "File:Jardin du Palais-Royal, 30 August 2013.jpg"
   },
   {
    "name": "The covered passages",
@@ -536,7 +538,8 @@
    "price": "€16; under 18 and EU residents under 26 free (2026 price)",
    "booking": "Required",
    "book_how": "Every visitor needs an online time slot, including those with free entry; nothing is sold on site. Free places per slot are capped, and if you arrive after your slot entry is not guaranteed.",
-   "url": "https://www.tours-notre-dame-de-paris.fr/en/visit/practical-information"
+   "url": "https://www.tours-notre-dame-de-paris.fr/en/visit/practical-information",
+   "image": "File:Chimera of Notre-Dame de Paris, 26 April 2014.jpg"
   },
   {
    "name": "Dinner at Bouillon Chartier",
@@ -552,7 +555,8 @@
    "hours": "Daily 11:30-midnight, nonstop",
    "price": "Starters €1-7.50; main courses from €7 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.bouillon-chartier.com/en/bouillon-chartier-grands-boulevards-en/"
+   "url": "https://www.bouillon-chartier.com/en/bouillon-chartier-grands-boulevards-en/",
+   "image": "File:Bouillon Chartier.JPG"
   },
   {
    "name": "Berthillon ice cream on Île Saint-Louis",
@@ -584,7 +588,8 @@
    "hours": "Always open",
    "price": "Free; canal boat trips from €18 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.canauxrama.com/en/cruise/cruises-canal-saint-martin.html"
+   "url": "https://www.canauxrama.com/en/cruise/cruises-canal-saint-martin.html",
+   "image": "File:Canal Saint-Martin 1.jpg"
   },
   {
    "name": "Petit Palais and Pont Alexandre III",
@@ -632,7 +637,8 @@
    "hours": "Terrace Mon-Sat 10:00-20:00, Sun 11:00-20:00; closed 20 Nov-6 Jan except for ice-rink visitors; store open slightly later",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://haussmann.galerieslafayette.com/en/the-terrace-at-galeries-lafayette/"
+   "url": "https://haussmann.galerieslafayette.com/en/the-terrace-at-galeries-lafayette/",
+   "image": "File:Galeries Lafayette Haussmann - Coupole - Mars 2026.jpg"
   },
   {
    "name": "Hôtel de la Marine",
@@ -664,7 +670,8 @@
    "hours": "Street market Tue-Fri 7:30-13:30, weekends to about 14:30; covered hall also open late afternoon Tue-Sat; closed Mondays",
    "price": "Free to browse",
    "booking": "Not needed",
-   "url": "https://www.paris.fr/lieux/marche-d-aligre-5481"
+   "url": "https://www.paris.fr/lieux/marche-d-aligre-5481",
+   "image": "File:2004.04.16 Photo 059 Paris 12e marche Aligre rwk.jpg"
   },
   {
    "name": "Musée Marmottan Monet",
@@ -680,7 +687,8 @@
    "hours": "Tue-Sun 10:00-18:00, last entry 17:00; Thu to 21:00; closed Mondays, 1 May and 25 Dec",
    "price": "€14; reduced €9; under 7 free (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.marmottan.fr/en/prepare-your-visit/practical-information/"
+   "url": "https://www.marmottan.fr/en/prepare-your-visit/practical-information/",
+   "image": "File:Musée Marmottan Monet, Paris, March 2013.JPG"
   },
   {
    "name": "Saint-Sulpice",
@@ -713,7 +721,8 @@
    "price": "€18; ages 18-26 €10 (2026 price)",
    "booking": "Recommended",
    "book_how": "Buy a timed ticket on the foundation's site, which also sells the shuttle. Weekend slots for the big loan shows are the ones to book first.",
-   "url": "https://www.fondationlouisvuitton.fr/en/visit"
+   "url": "https://www.fondationlouisvuitton.fr/en/visit",
+   "image": "File:Fondation Louis Vuitton - Paris (50569906682).jpg"
   },
   {
    "name": "Basilica of Saint-Denis",

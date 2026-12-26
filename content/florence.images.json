@@ -20,13 +20,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Commonists"
  },
- "Climb Brunelleschi's Dome": {
-  "file": "4.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Firenze,_piazza_san_giovanni_e_piazza_del_duomo_durante_il_lockdown_(2020).jpg",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Sailko"
- },
  "Piazza della Signoria and the Loggia dei Lanzi": {
   "file": "5.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg",
@@ -74,7 +67,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Medicibib.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "No machine-readable author provided. Richardfabi~commonswiki assumed (based on copyright claims)."
+  "artist": "Richardfabi"
  },
  "Pitti Palace": {
   "file": "13.jpg",
@@ -181,13 +174,6 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "Zairon"
  },
- "Orsanmichele": {
-  "file": "30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Torre_di_arnolfo,_veduta_orsanmichele_33-edit.jpg",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "user:Sailko"
- },
  "Bardini Garden": {
   "file": "31.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Giardino_bardini,_terrazze_della_scalinata_principale,_05.jpg",
@@ -235,7 +221,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Florenz_-_Ehem._Verkaufsfenster_f%C3%BCr_Wein.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "User:Mattes"
+  "artist": "Mattes"
  },
  "Museo Galileo": {
   "file": "39.jpg",
@@ -292,5 +278,19 @@
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
   "artist": "Toksave"
+ },
+ "Climb Brunelleschi's Dome": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brunelleschi%27s_Dome,_Florence_Cathedral.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thomas Roessler"
+ },
+ "Piazzale Michelangelo at sunset": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Florencia_desde_Piazzale_Michelangelo,_Italia,_2022-09-18,_DD_212-214_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
  }
 }

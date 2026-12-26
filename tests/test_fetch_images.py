@@ -259,3 +259,11 @@ def test_script_entry_point(fake_root, monkeypatch):
     write_json(fake_root / "content" / "testville.json", guide(n=0, count=0, items=[]))
     run_script("fetch_images", fake_root, ["testville"], monkeypatch)
     assert (fake_root / "site" / "img" / "testville").is_dir()
+
+
+def test_run_refuses_a_vector_logo(root, monkeypatch):
+    write_json(root / "content" / "testville.json", guide(n=1))
+    monkeypatch.setattr(fi.urllib.request, "urlopen", FakeNet(
+        wiki=lambda q: {"query": {"pages": [{"title": "Place 1", "pageimage": "Logo.svg"}]}},
+        commons=lambda q: {"query": {"pages": [commons_page("File:Logo.svg", license="CC0", mime="image/svg+xml")]}}))
+    assert fi.run("testville") == ["#1 Place 1 (Logo.svg: a logo or map, set `image`)"]

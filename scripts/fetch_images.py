@@ -118,6 +118,9 @@ def run(slug):
             why = "no lead image" if not filename else f"{filename}: {info['license'] if info else 'not on Commons (non-free?)'}"
             missing.append(f"#{n} {key} ({why})")
             continue
+        if info["mime"] == "image/svg+xml":  # logos and maps, never a photo
+            missing.append(f"#{n} {key} ({filename}: a logo or map, set `image`)")
+            continue
         ext = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}.get(info["mime"], ".jpg")
         dest = out_dir / f"{n}{ext}"
         try:

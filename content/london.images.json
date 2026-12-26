@@ -1,0 +1,296 @@
+{
+ "Tower of London": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "[Duncan] from Nottingham, UK"
+ },
+ "Westminster Abbey": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Antiquary"
+ },
+ "British Museum": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Ham"
+ },
+ "Houses of Parliament and Big Ben": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "ThatsTheBoss"
+ },
+ "National Gallery": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "St Paul's Cathedral": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Mark Fosh"
+ },
+ "South Bank Walk": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London_Eye_Jan_2006.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Borough Market": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London_2018_March_IMG_0663.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Øyvind Holmstad"
+ },
+ "Buckingham Palace and the Changing of the Guard": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Julian Herzog (Website)"
+ },
+ "Churchill War Rooms": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MapRoomCabinetWarRoomsTrim.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Kaihsu Tai, cropped by SilkTork"
+ },
+ "Tate Modern": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Acabashi"
+ },
+ "West End Show": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London_(44761485915).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Pedro Szekely from Los Angeles, USA"
+ },
+ "Tower Bridge": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Fuzzypiggy"
+ },
+ "Hampton Court Palace": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tilman2007"
+ },
+ "Shakespeare's Globe": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Restaurante_The_Swan,_Londres,_Inglaterra,_2014-08-11,_DD_113.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "London Museum": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Smithfield_Meat_Market_tower1.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "James Ketteringham"
+ },
+ "Greenwich Park and the National Maritime Museum": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Park,_London,_from_the_observatory.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Mx. Granger"
+ },
+ "Covent Garden": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Covent_Garden_Interior_May_2006_crop.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff, cropped by SilkTork"
+ },
+ "Sky Garden": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Walkie-Talkie_-_Sept_2015_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Colin"
+ },
+ "Hyde Park and Kensington Gardens": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Serpentine_Bridge_along_Long_Water.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Iridescenti"
+ },
+ "Kew Gardens": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "Sir John Soane's Museum": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sir_John_Soane_Museum_(13952611347).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Hisgett from Birmingham, UK"
+ },
+ "Afternoon Tea at Fortnum & Mason": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fortnum_and_Mason.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Hisgett from Birmingham, UK"
+ },
+ "Windsor Castle": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Camden Market and the Regent's Canal": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Camden_markets_entrance.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Grim23"
+ },
+ "Soho and Chinatown": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London,_China_Town_--_2016_--_4868.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dietmar Rabich"
+ },
+ "Hampstead Heath and Kenwood": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kenwood_House_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MrsEllacott"
+ },
+ "Courtauld Gallery": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coultauld_Galleries.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Wallace Collection": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Front_entrance_to_the_Wallace_Collection,_Manchester_Square_-_geograph.org.uk_-_1600012.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Anthony O'Neil"
+ },
+ "Harry Potter Studio Tour": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Warner_Bros._Studio_Tour_London_(2025).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "S. Perquin"
+ },
+ "London Eye": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Khamtran"
+ },
+ "Stonehenge": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "garethwiscombe"
+ },
+ "V&A East": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:V%26A_Stratford_East_Bank.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Sludge G"
+ },
+ "British Library Treasures": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:British_library_(2825447785).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "fsse8info from UK"
+ },
+ "The George Inn": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_George,_Borough_(North_Face_-_01).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Doyle of London"
+ },
+ "Highgate Cemetery": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_East.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "PanydThe muffin is not subtle"
+ },
+ "Roman Baths and the City of Bath": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Columbia Road Flower Market": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Columbia_Road_Flower_Market_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SunDawn"
+ },
+ "St. John": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:26_St_John_Street,_Clerkenwell,_April_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "No Swan So Fine"
+ },
+ "Dennis Severs' House": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:18_Folgate_Street_-_geograph.org.uk_-_819517.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "ceridwen"
+ },
+ "Postal Museum and Mail Rail": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mail_Rail_trains_(13267574833).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Matt Brown from London, England"
+ },
+ "London Mithraeum": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:London_Mithraeum.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gapfall"
+ }
+}

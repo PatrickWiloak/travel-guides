@@ -194,7 +194,8 @@
    "hours": "Daily 10:00-17:45, Fri to 22:00 (some galleries close earlier); closed 24-26 Dec",
    "price": "Free; some exhibitions charge",
    "booking": "Not needed",
-   "url": "https://www.vam.ac.uk/south-kensington/visit"
+   "url": "https://www.vam.ac.uk/south-kensington/visit",
+   "image": "File:Victoria & Albert Museum Entrance, London, UK - Diliff.jpg"
   },
   {
    "name": "Churchill War Rooms",
@@ -277,7 +278,8 @@
    "price": "Free; some exhibitions charge",
    "booking": "Recommended",
    "book_how": "Book a free timed ticket on the museum's site, where slots open up to six months ahead. Without one you can still join the line.",
-   "url": "https://www.nhm.ac.uk/visit.html"
+   "url": "https://www.nhm.ac.uk/visit.html",
+   "image": "File:NaturalHistoryMuseumLondon.jpg"
   },
   {
    "name": "Hampton Court Palace",
@@ -409,7 +411,8 @@
    "hours": "Daily 10:00-17:00, last entry 16:30; sometimes closed for private events",
    "price": "£19; children free; £5 on the first Sunday of the month (2026 price)",
    "booking": "Not needed",
-   "url": "https://ornc.org/plan-a-visit/"
+   "url": "https://ornc.org/plan-a-visit/",
+   "image": "File:Painted Hall at Royal Naval College in Greenwich, London, England, UK.jpg"
   },
   {
    "name": "Kew Gardens",
@@ -458,7 +461,8 @@
    "hours": "Daily 10:30-18:00, Fri-Sat to 21:00; closed 24-26 Dec",
    "price": "Free; some exhibitions charge",
    "booking": "Not needed",
-   "url": "https://www.npg.org.uk/visit/"
+   "url": "https://www.npg.org.uk/visit/",
+   "image": "File:National Portrait Gallery, London, June 2023 19.jpg"
   },
   {
    "name": "Afternoon Tea at Fortnum & Mason",
@@ -524,7 +528,8 @@
    "hours": "Mon-Sat from about 9:00, Thu until 13:00; antiques mainly Sat; most stalls closed Sun",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://www.visitlondon.com/things-to-do/place/470049-notting-hill-and-portobello-road-market"
+   "url": "https://www.visitlondon.com/things-to-do/place/470049-notting-hill-and-portobello-road-market",
+   "image": "File:Portobello Road, Notting Hill.jpg"
   },
   {
    "name": "Soho and Chinatown",
@@ -572,7 +577,8 @@
    "hours": "Daily 10:00-18:00; closed 24-26 Dec",
    "price": "Free; some exhibitions charge",
    "booking": "Not needed",
-   "url": "https://www.iwm.org.uk/visits/iwm-london"
+   "url": "https://www.iwm.org.uk/visits/iwm-london",
+   "image": "File:Imperial War Museum 1.jpg"
   },
   {
    "name": "Spitalfields and Brick Lane",
@@ -588,7 +594,8 @@
    "hours": "Old Spitalfields Market daily, usually 10:00-18:00 (Sun to 17:00; Thu antiques from 8:00); Brick Lane Market Sun; Beigel Bake 24 hours",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://oldspitalfieldsmarket.com/visitor-information"
+   "url": "https://oldspitalfieldsmarket.com/visitor-information",
+   "image": "File:Brick Lane.JPG"
   },
   {
    "name": "Courtauld Gallery",
@@ -687,7 +694,8 @@
    "hours": "Mon-Thu 8:00-23:00, Fri-Sat 8:00-midnight, Sun 8:00-23:00; breakfast to 11:45",
    "price": "Bacon naan roll £11.70 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.dishoom.com/covent-garden/"
+   "url": "https://www.dishoom.com/covent-garden/",
+   "image": "File:Dishoom King's Cross interior 4.jpg"
   },
   {
    "name": "V&A East",

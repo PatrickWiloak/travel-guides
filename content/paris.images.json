@@ -119,7 +119,7 @@
   "artist": "Peter Poradisch"
  },
  "Place des Vosges and Maison de Victor Hugo": {
-  "file": "19.png",
+  "file": "19.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Place_des_Vosges_vue_a%C3%A9rienne.png",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
@@ -174,13 +174,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Pline"
  },
- "Palais-Royal Garden": {
-  "file": "27.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Conseil_d%27Etat_Paris_WA.jpg",
-  "license": "Public domain",
-  "license_url": "",
-  "artist": "Marie-Lan Nguyen"
- },
  "The covered passages": {
   "file": "28.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:GalerieVivienne1.jpg",
@@ -202,11 +195,95 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "Jean-Pierre Dalbéra from Paris, France"
  },
- "Towers of Notre-Dame": {
-  "file": "31.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Ali Sabbagh"
+ "Berthillon ice cream on Île Saint-Louis": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_Berthillon,_12_July_2003.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "David Monniaux"
+ },
+ "Petit Palais and Pont Alexandre III": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Petit-Palais-Paris-02-2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gunnar Klack"
+ },
+ "Falafel on Rue des Rosiers": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rue_Rosiers_-_Paris_IV_(FR75)_-_2021-05-25_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chabe01"
+ },
+ "Hôtel de la Marine": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_la_Marine.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Moonik"
+ },
+ "Saint-Sulpice": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Sulpice_Fassade_4-5_A.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zairon"
+ },
+ "Basilica of Saint-Denis": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint-Denis_-_Fa%C3%A7ade.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Clouet"
+ },
+ "Musée Jacquemart-André": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Jacquemart_Andr%C3%A9_2007_-_Recoura.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Christophe Recoura"
+ },
+ "Jardin des Plantes and the Gallery of Evolution": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_75005_Grande_Galerie_de_l%27Evolution_20070804.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Benh LIEU SONG"
+ },
+ "Bourse de Commerce": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourse_Commerce_-_Paris_I_(FR75)_-_2021-06-05_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chabe01"
+ },
+ "Saint-Ouen flea market": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Enseignes_Puces_Saint-Ouen.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lektz"
+ },
+ "Coulée Verte René-Dumont": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coul%C3%A9e_Verte_Ren%C3%A9-Dumont_@_Paris_(28647219163).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Guilhem Vellut from Paris, France"
+ },
+ "Château de Fontainebleau": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Fontainebleau_(Fontainebleau)_edited_(1).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gzen92"
+ },
+ "Mint tea at the Grande Mosquée": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Paris.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LPLT"
  }
 }

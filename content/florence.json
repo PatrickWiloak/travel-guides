@@ -95,7 +95,8 @@
    "price": "Brunelleschi Pass €30, ages 7-14 €12 (2026 price): dome, bell tower, Baptistery, museum and crypt over 3 days",
    "booking": "Required",
    "book_how": "Choose a dome time slot when you buy; it falls on the first day of the pass and cannot be changed or canceled. The pass carries your name and you must show ID; if the dome is full, the Giotto Pass (€20) still covers the bell tower.",
-   "url": "https://duomo.firenze.it/en/720/brunelleschi-pass"
+   "url": "https://duomo.firenze.it/en/720/brunelleschi-pass",
+   "image": "File:Brunelleschi's Dome, Florence Cathedral.jpg"
   },
   {
    "name": "Piazza della Signoria and the Loggia dei Lanzi",
@@ -389,7 +390,8 @@
    "price": "Sold by weight; ask before ordering",
    "booking": "Recommended",
    "book_how": "Trattoria Mario takes calls on +39 055 218550 from 7:00 to 11:00. Buca Lapi takes bookings by phone (+39 055 213768), email or web form for tables between 19:00 and 21:00.",
-   "url": "http://trattoriamario.com/"
+   "url": "http://trattoriamario.com/",
+   "image": "File:Bistecca alla fiorentina-01.jpg"
   },
   {
    "name": "Mercato Centrale",
@@ -503,7 +505,8 @@
    "hours": "Stands keep their own hours; lunchtime is the safe bet, and many close on Sundays (unconfirmed; check before you go)",
    "price": "Roughly €4-6 a roll",
    "booking": "Not needed",
-   "url": "https://www.feelflorence.it/en/experiences-itineraries/lampredotto-delicious"
+   "url": "https://www.feelflorence.it/en/experiences-itineraries/lampredotto-delicious",
+   "image": "File:Lampredotto Sandwich.jpg"
   },
   {
    "name": "Orsanmichele",
@@ -519,7 +522,8 @@
    "hours": "Tue-Sun 8:30-18:30, last entry 50 minutes earlier; closed Mondays; Sunday hours can be shorter because of Mass",
    "price": "€10, ages 18-25 (EU) €2 (2026 price); free first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://bargellomusei.it/en/museum/orsanmichele/"
+   "url": "https://bargellomusei.it/en/museum/orsanmichele/",
+   "image": "File:Orsanmichele, Florence, northwest corner.jpg"
   },
   {
    "name": "Bardini Garden",
@@ -616,7 +620,8 @@
    "hours": "Mon-Fri 10:00-13:30, last entry 13:00; closed weekends and holidays",
    "price": "€7 during the exhibition that ends 9 January 2027, otherwise €5 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.bmlonline.it/en/settore-monumentale/"
+   "url": "https://www.bmlonline.it/en/settore-monumentale/",
+   "image": "File:Biblioteca medicea laurenziana, vestibolo e scala di michelangelo, 07.jpg"
   },
   {
    "name": "Museo degli Innocenti",
@@ -696,7 +701,8 @@
    "hours": "Daily 10:00-22:00",
    "price": "Pay by the sandwich",
    "booking": "Not needed",
-   "url": "https://www.allanticovinaio.com/firenze/"
+   "url": "https://www.allanticovinaio.com/firenze/",
+   "image": "File:Italian Sandwich.jpeg"
   },
   {
    "name": "Officina Profumo-Farmaceutica di Santa Maria Novella",
@@ -712,7 +718,8 @@
    "hours": "Daily 9:30-20:00",
    "price": "No admission charge listed for the shop",
    "booking": "Not needed",
-   "url": "https://us.smnovella.com/pages/store/via-della-scala-16"
+   "url": "https://us.smnovella.com/pages/store/via-della-scala-16",
+   "image": "File:Opfsmn-salagrande.jpg"
   },
   {
    "name": "Palazzo Davanzati",
@@ -827,7 +834,7 @@
    "price": "Castello garden €5; Petraia villa €8; both €10 (2026 price); free first Sunday of the month",
    "booking": "Not needed",
    "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/giardino_della_villa_medicea_di_castello/",
-   "image": "File:Giardino della villa medicea di castello, veduta 01.JPG"
+   "image": "File:Villa di Castello garden.jpg"
   },
   {
    "name": "Great Synagogue and Jewish Museum",
