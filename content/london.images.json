@@ -292,5 +292,54 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Gapfall"
+ },
+ "Victoria and Albert Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert_Museum_Entrance,_London,_UK_-_Diliff.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "The Painted Hall": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Painted_Hall_at_Royal_Naval_College_in_Greenwich,_London,_England,_UK.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shawn M. Kent"
+ },
+ "National Portrait Gallery": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London,_June_2023_19.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "No Swan So Fine"
+ },
+ "Portobello Road and Notting Hill": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Portobello_Road,_Notting_Hill.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Papertree at English Wikipedia"
+ },
+ "Imperial War Museum": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Imperial_War_Museum_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rosch.Goes"
+ },
+ "Spitalfields and Brick Lane": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brick_Lane.JPG",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ahisgett"
+ },
+ "Breakfast at Dishoom": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dishoom_King%27s_Cross_interior_4.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bex Walton"
  }
 }

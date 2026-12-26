@@ -285,5 +285,54 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "LPLT"
+ },
+ "Palais-Royal Garden": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jardin_du_Palais-Royal,_30_August_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Beata Poznań"
+ },
+ "Towers of Notre-Dame": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chimera_of_Notre-Dame_de_Paris,_26_April_2014.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jawed Karim"
+ },
+ "Dinner at Bouillon Chartier": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bouillon_Chartier.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LPLT"
+ },
+ "Canal Saint-Martin": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canal_Saint-Martin_1.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Atlant"
+ },
+ "Galeries Lafayette dome and rooftop": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galeries_Lafayette_Haussmann_-_Coupole_-_Mars_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ZeusUpsistos"
+ },
+ "Marché d'Aligre": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2004.04.16_Photo_059_Paris_12e_marche_Aligre_rwk.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mbzt"
+ },
+ "Musée Marmottan Monet": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Marmottan_Monet,_Paris,_March_2013.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ardfern"
  }
 }
