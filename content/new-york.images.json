@@ -1,0 +1,233 @@
+{
+ "Statue of Liberty and Ellis Island": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "AskALotl"
+ },
+ "Central Park": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bethesda_Terrace_and_Fountain,_Central_Park,_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Julian Lupyan"
+ },
+ "The Metropolitan Museum of Art": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Hugo Schneider"
+ },
+ "Brooklyn Bridge": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christian David"
+ },
+ "9/11 Memorial and Museum": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:9-11_Memorial_and_Museum_(28815276064).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Paul Sableman"
+ },
+ "Empire State Building": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Sam Valadi"
+ },
+ "A Broadway show": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Various_Pictures_from_New_York_City_-_September,_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Corey Seeman"
+ },
+ "Museum of Modern Art (MoMA)": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MoMa_NY_USA_1.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "hibino"
+ },
+ "The High Line": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:High_Line_Park,_Section_1a.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Dansnguyen"
+ },
+ "American Museum of Natural History": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:USA-NYC-American_Museum_of_Natural_History.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ingfbruno"
+ },
+ "Grand Central Terminal": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Fcb981 ; Eric Baetscher (attribution required)"
+ },
+ "Top of the Rock": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:GE_Building_by_David_Shankbone.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "David Shankbone"
+ },
+ "Times Square": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Terabass"
+ },
+ "Tenement Museum": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:97_Orchard_Street_Front.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Fletcher6"
+ },
+ "Brooklyn Bridge Park and Dumbo": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "(User:Wgreaves)"
+ },
+ "Greenwich Village and Washington Square Park": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Washington_Square_Arch-Isabella.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Isabella Ruffalo-Burgat"
+ },
+ "Katz's Delicatessen": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Katz%27s_Delicatessen_(51623899326).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Whitney Museum of American Art": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Whitney_Museum_of_American_Art_(49051573133).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ajay Suresh from New York, NY, USA"
+ },
+ "Staten Island Ferry": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spirit_of_America_-_Staten_Island_Ferry.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "InSapphoWeTrust"
+ },
+ "New York Public Library": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_Public_Library_-_Main_Branch_(51396225599).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Guggenheim Museum": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_(48059131351).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ajay Suresh from New York, NY, USA"
+ },
+ "The Frick Collection": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frick_Collection_New_York_cour.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CVB"
+ },
+ "Dim sum at Nom Wah Tea Parlor": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nom_Wah_Tea_Parlor_in_New_York_City_Chinatown.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bagelpigeon"
+ },
+ "St. Patrick's Cathedral": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Cathedral_-_2026_(55284018525).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ajay Suresh"
+ },
+ "SUMMIT One Vanderbilt": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:One_Vanderbilt_April_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Percival Kestreltail"
+ },
+ "The Met Cloisters": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Met_Cloisters.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Christopher Down"
+ },
+ "Bagels and lox at Russ & Daughters": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Russ_%26_Daughters_(51624125108).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Jazz at the Village Vanguard": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Village_Vanguard_2018_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alwin Tong"
+ },
+ "Coney Island and the Cyclone": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyclone_Roller_Coaster_(Coney_Island,_New_York)_001.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Leonard J. DeFrancisci"
+ },
+ "A slice at Joe's Pizza": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza,_Greenwich_Village,_NYC.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Steam Pipe Trunk Distribution Venue"
+ },
+ "Brooklyn Museum": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Entrance_(52302265063).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Prospect Park": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prospect_Park_New_York_October_2015_003.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "King of Hearts"
+ },
+ "SoHo and the New York Earth Room": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Grand_Crosby_jeh_crop.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jim.henderson; cropped by Beyond My Ken (talk) 05:00, 19 June 2011 (UTC)"
+ }
+}
