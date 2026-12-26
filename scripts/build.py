@@ -5,7 +5,8 @@ Each guide is one ranked list ("Top 50 Things to Do in Rome"). Per item: the edi
 visit facts (address, hours, price, booking, official url) and a photo whose credit lives in
 content/<slug>.images.json (from scripts/fetch_images.py). The build fails loudly on a malformed
 guide (wrong item count, missing field, unknown cost tier) rather than publishing a gap, and lists
-any item still missing a photo or visit facts.
+any item still missing a photo or visit facts. It also lists dated facts ("to 28 Feb 2027") that have
+passed or are about to; those never block a deploy.
 
 Look: gitGood's (black, Geist, green accent, particle background, pill filters, light/dark toggle).
 
@@ -13,10 +14,11 @@ Usage: python3 scripts/build.py
 """
 import html
 import json
+import re
 import shutil
 import sys
 import urllib.parse
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,6 +28,13 @@ SITE = json.loads((ROOT / "site.json").read_text())
 
 REQUIRED = ("name", "cat", "area", "time", "cost", "why", "tip")
 COSTS = {"Free": "Free", "€": "Up to €10", "€€": "€10-30", "€€€": "Over €30"}
+
+BOOK_AHEAD = ("Required", "Recommended")
+# Hours that sound shut on Mondays: the item must then say so itself (closed_mon true or false),
+# because the "Open Mondays" filter trusts that field and not the wording.
+MONDAY_HINT = re.compile(r"closed (on )?mon|\b(tue|wed|thu|fri|sat|sun)[a-z]*-(sat|sun)", re.I)
+FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}\b")
+SOON_DAYS = 14
 
 e = html.escape
 
@@ -53,6 +62,8 @@ def load_guides():
                     fail(f"{path.name} #{i} {it.get('name', '?')}: missing '{k}'")
             if it["cost"] not in COSTS:
                 fail(f"{path.name} #{i}: unknown cost '{it['cost']}'")
+            if MONDAY_HINT.search(it.get("hours", "")) and "closed_mon" not in it:
+                fail(f"{path.name} #{i} {it['name']}: hours suggest it may be closed on Mondays; set 'closed_mon' to true or false")
             if it["name"] in names:
                 fail(f"{path.name}: duplicate item '{it['name']}'")
             names.add(it["name"])
@@ -62,6 +73,21 @@ def load_guides():
     if not guides:
         fail("no guides in content/")
     return guides
+
+
+def dated_facts(guides, today):
+    """Lines for every full date in a guide's facts that has passed or falls within SOON_DAYS."""
+    lines = []
+    for g in guides:
+        texts = [(f"#{i} {it['name']}", k, it.get(k) or "") for i, it in enumerate(g["items"], 1)
+                 for k in ("hours", "price", "booking", "why", "tip")]
+        texts += [("quick facts", k, v) for k, v in g.get("quick", [])]
+        for where, k, text in texts:
+            for d in FULL_DATE.findall(text):
+                left = (datetime.strptime(d, "%d %b %Y").date() - today).days
+                if left <= SOON_DAYS:
+                    lines.append(f"{g['slug']} {where}, {k}: {d} {'has passed' if left < 0 else f'is in {left} day(s)'}")
+    return lines
 
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -88,7 +114,9 @@ header.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .brand b{color:var(--accent);font-weight:700}
 nav.main{display:flex;gap:20px;margin-left:auto;font-size:15px}
 nav.main a{color:var(--fg)}nav.main a:hover,nav.main a.on{color:var(--accent-text)}
-.mode{width:26px;height:26px;border-radius:50%;background:var(--accent);border:0;cursor:pointer;box-shadow:0 0 12px var(--glow)}
+.mode{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;padding:0;background:var(--tint);color:var(--accent-text);border:1px solid var(--tint2);cursor:pointer}
+.mode:hover{border-color:var(--accent)}
+[data-mode=dark] .mode .moon,[data-mode=light] .mode .sun{display:none}
 .btn{display:inline-flex;align-items:center;gap:8px;font:600 15px Geist,sans-serif;border-radius:10px;padding:10px 16px;border:1px solid var(--border-h);background:transparent;color:var(--fg);cursor:pointer;transition:all .15s}
 .btn:hover{border-color:var(--accent);color:var(--accent-text)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-on);box-shadow:0 0 18px var(--glow)}
@@ -116,10 +144,14 @@ h1 .g{color:var(--accent)}
 .pill small{color:var(--fg3);font-size:12px;margin-left:2px}
 .pill:hover{border-color:var(--accent)}
 .pill[aria-pressed=true]{background:var(--tint2);border-color:var(--accent);color:var(--accent-text)}
+.filters select{font:500 14px Geist,sans-serif;border:1px solid var(--border-h);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 10px;cursor:pointer}
+.filters select.on{border-color:var(--accent);color:var(--accent-text)}
+.none{text-align:center;color:var(--fg2);padding:40px 0}
 .count{color:var(--fg3);font-size:14px;margin:16px 0 0}
 /* items */
-ol.list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:20px}
-.item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:border-color .2s,box-shadow .2s;scroll-margin-top:140px}
+ol.list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:20px;scroll-margin-top:176px}
+.tg{display:none}
+.item{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:border-color .2s,box-shadow .2s;scroll-margin-top:176px}
 .item:hover{border-color:var(--border-h)}
 .item.top3{border-color:color-mix(in srgb,var(--accent) 55%,var(--border))}
 .item.top3:hover{box-shadow:0 0 28px var(--tint2)}
@@ -143,6 +175,8 @@ dl.info dd{margin:0;color:var(--fg)}
 .tip b{color:var(--accent-text)}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 .actions .btn{font-size:14px;padding:8px 14px}
+.report{display:inline-block;margin-top:14px;font-size:13px;color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+.report:hover{color:var(--accent-text)}
 /* home */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:30px 0 10px}
 .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
@@ -159,7 +193,23 @@ footer h3{color:var(--fg);font-size:14px;font-weight:600;margin:0 0 10px}
 footer a:hover{color:var(--accent-text)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 [hidden]{display:none!important}
-@media (max-width:820px){.mode{margin-left:auto}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.filters::-webkit-scrollbar{display:none}.filters .lbl{display:none}.pill{flex:none}.item{grid-template-columns:1fr}.media{min-height:0;aspect-ratio:16/10}nav.main{display:none}footer .cols{grid-template-columns:1fr}.filters{top:68px}}
+@media (max-width:820px){.mode{margin-left:auto}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.filters::-webkit-scrollbar{display:none}.filters .lbl{display:none}.pill{flex:none}.item{grid-template-columns:1fr}.media{min-height:0;aspect-ratio:16/10}nav.main{display:none}footer .cols{grid-template-columns:1fr}.filters{top:68px}
+.hero{padding:28px 0 16px}.lede{font-size:16px}.facts{display:flex;overflow-x:auto;margin:16px -24px;padding:0 24px;scrollbar-width:none}.facts::-webkit-scrollbar{display:none}.fact{flex:0 0 220px;padding:12px 14px}
+/* compact rows: only with JS (class js), so the full list still shows without it */
+ol.list,.item{scroll-margin-top:140px}
+.js ol.list{gap:10px}
+.js .tg{position:absolute;z-index:3;display:flex;align-items:center;justify-content:flex-end;padding:0 14px;inset:0;width:100%;background:none;border:0;border-radius:16px;color:var(--fg3);cursor:pointer}
+.js .tg:focus-visible{outline-offset:-3px}
+.js .tg svg{transition:transform .15s}
+.js .item.open .tg{inset:12px 12px auto auto;width:44px;height:44px;padding:0;justify-content:center;border-radius:50%;background:rgba(0,0,0,.65);color:#fff}
+.js .item.open .tg svg{transform:rotate(180deg)}
+.js .item:not(.open){grid-template-columns:104px 1fr}
+.js .item:not(.open) .media{aspect-ratio:auto;min-height:104px}
+.js .item:not(.open) .rank{top:8px;left:8px;min-width:30px;height:30px;padding:0 7px;font-size:14px}
+.js .item:not(.open) .body{padding:12px 42px 12px 14px;align-self:center}
+.js .item:not(.open) h2{font-size:17px;margin-bottom:8px}
+.js .item:not(.open) .tags{margin:0}
+.js .item:not(.open) :is(.more,.feat,.credit,.tags .c){display:none}}
 """
 
 # Vanilla port of gitGood's ParticleBackground: drifting dots in three layers, accent-coloured
@@ -190,13 +240,44 @@ const idle=()=>('requestIdleCallback'in window?requestIdleCallback(go,{timeout:3
 document.querySelector('.mode')?.addEventListener('click',()=>{const d=document.documentElement,n=d.dataset.mode==='light'?'dark':'light';d.dataset.mode=n;try{localStorage.setItem('mode',n)}catch(_){}});
 """
 
-MODE_BOOT = "<script>try{var m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch(_){}</script>"
+_SVG = 'width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"'
+# The icon shows the mode a click switches to.
+MODE_ICONS = (f'<svg class="sun" {_SVG}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+              f'<svg class="moon" {_SVG}><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>')
+CHEVRON = f'<svg {_SVG}><path d="M6 9l6 6 6-6"/></svg>'
 
+MODE_BOOT = "<script>document.documentElement.classList.add('js');try{var m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch(_){}</script>"
+
+# Filters combine (free + open Mondays + one area ...) and live in the query string, so a filtered
+# list can be shared. On phones the rows are collapsed; the .tg button or an #item link opens one.
 FILTER_JS = """
-(()=>{const btns=[...document.querySelectorAll('.filters .pill')],items=[...document.querySelectorAll('li.item')],count=document.getElementById('shown');
-btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;let n=0;
-items.forEach(li=>{const show=f==='all'||(f==='free'?li.dataset.cost==='Free':li.dataset.cat===f);li.hidden=!show;if(show)n++});count.textContent=n}))})();
+(()=>{const $=s=>[...document.querySelectorAll(s)],pills=$('.filters .pill'),area=document.querySelector('.filters select'),items=$('li.item'),
+count=document.getElementById('shown'),none=document.querySelector('.none'),list=document.querySelector('ol.list'),flags=['free','book','mon'];
+let st={};const q=new URLSearchParams(location.search);
+flags.forEach(f=>{if(q.get(f)==='1')st[f]=1});
+if(pills.some(b=>b.dataset.cat&&b.dataset.cat===q.get('cat')))st.cat=q.get('cat');
+if([...area.options].some(o=>o.value&&o.value===q.get('area')))st.area=q.get('area');
+function apply(){let n=0;items.forEach(li=>{const d=li.dataset,show=flags.every(f=>!st[f]||d[f]==='1')&&(!st.cat||d.cat===st.cat)&&(!st.area||d.area===st.area);li.hidden=!show;if(show)n++});
+count.textContent=n;none.hidden=n>0;area.value=st.area||'';area.classList.toggle('on',!!st.area);
+pills.forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat?st.cat===b.dataset.cat:b.dataset.f==='all'?!Object.keys(st).length:!!st[b.dataset.f]))}
+function changed(){apply();const p=new URLSearchParams(location.search);[...flags,'cat','area'].forEach(k=>st[k]?p.set(k,st[k]):p.delete(k));
+const s=p.toString();history.replaceState(null,'',location.pathname+(s?'?'+s:''));
+if(list.getBoundingClientRect().top<0)(none.hidden?list:none.parentNode).scrollIntoView({behavior:'instant'})}
+function toggle(k,v){if(st[k]===v)delete st[k];else st[k]=v}
+pills.forEach(b=>b.addEventListener('click',()=>{const d=b.dataset;if(d.cat)toggle('cat',d.cat);else if(d.f==='all')st={};else toggle(d.f,1);changed()}));
+area.addEventListener('change',()=>{if(area.value)st.area=area.value;else delete st.area;changed()});
+none.querySelector('button').addEventListener('click',()=>{st={};changed();pills[0].focus()});
+function open(li,on){li.classList.toggle('open',on);li.querySelector('.tg').setAttribute('aria-expanded',on);const im=li.querySelector('.media img');if(on&&im&&im.srcset)im.sizes='100vw'}
+items.forEach(li=>li.querySelector('.tg').addEventListener('click',()=>open(li,!li.classList.contains('open'))));
+function hash(){const li=items.find(x=>'#'+x.id===location.hash);if(!li)return;if(li.hidden){st={};const h=location.hash;changed();history.replaceState(null,'',location.pathname+h)}open(li,true);li.scrollIntoView({behavior:'instant'})}
+apply();hash();addEventListener('hashchange',hash)})();
 """
+
+
+def report_url(where):
+    """A prefilled GitHub issue; `where` names the guide and place."""
+    return SITE["report_url"] + "?" + urllib.parse.urlencode(
+        {"title": f"Mistake: {where}", "body": "What is wrong, and where can we check it (a link helps)?\n\n"}, quote_via=urllib.parse.quote)
 
 
 def page(title, description, path, body, guides, jsonld=None, script="", og_image=None):
@@ -216,9 +297,9 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 {FONTS}<style>{CSS}</style>{ld}</head>
 <body><canvas id="bg" aria-hidden="true"></canvas><div class="page">
 <header class="top"><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav class="main" aria-label="Guides">{nav}</nav>
-<button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark"></button></div></header>
+<button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark">{MODE_ICONS}</button></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p></div>
+<footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_url(title))}" rel="noopener nofollow" target="_blank">Report a mistake</a></p></div>
 <div><h3>Guides</h3><ul>{guide_links}</ul></div>
 <div><h3>More from Nobler Works</h3><ul><li><a href="https://gitgood.dev">gitGood.dev</a></li><li><a href="https://semantix.chat">Semantix</a></li><li><a href="https://noblerworks.com">noblerworks.com</a></li></ul></div></div></footer>
 </div><script>{BG_JS}{script}</script></body></html>
@@ -237,11 +318,17 @@ def guide_page(g, guides):
         if it["cat"] not in cats:
             cats.append(it["cat"])
     free = sum(1 for it in items if it["cost"] == "Free")
+    book = sum(1 for it in items if it.get("booking") in BOOK_AHEAD)
+    mon = sum(1 for it in items if not it.get("closed_mon"))
     pills = [f'<button class="pill" type="button" data-f="all" aria-pressed="true">All <small>{len(items)}</small></button>',
-             f'<button class="pill" type="button" data-f="free" aria-pressed="false">Free <small>{free}</small></button>']
+             f'<button class="pill" type="button" data-f="free" aria-pressed="false">Free <small>{free}</small></button>',
+             f'<button class="pill" type="button" data-f="book" aria-pressed="false">Book ahead <small>{book}</small></button>',
+             f'<button class="pill" type="button" data-f="mon" aria-pressed="false">Open Mondays <small>{mon}</small></button>',
+             '<select aria-label="Area"><option value="">All areas</option>'
+             + "".join(f'<option value="{e(a)}">{e(a)}</option>' for a in sorted({it["area"] for it in items})) + "</select>"]
     for c in cats:
         n = sum(1 for it in items if it["cat"] == c)
-        pills.append(f'<button class="pill" type="button" data-f="{e(c)}" aria-pressed="false">{e(c)} <small>{n}</small></button>')
+        pills.append(f'<button class="pill" type="button" data-cat="{e(c)}" aria-pressed="false">{e(c)} <small>{n}</small></button>')
 
     lis = []
     for i, it in enumerate(items, 1):
@@ -249,7 +336,11 @@ def guide_page(g, guides):
         if im:
             artist = e(im["artist"])
             lic = f'<a href="{e(im["license_url"])}" rel="noopener license" target="_blank">{e(im["license"])}</a>' if im.get("license_url") else e(im["license"])
-            media = (f'<img src="/img/{slug}/{e(im["file"])}" alt="{e(it["name"])}" loading="{"eager" if i <= 2 else "lazy"}" decoding="async">'
+            src = f"/img/{slug}/{e(im['file'])}"
+            # phones show a small square until the row is opened, so give them the 320px copy
+            small = (f' srcset="/img/{slug}/t/{e(im["file"])} 320w, {src} 900w" sizes="(max-width:820px) 106px, 460px"'
+                     if (ROOT / "site" / "img" / slug / "t" / im["file"]).exists() else "")
+            media = (f'<img src="{src}"{small} alt="{e(it["name"])}" loading="{"eager" if i <= 2 else "lazy"}" decoding="async">'
                      f'<div class="credit">Photo: <a href="{e(im["source"])}" rel="noopener" target="_blank">{artist}</a>, {lic}</div>')
         else:
             media = '<div class="ph">Photo coming soon</div>'
@@ -266,12 +357,14 @@ def guide_page(g, guides):
         if it.get("url"):
             acts.append(f'<a class="btn" href="{e(it["url"])}" rel="noopener" target="_blank">Official site ↗</a>')
         feat = '<div class="feat">★ Top 3 in ' + e(g["city"]) + "</div>" if i <= 3 else ""
-        lis.append(f"""<li class="item{' top3' if i <= 3 else ''}" id="{i}" data-cat="{e(it['cat'])}" data-cost="{e(it['cost'])}">
+        lis.append(f"""<li class="item{' top3' if i <= 3 else ''}" id="{i}" data-cat="{e(it['cat'])}" data-area="{e(it['area'])}" data-free="{int(it['cost'] == 'Free')}" data-book="{int(it.get('booking') in BOOK_AHEAD)}" data-mon="{int(not it.get('closed_mon'))}">
+<button class="tg" type="button" aria-expanded="false" aria-controls="d{i}" aria-label="Details: {e(it['name'])}">{CHEVRON}</button>
 <div class="media">{media}<div class="rank">{i}</div></div>
 <div class="body">{feat}<h2>{e(it['name'])}</h2>
-<ul class="tags"><li class="c">{e(it['cat'])}</li><li>{e(it['area'])}</li><li>{e(it['cost'])}</li></ul>
-<p class="why">{e(it['why'])}</p><dl class="info">{info}</dl>
-<div class="tip"><b>Tip:</b> {e(it['tip'])}</div><div class="actions">{''.join(acts)}</div></div></li>""")
+<ul class="tags"><li class="c">{e(it['cat'])}</li><li>{e(it['area'])}</li><li>{e(COSTS[it['cost']])}</li>{'<li>Book ahead</li>' if it.get('booking') in BOOK_AHEAD else ''}</ul>
+<div class="more" id="d{i}"><p class="why">{e(it['why'])}</p><dl class="info">{info}</dl>
+<div class="tip"><b>Tip:</b> {e(it['tip'])}</div><div class="actions">{''.join(acts)}</div>
+<a class="report" href="{e(report_url(f"{g['city']}, {it['name']}"))}" rel="noopener nofollow" target="_blank">Report a mistake</a></div></div></li>""")
 
     quick = "".join(f'<div class="fact"><h3>{e(k)}</h3><p>{e(v)}</p></div>' for k, v in g.get("quick", []))
     checked = date.fromisoformat(g["checked"]).strftime("%-d %b %Y")
@@ -284,7 +377,8 @@ def guide_page(g, guides):
 {f'<div class="facts">{quick}</div>' if quick else ''}
 <div class="filters" role="group" aria-label="Filter the list"><span class="lbl">Filter:</span>{''.join(pills)}</div>
 <p class="count">Showing <span id="shown">{len(items)}</span> of {len(items)}. Prices and hours change; confirm on the official site before you go.</p>
-<ol class="list">{''.join(lis)}</ol>"""
+<div><p class="none" hidden>No places match these filters. <button class="btn" type="button">Clear filters</button></p>
+<ol class="list">{''.join(lis)}</ol></div>"""
     path = f"/{slug}/"
     base = SITE["url"].rstrip("/")
     jsonld = {
@@ -352,6 +446,9 @@ def main():
     print(f"built {len(guides)} guide(s), {sum(len(g['items']) for g in guides)} items -> {DIST}")
     if gaps:
         print(f"WARNING: {len(gaps)} item(s) incomplete:\n  " + "\n  ".join(gaps))
+    dated = dated_facts(guides, date.today())
+    if dated:
+        print(f"RECHECK: {len(dated)} dated fact(s) passed or due within {SOON_DAYS} days:\n  " + "\n  ".join(dated))
 
 
 if __name__ == "__main__":

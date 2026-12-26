@@ -132,7 +132,8 @@
    "hours": "Tue-Sun 9:00-19:00 in 2-hour timed slots, last entry 17:45; closed Mondays, 25 Dec, 1 Jan",
    "price": "€16 + €2 booking fee (€11 for the last slot); €2 EU 18-25; under 18 free (booking fee still applies)",
    "booking": "Required",
-   "url": "https://galleriaborghese.cultura.gov.it/"
+   "url": "https://galleriaborghese.cultura.gov.it/",
+   "closed_mon": true
   },
   {
    "name": "Trastevere at night",
@@ -205,7 +206,8 @@
    "hours": "Tue-Sun 9:00-19:30 (last entry 18:30); closed Mondays except the afternoon of the first Monday of the month",
    "price": "€18 (since July 2026); €2 EU 18-25; under 18 free",
    "booking": "Recommended",
-   "url": "https://cultura.gov.it/luogo/castel-santangelo"
+   "url": "https://cultura.gov.it/luogo/castel-santangelo",
+   "closed_mon": true
   },
   {
    "name": "Capitoline Museums",
@@ -250,7 +252,8 @@
    "hours": "Tue-Sun; winter 9:00-16:30 (last entry 15:30), summer to 19:15; closed Mondays; closing time changes by month",
    "price": "€8; €2 ages 18-25; under 18 free",
    "booking": "Not needed",
-   "url": "https://cultura.gov.it/luogo/terme-di-caracalla"
+   "url": "https://cultura.gov.it/luogo/terme-di-caracalla",
+   "closed_mon": true
   },
   {
    "name": "Cycle the Appian Way",
@@ -265,7 +268,8 @@
    "hours": "Mon-Fri 9:30-13:00 and 14:00-17:00; Sat-Sun 9:00-17:00 (later in summer); the road itself is always open",
    "price": "Road free; bike rental from €4/hour or €16/day, e-bike €8/hour or €32/day",
    "booking": "Recommended",
-   "url": "https://www.ecobikeroma.it/"
+   "url": "https://www.ecobikeroma.it/",
+   "closed_mon": false
   },
   {
    "name": "The Christian catacombs",
@@ -430,7 +434,8 @@
    "hours": "Tue-Sun; winter (to end Feb) 8:30-16:30, summer to 19:00; ticket office closes 1 h earlier; closed Mondays",
    "price": "€18 (valid 8 days); €2 EU 18-25; under 18 free; free first Sunday of the month",
    "booking": "Recommended",
-   "url": "https://ostiaantica.cultura.gov.it/"
+   "url": "https://ostiaantica.cultura.gov.it/",
+   "closed_mon": true
   },
   {
    "name": "Tivoli: Villa d'Este and Hadrian's Villa",
@@ -460,7 +465,8 @@
    "hours": "Tue-Sun 9:00-19:00 (last entry 18:00); closed Mondays, 25 Dec, 1 Jan",
    "price": "€15 (covers all National Roman Museum sites for a week); €2 EU 18-25; under 18 free; free first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://museonazionaleromano.beniculturali.it/"
+   "url": "https://museonazionaleromano.beniculturali.it/",
+   "closed_mon": true
   },
   {
    "name": "Santa Maria in Trastevere",
@@ -519,7 +525,8 @@
    "hours": "Mon, Tue, Thu 9:00-19:00; Fri-Sun 10:00-20:00 (last entry 1 h before); closed Wednesdays, 1 Jan, Easter, 25 Dec",
    "price": "€16 at the door, €17 online; under 12 free",
    "booking": "Recommended",
-   "url": "https://www.doriapamphilj.it/roma/"
+   "url": "https://www.doriapamphilj.it/roma/",
+   "closed_mon": false
   },
   {
    "name": "San Luigi dei Francesi",
@@ -546,7 +553,7 @@
    "tip": "Combine with the Pincio Terrace (number 21), directly above.",
    "wiki": "Piazza del Popolo",
    "address": "Piazza del Popolo 12, 00187 Roma",
-   "hours": "Square always open; church roughly Mon-Fri 10:30-12:30 and 16:00-18:30, Sat 10:30-18:30, Sun 16:30-18:30 (not confirmed on the official site) (unconfirmed; check before you go)",
+   "hours": "Square always open; church roughly Mon-Fri 10:30-12:30 and 16:00-18:30, Sat 10:30-18:30, Sun 16:30-18:30 (unconfirmed; check before you go)",
    "price": "Free",
    "booking": "Not needed",
    "url": "https://www.santamariadelpopolo.it/"
@@ -579,7 +586,8 @@
    "hours": "Tue-Sun 9:30-16:00 in winter, 9:30-19:00 in summer; timed entry every 20 min; closed Mondays, 25 Dec, 1 May",
    "price": "Non-resident adult €9; reduced €6; free first Sunday of the month; free to view from the street",
    "booking": "Recommended",
-   "url": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/aree_archeologiche/area_sacra_di_largo_argentina"
+   "url": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/aree_archeologiche/area_sacra_di_largo_argentina",
+   "closed_mon": true
   },
   {
    "name": "Capuchin Crypt",
@@ -624,7 +632,8 @@
    "hours": "Park always open. Circo Maximo Experience (AR/VR): Tue-Sun 10:00-16:00 in winter, closed in rain",
    "price": "Park free; Circo Maximo Experience €12, reduced €10",
    "booking": "Not needed",
-   "url": "https://www.circomaximoexperience.it/"
+   "url": "https://www.circomaximoexperience.it/",
+   "closed_mon": false
   },
   {
    "name": "Monti",
@@ -670,7 +679,8 @@
    "hours": "Tue-Sun 9:00-19:00 (last entry 18:00); closed Mondays, 1 May, 25 Dec",
    "price": "Non-resident €11, reduced €6.50; free first Sunday of the month; 7-day card with the Capitoline Museums €15.50",
    "booking": "Not needed",
-   "url": "https://www.centralemontemartini.org/"
+   "url": "https://www.centralemontemartini.org/",
+   "closed_mon": true
   },
   {
    "name": "Quartiere Coppedè",
@@ -716,7 +726,8 @@
    "hours": "Fri-Sun, timed guided visits about 9:00-16:30; closed the first Sunday of the month",
    "price": "€18 guided visit, €26 with virtual reality; €2 EU 18-24; tickets on sale 30 days ahead",
    "booking": "Required",
-   "url": "https://colosseo.it/en/area/the-domus-aurea/"
+   "url": "https://colosseo.it/en/area/the-domus-aurea/",
+   "closed_mon": true
   },
   {
    "name": "Street art in Ostiense and Garbatella",
@@ -745,7 +756,8 @@
    "hours": "Angelus Sundays 12:00 (about 15 min); General Audience Wednesdays 10:00 (none in July); check the papal calendar",
    "price": "Free; audience tickets are free from the Prefecture of the Papal Household",
    "booking": "Not needed",
-   "url": "https://www.vatican.va/content/vatican/en/prenotazione-celebrazioni-udienze.html"
+   "url": "https://www.vatican.va/content/vatican/en/prenotazione-celebrazioni-udienze.html",
+   "closed_mon": true
   },
   {
    "name": "Eat the four Roman pastas",

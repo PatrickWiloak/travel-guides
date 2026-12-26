@@ -17,18 +17,20 @@ def test_resizes_converts_and_is_idempotent(fake_root, capsys, monkeypatch):
 
     run_script("optimize_images", fake_root, monkeypatch=monkeypatch)
 
-    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt"]
+    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt", "t"]
     with Image.open(img / "1.jpg") as a:
         assert a.size == (900, 600) and a.format == "JPEG" and a.info.get("progressive") == 1
     with Image.open(img / "2.jpg") as c:
         assert c.size == (400, 300) and c.mode == "RGB"  # small images keep their size
     with Image.open(img / "3.jpg") as d:
         assert d.size == (900, 450)
+    for name, size in (("1.jpg", (320, 213)), ("2.jpg", (320, 240)), ("3.jpg", (320, 160))):
+        with Image.open(img / "t" / name) as t:
+            assert t.size == size
     assert capsys.readouterr().out.startswith("images: ")
 
     before = {p.name: p.read_bytes() for p in img.glob("*.jpg")}
     run_script("optimize_images", fake_root, monkeypatch=monkeypatch)
-    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt"]
-    for name, data in before.items():
-        with Image.open(img / name) as again:
-            assert again.size == Image.open(__import__("io").BytesIO(data)).size
+    assert sorted(p.name for p in img.iterdir()) == ["1.jpg", "2.jpg", "3.jpg", "credits.txt", "t"]
+    assert {p.name: p.read_bytes() for p in img.glob("*.jpg")} == before  # not re-encoded again
+    assert sorted(p.name for p in (img / "t").iterdir()) == ["1.jpg", "2.jpg", "3.jpg"]

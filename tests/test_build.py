@@ -1,6 +1,7 @@
 """scripts/build.py: guide validation, page rendering and the dist/ build."""
 import json
 import re
+from datetime import date
 
 import pytest
 
@@ -118,7 +119,7 @@ def render(g, images=None):
 
 def test_guide_page_renders_items_ranks_filters_and_escapes():
     g = guide(n=4, quick=[["Getting around", "Walk <everywhere>"]])
-    g["items"][0].update(address="Piazza 1", hours="9-17", price="€18", booking="Book ahead", url="https://x.test/a?b=1&c=2")
+    g["items"][0].update(address="Piazza 1", hours="9-17", price="€18", booking="Required", url="https://x.test/a?b=1&c=2")
     path, doc = render(g)
     assert path == "/testville/"
     assert "<title>Top 4 in Testville (2026) | Nobler Travel</title>" in doc
@@ -131,13 +132,13 @@ def test_guide_page_renders_items_ranks_filters_and_escapes():
     assert "Walk &lt;everywhere&gt;" in doc and '<div class="facts">' in doc
     assert "https://x.test/a?b=1&amp;c=2" in doc and "Official site" in doc
     # visit facts: given values, then the fallbacks
-    assert "<dt>Address</dt><dd>Piazza 1</dd>" in doc and "<dt>Booking</dt><dd>Book ahead</dd>" in doc
+    assert "<dt>Address</dt><dd>Piazza 1</dd>" in doc and "<dt>Booking</dt><dd>Required</dd>" in doc
     assert "<dd>Check the official site</dd>" in doc  # item 2 has no hours
     assert "<dt>Cost</dt><dd>€10-30</dd>" in doc  # tier label when no exact price
     # filter pills: all, free, then categories in first-seen order with counts
     assert 'data-f="all" aria-pressed="true">All <small>4</small>' in doc
     assert 'data-f="free" aria-pressed="false">Free <small>1</small>' in doc
-    assert doc.index('data-f="Sights"') < doc.index('data-f="Food"')
+    assert doc.index('data-cat="Sights"') < doc.index('data-cat="Food"')
     assert "Checked <b>6 Dec 2026</b>" in doc
     assert "Photo coming soon" in doc and "og:image" not in doc
 
@@ -198,6 +199,71 @@ def test_home_page_cards_with_and_without_photo():
     assert '<a class="card" href="/paris/"><div class="img"></div>' in doc
     assert "More cities coming soon" in doc
     assert "<title>Nobler Travel: Free city guides, ranked</title>" in doc
+
+
+def test_filter_data_comes_from_the_item_fields():
+    g = guide()
+    g["items"][0].update(booking="Recommended", closed_mon=True, area="Monti & Co")
+    g["items"][1].update(booking="Not needed")
+    _, doc = render(g)
+    assert 'data-area="Monti &amp; Co" data-free="0" data-book="1" data-mon="0">' in doc
+    assert 'data-area="Centro" data-free="0" data-book="0" data-mon="1">' in doc
+    assert 'data-f="book" aria-pressed="false">Book ahead <small>1</small>' in doc
+    assert 'data-f="mon" aria-pressed="false">Open Mondays <small>2</small>' in doc
+    assert doc.count('<option value="Centro">') == 1 and doc.count("<li>Book ahead</li>") == 1
+
+
+def test_report_link_names_the_place():
+    _, doc = render(guide())
+    assert "/issues/new?title=Mistake%3A%20Testville%2C%20Place%202&amp;body=" in doc
+
+
+def test_small_photo_offered_only_when_it_exists(b, fake_root):
+    im = {"artist": "A", "license": "CC0", "source": "s"}
+    thumbs = fake_root / "site" / "img" / "testville" / "t"
+    thumbs.mkdir(parents=True)
+    (thumbs / "1.jpg").write_bytes(b"jpg")
+    _, doc = render(guide(), {"Place 1": {"file": "1.jpg", **im}, "Place 2": {"file": "2.jpg", **im}})
+    assert 'srcset="/img/testville/t/1.jpg 320w, /img/testville/1.jpg 900w"' in doc
+    assert "/t/2.jpg" not in doc
+
+
+# ---------- facts that go out of date ----------
+
+@pytest.mark.parametrize("hours", ["Tue-Sun 9:00-19:00", "Daily; closed Mondays", "Fri-Sun, guided visits"])
+def test_monday_closing_must_be_stated(b, fake_root, hours):
+    g = guide()
+    g["items"][1]["hours"] = hours
+    put(fake_root, g)
+    with pytest.raises(SystemExit, match="#2 Place 2: hours suggest it may be closed on Mondays"):
+        b.load_guides()
+    g["items"][1]["closed_mon"] = False
+    put(fake_root, g)
+    assert b.load_guides()
+
+
+def test_dated_facts_passed_and_due_soon():
+    g = guide(quick=[["Note", "Works until 1 Mar 2027"]])
+    g["items"][0].update(hours="Winter (to 28 Feb 2027) 9-16", price="€7 (since Jul 2026)")
+    g["items"][1].update(price="€22 from 1 Jan 2027")
+
+    def due(d):
+        return build.dated_facts([g], date.fromisoformat(d))
+    assert due("2026-12-01") == []
+    assert due("2026-12-26") == ["testville #2 Place 2, price: 1 Jan 2027 is in 6 day(s)"]
+    assert due("2027-02-28") == ["testville #1 Place 1, hours: 28 Feb 2027 is in 0 day(s)",
+                                 "testville #2 Place 2, price: 1 Jan 2027 has passed",
+                                 "testville quick facts, Note: 1 Mar 2027 is in 1 day(s)"]
+
+
+def test_main_lists_dated_facts_without_blocking_the_deploy(b, fake_root, capsys):
+    g = guide(n=1)
+    g["items"][0]["hours"] = "Until 1 Jan 2020"
+    put(fake_root, g, {"Place 1": {"file": "1.jpg", "artist": "A", "license": "CC0", "source": "s"}})
+    b.main()
+    out = capsys.readouterr().out
+    assert "RECHECK: 1 dated fact(s)" in out and "1 Jan 2020 has passed" in out
+    assert "WARNING" not in out  # deploy-pages.sh refuses on WARNING
 
 
 # ---------- main: the whole dist/ ----------
