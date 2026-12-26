@@ -5,6 +5,7 @@
  "title": "Top 50 Things to Do in Rome, Ranked",
  "description": "The 50 best things to do in Rome, ranked for a first trip: the Colosseum and Vatican first, then the churches, piazzas, food and day trips most visitors miss. Tickets, timing and tips for each.",
  "checked": "2026-12-06",
+ "updated": "2026-12-26",
  "intro": "Rome rewards a plan. Most of the city's headline sights need a timed ticket, the best churches are free, and the food is better two streets away from any landmark. This list is ranked for a first visit of three to five days: how unmissable a place is, how uniquely Roman it is, and how much it gives back for the time it takes.",
  "quick": [
   [
@@ -13,7 +14,7 @@
   ],
   [
    "Book ahead",
-   "Colosseum, Vatican Museums, Borghese Gallery, Pantheon at busy times"
+   "Colosseum, Borghese Gallery, catacombs, San Clemente excavations and Domus Aurea need a booking; it also helps for the Vatican Museums and Pantheon"
   ],
   [
    "Free days",
@@ -36,13 +37,14 @@
    "time": "1.5-2 h",
    "cost": "€€",
    "why": "Opened in AD 80 and built to seat tens of thousands, it is still the most complete picture of how the Roman Empire entertained itself. The arena floor and underground levels show how the games were staged.",
-   "tip": "Buy the timed ticket on the official site, which also covers the Roman Forum and Palatine Hill. Go first thing or in the last slots of the day.",
+   "tip": "The standard ticket also covers the Roman Forum and Palatine Hill but not the arena floor or underground, which need a Full Experience ticket. Go first thing or in the last slots of the day.",
    "url": "https://colosseo.it/en/opening-times-and-tickets/",
    "wiki": "Colosseum",
    "address": "Piazza del Colosseo 1, 00184 Roma",
    "hours": "Winter (to 28 Feb 2027) 8:30-16:30, last entry 15:30; summer to 19:15; closed 25 Dec and 1 Jan",
-   "price": "€18 (24 h, includes Roman Forum and Palatine); €2 EU 18-24; free first Sunday of the month",
-   "booking": "Required"
+   "price": "€18 (24 h, includes Roman Forum and Palatine); €24 Full Experience with the arena floor, or arena and underground; €2 EU 18-24; free first Sunday of the month",
+   "booking": "Required",
+   "book_how": "Full Experience tickets with the underground go on sale 30 days before the visit; the arena-only version goes on sale 7 days before. Colosseum sold out? The Forum Pass SUPER still gets you into the Forum and Palatine."
   },
   {
    "name": "Vatican Museums and the Sistine Chapel",
@@ -55,9 +57,10 @@
    "url": "https://www.museivaticani.va/",
    "wiki": "Sistine Chapel ceiling",
    "address": "Viale Vaticano, 00165 Roma (museum entrance)",
-   "hours": "Mon-Sat 8:00-20:00, last entry 18:00; closed Sundays except the last Sunday of the month (9:00-14:00, free); closed 8, 25 and 26 Dec 2026",
-   "price": "€20 at the door, €25 online (skips the line); €22 at the door from 1 Jan 2027; reduced €10; under 7 free",
-   "booking": "Recommended"
+   "hours": "Mon-Sat 8:00-20:00, last entry 18:00; closed Sundays except the last Sunday of the month (9:00-14:00, free); also closed on some church holidays (1 and 6 Jan 2027)",
+   "price": "From 1 Jan 2027: €22 at the door, €27 online (skips the line); reduced €10, or €15 online; under 7 free",
+   "booking": "Recommended",
+   "book_how": "Online tickets cost €5 more and skip the ticket line. tickets.museivaticani.va is the only official seller; lookalike sites charge more. Tickets are for one day only and are not refunded."
   },
   {
    "name": "St. Peter's Basilica",
@@ -87,7 +90,8 @@
    "hours": "Daily 9:00-19:00, last entry 18:30",
    "price": "€7 (since July 2026); €2 ages 18-25; free under 18 and first Sunday of the month",
    "booking": "Recommended",
-   "url": "https://cultura.gov.it/luogo/pantheon"
+   "url": "https://cultura.gov.it/luogo/pantheon",
+   "book_how": "Each month's tickets are released in the middle of the month before, on the Musei Italiani site and app. You can also buy at the door. Free Sundays cannot be booked: you queue."
   },
   {
    "name": "Roman Forum",
@@ -130,19 +134,20 @@
    "wiki": "Apollo and Daphne (Bernini)",
    "address": "Piazzale Scipione Borghese 5, 00197 Roma",
    "hours": "Tue-Sun 9:00-19:00 in 2-hour timed slots, last entry 17:45; closed Mondays, 25 Dec, 1 Jan",
-   "price": "€16 + €2 booking fee (€11 for the last slot); €2 EU 18-25; under 18 free (booking fee still applies)",
+   "price": "€18 + €2 booking fee (€13 for the last slot); €2 EU 18-25; under 18 free (booking fee still applies); can rise during exhibitions",
    "booking": "Required",
    "url": "https://galleriaborghese.cultura.gov.it/",
-   "closed_mon": true
+   "closed_mon": true,
+   "book_how": "Booking is compulsory for everyone, even with a free ticket. Tickets for free days are released at noon ten days before, with no last-minute sales on those days."
   },
   {
    "name": "Trastevere at night",
    "cat": "Neighborhoods",
    "area": "Trastevere",
    "time": "Evening",
-   "cost": "€€",
+   "cost": "Free",
    "why": "Ivy-covered lanes, laundry lines and trattorias across the river from the centre. The neighborhood comes alive after dark.",
-   "tip": "Walk the streets south of Viale di Trastevere for quieter places to eat, then end at Piazza di Santa Maria in Trastevere.",
+   "tip": "Step into Santa Maria in Trastevere, one of Rome's oldest churches, for its gold mosaics before it closes, then eat a few streets away from the main piazza.",
    "wiki": "Trastevere",
    "address": "Piazza di Santa Maria in Trastevere, 00153 Roma",
    "hours": "Always open",
@@ -285,7 +290,8 @@
    "hours": "Thu-Tue 9:00-12:00 and 14:00-17:00, guided tours only; closed Wednesdays and 13 Jan-10 Feb 2027",
    "price": "€10; €7 ages 7-16; under 6 free",
    "booking": "Required",
-   "url": "https://www.catacombesancallisto.it/en/"
+   "url": "https://www.catacombesancallisto.it/en/",
+   "book_how": "San Callisto takes online reservations only, and Opera Romana Pellegrinaggi is its one authorised seller. Tickets are not refunded. It closes 13 Jan-10 Feb 2027."
   },
   {
    "name": "Basilica di San Clemente",
@@ -294,14 +300,15 @@
    "time": "45 min",
    "cost": "€",
    "why": "Three layers of Rome in one dig: a 12th-century church, a 4th-century church beneath it, and a 1st-century temple of Mithras at the bottom, with running water still audible.",
-   "tip": "A small fee covers the excavations. Five minutes' walk from the Colosseum, and an easy add-on.",
+   "tip": "The excavations are by timed online ticket only, with a daily cap, so book before you go. The church is a few minutes' walk from the Colosseum.",
    "wiki": "San Clemente al Laterano",
    "image": "File:Basilica di San Clemente al Laterano - interno.jpg",
    "address": "Via Labicana 95, 00184 Roma",
    "hours": "Mon-Sat 9:00-12:30 and 14:00-18:00; Sun 12:00-18:00 (last entry 30 min before closing)",
    "price": "Church free; excavations €10, reduced €7",
    "booking": "Required",
-   "url": "https://www.basilicasanclemente.com/"
+   "url": "https://www.basilicasanclemente.com/",
+   "book_how": "Pick a date and time online: it is the only way into the excavations, and daily entries are capped. Be there 10 minutes early."
   },
   {
    "name": "Santa Maria Maggiore",
@@ -444,7 +451,7 @@
    "time": "Full day",
    "cost": "€€",
    "why": "Two UNESCO World Heritage sites in one trip: a Renaissance garden of hundreds of fountains and the sprawling country retreat of Emperor Hadrian.",
-   "tip": "Tivoli is about an hour from Rome by train or bus. Do both sites in one day, with lunch in town.",
+   "tip": "Tivoli is about an hour from Rome by train or bus. You can do both sites in one day, but not on a Monday, when Villa d'Este opens only at 14:00.",
    "wiki": "Villa d'Este",
    "address": "Villa d'Este, Piazza Trento 5, 00019 Tivoli",
    "hours": "Villa d'Este daily (Mondays from 14:00), about 8:45-17:15 in winter; Hadrian's Villa daily; closed 1 Jan and 25 Dec",
@@ -469,18 +476,20 @@
    "closed_mon": true
   },
   {
-   "name": "Santa Maria in Trastevere",
+   "name": "San Pietro in Vincoli",
    "cat": "Churches",
-   "area": "Trastevere",
+   "area": "Monti",
    "time": "30 min",
    "cost": "Free",
-   "why": "One of Rome's oldest churches, glowing with 12th- and 13th-century gold mosaics.",
-   "tip": "Visit at dusk, when the mosaics on the front are lit.",
-   "wiki": "Santa Maria in Trastevere",
-   "address": "Piazza di Santa Maria in Trastevere, 00153 Roma",
-   "hours": "Daily about 7:30-20:30; no sightseeing during Mass (unconfirmed; check before you go)",
-   "price": "Free",
-   "booking": "Not needed"
+   "why": "Michelangelo's horned, muscular Moses sits here in the right transept, on the tomb he designed for Pope Julius II. The church is a short uphill walk from the Colosseum.",
+   "tip": "It closes for a long lunch, so come before noon or after 15:00. Pair it with the Colosseum (number 1) and Monti (number 41).",
+   "wiki": "San Pietro in Vincoli",
+   "image": "File:'Moses' by Michelangelo JBU140.jpg",
+   "closed_mon": false,
+   "address": "Piazza di San Pietro in Vincoli 4/A, 00184 Roma",
+   "hours": "Mon-Sat 7:00-12:20 and 15:00-18:50 (17:50 in winter); Sun and holidays 9:00-12:00 and 15:00-18:50",
+   "booking": "Not needed",
+   "url": "https://www.lateranensi.org/san-pietro-in-vincoli/"
   },
   {
    "name": "Imperial Forums and Trajan's Markets",
@@ -620,27 +629,26 @@
    "url": "https://www.arapacis.it/"
   },
   {
-   "name": "Circus Maximus",
-   "cat": "Ancient Rome",
-   "area": "Aventino",
+   "name": "Santa Maria della Vittoria",
+   "cat": "Churches",
+   "area": "Termini",
    "time": "20 min",
    "cost": "Free",
-   "why": "The long grassy hollow where chariot races once drew crowds of 150,000 or more. Now it is a park and a running track.",
-   "tip": "Best seen from the Palatine Hill above, or join the morning runners on the old track.",
-   "wiki": "Circus Maximus",
-   "address": "Via del Circo Massimo, 00186 Roma",
-   "hours": "Park always open. Circo Maximo Experience (AR/VR): Tue-Sun 10:00-16:00 in winter, closed in rain",
-   "price": "Park free; Circo Maximo Experience €12, reduced €10",
+   "why": "A small Baroque church holding one of Bernini's most famous works: the Ecstasy of Saint Teresa (1647-1652), carved in marble and gilded bronze and staged like a theatre in the Cornaro Chapel.",
+   "tip": "It shuts in the middle of the day. Palazzo Massimo (number 29) is a short walk away and fills the gap.",
+   "wiki": "Ecstasy of Saint Teresa",
+   "closed_mon": false,
+   "address": "Via XX Settembre 17, 00187 Roma",
+   "hours": "About 8:30-12:00 and 15:30-18:15 daily (unconfirmed; check before you go)",
    "booking": "Not needed",
-   "url": "https://www.circomaximoexperience.it/",
-   "closed_mon": false
+   "url": "https://www.turismoroma.it/en/places/church-santa-maria-della-vittoria"
   },
   {
    "name": "Monti",
    "cat": "Neighborhoods",
    "area": "Monti",
    "time": "1-2 h",
-   "cost": "€",
+   "cost": "Free",
    "why": "Rome's most village-like central neighborhood, with independent boutiques, wine bars and a fountain-side piazza where locals gather at night.",
    "tip": "It sits between the Colosseum and Santa Maria Maggiore, so it makes a natural lunch stop.",
    "wiki": "Monti (rione of Rome)",
@@ -698,19 +706,20 @@
    "booking": "Not needed"
   },
   {
-   "name": "Mouth of Truth",
+   "name": "St. Paul Outside the Walls",
    "cat": "Churches",
-   "area": "Aventino",
-   "time": "15 min",
+   "area": "Ostiense",
+   "time": "45 min",
    "cost": "Free",
-   "why": "The ancient stone mask in the porch of Santa Maria in Cosmedin, said to bite the hand of a liar. Made famous by the 1953 film Roman Holiday.",
-   "tip": "A quick photo with a short line; step inside the church too, which is free and lovely.",
-   "wiki": "Mouth of Truth",
-   "address": "Piazza della Bocca della Verità 18, 00186 Roma",
-   "hours": "Daily about 9:30-17:50 (may close 13:00-14:00)",
-   "price": "Free (donation welcome)",
+   "why": "The papal basilica built over the traditional tomb of St. Paul, vast and usually calm. Mosaic portraits of the popes run in a band above the columns of the nave.",
+   "tip": "Pay the small extra fee for the 13th-century cloister. Combine with Centrale Montemartini (number 43), one stop up Metro B.",
+   "wiki": "Basilica of Saint Paul Outside the Walls",
+   "closed_mon": false,
+   "address": "Piazzale di San Paolo 1, 00146 Roma",
+   "hours": "Basilica daily 7:00-18:30; cloister daily 9:00-17:30",
+   "price": "Basilica free; cloister €4, reduced €3",
    "booking": "Not needed",
-   "url": "https://cosmedin.org/la-bocca-della-verita/"
+   "url": "https://basilicasanpaolo.org/en/"
   },
   {
    "name": "Domus Aurea",
@@ -727,7 +736,8 @@
    "price": "€18 guided visit, €26 with virtual reality; €2 EU 18-24; tickets on sale 30 days ahead",
    "booking": "Required",
    "url": "https://colosseo.it/en/area/the-domus-aurea/",
-   "closed_mon": true
+   "closed_mon": true,
+   "book_how": "Tickets go on sale 30 days ahead, for guided visits only, Friday to Sunday."
   },
   {
    "name": "Street art in Ostiense and Garbatella",
@@ -784,6 +794,94 @@
    "hours": "Varies by shop",
    "price": "Supplì about €1.50-2.50; small gelato about €2.50-3",
    "booking": "Not needed"
+  }
+ ],
+ "plans": [
+  {
+   "title": "1 day",
+   "intro": "Ancient Rome in the morning, the historic centre in the afternoon. The Vatican needs half a day of its own, so leave it for next time.",
+   "days": [
+    {
+     "title": "Colosseum to Trevi",
+     "stops": [
+      "Colosseum",
+      "Roman Forum",
+      "Vittoriano terraces",
+      "Pantheon",
+      "Piazza Navona",
+      "Trevi Fountain"
+     ],
+     "note": "Book the first Colosseum slot you can get. The Pantheon's last entry is 18:30; Piazza Navona and Trevi are best after that."
+    }
+   ]
+  },
+  {
+   "title": "2 days",
+   "intro": "One day for the ancient city, one for the Vatican and the historic centre.",
+   "days": [
+    {
+     "title": "Ancient Rome",
+     "stops": [
+      "Colosseum",
+      "Roman Forum",
+      "Palatine Hill",
+      "Capitoline Museums",
+      "Monti"
+     ],
+     "note": "One Colosseum ticket covers the first three. In winter they close at 16:30, so keep the Capitoline Museums, open to 19:30, for last."
+    },
+    {
+     "title": "Vatican and the historic centre",
+     "stops": [
+      "Vatican Museums and the Sistine Chapel",
+      "St. Peter's Basilica",
+      "Piazza Navona",
+      "Pantheon",
+      "Trevi Fountain"
+     ],
+     "note": "Do not plan this for a Sunday: the Vatican Museums are closed, or free and packed on the last Sunday of the month. Start at opening time."
+    }
+   ]
+  },
+  {
+   "title": "3 days",
+   "intro": "Enough time to add the Borghese Gallery, a dome climb and an evening in Trastevere.",
+   "days": [
+    {
+     "title": "Ancient Rome and Monti",
+     "stops": [
+      "Colosseum",
+      "Roman Forum",
+      "Palatine Hill",
+      "San Pietro in Vincoli",
+      "Monti"
+     ],
+     "note": "San Pietro in Vincoli reopens at 15:00, which fits after the Forum and Palatine."
+    },
+    {
+     "title": "Vatican and Trastevere",
+     "stops": [
+      "Vatican Museums and the Sistine Chapel",
+      "St. Peter's Basilica",
+      "Climb St. Peter's dome",
+      "Trastevere at night"
+     ],
+     "note": "Not on a Sunday. In winter the dome closes at 17:00, so climb it before you spend long in the basilica."
+    },
+    {
+     "title": "Borghese and the historic centre",
+     "stops": [
+      "Borghese Gallery",
+      "Villa Borghese and the Pincio Terrace",
+      "Spanish Steps",
+      "Trevi Fountain",
+      "Pantheon",
+      "San Luigi dei Francesi",
+      "Piazza Navona"
+     ],
+     "note": "The Borghese Gallery runs in fixed two-hour slots, so build the day around a morning one. The rest is a downhill walk."
+    }
+   ]
   }
  ]
 }

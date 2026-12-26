@@ -197,7 +197,6 @@ def test_home_page_cards_with_and_without_photo():
     doc = build.home_page([g1, g2])
     assert 'style="background-image:url(/img/testville/1.jpg)"' in doc
     assert '<a class="card" href="/paris/"><div class="img"></div>' in doc
-    assert "More cities coming soon" in doc
     assert "<title>Nobler Travel: Free city guides, ranked</title>" in doc
 
 
@@ -226,6 +225,88 @@ def test_small_photo_offered_only_when_it_exists(b, fake_root):
     _, doc = render(guide(), {"Place 1": {"file": "1.jpg", **im}, "Place 2": {"file": "2.jpg", **im}})
     assert 'srcset="/img/testville/t/1.jpg 320w, /img/testville/1.jpg 900w"' in doc
     assert "/t/2.jpg" not in doc
+
+
+def rich(**over):
+    g = guide(n=5, plans=[{"title": "1 day", "intro": "Quick", "days": [{"title": "Centre", "stops": ["Place 1", "Place 2", "Place 3"], "note": "Go early"}]},
+                          {"title": "2 days", "intro": "Slower", "days": [{"title": "A", "stops": ["Place 1", "Place 2"], "note": "x"},
+                                                                         {"title": "B", "stops": ["Place 4", "Place 5"], "note": "y"}]}])
+    g["items"][0].update(booking="Required", book_how="Opens 30 days before", url="https://x.test/", price="€18", closed_mon=True)
+    g["items"][1].update(booking="Recommended")
+    g["items"][2].update(booking="Not needed", tip="Pair with it (number 2).")
+    return {**g, **over}
+
+
+def test_booking_page_groups_places_by_need():
+    g = {**rich(), "_images": {}}
+    path, doc = build.book_page(g, [g])
+    assert path == "/testville/book-ahead/"
+    assert doc.index("You need a booking") < doc.index("Opens 30 days before") < doc.index("Book if you can") < doc.index("Just turn up")
+    assert "Reserve with the place directly." in doc  # Place 2 has no booking detail or site
+    assert doc.count("Official site ↗") == 1
+    assert '<ul class="walkin"><li><a href="/testville/#3">Place 3</a></li></ul>' in doc
+    assert "1 need a booking and 1 are easier with one" in doc and "og:image" not in doc
+
+
+def test_booking_page_leaves_out_empty_groups():
+    g = {**guide(n=1), "_images": {"Place 1": {"file": "1.jpg"}}}
+    g["items"][0].update(booking="Recommended", book_how="Online")
+    _, doc = build.book_page(g, [g])
+    assert "You need a booking" not in doc and "Just turn up" not in doc
+    assert "/img/testville/1.jpg" in doc  # og:image
+
+
+def test_itinerary_page_days_routes_and_monday_notes():
+    g = {**rich(), "_images": {}}
+    path, doc = build.itinerary_page(g, [g])
+    assert path == "/testville/itinerary/"
+    assert "<title>Testville Itinerary: 1 day or 2 days (2026) | Nobler Travel</title>" in doc
+    assert doc.count("<b>Closed Mondays:</b> Place 1") == 2
+    assert "origin=Place%201%2C%20Testville&amp;destination=Place%203%2C%20Testville&amp;waypoints=Place%202%2C%20Testville" in doc
+    assert doc.count("waypoints=") == 1  # two-stop days have none
+
+
+def test_guide_page_links_extra_pages_and_numbers():
+    _, doc = render(rich())
+    assert 'href="/testville/itinerary/">Testville in 1 to 2 days</a>' in doc
+    assert '<a href="/testville/book-ahead/#1">how to book</a>' in doc
+    assert '<a href="#2">number 2</a>' in doc
+    assert 'class="subs"' not in render(guide())[1]
+
+
+def test_currency_sets_the_price_tiers(b, fake_root):
+    g = guide(currency="£")
+    for it, c in zip(g["items"], ("£", "££", "£££")):
+        it["cost"] = c
+    put(fake_root, g)
+    (g,) = b.load_guides()
+    _, doc = b.guide_page(g, [g])
+    assert "Up to £10" in doc and "£10-30" in doc and "Over £30" in doc
+    put(fake_root, guide(currency="?"))
+    with pytest.raises(SystemExit, match="unknown currency"):
+        b.load_guides()
+
+
+def test_unknown_booking_and_plan_stop_fail(b, fake_root):
+    g = guide()
+    g["items"][0]["booking"] = "Maybe"
+    put(fake_root, g)
+    with pytest.raises(SystemExit, match="unknown booking 'Maybe'"):
+        b.load_guides()
+    g = rich()
+    g["plans"][0]["days"][0]["stops"][1] = "Nowhere"
+    put(fake_root, g)
+    with pytest.raises(SystemExit, match="plan '1 day' stops at 'Nowhere'"):
+        b.load_guides()
+
+
+def test_main_writes_the_extra_pages_and_updated_date(b, fake_root):
+    put(fake_root, rich(updated="2026-12-20"))
+    b.main()
+    dist = fake_root / "dist"
+    assert (dist / "testville" / "itinerary" / "index.html").exists() and (dist / "testville" / "book-ahead" / "index.html").exists()
+    sm = (dist / "sitemap.xml").read_text()
+    assert "testville/book-ahead/</loc><lastmod>2026-12-20<" in sm and "testville/itinerary/</loc>" in sm
 
 
 # ---------- facts that go out of date ----------

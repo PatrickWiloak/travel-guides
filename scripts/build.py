@@ -27,7 +27,8 @@ DIST = ROOT / "dist"
 SITE = json.loads((ROOT / "site.json").read_text())
 
 REQUIRED = ("name", "cat", "area", "time", "cost", "why", "tip")
-COSTS = {"Free": "Free", "€": "Up to €10", "€€": "€10-30", "€€€": "Over €30"}
+CURRENCIES = "€£$"
+BOOKING = ("Required", "Recommended", "Not needed")
 
 BOOK_AHEAD = ("Required", "Recommended")
 # Hours that sound shut on Mondays: the item must then say so itself (closed_mon true or false),
@@ -37,6 +38,12 @@ FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|No
 SOON_DAYS = 14
 
 e = html.escape
+
+
+def costs(g):
+    """{tier: label} in the guide's currency, e.g. "££" -> "£10-30"."""
+    c = g.get("currency", "€")
+    return {"Free": "Free", c: f"Up to {c}10", c * 2: f"{c}10-30", c * 3: f"Over {c}30"}
 
 
 def fail(msg):
@@ -55,18 +62,27 @@ def load_guides():
         want = g.get("count", 50)
         if len(g["items"]) != want:
             fail(f"{path.name}: {len(g['items'])} items, expected {want}")
+        if g.get("currency", "€") not in CURRENCIES:
+            fail(f"{path.name}: unknown currency '{g['currency']}'")
         names = set()
         for i, it in enumerate(g["items"], 1):
             for k in REQUIRED:
                 if not it.get(k):
                     fail(f"{path.name} #{i} {it.get('name', '?')}: missing '{k}'")
-            if it["cost"] not in COSTS:
+            if it["cost"] not in costs(g):
                 fail(f"{path.name} #{i}: unknown cost '{it['cost']}'")
+            if it.get("booking", BOOKING[0]) not in BOOKING:
+                fail(f"{path.name} #{i} {it['name']}: unknown booking '{it['booking']}'")
             if MONDAY_HINT.search(it.get("hours", "")) and "closed_mon" not in it:
                 fail(f"{path.name} #{i} {it['name']}: hours suggest it may be closed on Mondays; set 'closed_mon' to true or false")
             if it["name"] in names:
                 fail(f"{path.name}: duplicate item '{it['name']}'")
             names.add(it["name"])
+        for plan in g.get("plans", []):
+            for day in plan["days"]:
+                for stop in day["stops"]:
+                    if stop not in names:
+                        fail(f"{path.name}: plan '{plan['title']}' stops at '{stop}', which is not in the list")
         img_path = CONTENT / f"{g['slug']}.images.json"
         g["_images"] = json.loads(img_path.read_text()) if img_path.exists() else {}
         guides.append(g)
@@ -80,7 +96,7 @@ def dated_facts(guides, today):
     lines = []
     for g in guides:
         texts = [(f"#{i} {it['name']}", k, it.get(k) or "") for i, it in enumerate(g["items"], 1)
-                 for k in ("hours", "price", "booking", "why", "tip")]
+                 for k in ("hours", "price", "booking", "book_how", "why", "tip")]
         texts += [("quick facts", k, v) for k, v in g.get("quick", [])]
         for where, k, text in texts:
             for d in FULL_DATE.findall(text):
@@ -113,6 +129,9 @@ header.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
 .brand b{color:var(--accent);font-weight:700}
 nav.main{display:flex;gap:20px;margin-left:auto;font-size:15px}
+nav.main details{position:relative}nav.main summary{cursor:pointer;padding:8px 4px;list-style:none}nav.main summary::-webkit-details-marker{display:none}nav.main summary::after{content:" ▾";color:var(--accent-text)}
+nav.main .menu{position:absolute;right:0;top:44px;min-width:180px;display:grid;background:var(--bg);border:1px solid var(--border-h);border-radius:12px;padding:6px}
+nav.main .menu a{padding:9px 14px;border-radius:8px}nav.main .menu a:hover{background:var(--surface)}
 nav.main a{color:var(--fg)}nav.main a:hover,nav.main a.on{color:var(--accent-text)}
 .mode{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;padding:0;background:var(--tint);color:var(--accent-text);border:1px solid var(--tint2);cursor:pointer}
 .mode:hover{border-color:var(--accent)}
@@ -177,15 +196,26 @@ dl.info dd{margin:0;color:var(--fg)}
 .actions .btn{font-size:14px;padding:8px 14px}
 .report{display:inline-block;margin-top:14px;font-size:13px;color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
 .report:hover{color:var(--accent-text)}
+.subs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 0 0}
+/* itinerary and booking pages */
+.narrow{max-width:760px;margin:0 auto}
+.sec{font-size:28px;letter-spacing:-.02em;margin:48px 0 12px;scroll-margin-top:90px}
+.n{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;margin-right:10px;border-radius:999px;background:var(--accent);color:#000;font-weight:800;font-size:13px}
+.slots,.stops{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.slot,.day{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:18px 20px;scroll-margin-top:90px}
+.day{margin:14px 0}.day .dt{font-size:20px;margin:0 0 14px}
+.slot h3,.stops h3{margin:0;font-size:17px}.slot h3 a:hover,.stops h3 a:hover{color:var(--accent-text)}
+.slot p,.day p{color:var(--fg2);margin:8px 0 14px}.slot .price{color:var(--fg);margin-bottom:0}.stops p{margin:2px 0 0 38px;font-size:14.5px}.day>.stops{margin-bottom:14px}
+.walkin{columns:2 240px;padding-left:20px;color:var(--fg2)}.walkin a:hover{color:var(--accent-text)}
+dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2px}
 /* home */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:30px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:30px 0 10px}
 .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
 .card:hover{border-color:var(--accent);box-shadow:0 0 28px var(--tint2)}
 .card .img{aspect-ratio:16/9;background:var(--surface) center/cover}
 .card .t{padding:16px 18px}
 .card h2{margin:0 0 2px;font-size:22px;font-weight:700}
 .card p{margin:0;color:var(--fg3);font-size:14px}
-.soon{border-style:dashed;display:grid;place-items:center;min-height:120px;color:var(--fg3)}
 /* footer */
 footer{border-top:1px solid var(--border);margin-top:64px;padding:36px 0 48px;font-size:14px;color:var(--fg3)}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
@@ -193,7 +223,7 @@ footer h3{color:var(--fg);font-size:14px;font-weight:600;margin:0 0 10px}
 footer a:hover{color:var(--accent-text)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 [hidden]{display:none!important}
-@media (max-width:820px){.mode{margin-left:auto}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.filters::-webkit-scrollbar{display:none}.filters .lbl{display:none}.pill{flex:none}.item{grid-template-columns:1fr}.media{min-height:0;aspect-ratio:16/10}nav.main{display:none}footer .cols{grid-template-columns:1fr}.filters{top:68px}
+@media (max-width:820px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.filters::-webkit-scrollbar{display:none}.filters .lbl{display:none}.pill{flex:none}.item{grid-template-columns:1fr}.media{min-height:0;aspect-ratio:16/10}footer .cols{grid-template-columns:1fr}.filters{top:68px}
 .hero{padding:28px 0 16px}.lede{font-size:16px}.facts{display:flex;overflow-x:auto;margin:16px -24px;padding:0 24px;scrollbar-width:none}.facts::-webkit-scrollbar{display:none}.fact{flex:0 0 220px;padding:12px 14px}
 /* compact rows: only with JS (class js), so the full list still shows without it */
 ol.list,.item{scroll-margin-top:140px}
@@ -286,8 +316,9 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
     ld_json = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c") if jsonld else ""
     ld = f'<script type="application/ld+json">{ld_json}</script>' if jsonld else ""
     og = f'<meta property="og:image" content="{e(SITE["url"].rstrip("/") + og_image)}">' if og_image else ""
-    nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path == "/" + g["slug"] + "/" else ""}>{e(g["city"])}</a>' for g in guides)
-    guide_links = "".join(f'<li><a href="/{g["slug"]}/">Top {len(g["items"])} in {e(g["city"])}</a></li>' for g in guides)
+    nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path.startswith("/" + g["slug"] + "/") else ""}>{e(g["city"])}</a>' for g in guides)
+    guide_links = "".join(f'<li><a href="{u}">{e(t)}</a></li>' for g in guides
+                          for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + [(u, f"{g['city']}: {t.lower()}" if t.startswith("What") else t) for u, t in subpages(g)])
     return f"""<!doctype html>
 <html lang="en" data-mode="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{MODE_BOOT}
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}">
@@ -296,7 +327,7 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M16 5l5 11-5 11-5-11z' fill='%2322c55e'/%3E%3C/svg%3E">
 {FONTS}<style>{CSS}</style>{ld}</head>
 <body><canvas id="bg" aria-hidden="true"></canvas><div class="page">
-<header class="top"><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav class="main" aria-label="Guides">{nav}</nav>
+<header class="top"><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav class="main" aria-label="Guides"><details><summary>Cities</summary><div class="menu">{nav}</div></details></nav>
 <button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark">{MODE_ICONS}</button></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_url(title))}" rel="noopener nofollow" target="_blank">Report a mistake</a></p></div>
@@ -306,13 +337,103 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 """
 
 
+def maps_query(it, g):
+    return f"{it['name']}, {it['address']}" if it.get("address") else f"{it['name']}, {g['city']}"
+
+
 def maps_url(it, g):
-    q = f"{it['name']}, {it['address']}" if it.get("address") else f"{it['name']}, {g['city']}"
-    return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
+    return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(maps_query(it, g))
+
+
+def link_numbers(text):
+    """"(number 17)" in a tip links to that item."""
+    return re.sub(r"\bnumber (\d+)", r'<a href="#\1">number \1</a>', text)
+
+
+def subpages(g):
+    """[(path, label)] of the extra pages this guide has the data for."""
+    out = []
+    if g.get("plans"):
+        out.append((f"/{g['slug']}/itinerary/", f"{g['city']} in {len(g['plans'][0]['days'])} to {len(g['plans'][-1]['days'])} days"))
+    if any(it.get("book_how") for it in g["items"]):
+        out.append((f"/{g['slug']}/book-ahead/", "What to book ahead"))
+    return out
+
+
+def subpage(g, guides, path, h1, sub, lede, body, title, description):
+    checked = date.fromisoformat(g["checked"]).strftime("%-d %b %Y")
+    first = g["_images"].get(g["items"][0]["name"])
+    links = "".join(f'<a class="btn" href="{u}">{e(t)}</a>' for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + subpages(g) if u != path)
+    doc = f"""<section class="hero"><div class="crumbs"><a href="/">Guides</a> / <a href="/{g['slug']}/">{e(g['city'])}</a></div>
+<h1>{h1}</h1><p class="sub">{e(sub)}</p><p class="lede">{e(lede)}</p>
+<ul class="checks"><li>Checked <b>{checked}</b></li></ul><div class="subs">{links}</div></section>
+<div class="narrow">{body}</div>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": n, "name": name, "item": SITE["url"].rstrip("/") + u}
+        for n, (name, u) in enumerate([("Guides", "/"), (g["city"], f"/{g['slug']}/"), (title, path)], 1)]}
+    return path, page(f"{title} ({g['checked'][:4]}) | {SITE['brand']}", description, path, doc, guides, crumbs,
+                      og_image=f"/img/{g['slug']}/{first['file']}" if first else None)
+
+
+def book_page(g, guides):
+    """Every place that needs or rewards a booking, from the same facts as the main list."""
+    tiers, slug, city = costs(g), g["slug"], g["city"]
+
+    def row(i, it):
+        how = it.get("book_how") or ("Book on the official site." if it.get("url") else "Reserve with the place directly.")
+        link = f'<a class="btn primary" href="{e(it["url"])}" rel="noopener" target="_blank">Official site ↗</a>' if it.get("url") else ""
+        return f"""<li class="slot" id="{i}"><h3><a href="/{slug}/#{i}"><span class="n">{i}</span>{e(it['name'])}</a></h3>
+<p class="price">{e(it.get('price') or tiers[it['cost']])}</p><p>{e(how)}</p>{link}</li>"""
+    items = list(enumerate(g["items"], 1))
+    body = ""
+    for level, head in (("Required", "You need a booking"), ("Recommended", "Book if you can")):
+        rows = "".join(row(i, it) for i, it in items if it.get("booking") == level)
+        if rows:
+            body += f'<h2 class="sec">{head}</h2><ul class="slots">{rows}</ul>'
+    walk = "".join(f'<li><a href="/{slug}/#{i}">{e(it["name"])}</a></li>' for i, it in items if it.get("booking") == "Not needed")
+    if walk:
+        body += f'<h2 class="sec">Just turn up</h2><ul class="walkin">{walk}</ul>'
+    need = sum(1 for it in g["items"] if it.get("booking") == "Required")
+    return subpage(g, guides, f"/{slug}/book-ahead/", f'What to Book Ahead in <span class="g">{e(city)}</span>',
+                   "What sells out, when tickets open and what to do if you miss them",
+                   f"Of our top {len(items)} places in {city}, {need} need a booking and {sum(1 for it in g['items'] if it.get('booking') == 'Recommended')} are easier with one. Buy on the official sites linked here.",
+                   body, f"What to Book Ahead in {city}",
+                   f"Which {city} sights need a booking, when tickets go on sale, what they cost and what to do if they are sold out. Official links for each.")
+
+
+def day_map(stops, g):
+    """Google Maps directions through a day's stops, in order."""
+    q = [maps_query(it, g) for it in stops]
+    params = {"api": "1", "origin": q[0], "destination": q[-1]}
+    if q[1:-1]:
+        params["waypoints"] = "|".join(q[1:-1])
+    return "https://www.google.com/maps/dir/?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
+
+
+def itinerary_page(g, guides):
+    slug, city, by_name = g["slug"], g["city"], {it["name"]: (i, it) for i, it in enumerate(g["items"], 1)}
+    body = '<div class="subs">' + "".join(f'<a class="btn" href="#plan-{n}">{e(p["title"])}</a>' for n, p in enumerate(g["plans"], 1)) + "</div>"
+    for n, p in enumerate(g["plans"], 1):
+        body += f'<h2 class="sec" id="plan-{n}">{e(city)} in {e(p["title"])}</h2><p class="why">{e(p["intro"])}</p>'
+        for d, day in enumerate(p["days"], 1):
+            stops = [by_name[s] for s in day["stops"]]
+            rows = "".join(f"""<li><h3><a href="/{slug}/#{i}"><span class="n">{i}</span>{e(it['name'])}</a></h3>
+<p>{e(it['area'])} · {e(it['time'])}{' · Book ahead' if it.get('booking') in BOOK_AHEAD else ''}</p></li>""" for i, it in stops)
+            shut = [it["name"] for _, it in stops if it.get("closed_mon")]
+            mon = f'<p class="tip"><b>Closed Mondays:</b> {e(", ".join(shut))}</p>' if shut else ""
+            body += (f'<section class="day"><h3 class="dt">Day {d}: {e(day["title"])}</h3><ol class="stops">{rows}</ol>'
+                     f'<p>{e(day["note"])}</p>{mon}<a class="btn" href="{e(day_map([it for _, it in stops], g))}" rel="noopener" target="_blank">See the route in Google Maps</a></section>')
+    names = " or ".join(filter(None, [", ".join(p["title"] for p in g["plans"][:-1]), g["plans"][-1]["title"]]))
+    return subpage(g, guides, f"/{slug}/itinerary/", f'{e(city)} in <span class="g">{e(names)}</span>',
+                   "Day plans grouped by area, so you walk more and commute less",
+                   f"Each stop links to its hours, price and tip in our {city} list. The numbers are its rank there.",
+                   body, f"{city} Itinerary: {names}",
+                   f"{city} in {names}: day plans grouped by area, with what to book ahead, what closes on Mondays and a map route for each day.")
 
 
 def guide_page(g, guides):
     items, imgs, slug = g["items"], g["_images"], g["slug"]
+    tiers, subs = costs(g), subpages(g)
     cats = []
     for it in items:
         if it["cat"] not in cats:
@@ -348,9 +469,10 @@ def guide_page(g, guides):
         if it.get("address"):
             rows.append(("Address", e(it["address"])))
         rows.append(("Hours", e(it.get("hours") or "Check the official site")))
-        rows.append(("Cost", e(it.get("price") or COSTS[it["cost"]])))
+        rows.append(("Cost", e(it.get("price") or tiers[it["cost"]])))
         if it.get("booking"):
-            rows.append(("Booking", e(it["booking"])))
+            how = f' (<a href="/{slug}/book-ahead/#{i}">how to book</a>)' if it.get("book_how") else ""
+            rows.append(("Booking", e(it["booking"]) + how))
         rows.append(("Time", e(it["time"])))
         info = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
         acts = [f'<a class="btn primary" href="{e(maps_url(it, g))}" rel="noopener" target="_blank">Open in Google Maps</a>']
@@ -361,11 +483,13 @@ def guide_page(g, guides):
 <button class="tg" type="button" aria-expanded="false" aria-controls="d{i}" aria-label="Details: {e(it['name'])}">{CHEVRON}</button>
 <div class="media">{media}<div class="rank">{i}</div></div>
 <div class="body">{feat}<h2>{e(it['name'])}</h2>
-<ul class="tags"><li class="c">{e(it['cat'])}</li><li>{e(it['area'])}</li><li>{e(COSTS[it['cost']])}</li>{'<li>Book ahead</li>' if it.get('booking') in BOOK_AHEAD else ''}</ul>
+<ul class="tags"><li class="c">{e(it['cat'])}</li><li>{e(it['area'])}</li><li>{e(tiers[it['cost']])}</li>{'<li>Book ahead</li>' if it.get('booking') in BOOK_AHEAD else ''}</ul>
 <div class="more" id="d{i}"><p class="why">{e(it['why'])}</p><dl class="info">{info}</dl>
-<div class="tip"><b>Tip:</b> {e(it['tip'])}</div><div class="actions">{''.join(acts)}</div>
+<div class="tip"><b>Tip:</b> {link_numbers(e(it['tip']))}</div><div class="actions">{''.join(acts)}</div>
 <a class="report" href="{e(report_url(f"{g['city']}, {it['name']}"))}" rel="noopener nofollow" target="_blank">Report a mistake</a></div></div></li>""")
 
+    extra = "".join(f'<a class="btn" href="{u}">{e(t)}</a>' for u, t in subs)
+    extra = f'<div class="subs">{extra}</div>' if extra else ""
     quick = "".join(f'<div class="fact"><h3>{e(k)}</h3><p>{e(v)}</p></div>' for k, v in g.get("quick", []))
     checked = date.fromisoformat(g["checked"]).strftime("%-d %b %Y")
     city = e(g["city"])
@@ -373,7 +497,8 @@ def guide_page(g, guides):
 <h1>Top {len(items)} Things to Do in <span class="g">{city}</span></h1>
 <p class="sub">Ranked for your first trip, with hours, prices and a tip for each</p>
 <p class="lede">{e(g['intro'])}</p>
-<ul class="checks"><li><b>{len(items)}</b> places ranked</li><li><b>{free}</b> free</li><li>Checked <b>{checked}</b></li></ul></section>
+<ul class="checks"><li><b>{len(items)}</b> places ranked</li><li><b>{free}</b> free</li><li>Checked <b>{checked}</b></li></ul>
+{extra}</section>
 {f'<div class="facts">{quick}</div>' if quick else ''}
 <div class="filters" role="group" aria-label="Filter the list"><span class="lbl">Filter:</span>{''.join(pills)}</div>
 <p class="count">Showing <span id="shown">{len(items)}</span> of {len(items)}. Prices and hours change; confirm on the official site before you go.</p>
@@ -403,7 +528,6 @@ def home_page(guides):
         style = f' style="background-image:url(/img/{g["slug"]}/{first["file"]})"' if first else ""
         cards.append(f'<a class="card" href="/{g["slug"]}/"><div class="img"{style}></div><div class="t"><h2>{e(g["city"])}</h2>'
                      f'<p>{e(g["country"])} · Top {len(g["items"])} things to do, ranked</p></div></a>')
-    cards.append('<div class="card soon">More cities coming soon</div>')
     body = f"""<section class="hero"><div class="crumbs">Free travel guides</div>
 <h1>Going somewhere? <span class="g">Start here.</span></h1>
 <p class="sub">{e(SITE['tagline'])}</p><p class="lede">{e(SITE['home_intro'])}</p>
@@ -418,13 +542,21 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     (DIST / "index.html").write_text(home_page(guides))
-    urls = [("/", max(g["checked"] for g in guides))]
+    # `updated` (optional) = last edit; `checked` = the day all of the facts were checked, which visitors see
+    changed = {g["slug"]: max(g["checked"], g.get("updated", "")) for g in guides}
+    urls = [("/", max(changed.values()))]
     gaps = []
     for g in guides:
         path, doc = guide_page(g, guides)
         (DIST / g["slug"]).mkdir()
         (DIST / g["slug"] / "index.html").write_text(doc)
-        urls.append((path, g["checked"]))
+        urls.append((path, changed[g["slug"]]))
+        for want, make in (("itinerary", itinerary_page), ("book-ahead", book_page)):
+            if any(u.endswith(f"/{want}/") for u, _ in subpages(g)):
+                sub, doc = make(g, guides)
+                (DIST / g["slug"] / want).mkdir()
+                (DIST / g["slug"] / want / "index.html").write_text(doc)
+                urls.append((sub, changed[g["slug"]]))
         src = ROOT / "site" / "img" / g["slug"]
         if src.exists():
             shutil.copytree(src, DIST / "img" / g["slug"])

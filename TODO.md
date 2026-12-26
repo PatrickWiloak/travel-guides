@@ -8,13 +8,19 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] 2026-12-06 Site generator + Rome Top 50 (fees checked: Pantheon €7 since 2026-07, Trevi basin €2 since 2026-02). Local only.
 - [x] 2026-12-06 gitGood look; a licensed photo per item (50, credited); address, hours, price, booking for all 50 from official sources (research/rome/)
 - [x] 2026-12-26 Rome page: compact phone list, combinable filters kept in the URL (free, book ahead, open Mondays, area, category), sun/moon icon, "Report a mistake" links (GitHub issues), RECHECK list for dated facts. Not deployed yet.
-- [ ] 2027-01-01 Rome #2 Vatican Museums: new door price from 1 Jan, confirm the 2027 online price and closing days
+- [x] 2026-12-26 Rome #2 Vatican Museums: 2027 prices (€22 door, €27 online) and January closing days from the official site
 - [ ] 2027-03-01 Rome: winter hours end (Colosseum/Forum 28 Feb, St. Peter's 28 Mar); re-check hours and bump `checked`
-- [ ] Rome low-confidence rows to confirm on official sites: Santa Maria del Popolo hours, Santa Maria in Trastevere hours (both marked "unconfirmed" on the page)
+- [ ] Rome low-confidence row to confirm on the official site: Santa Maria del Popolo hours (marked "unconfirmed" on the page)
 - [x] 2026-12-07 Address: travel.noblerworks.com to start (Pat); "Nobler Travel" kept as the brand, own domain maybe later
 - [x] 2026-12-07 Live at https://travel.noblerworks.com (gh-pages, HTTPS enforced, Route 53 CNAME in NW); IndexNow + Search Console notified
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
-- [ ] Next guides (one per session, all 50 items checked): Paris, London, Barcelona, New York, Florence, Lisbon, Tokyo
+- [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
+- [ ] Next guides (all 50 items checked): Barcelona, Lisbon, New York, Tokyo, Venice
+- [ ] Prices marked "(2026 price)" in Florence, Paris and London: re-check once 2027 prices are out
+- [ ] Florence: Bargello and Medici Chapels, €15 from 1 Jan 2027 is press only; confirm on the museum site
+- [ ] London: confirm Dennis Severs' House opening days, Hampton Court closed weekdays, Stonehenge price
+- [ ] Rome low confidence: Santa Maria della Vittoria hours (old leaflet)
+- [ ] Rome: `book_how` for the 11 "Recommended" places that have none; official links for the 12 without one
 - [ ] OG image per guide (1200x630; today og:image is item 1's photo)
 - [ ] Ads: only after ~10 guides and real traffic; decide network then (AdSense needs a consent banner for EU visitors)
 - [ ] 2027-02-06 Judge: Search Console impressions for the first guides, 60 days after launch. Near zero? Rethink before writing more.

@@ -22,6 +22,12 @@ UA = "travel-guide-image-fetch/0.1 (static site build; contact via site)"
 OK_LICENSE = re.compile(r"^(public domain|pd\b|cc0|cc by(-sa)? [0-9.]+|cc by(-sa)?$)", re.I)
 
 
+def wait(ex, attempt):
+    """Back off before a retry: at least as long as a Retry-After header asks."""
+    asked = (getattr(ex, "headers", None) or {}).get("Retry-After", "")
+    time.sleep(max(2 ** attempt, int(asked) if asked.isdigit() else 0))
+
+
 def api(host, **params):
     params |= {"format": "json", "formatversion": "2"}
     url = f"https://{host}/w/api.php?" + urllib.parse.urlencode(params)
@@ -32,7 +38,7 @@ def api(host, **params):
                 return json.load(r)
         except Exception as ex:  # 429s come in bursts; back off up to ~1 min
             err = ex
-            time.sleep(2 ** attempt)
+            wait(ex, attempt)
     raise RuntimeError(f"API failed ({err}): {url}")
 
 
@@ -87,8 +93,8 @@ def download(url):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
                 return r.read()
-        except Exception:
-            time.sleep(2 ** attempt)
+        except Exception as ex:
+            wait(ex, attempt)
     raise RuntimeError(f"download failed: {url}")
 
 
@@ -114,7 +120,11 @@ def run(slug):
             continue
         ext = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}.get(info["mime"], ".jpg")
         dest = out_dir / f"{n}{ext}"
-        dest.write_bytes(download(info["thumb"]))
+        try:
+            dest.write_bytes(download(info["thumb"]))
+        except RuntimeError as ex:  # report it and go on; a rerun fetches only what is missing
+            missing.append(f"#{n} {key} ({ex})")
+            continue
         manifest[key] = {"file": dest.name, "source": info["page"], "license": info["license"],
                          "license_url": info["license_url"], "artist": info["artist"][:120]}
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")  # per item: a crash keeps credits

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Merge checked visit facts from research/<slug>/*.json into content/<slug>.json.
 
-Research files are JSON arrays of {n, address, hours, price, booking, url, source, confidence}
+Research files are JSON arrays of {n, address, hours, price, booking, book_how, url, source, confidence}
 (n = rank at research time; an optional `name` (or `item`) must equal the item's name, so a reorder can't misfile a fact).
 Low-confidence hours get "(unconfirmed; check before you go)" appended. Sources stay in research/.
 
@@ -24,7 +24,7 @@ def main(slug):
             want = r.get("item") or r.get("name") or it["name"]
             if want != it["name"]:
                 sys.exit(f"{f.name} #{r['n']}: research is for '{want}', item is '{it['name']}'")
-            for k in ("address", "hours", "price", "booking", "url"):
+            for k in ("address", "hours", "price", "booking", "book_how", "url"):
                 if r.get(k):
                     it[k] = r[k]
             if r.get("confidence") == "low" and it.get("hours") and "unconfirmed" not in it["hours"]:

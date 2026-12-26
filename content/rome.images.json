@@ -167,13 +167,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Livioandronico2013"
  },
- "Santa Maria in Trastevere": {
-  "file": "30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:01_Santa_Maria_in_Trastevere_Facade.jpg",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "NateBergin"
- },
  "Imperial Forums and Trajan's Markets": {
   "file": "31.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Mercati_di_Traiano_-_Roma.jpg",
@@ -237,26 +230,12 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Rabax63"
  },
- "Circus Maximus": {
-  "file": "40.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:CircusMaximusSO.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Rabax63"
- },
  "Parco degli Acquedotti": {
   "file": "42.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Parco_degli_Acquedotti_Roma.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Maurizio Moro5153"
- },
- "Mouth of Truth": {
-  "file": "45.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Et%C3%A0_imperiale,_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale,_detta_bocca_della_verit%C3%A0,_collocata_qui_nel_1632.jpg",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Sailko"
  },
  "Street art in Ostiense and Garbatella": {
   "file": "47.jpg",
@@ -348,5 +327,26 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Mariordo"
+ },
+ "San Pietro in Vincoli": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%27Moses%27_by_Michelangelo_JBU140.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jörg Bittner Unna"
+ },
+ "Santa Maria della Vittoria": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ecstasy_of_St._Teresa_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Livioandronico2013"
+ },
+ "St. Paul Outside the Walls": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:StPaul.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "StPaul.jpg"
  }
 }

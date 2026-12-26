@@ -80,6 +80,29 @@ def test_download_retries_then_gives_up(monkeypatch, no_sleep):
         fi.download("https://f.test/b")
 
 
+def test_retry_waits_as_long_as_the_server_asks(no_sleep):
+    ex = OSError("429")
+    ex.headers = {"Retry-After": "30"}
+    fi.wait(ex, 1)
+    ex.headers = {"Retry-After": "Wed, 21 Oct 2026 07:28:00 GMT"}  # a date: use our own back-off
+    fi.wait(ex, 3)
+    assert no_sleep == [30, 8]
+
+
+def test_one_failed_download_does_not_stop_the_rest(monkeypatch, tmp_path):
+    monkeypatch.setattr(fi, "ROOT", tmp_path)
+    write_json(tmp_path / "content" / "x.json", {"items": [item(1, image="File:a.jpg"), item(2, image="File:b.jpg")]})
+    monkeypatch.setattr(fi, "commons_infos", lambda names: {n: {"thumb": n, "page": "p", "license": "CC0", "license_url": "", "artist": "A", "mime": "image/jpeg"} for n in names})
+
+    def download(url):
+        if url == "a.jpg":
+            raise RuntimeError("download failed: a.jpg")
+        return b"jpg"
+    monkeypatch.setattr(fi, "download", download)
+    assert fi.run("x") == ["#1 Place 1 (download failed: a.jpg)"]
+    assert (tmp_path / "site" / "img" / "x" / "2.jpg").read_bytes() == b"jpg"
+
+
 def test_strip_html():
     assert fi.strip_html("<a href='x'>Jane</a>\n  <b>Doe</b> ") == "Jane Doe"
     assert fi.strip_html(None) == ""
