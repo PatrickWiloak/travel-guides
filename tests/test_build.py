@@ -413,4 +413,6 @@ def test_real_content_passes_validation_and_renders(tmp_path, monkeypatch, capsy
             continue
         doc = (tmp_path / "dist" / p.stem / "index.html").read_text()
         g = json.loads(p.read_text())
+        for src in re.findall(r'<img src="(/img/[^"]+)"', doc):
+            assert (REPO / "site" / src.lstrip("/")).exists(), src
         assert doc.count('<li class="item') == len(g["items"]) == g.get("count", 50)

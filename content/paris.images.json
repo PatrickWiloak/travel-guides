@@ -1,0 +1,212 @@
+{
+ "Eiffel Tower": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Benh LIEU SONG"
+ },
+ "Louvre Museum": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Benh LIEU SONG (Flickr)"
+ },
+ "Notre-Dame Cathedral": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ali Sabbagh"
+ },
+ "Musée d'Orsay": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27Orsay,_North-West_view,_Paris_7e_140402.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "DXR"
+ },
+ "Sainte-Chapelle": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Didier B (Sam67fr)"
+ },
+ "Walk the banks of the Seine": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rmrfstar"
+ },
+ "Arc de Triomphe rooftop": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ZeusUpsistos"
+ },
+ "Montmartre and Sacré-Cœur": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Tonchino"
+ },
+ "Palace of Versailles": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ToucanWings"
+ },
+ "Musée de l'Orangerie": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Homonihilis"
+ },
+ "Le Marais on foot": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_Hotel_de_Sens_dsc04028.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Luxembourg Gardens": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LuxembourgMontparnasse.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Kirua"
+ },
+ "Palais Garnier": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture,_May_2009.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Peter Rivera"
+ },
+ "A Paris bakery crawl": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Petr Kratochvil"
+ },
+ "Tuileries Garden and Place de la Concorde": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crowd_in_the_Jardin_des_Tuileries,_Paris_July_2014.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Guilhem Vellut from Tokyo, Japan"
+ },
+ "Musée Rodin": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_Rodin.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Dalbera"
+ },
+ "Père Lachaise Cemetery": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pere_Lachaise_Chemin_Errazu.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Peter Poradisch"
+ },
+ "Place des Vosges and Maison de Victor Hugo": {
+  "file": "19.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Place_des_Vosges_vue_a%C3%A9rienne.png",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Des Racines et des Ailes"
+ },
+ "Les Invalides and Napoleon's Tomb": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_des_Invalides_from_the_Eiffel_Tower,_23_July_2009.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "CaBLe27"
+ },
+ "Latin Quarter and Shakespeare and Company": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shakespeare_and_Company_bookstore,_Paris_13_August_2013.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Shadowgate from Novara, ITALY"
+ },
+ "Paris Catacombs": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Catacumbas,_Par%C3%ADs,_Francia,_2022-11-01,_DD_105-107_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Café-sitting in Saint-Germain-des-Prés": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Les_Deux_Magots,_25_September_2019.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Cheng-en Cheng from Taichung City, Taiwan"
+ },
+ "Musée Picasso": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Sal%C3%A9.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "LPLT"
+ },
+ "Musée Carnavalet": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carnavalet_Par%C3%ADs_10.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Miguel Hermoso Cuesta"
+ },
+ "Musée de Cluny": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Pline"
+ },
+ "Palais-Royal Garden": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Conseil_d%27Etat_Paris_WA.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Marie-Lan Nguyen"
+ },
+ "The covered passages": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:GalerieVivienne1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "David Pendery"
+ },
+ "Panthéon": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Moonik"
+ },
+ "Monet's house and garden at Giverny": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_maison_de_Claude_Monet_(Giverny)_(48744281997).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jean-Pierre Dalbéra from Paris, France"
+ },
+ "Towers of Notre-Dame": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ali Sabbagh"
+ }
+}

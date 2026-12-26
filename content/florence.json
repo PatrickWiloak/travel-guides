@@ -176,7 +176,8 @@
    "hours": "Always open; Rose Garden from 9:00, closing between 17:00 in winter and 20:00 in summer",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.visittuscany.com/en/attractions/piazzale-michelangelo-in-florence/"
+   "url": "https://www.visittuscany.com/en/attractions/piazzale-michelangelo-in-florence/",
+   "image": "File:Vista de Florencia desde Piazzale Michelangelo, Italia, 2022-09-18, DD 212-214 HDR.jpg"
   },
   {
    "name": "Opera del Duomo Museum",
@@ -776,7 +777,8 @@
    "price": "€10, reduced €5 (since 1 September 2026); anatomical waxes €3 extra",
    "booking": "Recommended",
    "book_how": "The museum advises buying entry online through Vivaticket. The wax visit cannot be reserved: buy it at the ticket office for one of the day's slots, 15 people at most.",
-   "url": "https://www.sma.unifi.it/vp-245-la-specola.html"
+   "url": "https://www.sma.unifi.it/vp-245-la-specola.html",
+   "image": "File:Specola, sala degli scheletri 04.JPG"
   },
   {
    "name": "Stibbert Museum",
@@ -824,7 +826,8 @@
    "hours": "Tue-Sun 8:30-18:30 Apr-Sep, 8:30-16:30 in winter; closed Mondays; phone ahead to confirm",
    "price": "Castello garden €5; Petraia villa €8; both €10 (2026 price); free first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/giardino_della_villa_medicea_di_castello/"
+   "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/giardino_della_villa_medicea_di_castello/",
+   "image": "File:Giardino della villa medicea di castello, veduta 01.JPG"
   },
   {
    "name": "Great Synagogue and Jewish Museum",

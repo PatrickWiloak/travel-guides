@@ -4,6 +4,7 @@ in t/ for the phone list. Idempotent: a file already in that shape is not re-enc
 
 Needs Pillow: ~/.cache/motion-studio-venv/bin/python scripts/optimize_images.py
 """
+import json
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -37,4 +38,14 @@ for p in sorted((ROOT / "site" / "img").rglob("*")):
         thumb.parent.mkdir(exist_ok=True)
         shrink(im, THUMB_W).save(thumb, "JPEG", quality=72, optimize=True, progressive=True)
     after += out.stat().st_size
+# a .png that became .jpg above: point its credit entry at the new file
+for path in (ROOT / "content").glob("*.images.json"):
+    manifest = json.loads(path.read_text())
+    folder, changed = ROOT / "site" / "img" / path.name.split(".")[0], False
+    for v in manifest.values():
+        jpg = str(Path(v["file"]).with_suffix(".jpg"))
+        if v["file"] != jpg and (folder / jpg).exists():
+            v["file"], changed = jpg, True
+    if changed:
+        path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
 print(f"images: {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB")
