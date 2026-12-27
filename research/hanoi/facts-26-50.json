@@ -1,0 +1,258 @@
+[
+ {
+  "n": 26,
+  "name": "Vietnam National Museum of History",
+  "address": "1 Trang Tien Street, Hoan Kiem, Hanoi",
+  "hours": "8:00-12:00 and 13:30-17:00; closed the first Monday of each month by one official page and every Monday by another, so avoid Mondays",
+  "price": "VND 40,000 adult, VND 20,000 college student, VND 10,000 school pupil (2026 price)",
+  "booking": "Not needed",
+  "url": "https://baotanglichsu.vn/en",
+  "source": "https://baotanglichsu.vn/en/Articles/3197/ticket-price ; https://baotanglichsu.vn/en/Articles/3196/opening-time ; https://baotanglichsu.vn/en ; https://en.wikipedia.org/wiki/Vietnam_National_Museum_of_History",
+  "confidence": "high"
+ },
+ {
+  "n": 27,
+  "name": "Vietnam Military History Museum",
+  "address": "Km 6+500 Thang Long Boulevard, Nam Tu Liem, Hanoi",
+  "hours": "8:00-11:30 and 13:00-16:30; closed Mondays and Fridays",
+  "price": "VND 40,000 (2025 price)",
+  "booking": "Not needed",
+  "source": "https://dtinews.dantri.com.vn/culture-and-sport/vietnam-military-history-museum-to-start-charging-admission-20250410214247852.htm ; https://www.vietjetair.com/en/destinations/experience/vietnam-military-history-museum-in-hanoi-ticket-prices-opening-hours-and-unmissable-experiences ; https://en.wikipedia.org/wiki/Vietnam_Military_History_Museum",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Hoa Lu Ancient Capital",
+  "address": "Truong Yen, Hoa Lu, Ninh Binh",
+  "hours": "Daily 7:00-17:00",
+  "price": "VND 20,000 adult (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamtourism.com/en/hoa-lu-ancient-capital-a-complete-guide-to-vietnam-s-first-imperial-city ; https://www.vietnamairlines.com/en/plan-book/travel/travel-guide/hoa-lu-ancient-capital ; https://en.wikipedia.org/wiki/Hoa_L%C6%B0_Ancient_Capital",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Dong Xuan Market",
+  "address": "Dong Xuan Street, Hoan Kiem, Hanoi",
+  "hours": "Daytime market, hours unconfirmed; walking streets outside Fri-Sun 19:00-24:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/%C4%90%E1%BB%93ng_Xu%C3%A2n_Market ; https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/pho-di-bo-ha-noi",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Hanoi Opera House",
+  "address": "1 Trang Tien Street, Hanoi",
+  "hours": "Closed for renovation until about early 2028; the square is always open",
+  "price": "Free to see from outside",
+  "booking": "Not needed",
+  "url": "http://www.hanoioperahouse.org.vn/",
+  "source": "https://vietcetera.com/en/last-chance-to-visit-hanoi-opera-house-before-it-closes-down-for-renovation ; https://en.wikipedia.org/wiki/Hanoi_Opera_House",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Cat Ba Island and Lan Ha Bay",
+  "address": "Cat Ba town, Hai Phong",
+  "hours": "Always open; boats run by day",
+  "price": "Bay fee VND 120,000 adult, VND 60,000 child from 6 (set in 2024, check locally); boats extra",
+  "booking": "Not needed",
+  "url": "https://catba.net.vn/",
+  "source": "https://nhandan.vn/tang-phi-tham-quan-quan-dao-cat-ba-post810399.html ; https://daidoanket.vn/hai-phong-dieu-chinh-muc-phi-tham-quan-vinh-cat-ba-tu-ngay-1-8-10286827.html ; https://vinwonders.com/en/wonderpedia/news/hanoi-to-lan-ha-bay/ ; https://en.wikipedia.org/wiki/C%C3%A1t_B%C3%A0_Island",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Bia Hoi on Ta Hien Street",
+  "address": "Ta Hien Street at Luong Ngoc Quyen Street, Hoan Kiem, Hanoi",
+  "hours": "Best in the evening; each bar keeps its own hours",
+  "price": "About VND 10,000 to VND 15,000 a glass of bia hoi",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bia_h%C6%A1i ; https://www.vietnamtourism.com/en/bia-hoi-hanoi-s-fresh-beer-culture-and-where-to-drink-it ; https://www.vietnamtourism.com/en/hanoi-nightlife-ta-hien-bia-hoi-corners-and-the-midnight-closing-rules-explained",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Quan Thanh Temple",
+  "address": "Quan Thanh Street at Thanh Nien Road, Hanoi",
+  "hours": "Daily 8:00-17:00",
+  "price": "VND 10,000 adult (2026 price; Hanoi changes its heritage site fees from January 2027, so check)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamtourism.com/en/places/hanoi/quan-thanh-temple ; https://www.vietnamplus.vn/ha-noi-dieu-chinh-phi-tham-quan-di-tich-danh-thang-tu-nam-2027-post1153212.vnp ; https://en.wikipedia.org/wiki/Qu%C3%A1n_Th%C3%A1nh_Temple",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Perfume Pagoda",
+  "address": "Yen wharf, Huong Son, My Duc, Hanoi",
+  "hours": "Daytime boats; the festival season runs for about three months after Tet",
+  "price": "VND 230,000 adult for entry and boat; cable car VND 260,000 return, with a rise for 2027 under dispute (2026 price)",
+  "booking": "Not needed",
+  "source": "https://baovanhoa.vn/du-lich/le-hoi-chua-huong-2026-quy-hoach-ben-bai-cong-bo-gia-ve-cap-treo-moi-204494.html ; https://www.vietnamplus.vn/ha-noi-de-nghi-giu-nguyen-gia-ve-cap-treo-chua-huong-mua-le-hoi-2027-post1156333.vnp ; https://www.tinnhanhchungkhoan.vn/dieu-chinh-gia-ve-cap-treo-chua-huong-tu-112027-post403596.html ; https://en.wikipedia.org/wiki/H%C6%B0%C6%A1ng_Temple",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Banh Mi 25",
+  "address": "25 Hang Ca Street, Hoan Kiem, Hanoi",
+  "hours": "About 7:00-21:00 daily, check before a late visit",
+  "price": "About VND 30,000 to VND 45,000 a sandwich (check on the spot)",
+  "booking": "Not needed",
+  "source": "https://www.legendtravelgroup.com/guide/banh-mi-in-hanoi-which-stall-for-breakfast-vegan-doner-kebab-or-late-night ; https://foodle.pro/restaurants/hanoi/banh-mi-25 ; https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Bat Trang Pottery Village",
+  "address": "Bat Trang Pottery Museum, 28 Thon 5, Bat Trang, Gia Lam, Hanoi",
+  "hours": "Museum Mon-Fri 8:00-17:30, Sat-Sun 8:00-18:00; village always open",
+  "price": "Village free; museum about VND 60,000 to VND 70,000, more for extra floors (check on the spot)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamairlines.com/en/plan-book/travel/travel-guide/bat-trang-ceramic-village ; https://vinpearl.com/en/bat-trang-pottery-museum-hanoi ; https://en.wikipedia.org/wiki/B%C3%A1t_Tr%C3%A0ng_Pottery_Museum ; https://en.wikipedia.org/wiki/B%C3%A1t_Tr%C3%A0ng_porcelain",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Duong Lam Ancient Village",
+  "address": "Mong Phu village gate, Duong Lam, Son Tay, Hanoi",
+  "hours": "Daily 8:00-17:00",
+  "price": "VND 20,000 adult (2026 price; Hanoi changes its heritage site fees from January 2027, so check)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamairlines.com/bg/en/useful-information/travel-guide/duong-lam-ancient-village ; https://localvietnam.com/hanoi/duong-lam-ancient-village/ ; https://www.vietnamplus.vn/ha-noi-dieu-chinh-phi-tham-quan-di-tich-danh-thang-tu-nam-2027-post1153212.vnp ; https://en.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_L%C3%A2m_Ancient_Village",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Ho Chi Minh Museum",
+  "address": "19 Ngoc Ha Street, Ba Dinh, Hanoi",
+  "hours": "About 8:00-11:30 and 13:30-16:30; closed Mondays, and reported closed Fridays",
+  "price": "VND 40,000 for foreign visitors (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamtourism.com/en/ho-chi-minh-museum-in-hanoi-tickets-opening-hours-dress-code ; https://www.vietnamairlines.com/en/useful-information/travel-guide/ho-chi-minh-museum-hanoi ; https://en.wikipedia.org/wiki/Ho_Chi_Minh_Museum",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Sofitel Legend Metropole Hanoi",
+  "address": "15 Ngo Quyen Street, Hoan Kiem, Hanoi",
+  "hours": "Facade always visible; shelter tours daily at 17:00 and 18:00 for hotel guests",
+  "price": "Free to see from outside",
+  "booking": "Not needed",
+  "url": "https://www.sofitel-legend-metropole-hanoi.com/",
+  "source": "https://www.ttgasia.com/2025/05/02/explore-war-history-at-sofitel-metropoles-exclusive-bunker-tour/ ; https://wnfdiary.com/metropole-hotel-hanoi-heritage-walk-bomb-shelter/amp/ ; https://en.wikipedia.org/wiki/Sofitel_Legend_Metropole_Hanoi",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Ba Dinh Square",
+  "address": "Ba Dinh Square, Ba Dinh, Hanoi",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ba_%C4%90%C3%ACnh_Square ; https://en.wikipedia.org/wiki/Ho_Chi_Minh_Mausoleum",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Flag Tower of Hanoi",
+  "address": "Dien Bien Phu Street, Ba Dinh, Hanoi",
+  "hours": "Always visible from the street; inside hours unconfirmed, ask at the citadel",
+  "price": "Free to see from the street; check on the spot for a ticket inside",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Flag_Tower_of_Hanoi ; https://baodautu.vn/khi-cot-co-ha-noi-ke-lai-lich-su-bang-trai-nghiem-d463829.html ; https://tuoitre.vn/den-cot-co-ha-noi-de-hieu-vi-sao-nguoi-xua-coi-cot-co-la-trung-tam-cua-troi-dat-20251218220140122.htm",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Truc Bach Lake",
+  "address": "Thanh Nien Road, Truc Bach, Hanoi",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Tr%C3%BAc_B%E1%BA%A1ch_Lake ; https://en.wikipedia.org/wiki/H%E1%BB%8Fa_L%C3%B2_Prison",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Lotte Observation Deck",
+  "address": "54 Lieu Giai Street, Ba Dinh, Hanoi",
+  "hours": "Daily 9:30-22:30",
+  "price": "VND 230,000 adult, VND 170,000 ages 3-12, free under 3 (price since 2025)",
+  "booking": "Not needed",
+  "url": "https://observationdeck.lottecenter.com.vn/en/ticket",
+  "source": "https://observationdeck.lottecenter.com.vn/en/ticket ; https://en.wikipedia.org/wiki/Lotte_Center_Hanoi",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Huu Tiep Lake",
+  "address": "Lane 55, Hoang Hoa Tham Street, Ngoc Ha, Hanoi",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/H%E1%BB%AFu_Ti%E1%BB%87p_Lake ; https://www.vietnamairlines.com/en/useful-information/travel-guide/hanoi-b52-museum ; https://vinpearl.com/en/b52-victory-museum-hanoi-a-detailed-guide-for-your-forthcoming-visit",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Co Loa Citadel",
+  "address": "Co Loa, Dong Anh, Hanoi",
+  "hours": "About 8:00-17:00; listings differ, check before you go",
+  "price": "About VND 10,000 to VND 30,000 (unconfirmed; Hanoi changes its heritage site fees from January 2027)",
+  "booking": "Not needed",
+  "source": "https://vinwonders.com/en/wonderpedia/news/co-loa-citadel-hanoi/ ; https://gtrip.vn/travel-blogs/co-loa-citadel ; https://bestpricetravel.com/travel-guide/co-loa-citadel.html ; https://www.vietnamplus.vn/ha-noi-dieu-chinh-phi-tham-quan-di-tich-danh-thang-tu-nam-2027-post1153212.vnp ; https://en.wikipedia.org/wiki/Citadel_of_C%E1%BB%95_Loa",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Thay Pagoda",
+  "address": "Sai Son, Quoc Oai, Hanoi",
+  "hours": "About 7:00-17:00, check before you go",
+  "price": "About VND 10,000 (check on the spot)",
+  "booking": "Not needed",
+  "source": "https://vinwonders.com/en/wonderpedia/news/thay-pagoda-in-hanoi/ ; https://vietnamamazingtours.com/blog/thay-pagoda/ ; https://en.wikipedia.org/wiki/Th%E1%BA%A7y_Temple",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Ba Vi National Park",
+  "address": "Ba Vi National Park, Ba Vi, Hanoi",
+  "hours": "Daytime; listings give opening times from 5:00 to 7:00 and closing from 17:30 to 19:00",
+  "price": "VND 60,000 adult (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/ba-vi-national-park ; https://izitour.com/en/blog/ba-vi-national-park ; https://vinwonders.com/en/wonderpedia/news/ba-vi-national-park-an-ideal-site-in-a-hanoi-suburb-for-your-getaway/ ; https://en.wikipedia.org/wiki/Ba_V%C3%AC_National_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Hanoi Ceramic Mosaic Mural",
+  "address": "Tran Nhat Duat Street, Hoan Kiem, Hanoi",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Hanoi_Ceramic_Mosaic_Mural",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Bai Dinh Pagoda",
+  "address": "Bai Dinh Mountain, Gia Vien, Ninh Binh",
+  "hours": "Daily from 6:00; closing time unconfirmed, check locally",
+  "price": "Free to enter; electric car VND 100,000 return, VND 150,000 with the stupa (2025 price)",
+  "booking": "Not needed",
+  "source": "https://dulichninhbinh.com.vn/en/cat/0502 ; https://vinwonders.com/en/wonderpedia/news/bai-dinh-pagoda-ninh-binh/ ; https://en.wikipedia.org/wiki/B%C3%A1i_%C4%90%C3%ADnh_Pagoda",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Hanoi Museum",
+  "address": "Pham Hung Street, Nam Tu Liem, Hanoi",
+  "hours": "Tue-Sun 9:00-17:00; closed Mondays",
+  "price": "VND 30,000 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://baotanghanoi.com.vn/en/museum/hien-vat/",
+  "source": "https://baotanghanoi.com.vn/en/museum/hien-vat/ ; https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/hanoi-museum ; https://en.wikipedia.org/wiki/Hanoi_Museum",
+  "confidence": "medium"
+ }
+]

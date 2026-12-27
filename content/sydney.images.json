@@ -1,1 +1,345 @@
-{}
+{
+ "Sydney Opera House": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mfield, Matthew Field, http://www.photography.mattfield.com"
+ },
+ "Sydney Harbour Bridge": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge-16_October_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Servite et contribuere"
+ },
+ "Manly Ferry": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Ferry_Collaroy_1_-_Nov_2008.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "Bondi Beach": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nick Ang"
+ },
+ "Bondi to Coogee Walk": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bondi_to_Maroubra_-_15SEP2012_(28)_(8010852277).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "portengaround"
+ },
+ "Royal Botanic Garden": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Royal_Botanic_Garden_taken_from_Sydney_Tower.jpeg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Harveychl"
+ },
+ "The Rocks": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_The_Rocks_--_2019_--_2133.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dietmar Rabich"
+ },
+ "Blue Mountains": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_mountains_-_three_sisters.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Unknown"
+ },
+ "Taronga Zoo": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2022-06-25_Giraffes_in_Taronga_Zoo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksym Kozlenko"
+ },
+ "Art Gallery of New South Wales": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_New_South_Wales,_2022,_09.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris Olszewski"
+ },
+ "BridgeClimb": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BridgeClimb_Sydney._(21273323798).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand"
+ },
+ "Manly Beach": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Manly_Beach_001.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photoscenic"
+ },
+ "Mrs Macquarie's Chair": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mrs_Macquarie%27s_Chair_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mitch Ames"
+ },
+ "Bondi Icebergs": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bondi_Icebergs_pools.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Kristina D.C. Hoeppner"
+ },
+ "Hyde Park Barracks": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HydeParkBarracks.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "The original uploader was J Bar at English Wikipedia."
+ },
+ "Watsons Bay and South Head": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:WatsonsBay0131.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Adam.J.W.C."
+ },
+ "Sydney Fish Market": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SydneyFishMarket2026.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "ColonelLight"
+ },
+ "Australian Museum": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AustralianMuseum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "J Bar at English Wikipedia"
+ },
+ "Cockatoo Island": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CockatooIslandPanorama.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "spud murphy from Sydney, Australia"
+ },
+ "Queen Victoria Building": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Queen_Victoria_Building_with_Great_Australian_Clock_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris Olszewski"
+ },
+ "Museum of Contemporary Art": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(1)Museum_of_Contemporary_Art-1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sardaka"
+ },
+ "Spit to Manly Walk": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Headlands_(4603872649).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nigel Howe from Sydney, Australia"
+ },
+ "Barangaroo Reserve": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AU-SYdv-hafeneinf-6_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Balou46"
+ },
+ "Palm Beach and Barrenjoey Lighthouse": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BarrenjoeyLighthouse.JPG",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Mark Horsnell"
+ },
+ "Royal National Park": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Late_Afternoon_at_North_%26_South_Era.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jenny Mealing"
+ },
+ "Susannah Place": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Susannah_Place.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rangasyd"
+ },
+ "State Library of New South Wales": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SLNSW_logo.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "State Library of New South Wales"
+ },
+ "Australian National Maritime Museum": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_National_Maritime_Museum_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MDRX"
+ },
+ "Luna Park": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-07-06_Luna_Park_Sydney_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksym Kozlenko"
+ },
+ "St Mary's Cathedral": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Cathedral,_Sydney_HDR_b.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "File:St Mary's Cathedral, Sydney HDR.jpg: Adam.J.W.C. derivative work: Georgfotoart"
+ },
+ "Powerhouse Parramatta": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Powerhouse_Parramatta_-_North_Forecourt.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "KaiAdin"
+ },
+ "Newtown": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Newtown_NSW,_Cnr_King_Street_%26_Enmore_Road,_2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Vakrieger"
+ },
+ "North Head": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(1)Quarantine_Station005.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sardaka"
+ },
+ "White Rabbit Gallery": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:White_Rabbit_gallery_December_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nick-D"
+ },
+ "Chinatown": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Sydney_Chinatown_in_Dixon_Street.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chen Hualin"
+ },
+ "Harry's Cafe de Wheels": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Harry%27s_Cafe_de_Wheels_(The_best_pies_%5E_hot_dogs_in_town%5E)_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "David Edwards"
+ },
+ "Lord Nelson Brewery Hotel": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lord_Nelson_Hotel_and_Former_Oswald_Bond_and_Free_Store_on_the_corner_of_Kent_Street_and_Argyle_Place,_Millers_Point.jpg",
+  "license": "CC BY-SA 3.0 au",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+  "artist": "Bidgee"
+ },
+ "Chinese Garden of Friendship": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chinese_Garden_of_Friendship_(looking_back_at_city).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wyncliffe"
+ },
+ "Paddington and its Saturday market": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paddington_Town_Hall.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "J Bar"
+ },
+ "Sydney Tower Eye": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Tower_(Centre_Point_Tower)_seen_from_Queen%27s_Square,_Sydney.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris Olszewski"
+ },
+ "Carriageworks Farmers Market": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toby_Burrows.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Carriageworks"
+ },
+ "Chau Chak Wing Museum": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chau_Chak_Wing_Museum_April_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nick-D"
+ },
+ "Vaucluse House": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AUS-sydney-vaucluse.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bgabel"
+ },
+ "Hunter Valley": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hunter_Valley_Means_Vineyards.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "F Delventhal"
+ },
+ "SEA LIFE Sydney Aquarium": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acuario_De_Sydney,_Australia_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nelson Pérez"
+ },
+ "Hyde Park and the Anzac Memorial": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ANZAC_war_memorial_in_Hyde_Park_(cropped).jpg",
+  "license": "CC BY-SA 3.0 au",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+  "artist": "Bidgee"
+ },
+ "Wendy's Secret Garden": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gardens_in_Sydney_-_3_-_2023_December.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Xyxyzyz"
+ },
+ "Featherdale Wildlife Park": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(1)Yellow_footed_rock_wallaby-4a.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sardaka"
+ },
+ "Fish and chips at Doyles on the Beach": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Doyles_2006.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Seasider53"
+ }
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "n": 26,
+  "name": "Memphis Open-Air Museum",
+  "address": "Memphis Open-Air Museum, Mit Rahina, Giza Governorate",
+  "hours": "Daily from 8:00, last entry 16:00",
+  "price": "EGP 200 adult, EGP 100 student (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.com/details/Memphis",
+  "source": "https://egymonuments.com/details/Memphis",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Alexandria",
+  "address": "Citadel of Qaitbay, Alexandria",
+  "hours": "Citadel daily 9:00-18:00, last entry 17:00 in winter; in Ramadan last entry 15:00",
+  "price": "Citadel EGP 200 adult, EGP 100 student (2026 price); train extra",
+  "booking": "Recommended",
+  "book_how": "Buy train tickets a day or more ahead at Cairo's Ramses station or through an agent, since the railway's website sells only to Egyptian citizens. If a train is full, take a later one or hire a driver.",
+  "url": "https://egymonuments.gov.eg/en/monuments/qaitbay-fort/",
+  "source": "https://egymonuments.gov.eg/en/monuments/qaitbay-fort/ ; https://egymonuments.com/details/CitadelofQaitbay ; https://www.seat61.com/Egypt.htm",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Serapeum of Saqqara",
+  "address": "Serapeum, Saqqara Archaeological Site, Saqqara, Giza Governorate",
+  "hours": "Daily 8:00-16:00",
+  "price": "EGP 340 adult on top of the EGP 600 Saqqara ticket (2026 price; an older ministry page says EGP 180)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/monuments/serapeum/",
+  "source": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/ ; https://egymonuments.gov.eg/monuments/serapeum/",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Cairo Tower",
+  "address": "Cairo Tower, Gezira Island, Cairo",
+  "hours": "Daily 8:00-24:00",
+  "price": "EGP 350 adult (price since early 2025); under 6 free",
+  "booking": "Not needed",
+  "source": "https://www.egyptindependent.com/cairo-tower-ticket-prices-after-increase/ ; https://www.cairo.gov.eg/en/Culture/Pages/Other-Landmarks-details.aspx?ID=5",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Al-Ghuri Complex",
+  "address": "Al-Muizz Street at Al-Azhar Street, Cairo",
+  "hours": "Wikala daily 9:00-17:00, last entry 16:00, in Ramadan 15:00; check hours for the complex",
+  "price": "Complex EGP 150 adult, EGP 75 student; Wikala EGP 100 adult, EGP 50 student (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/en/monuments/sultan-al-ghuri-complex/",
+  "source": "https://egymonuments.gov.eg/en/monuments/sultan-al-ghuri-complex/ ; https://egymonuments.gov.eg/en/monuments/al-ghuri-s-wikala/ ; https://egymonuments.com/details/WikalaOfAl-Guri ; https://pureniletours.com/tanoura-show-at-wekalet-el-ghouri-cairo-guide/",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Bayt al-Suhaymi",
+  "address": "Darb al-Asfar, off Al-Muizz Street, Cairo",
+  "hours": "Daily about 9:00-17:00, one day a week to 16:00",
+  "price": "EGP 220 adult, EGP 110 student (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+  "source": "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Cave Church of Saint Simon",
+  "address": "Monastery of Saint Simon the Tanner, Mokattam, Cairo",
+  "hours": "Unconfirmed, ask before you go; very busy on Fridays and Sundays, when mass is held",
+  "price": "Free, donations welcome (check on arrival)",
+  "booking": "Not needed",
+  "source": "https://www.lonelyplanet.com/points-of-interest/church-of-st-simon-the-tanner/406524 ; https://airial.travel/attractions/egypt/cave-church-monastery-of-saint-simon-cairo-qdqP1fCH",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Fayoum: Wadi El Rayan and Whale Valley",
+  "address": "Wadi al-Hitan, Faiyum Governorate",
+  "hours": "Wadi El Rayan daily about 8:30-17:30 (unconfirmed)",
+  "price": "About EGP 500-600 for both reserves, plus a car fee and your driver (check first)",
+  "booking": "Recommended",
+  "book_how": "Arrange a driver or day tour with a four-wheel-drive car before you travel, and ask whether both entrance fees are included. No car free? Ask your hotel to find a driver.",
+  "source": "https://travelcostcalculator.org/unesco/wadi-al-hitan-whale-valley ; https://egyptfuntours.com/blog/wadi-el-rayan-national-park/ ; https://www.cairo360.com/?p=1243443 ; https://www.gov.uk/foreign-travel-advice/egypt",
+  "confidence": "low"
+ },
+ {
+  "n": 34,
+  "name": "Street of the Tentmakers",
+  "address": "Al-Khayamiya Street, just south of Bab Zuweila, Cairo",
+  "hours": "Street always open; workshops keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Khayamiya",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Church of Saints Sergius and Bacchus",
+  "address": "Church of Saints Sergius and Bacchus, Coptic Cairo, Old Cairo",
+  "hours": "Daily 9:00-16:00",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+  "source": "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus ; https://semelegantvoyage.com/en-gb/the-coptic-quarter-of-cairo-what-to-see/",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Ben Ezra Synagogue",
+  "address": "Ben Ezra Synagogue, Coptic Cairo, Old Cairo",
+  "hours": "Daily 9:00-16:00",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/monuments/ben-ezra-synagogue/",
+  "source": "https://egymonuments.gov.eg/monuments/ben-ezra-synagogue/ ; https://semelegantvoyage.com/en-gb/the-coptic-quarter-of-cairo-what-to-see/",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Manial Palace",
+  "address": "Manial Palace, Al-Saray Street, Rhoda Island, Cairo",
+  "hours": "Daily; last ticket 16:15 (check the site for opening time)",
+  "price": "EGP 220 adult, EGP 110 student (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/en/museums/manial-palace-museum",
+  "source": "https://egymonuments.gov.eg/en/museums/manial-palace-museum ; https://egymonuments.gov.eg/en/subportals-group/manial-palace-museum/manial-palace-1-visit/",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Café Riche",
+  "address": "17 Talaat Harb Street, Cairo",
+  "hours": "Daily from about 8:00 to midnight (unconfirmed)",
+  "price": "A drink was about $1.50 in an older review (check the menu)",
+  "booking": "Not needed",
+  "source": "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/ ; https://restaurantguru.com/Cafe-Riche-Cairo ; https://traveler.marriott.com/cairo/historic-cairo-cafes/",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Downtown Cairo",
+  "address": "Talaat Harb Square, Cairo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Downtown_Cairo",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Molokhia at Abou El Sid",
+  "address": "157 26th of July Street, Zamalek, Cairo",
+  "hours": "Daily about 13:00-2:00 (unconfirmed)",
+  "price": "About $15-40 a person with drinks or dessert, roughly EGP 800 and up (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.mapthemeal.com/cairo/zamalek/abou-el-sid-restaurant/ ; https://www.cairo360.com/article/restaurants/abou-el-sid-zamalek-travel-back-in-time-with-egypts-cuisine ; https://www.egyptindependent.com/?p=2397",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Al-Hakim Mosque",
+  "address": "Al-Muizz Street, beside Bab al-Futuh, Cairo",
+  "hours": "Daily about 9:00-17:00, except at prayer times (unconfirmed)",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "source": "https://audiala.com/en/egypt/cairo-governorate/al-hakim-mosque ; https://ww2.aaa.com/tripcanvas/attraction/al-hakim-mosque-VA13379",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Abdeen Palace Museums",
+  "address": "Abdeen Palace, Abdeen, Cairo",
+  "hours": "Sat-Thu 9:00-15:00; closed Fridays (unconfirmed)",
+  "price": "About EGP 100 adult, photo ticket extra (check first)",
+  "booking": "Not needed",
+  "source": "https://www.cairo360.com/?p=1776410 ; https://hurghadalovers.com/abdeen-palace-museum-in-cairo-egypt/",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "Qasr El Nil Bridge",
+  "address": "Qasr El Nil Bridge, Tahrir Square end, Cairo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Qasr_El_Nil_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Mosque of Amr ibn al-As",
+  "address": "Mosque of Amr ibn al-As, Old Cairo",
+  "hours": "Daily 9:00-16:00, except at prayer times",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as",
+  "source": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as ; https://ww1.aaa.com/tripcanvas/attraction/mosque-of-amr-ibn-al-as-VA22465",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Baron Empain Palace",
+  "address": "Baron Empain Palace, Heliopolis, Cairo",
+  "hours": "Daily 9:00-18:00, last entry 17:00; in Ramadan last entry 15:30",
+  "price": "EGP 220 adult, EGP 110 student; roof EGP 120 more (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/monuments/baron-empain-palace/",
+  "source": "https://egymonuments.gov.eg/monuments/baron-empain-palace/ ; https://egymonuments.com/details/BaronEmpainPalace",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Zamalek",
+  "address": "26th of July Street, Zamalek, Cairo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Zamalek",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Ful and Ta'ameya at Felfela",
+  "address": "15 Talaat Harb Street, Cairo",
+  "hours": "Daily about 10:00-24:00 (unconfirmed)",
+  "price": "Side dishes and soups about EGP 60-80 (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.tripadvisor.com/--d786134.html ; https://ca.trip.com/travel-guide/foods/cairo-326-restaurant/Felfela-19546045 ; https://www.afar.com/places/felfela-cairo",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Tahrir Square",
+  "address": "Tahrir Square, Cairo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Tahrir_Square",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Wadi El Natrun Monasteries",
+  "address": "Monastery of the Syrians, Wadi El Natrun",
+  "hours": "Monastery of the Syrians daily 8:00-17:00; other monasteries set their own times",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/monuments/monastery-of-the-syrians/",
+  "source": "https://egymonuments.gov.eg/monuments/monastery-of-the-syrians/ ; https://en.wikivoyage.org/wiki/Wadi_El_Natrun",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Nilometer",
+  "address": "Rhoda Island (southern tip), Cairo",
+  "hours": "Daily 9:00-17:00, last entry 16:00; in Ramadan last entry 15:00",
+  "price": "EGP 120 adult, EGP 60 student (2026 price)",
+  "booking": "Not needed",
+  "url": "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+  "source": "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer ; https://egymonuments.com/details/RawdaIslandNilometer",
+  "confidence": "high"
+ }
+]

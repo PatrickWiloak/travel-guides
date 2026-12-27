@@ -1,0 +1,271 @@
+[
+ {
+  "n": 26,
+  "name": "Obelisco and Avenida Corrientes",
+  "address": "Avenida 9 de Julio and Avenida Corrientes, Centro, Buenos Aires",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Obelisco_de_Buenos_Aires ; https://en.wikipedia.org/wiki/Avenida_Corrientes",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "San Antonio de Areco",
+  "address": "Bus terminal, Don Segundo Sombra 593, San Antonio de Areco",
+  "hours": "Town always open; buses from Retiro take about 2 h 10 min. Hours of the gaucho museum unconfirmed",
+  "price": "Bus from Retiro ARS 12,000 to 20,000 each way (ticket site, checked December 2026)",
+  "booking": "Not needed",
+  "url": "https://www.centraldepasajes.com.ar/cdp/pasajes-micro/retiro-buenos-aires/san-antonio-de-areco",
+  "source": "https://www.centraldepasajes.com.ar/cdp/pasajes-micro/retiro-buenos-aires/san-antonio-de-areco ; https://en.wikipedia.org/wiki/San_Antonio_de_Areco",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Pizzería Güerrín",
+  "address": "Avenida Corrientes 1368, Centro, Buenos Aires",
+  "hours": "Daily 11:00-1:00, to 2:00 on Fri and Sat",
+  "price": "Slice of mozzarella pizza ARS 5,200 (December 2026 price)",
+  "booking": "Not needed",
+  "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/pizzer%C3%ADa-g%C3%BCerr%C3%ADn?page=1",
+  "source": "https://turismo.buenosaires.gob.ar/es/gastronomico/pizzer%C3%ADa-g%C3%BCerr%C3%ADn?page=1 ; https://www.iprofesional.com/actualidad/471841-cuanto-cuesta-comer-una-pizza-en-guerrin-precios-de-diciembre",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "San Telmo Market",
+  "address": "Defensa and Carlos Calvo, San Telmo, Buenos Aires",
+  "hours": "Daily 9:00-20:00; stalls keep their own hours",
+  "price": "Free to enter; you pay for food at each stall",
+  "booking": "Not needed",
+  "url": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/mercado-san-telmo",
+  "source": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/mercado-san-telmo ; https://www.nomadotravel.app/en/attractions/mercado-de-san-telmo",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Palacio Libertad",
+  "address": "Sarmiento 151, Centro, Buenos Aires",
+  "hours": "Wed-Sun and holidays 14:00-20:00; closed Mondays and Tuesdays. After the summer break it reopens for Sat-Sun from 23 January and Wed-Sun from 8 February",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://palaciolibertad.gob.ar/",
+  "source": "https://palaciolibertad.gob.ar/ ; https://palaciolibertad.gob.ar/visitas-guiadas/",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Mataderos Fair",
+  "address": "Avenida de los Corrales, Mataderos, Buenos Aires",
+  "hours": "Sun 11:00 to about 18:00, March to December; Saturday evenings in January and February (check dates); closed Mondays to Fridays and in rain",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.canal26.com/historia/2026/05/02/en-el-oeste-de-caba-la-feria-donde-cobran-vida-las-tradiciones-argentinas-con-locro-gauchos-y-folklore/ ; https://rove.me/to/buenos-aires/feria-de-mataderos ; https://en.wikipedia.org/wiki/Mataderos",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "National Museum of Decorative Arts",
+  "address": "Avenida del Libertador 1902, Recoleta, Buenos Aires",
+  "hours": "Wed-Sun 13:00-19:00, last entry 18:30; closed Mondays and Tuesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://museoartedecorativo.cultura.gob.ar/info/visitas/",
+  "source": "https://museoartedecorativo.cultura.gob.ar/info/visitas/ ; https://museoartedecorativo.cultura.gob.ar/actividad/visitas-guiadas-diarias/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Floralis Genérica",
+  "address": "Plaza de las Naciones Unidas, Recoleta, Buenos Aires",
+  "hours": "Always visible; made to open at 8:00 and close at sunset",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/la-ciudad-celebra-la-restauracion-de-la-floralis-generica-con-un-gran",
+  "source": "https://buenosaires.gob.ar/gcaba_historico/noticias/la-ciudad-celebra-la-restauracion-de-la-floralis-generica-con-un-gran ; https://en.wikipedia.org/wiki/Floralis_Genérica",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Avenida de Mayo",
+  "address": "Avenida de Mayo at Avenida 9 de Julio, Monserrat, Buenos Aires",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Avenida_de_Mayo",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Japanese Garden",
+  "address": "Avenida Casares 3500, Palermo, Buenos Aires",
+  "hours": "Daily 10:00-18:00, holidays included; some sources list later closing",
+  "price": "ARS 24,000 for non-residents (2026 price)",
+  "booking": "Not needed",
+  "url": "https://turismo.buenosaires.gob.ar/en/article/japanese-garden",
+  "source": "https://turismo.buenosaires.gob.ar/en/article/japanese-garden ; https://www.meteored.com.ar/noticias/ocio/jardin-japones-de-palermo-2026-cuanto-cuesta-la-entrada-y-quienes-pueden-ingresar-gratis-turismo.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Museo Moderno",
+  "address": "Avenida San Juan 350, San Telmo, Buenos Aires",
+  "hours": "Mon and Wed-Fri 11:00-19:00, Sat-Sun and holidays 11:00-20:00; closed Tuesdays",
+  "price": "ARS 16,000 for foreign visitors, ARS 8,000 for Mercosur; free on Wednesdays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museomoderno.org/en/entradas",
+  "source": "https://museomoderno.org/en/entradas ; https://museomoderno.org/en/plan-your-visit/",
+  "confidence": "high"
+ },
+ {
+  "n": 37,
+  "name": "Palacio de Aguas Corrientes",
+  "address": "Riobamba 750, Balvanera, Buenos Aires",
+  "hours": "Museum Mon-Fri 9:00-13:00 and 14:00-16:00; closed at weekends",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://turismo.buenosaires.gob.ar/es/atractivo/palacio-de-aguas-corrientes",
+  "source": "https://turismo.buenosaires.gob.ar/es/atractivo/palacio-de-aguas-corrientes ; https://mercado.com.ar/agenda/aysa-abre-actividades-gratuitas-de-invierno-para-chicos-en-el-museo-del-agua ; https://en.wikipedia.org/wiki/Palacio_de_Aguas_Corrientes",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Parque de la Memoria",
+  "address": "Avenida Costanera Rafael Obligado 6745, Buenos Aires",
+  "hours": "Park daily 10:00-18:00; exhibition hall Tue-Sun from 11:00 to 17:00 or 18:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://buenosaires.gob.ar/justicia/derechoshumanos/parque-de-la-memoria",
+  "source": "https://buenosaires.gob.ar/justicia/derechoshumanos/parque-de-la-memoria",
+  "confidence": "high"
+ },
+ {
+  "n": 39,
+  "name": "Fundación Proa",
+  "address": "Avenida Pedro de Mendoza 1929, La Boca, Buenos Aires",
+  "hours": "Wed-Sun 12:00-19:00, tours at 15:00 and 17:00; closed Mondays and Tuesdays",
+  "price": "ARS 6,000, free on Wednesdays (undated official price)",
+  "booking": "Not needed",
+  "url": "http://proa.org/esp/information.php?utm_admin=118476",
+  "source": "http://proa.org/esp/information.php?utm_admin=118476 ; http://proa.org/proanoticias/2024/07/01/inauguramos-los-miercoles-de-entrada-gratuita-veni-a-visitarnos/",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Las Violetas",
+  "address": "Avenida Rivadavia 3899, Almagro, Buenos Aires",
+  "hours": "Daily 6:00-1:00",
+  "price": "Big afternoon tea ARS 19,900 (July 2025 price; expect more now)",
+  "booking": "Not needed",
+  "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/las-violetas",
+  "source": "https://turismo.buenosaires.gob.ar/es/gastronomico/las-violetas ; https://www.canal26.com/turismo/2025/07/04/semana-de-la-dulzura-cuanto-cuesta-la-merienda-mas-iconica-de-las-violetas-y-que-ofrece-esta-experiencia-en-caba/ ; https://noticias.perfil.com/noticias/restaurante/larga-vida-al-ritual-del-te.phtml",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Monumental Stadium and River Museum",
+  "address": "Avenida Figueroa Alcorta 7597, Núñez, Buenos Aires",
+  "hours": "Museum daily 10:00-17:00, last full tour about 17:00; match days differ (check the site)",
+  "price": "About ARS 28,000 to 30,000 for museum and full stadium tour, undated fan press (check the site)",
+  "booking": "Not needed",
+  "source": "https://lapaginamillonaria.com/riverplate/museo-river-cuanto-cuesta-la-visita-que-dias-se-puede-visitar-el-estadio-monumental-y-precios ; https://viapais.com.ar/deportes/cuanto-cuesta-visitar-el-museo-de-river-y-hacer-la-visita-guiada-por-el-monumental/ ; https://www.civitatis.com/en/buenos-aires/museo-river-plate-tickets-estadio-monumental",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Botanical Garden",
+  "address": "Avenida Santa Fe 3951, Palermo, Buenos Aires",
+  "hours": "Tue-Fri 8:00-19:00, Sat-Sun and holidays 9:30-19:00, last entry 18:30, an hour earlier in winter; closed Mondays, 25 Dec and 1 Jan",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://buenosaires.gob.ar/ambiente/jardin-botanico/actividades-del-jardin-botanico",
+  "source": "https://buenosaires.gob.ar/ambiente/jardin-botanico/actividades-del-jardin-botanico ; https://buenosaires.gob.ar/gcaba_historico/noticias/actividades-de-verano-en-el-jardin-botanico",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Manzana de las Luces",
+  "address": "Perú 222, Monserrat, Buenos Aires",
+  "hours": "Wed-Sun 11:00-18:00; closed Mondays and Tuesdays. Tunnels closed for restoration",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://manzanadelasluces.cultura.gob.ar/info/visitas/",
+  "source": "https://manzanadelasluces.cultura.gob.ar/info/visitas/ ; https://manzanadelasluces.cultura.gob.ar/",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "National Historical Museum",
+  "address": "Defensa 1600, San Telmo, Buenos Aires",
+  "hours": "Wed-Sun 11:00-18:50; closed Mondays and Tuesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.argentina.gob.ar/node/506802 ; https://segundoenfoque.com/museos-gratis-en-buenos-aires-en-2026-cuales-son-cuando-abren-y-que-ver-en-cada-uno",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Fragata Sarmiento",
+  "address": "Dock 3, Avenida Alicia Moreau de Justo 900, Puerto Madero, Buenos Aires",
+  "hours": "Hours unconfirmed, sources differ widely; may close in rain (check with the navy's site)",
+  "price": "Free or a small contribution of about ARS 500, by guide (bring cash)",
+  "booking": "Not needed",
+  "url": "https://argentina.gob.ar/armada/museos/buque-presidente-sarmiento",
+  "source": "https://argentina.gob.ar/armada/museos/buque-presidente-sarmiento ; https://dicasargentina.com/buenos-aires/barco-museu-fragata-sarmiento-em-buenos-aires",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Luján Basilica",
+  "address": "Basílica de Nuestra Señora de Luján, Luján",
+  "hours": "Church open daily, hours unconfirmed; tours of the crypt and towers are sold separately",
+  "price": "Free to enter the church; tour prices unconfirmed",
+  "booking": "Not needed",
+  "url": "https://santuariodelujan.org.ar/tour-nocturno-en-la-basilica-de-lujan/?pdf=7819",
+  "source": "https://santuariodelujan.org.ar/tour-nocturno-en-la-basilica-de-lujan/?pdf=7819 ; https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Luján ; https://www.lanacion.com.ar/sociedad/de-las-torres-a-la-cripta-los-secretos-de-la-basilica-de-lujan-se-abren-por-primera-vez-a-los-nid30032023/",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "La Plata",
+  "address": "Plaza Moreno, La Plata",
+  "hours": "City always open; natural history museum Wed-Sun and holidays 10:00-18:00, last entry 17:30",
+  "price": "Free to walk around; the museum charges a ticket, no cash taken (price on its site)",
+  "booking": "Not needed",
+  "url": "https://entradas.museo.fcnym.unlp.edu.ar/.",
+  "source": "https://entradas.museo.fcnym.unlp.edu.ar/. ; https://www.museo.fcnym.unlp.edu.ar/frontend/media/9/1609/105fe67b6c82a58e2bdf8e58bfa5742e.pdf ; https://en.wikipedia.org/wiki/La_Plata",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Chacarita Cemetery",
+  "address": "Avenida Guzmán 680, Chacarita, Buenos Aires",
+  "hours": "Daily 8:00-17:00 by one guide (check the city's site)",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/cementerio-de-la-chacarita",
+  "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/cementerio-de-la-chacarita ; https://audiala.com/en/argentina/buenos-aires/la-chacarita-cemetery ; https://www.civitatis.com/ar/buenos-aires/tour-cementerio-chacarita/",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Plaza San Martín",
+  "address": "Plaza San Martín, Avenida Santa Fe and Florida, Retiro, Buenos Aires",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_San_Martín_(Buenos_Aires)",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Confitería del Molino",
+  "address": "Avenida Rivadavia 1815, Congreso, Buenos Aires",
+  "hours": "Outside always visible; free tours Tue-Thu at 10:00 and 14:00 and the last Saturday of the month (check the site); closed Mondays",
+  "price": "Free",
+  "booking": "Required",
+  "book_how": "Sign up on the building's own site, delmolino.gob.ar. Places run out quickly, so try several weeks ahead. If there are none, the outside is worth a look on its own.",
+  "source": "https://www.c5n.com/lifestyle/esta-confiteria-es-historica-buenos-aires-y-tuvo-su-gran-reapertura-2025-donde-se-encuentra-y-que-se-destaca-n223948 ; https://www.perfil.com/sociedad/confiteria-del-molino-las-visitas-guiadas-convocan-a-miles-de-personas-pero-todavia-no-hay-fecha-para-volver-a-tomar-un-cafe-awlzk8k4d9iW",
+  "confidence": "medium"
+ }
+]

@@ -450,7 +450,8 @@
    "price": "Guided tour AUD 36 adult, AUD 24 ages 12-16; Astronomy Nights AUD 60 adult (2027 price)",
    "booking": "Recommended",
    "book_how": "Tours and Astronomy Nights are ticketed by date on the Powerhouse website. Night sessions run only on listed evenings, so look before you fix your plans.",
-   "url": "https://powerhouse.com.au/program/guided-tours"
+   "url": "https://powerhouse.com.au/program/guided-tours",
+   "image": "File:Sydney Observatory - Sydney, NSW (7889919654).jpg"
   },
   {
    "name": "Susannah Place",
@@ -484,7 +485,8 @@
    "hours": "Mon-Thu 9:00-20:00, Fri 9:00-17:00, Sat-Sun 10:00-17:00; gallery hours may be shorter",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.sl.nsw.gov.au/visit-us/opening-hours"
+   "url": "https://www.sl.nsw.gov.au/visit-us/opening-hours",
+   "image": "File:Public Library of New South Wales-Shakespeare Place view.jpg"
   },
   {
    "name": "Australian National Maritime Museum",
@@ -706,7 +708,8 @@
    "hours": "Sat 8:00-13:00; closed Sun-Fri",
    "price": "Free entry",
    "booking": "Not needed",
-   "url": "https://carriageworks.com.au/visit/"
+   "url": "https://carriageworks.com.au/visit/",
+   "image": "File:Carriageworks-farmers-market-sydney 06.jpg"
   },
   {
    "name": "Chau Chak Wing Museum",
