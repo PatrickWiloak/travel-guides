@@ -26,7 +26,7 @@
   ],
   [
    "Getting around",
-   "Tap a contactless or Opal card on trains, buses, ferries and light rail. An adult pays at most $19.30 a day, or $9.65 from Friday to Sunday and on public holidays"
+   "Tap a contactless or Opal card on trains, buses, ferries and light rail. An adult pays at most AUD 19.30 a day, or AUD 9.65 from Friday to Sunday and on public holidays"
   ]
  ],
  "items": [
@@ -42,9 +42,9 @@
    "closed_mon": false,
    "address": "Bennelong Point, Sydney NSW",
    "hours": "Visitor areas usually daily 9:00-17:00. Tours daily, about 1 hour, start times vary, check the site; no tours 25 Dec",
-   "price": "Guided tour $50 adult booked ahead, $55 on the day; from 1 April 2027 $52 and $57",
+   "price": "Guided tour AUD 50 adult booked ahead, AUD 55 on the day; from 1 April 2027 AUD 52 and AUD 57",
    "booking": "Recommended",
-   "book_how": "Booking ahead saves $5 on the standard tour. Groups are capped at 35 people. The Backstage Tour is a separate ticket at $199 ($210 from 1 April 2027).",
+   "book_how": "Booking ahead saves AUD 5 on the standard tour. Groups are capped at 35 people. The Backstage Tour is a separate ticket at AUD 199 (AUD 210 from 1 April 2027).",
    "url": "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
   },
   {
@@ -59,7 +59,7 @@
    "closed_mon": false,
    "address": "Bridge stairs and lift, Cumberland Street, The Rocks, Sydney NSW",
    "hours": "Walkway open 24 hours except during maintenance. Pylon lookout Sat-Mon 10:00-18:00, Tue-Fri 10:00-16:00, last entry an hour before closing",
-   "price": "Walkway free; pylon lookout $29.95 adult, $15 ages 4-13 (listed without a year, check the site)",
+   "price": "Walkway free; pylon lookout AUD 29.95 adult, AUD 15 ages 4-13 (listed without a year, check the site)",
    "booking": "Not needed",
    "url": "https://pylonlookout.com.au/?p=31614"
   },
@@ -75,7 +75,7 @@
    "closed_mon": false,
    "address": "Circular Quay ferry wharves, Sydney NSW",
    "hours": "Daily; check the F1 timetable",
-   "price": "About $9.20 adult each way with Opal (July 2025 fare; check the site). Daily cap $19.30 Mon-Thu, $9.65 Fri-Sun and public holidays",
+   "price": "About AUD 9.20 adult each way with Opal (July 2025 fare; check the site). Daily cap AUD 19.30 Mon-Thu, AUD 9.65 Fri-Sun and public holidays",
    "booking": "Not needed",
    "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
   },
@@ -152,7 +152,7 @@
    "closed_mon": false,
    "address": "Echo Point Lookout, Katoomba NSW",
    "hours": "Lookout always open. Scenic World Mon-Fri 10:00-16:00, weekends, school and public holidays 9:00-17:00",
-   "price": "Lookout free. Opal daily cap for the train $19.30 Mon-Thu, $9.65 Fri-Sun and public holidays. Scenic World day pass from $64 adult (check the site)",
+   "price": "Lookout free. Opal daily cap for the train AUD 19.30 Mon-Thu, AUD 9.65 Fri-Sun and public holidays. Scenic World day pass from AUD 64 adult (check the site)",
    "booking": "Not needed",
    "url": "https://www.scenicworld.com.au/"
   },
@@ -168,7 +168,7 @@
    "closed_mon": false,
    "address": "Bradleys Head Road, Mosman NSW",
    "hours": "Daily 9:30-17:00 Sep-Apr, 9:30-16:30 May-Aug",
-   "price": "$57 adult at the gate, from $51.30 online; $33 ages 4-15, free under 4 (2026 price)",
+   "price": "AUD 57 adult at the gate, from AUD 51.30 online; AUD 33 ages 4-15, free under 4 (2026 price)",
    "booking": "Not needed",
    "url": "https://www.taronga.org.au/sydney-zoo/plan/visitor-information"
   },
@@ -200,7 +200,7 @@
    "closed_mon": false,
    "address": "Cumberland Street, The Rocks, Sydney NSW",
    "hours": "Daily climbs at dawn, day, twilight and night; times vary by date, check the site",
-   "price": "Summit climb by day $375 adult Mon-Fri, $385 weekends; night $325, dawn $425 Mon-Fri; $35 more in peak season (valid to 31 March 2027)",
+   "price": "Summit climb by day AUD 375 adult Mon-Fri, AUD 385 weekends; night AUD 325, dawn AUD 425 Mon-Fri; AUD 35 more in peak season (valid to 31 March 2027)",
    "booking": "Recommended",
    "book_how": "Climbs run in timed groups booked by date on the website. Prices are higher at weekends and from 25 December to 4 January, so a weekday outside that period is cheapest.",
    "url": "https://www.bridgeclimb.com/experiences/prices"
@@ -247,7 +247,7 @@
    "closed_mon": false,
    "address": "Bondi Icebergs Club, southern end of Bondi Beach, Sydney NSW",
    "hours": "Mon-Fri from 6:00, Sat-Sun from 6:30, until at least 18:30; normally closed Thursdays for cleaning, but may open then in summer. Tides and races can close it",
-   "price": "$10 adult (2026 price)",
+   "price": "AUD 10 adult (2026 price)",
    "booking": "Not needed",
    "url": "https://icebergs.com.au/pool-conditions/"
   },
@@ -326,7 +326,7 @@
    "closed_mon": false,
    "address": "Cockatoo Island ferry wharf, Sydney Harbour, NSW",
    "hours": "Daily from the first ferry to the last; visitor center usually 10:00-16:00",
-   "price": "Entry free, plus the ferry fare; audio tour $10",
+   "price": "Entry free, plus the ferry fare; audio tour AUD 10",
    "booking": "Not needed",
    "url": "https://www.cockatooisland.gov.au/en/visit-us/plan-your-trip/"
   },
@@ -358,7 +358,7 @@
    "closed_mon": false,
    "address": "George Street, Circular Quay West, The Rocks, Sydney NSW",
    "hours": "Mon, Wed and Fri-Sun 10:00-17:00, Thu 10:00-21:00; closed Tuesdays (open on public holidays) and 25 Dec (unconfirmed; check before you go)",
-   "price": "About $20 adult for general entry, about $35 with a major exhibition (check the site); free under 18",
+   "price": "About AUD 20 adult for general entry, about AUD 35 with a major exhibition (check the site); free under 18",
    "booking": "Not needed",
    "url": "https://www.mca.com.au/visitor-information/"
   },
@@ -404,7 +404,7 @@
    "closed_mon": false,
    "address": "Barrenjoey Headland, Palm Beach NSW",
    "hours": "Headland always open; lighthouse tours usually Sun 11:00, 12:00, 13:00, 14:00 and 15:00, weather permitting",
-   "price": "Free to walk up; lighthouse tour $15 adult, $11 child (listed without a year, check the site)",
+   "price": "Free to walk up; lighthouse tour AUD 15 adult, AUD 11 child (listed without a year, check the site)",
    "booking": "Recommended",
    "book_how": "Only the lighthouse tour needs a booking, online or on 1300 072 757. Allow at least 40 minutes to walk up from the car park before it starts. Without a tour you can still walk up free.",
    "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/barrenjoey-lighthouse-tour"
@@ -421,7 +421,7 @@
    "closed_mon": false,
    "address": "Royal National Park Visitor Centre, Audley NSW",
    "hours": "Daily 7:00-20:30; visitor center 8:30-16:30, closed 25 Dec",
-   "price": "$12 per car per day",
+   "price": "AUD 12 per car per day",
    "booking": "Not needed",
    "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/royal-national-park"
   },
@@ -437,7 +437,7 @@
    "closed_mon": true,
    "address": "Upper Fort Street, Millers Point, Sydney NSW",
    "hours": "Tours Wed-Sun; Astronomy Nights on set evenings; times vary, check the site",
-   "price": "Guided tour $36 adult, $24 ages 12-16; Astronomy Nights $60 adult (2027 price)",
+   "price": "Guided tour AUD 36 adult, AUD 24 ages 12-16; Astronomy Nights AUD 60 adult (2027 price)",
    "booking": "Recommended",
    "book_how": "Tours and Astronomy Nights are ticketed by date on the Powerhouse website. Night sessions run only on listed evenings, so look before you fix your plans.",
    "url": "https://powerhouse.com.au/program/guided-tours"
@@ -454,7 +454,7 @@
    "closed_mon": true,
    "address": "58-64 Gloucester Street, The Rocks, Sydney NSW",
    "hours": "Thu-Sat 10:00-17:00, tours at 10:00, 11:00, 12:00, 14:00, 15:00 and 16:00; closed Sun-Wed, Good Friday and 25 Dec",
-   "price": "House tour $20 adult, $10 child (2026 price); short introduction free",
+   "price": "House tour AUD 20 adult, AUD 10 child (2026 price); short introduction free",
    "booking": "Recommended",
    "book_how": "Tours last an hour and take only 8 people, so reserve a place online. If they are full, turn up for a free 20-minute introduction, which takes no bookings.",
    "url": "https://mhnsw.au/visit-us/susannah-place/plan-your-visit/"
@@ -487,7 +487,7 @@
    "closed_mon": false,
    "address": "Australian National Maritime Museum, Darling Harbour, Sydney NSW",
    "hours": "Daily 10:00-16:00, last boarding 15:10; NSW school holidays 9:30-17:00, last boarding 16:10; closed 25 Dec",
-   "price": "See it All $35 adult, $25 ages 4-15 from 1 Feb 2027; $40 and $30 until 31 Jan 2027",
+   "price": "See it All AUD 35 adult, AUD 25 ages 4-15 from 1 Feb 2027; AUD 40 and AUD 30 until 31 Jan 2027",
    "booking": "Not needed",
    "url": "https://www.sea.museum/en/visit/tickets"
   },
@@ -503,7 +503,7 @@
    "closed_mon": false,
    "address": "1 Olympic Drive, Milsons Point NSW",
    "hours": "Varies by date (10:00-20:00 in late December); check the calendar",
-   "price": "Entry free; unlimited rides from $44 to $75 ages 14 and over, $34 to $65 younger, by date (2026 price)",
+   "price": "Entry free; unlimited rides from AUD 44 to AUD 75 ages 14 and over, AUD 34 to AUD 65 younger, by date (2026 price)",
    "booking": "Not needed",
    "url": "https://www.lunaparksydney.com/operating-hours"
   },
@@ -519,7 +519,7 @@
    "closed_mon": false,
    "address": "College Street, Sydney NSW",
    "hours": "Mon-Fri 6:30-18:30, Sat-Sun 6:30-19:00",
-   "price": "Free; weekday guided tours with the crypt $5",
+   "price": "Free; weekday guided tours with the crypt AUD 5",
    "booking": "Not needed",
    "url": "https://stmaryscathedral.org.au/explore/visiting-tours/visitor-information/"
   },
@@ -535,7 +535,7 @@
    "closed_mon": false,
    "address": "34 Phillip Street, Parramatta NSW",
    "hours": "Daily 10:00-17:00, Fri to 21:00; closed 25 Dec",
-   "price": "General entry free; Task Eternal exhibition $30 adult, free ages 16 and under",
+   "price": "General entry free; Task Eternal exhibition AUD 30 adult, free ages 16 and under",
    "booking": "Not needed",
    "url": "https://powerhouse.com.au/visit/parramatta"
   },
@@ -566,7 +566,7 @@
    "closed_mon": false,
    "address": "North Head Scenic Drive, Manly NSW",
    "hours": "Scenic Drive gate 5:00-20:30 until 4 Apr 2027; about 6:00-18:00 in winter. Quarantine Station tours on set days, check the site",
-   "price": "Free on foot, park fee for cars; Quarantine Station history tour about $48 adult, ghost tour $65 (check the site)",
+   "price": "Free on foot, park fee for cars; Quarantine Station history tour about AUD 48 adult, ghost tour AUD 65 (check the site)",
    "booking": "Not needed",
    "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/north-head"
   },
@@ -613,7 +613,7 @@
    "closed_mon": false,
    "address": "Cowper Wharf Road, Woolloomooloo NSW",
    "hours": "Mon-Fri from 8:30, Sat-Sun from 9:00, until at least 1:00; hours not confirmed by the cafe (unconfirmed; check before you go)",
-   "price": "Tiger pie about $15.30 (delivery price; check the site)",
+   "price": "Tiger pie about AUD 15.30 (delivery price; check the site)",
    "booking": "Not needed"
   },
   {
@@ -628,7 +628,7 @@
    "closed_mon": false,
    "address": "19 Kent Street, Millers Point, Sydney NSW",
    "hours": "Mon-Sat 11:00-23:00, Sun 12:00-22:00 (unconfirmed; check before you go)",
-   "price": "A meal is about $40 per person or less (check the site)",
+   "price": "A meal is about AUD 40 per person or less (check the site)",
    "booking": "Not needed"
   },
   {
@@ -643,7 +643,7 @@
    "closed_mon": false,
    "address": "1 Harbour Street, Sydney NSW",
    "hours": "Daily 10:00-17:00; closed Good Friday and 25 Dec (unconfirmed; check before you go)",
-   "price": "About $12 adult, $8 child (check the site)",
+   "price": "About AUD 12 adult, AUD 8 child (check the site)",
    "booking": "Not needed",
    "url": "https://darlingharbour.com/precincts/chinese-garden"
   },
@@ -675,7 +675,7 @@
    "closed_mon": false,
    "address": "Market Street, between Pitt and Castlereagh streets, Sydney NSW",
    "hours": "Late December 9:30-21:30, other dates shorter; last entry 1 hour before closing. Check the calendar",
-   "price": "From $29 adult online, about $40 on the day (2026 price)",
+   "price": "From AUD 29 adult online, about AUD 40 on the day (2026 price)",
    "booking": "Not needed",
    "url": "https://www.sydneytowereye.com.au/plan-your-day/before-you-visit/opening-hours/"
   },
@@ -739,7 +739,7 @@
    "closed_mon": false,
    "address": "Hunter Valley Visitor Information Centre, 455 Wine Country Drive, Pokolbin NSW 2320",
    "hours": "Visitor center Mon-Sat 9:00-17:00, Sun and public holidays 9:00-16:00, closed 25 Dec. Brokenwood tastings Mon-Fri 11:00-16:00, Sat-Sun 10:00-16:00",
-   "price": "Standard tasting $28 at Brokenwood (2026 price), $15 at Tyrrell's (older price, check the site); transport extra",
+   "price": "Standard tasting AUD 28 at Brokenwood (2026 price), AUD 15 at Tyrrell's (older price, check the site); transport extra",
    "booking": "Recommended",
    "book_how": "Popular cellar doors fill up: Audrey Wilkinson says most weekends sell out in advance. Reserve tastings on each winery's site, or ask the visitor center in Pokolbin which have room.",
    "url": "https://www.winecountry.com.au/hunter-valley-visitor-information-centre"
@@ -756,7 +756,7 @@
    "closed_mon": false,
    "address": "Darling Harbour, north of Pyrmont Bridge on the city side, Sydney NSW",
    "hours": "Mon-Fri 10:00-17:00, Sat-Sun 9:30-17:00, NSW school holidays 9:00-17:00 (to 27 Jan 2027), last entry an hour before closing; some dates longer or shorter",
-   "price": "$59 adult on the day; about $39-55 online by date (2026 price)",
+   "price": "AUD 59 adult on the day; about AUD 39-55 online by date (2026 price)",
    "booking": "Recommended",
    "book_how": "Choose a time slot online in advance: it is cheaper than paying at the door. Weekends and school holidays cost more, so pick a weekday if you can.",
    "url": "https://www.visitsealife.com/sydney/"
@@ -800,12 +800,12 @@
    "time": "2-3 h",
    "cost": "$$$",
    "why": "A small park with one of the largest collections of Australian animals anywhere. It is out in the western suburbs, about 25 miles from downtown.",
-   "tip": "Koala photos are sold separately from entry, from $40 a photo. If you would rather stay in the city, Taronga Zoo (number 9) has koalas too.",
+   "tip": "Koala photos are sold separately from entry, from AUD 40 a photo. If you would rather stay in the city, Taronga Zoo (number 9) has koalas too.",
    "wiki": "Featherdale Wildlife Park",
    "closed_mon": false,
    "address": "217-229 Kildare Road, Doonside NSW",
    "hours": "Daily 8:00-17:00; 25 Dec 8:00-14:00",
-   "price": "$49 adult, $29 ages 3-15, free under 3 (2026 price)",
+   "price": "AUD 49 adult, AUD 29 ages 3-15, free under 3 (2026 price)",
    "booking": "Not needed",
    "url": "https://www.featherdale.com.au/visit/"
   },
@@ -816,12 +816,12 @@
    "time": "1.5 h",
    "cost": "$$$",
    "why": "A family seafood restaurant going back to 1885, with tables facing the water and the far-off city skyline. It is not cheap: you are paying for the setting as well as the battered fish.",
-   "tip": "On a budget, the takeaway at Doyles on the Wharf nearby sells fish and chips for about $23. Eat them on the grass.",
+   "tip": "On a budget, the takeaway at Doyles on the Wharf nearby sells fish and chips for about AUD 23. Eat them on the grass.",
    "wiki": "Doyles on the Beach",
    "closed_mon": false,
    "address": "Marine Parade, Watsons Bay NSW",
    "hours": "Lunch Mon-Fri 11:45-15:00, Sat-Sun 11:45-16:00; dinner Mon-Sat 17:30-21:00, Sun 17:30-20:00; may vary (unconfirmed; check before you go)",
-   "price": "About $41-100 per person (check the site)",
+   "price": "About AUD 41-100 per person (check the site)",
    "booking": "Recommended",
    "book_how": "Tables can be booked online through OpenTable. If it is full, get takeaway from the sister kitchen on the wharf.",
    "url": "https://www.doyles.com.au/?p=181"

@@ -57,10 +57,10 @@
  },
  "St. Louis Cemetery No. 1": {
   "file": "9.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:20101010-DSC_0087-2.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Charles Talen"
+  "source": "https://commons.wikimedia.org/wiki/File:City_of_the_Dead_New_Orleans.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bart Everson"
  },
  "City Park": {
   "file": "10.jpg",
@@ -88,7 +88,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cathedral_new_orleans.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "No machine-readable author provided. Krakers assumed (based on copyright claims). (Corrected by User:StAn)"
+  "artist": "Krakers"
  },
  "New Orleans Museum of Art": {
   "file": "14.jpg",

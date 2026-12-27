@@ -1,1 +1,352 @@
-{}
+{
+ "Charles Bridge": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01_610_Karlsbr%C3%BCcke,_Prager_Burg.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Falk2"
+ },
+ "Prague Castle": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tilman2007"
+ },
+ "St. Vitus Cathedral": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PragueCathedral03.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "MathKnight and Zachi Evenor"
+ },
+ "Old Town Square": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_Old_Town_Square_Prague_2007.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Pazuzu"
+ },
+ "Old Jewish Cemetery and Pinkas Synagogue": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Jewish_Cemetery,_Prague_047.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Postdlf"
+ },
+ "Old Town Hall and Astronomical Clock": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-Astronomical_clock_face.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Godot13"
+ },
+ "Malá Strana": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PragueCzechRepublicMalaStranaMostecka.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Massimo Catarinella"
+ },
+ "Vyšehrad": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parn%C3%ADk_Vy%C5%A1ehrad_pod_Vy%C5%A1ehradem.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stanislav Jelen"
+ },
+ "Strahov Monastery Library": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_monast%C3%A8re_Strahov_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Yelkrokoyade"
+ },
+ "Petřín Lookout Tower": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pet%C5%99%C3%ADnsk%C3%A1_rozhledna,_Prague.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ivan Korostelev"
+ },
+ "St. Nicholas Church, Malá Strana": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Praag,_Tsjechi%C3%AB_Aug_17,_2019_05-12-38_PM.jpeg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bobby-John de Bot"
+ },
+ "Letná Park": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prager_Br%C3%BCcken_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jürgen Regel, Marian…"
+ },
+ "Municipal House": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jugendstil_Prag_Gemeindehaus_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Old-New Synagogue": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Den_gammelnye_synagogen.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Øyvind Holmstad"
+ },
+ "Kutná Hora and the Sedlec Ossuary": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kostnice_Sedlec.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pudelek (Marcin Szala)"
+ },
+ "Klementinum": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Clementinum_baroque_library_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Václav Jiroušek"
+ },
+ "Lobkowicz Palace": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lobkovick%C3%BD_pal%C3%A1c_(Pra%C5%BEsk%C3%BD_hrad)_03.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "VitVit"
+ },
+ "U Fleků": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prag,_U_Flek%C5%AF_--_2019_--_6735.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dietmar Rabich"
+ },
+ "National Museum": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Nacional,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_265-267_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Wenceslas Square": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Vaclavplassen_i_nybyen_Nove_Mesto_flott.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Øyvind Holmstad"
+ },
+ "Old Town Bridge Tower": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_v%C4%9B%C5%BE.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "VitVit"
+ },
+ "Spanish Synagogue": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spanish_Synagogue.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Chmee2"
+ },
+ "Heydrich Terror Memorial": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pravoslavny_katedralni_chram_sv._Cyrila_a_Metodeje_Resslova_Praha.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Ludek"
+ },
+ "Český Krumlov": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Stadtzentrum_von_Krumau_(2026).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "DominikCK1999"
+ },
+ "Golden Lane": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_-_Zlata_ulicka.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Maros M r a z (Maros)"
+ },
+ "Mucha Museum": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Monaco_Monte_Carlo.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Alphonse Mucha"
+ },
+ "Café Louvre": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_cafe_Louvre_interior_interi%C3%B8r_4.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Øyvind Holmstad"
+ },
+ "Vltava River Cruise": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_skyline_view.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "MurderousPass"
+ },
+ "Wallenstein Garden": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%A1_zahrada_a_sala_terrena_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "VitVit"
+ },
+ "U Zlatého tygra": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pilsner_urquell_mug.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Steven Walling"
+ },
+ "Karlštejn Castle": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Burg_Karlstein_-_Karl%C5%A1tejn_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jürgen Regel, Marian…"
+ },
+ "Church of Our Lady before Týn": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Praha_T%C3%BDn_Church_Interior_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uoaei1"
+ },
+ "Kampa Island": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kampa5.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Chmee2"
+ },
+ "National Theatre": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Narodni_Divadlo,_National_Theater,_Prague_-_8799.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jorge Royan"
+ },
+ "Loreta": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Praha_loreto-04-2003_12_24.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Estates Theatre": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_vstup_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "VitVit"
+ },
+ "Trade Fair Palace": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Veletr%C5%BEn%C3%AD_pal%C3%A1c_01.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Derbrauni"
+ },
+ "Terezín Memorial": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Terezin_CZ_Memorial_Cemetery_01.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "User:Miaow Miaow"
+ },
+ "Dancing House": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tanzendes_Haus_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Danny Alexander Lettkemann, Architekt"
+ },
+ "Franz Kafka Museum": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kafka_Museum_-_panoramio_(1).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Mister No"
+ },
+ "Prague Zoo": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Addax_nasomaculatus_in_Prague_Zoo_(1).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Przemek Pietrak"
+ },
+ "Vrtba Garden": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vrtbovsk%C3%A1_zahrada,_dekorace_druh%C3%A9ho_parteru.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Juan de Vojníkov"
+ },
+ "National Monument at Vítkov": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_N%C3%A1rodn%C3%AD_pam%C3%A1tn%C3%ADk_(%C5%BDi%C5%BEkov).JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Michal Kmínek"
+ },
+ "Convent of St. Agnes": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ane%C5%BEsk%C3%BD_kl%C3%A1%C5%A1ter_sv._Salv%C3%A1tor_a_sv._Franti%C5%A1ek_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "VitVit"
+ },
+ "National Technical Museum": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budova_N%C3%A1rodn%C3%ADho_technick%C3%A9ho_muzea_na_Letn%C3%A9.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Toklick"
+ },
+ "Žižkov Television Tower": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prague_NZ7_0367_(44311730795).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bengt Nyman from Vaxholm, Sweden"
+ },
+ "Lokál Dlouhááá": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1_na_smetan%C4%9B.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Matyáš Havel"
+ },
+ "Riegrovy sady": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Riegrovy_sady_(10).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Dezidor"
+ },
+ "Troja Palace": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trojsk%C3%BD_z%C3%A1mek,_pohled_ze_zahrady.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Lady Rowena"
+ },
+ "Church of the Most Sacred Heart": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prag_Joze_Plecnik_Kirche.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ }
+}

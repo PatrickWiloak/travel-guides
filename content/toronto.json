@@ -37,15 +37,15 @@
    "time": "1.5-2 h",
    "cost": "$$$",
    "why": "At 553 meters, this was the tallest free-standing structure in the world for 32 years, and it still marks the center of the city. You can stand on a glass floor 342 meters above the street.",
-   "tip": "Pick a clear day and aim for the hour before sunset. EdgeWalk, a walk around the outside of the main pod, is a separate ticket from $199.",
+   "tip": "Pick a clear day and aim for the hour before sunset. EdgeWalk, a walk around the outside of the main pod, is a separate ticket from CAD 199.",
    "wiki": "CN Tower",
    "closed_mon": false,
    "image": "File:CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg",
    "address": "290 Bremner Boulevard, Toronto",
    "hours": "Daily 10:00-23:00, last entry 21:00 (December 2026 hours; they change with the season)",
-   "price": "$47 plus tax for timed general admission; $59 with The Top; EdgeWalk from $199",
+   "price": "CAD 47 plus tax for timed general admission; CAD 59 with The Top; EdgeWalk from CAD 199",
    "booking": "Recommended",
-   "book_how": "Timed tickets go on sale up to 30 days ahead. The Top can be added on site for $12 if there is space.",
+   "book_how": "Timed tickets go on sale up to 30 days ahead. The Top can be added on site for CAD 12 if there is space.",
    "url": "https://www.cntower.ca/plan-your-visit/tickets-and-hours/tickets"
   },
   {
@@ -60,7 +60,7 @@
    "closed_mon": false,
    "address": "100 Queen's Park, Toronto",
    "hours": "Daily 10:00-17:30",
-   "price": "Set by date; the adult rate for small groups is $26. Free 16:00-20:30 on the third Tuesday of the month",
+   "price": "Set by date; the adult rate for small groups is CAD 26. Free 16:00-20:30 on the third Tuesday of the month",
    "booking": "Recommended",
    "book_how": "Prices vary by day and the best rate goes to people who book early. Free third-Tuesday tickets can be booked up to two weeks ahead.",
    "url": "https://www.rom.on.ca/visit/visitor-information"
@@ -77,7 +77,7 @@
    "closed_mon": false,
    "address": "Jack Layton Ferry Terminal, 9 Queens Quay West, Toronto",
    "hours": "Ferries run all year; to Centre Island and Hanlan's Point only from mid-April to mid-October",
-   "price": "$9.57 round trip by ferry (2026 price)",
+   "price": "CAD 9.57 round trip by ferry (2026 price)",
    "booking": "Recommended",
    "book_how": "Buy online before a summer weekend to skip the ticket booths. A ticket is good on any day until the end of the calendar year in which you bought it.",
    "url": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-ticket-passenger-information/"
@@ -94,7 +94,7 @@
    "closed_mon": false,
    "address": "Table Rock, Niagara Parkway, Niagara Falls, Ontario",
    "hours": "Falls always visible; boat cruises April to November; Journey Behind the Falls 9:00-17:00 in winter",
-   "price": "GO train and WEGO bus combo from about $20; boat cruise $47.95 plus tax; Journey Behind the Falls $33 plus tax",
+   "price": "GO train and WEGO bus combo from about CAD 20; boat cruise CAD 47.95 plus tax; Journey Behind the Falls CAD 33 plus tax",
    "booking": "Recommended",
    "book_how": "Book the boat ahead for a summer weekend. The 2027 start date had not been published when we checked. If you miss it, Journey Behind the Falls gets you close to the water in any season.",
    "url": "https://www.niagaraparks.com/"
@@ -111,7 +111,7 @@
    "closed_mon": true,
    "address": "St. Lawrence Market South, Front Street East and Jarvis Street, Toronto",
    "hours": "Tue-Fri 9:00-19:00, Sat 7:00-17:00, Sun 10:00-17:00; closed Mondays",
-   "price": "Free entry; peameal bacon sandwich about $9 (check at the stall)",
+   "price": "Free entry; peameal bacon sandwich about CAD 9 (check at the stall)",
    "booking": "Not needed",
    "url": "https://www.stlawrencemarket.com/pages/hours_parking/"
   },
@@ -122,12 +122,12 @@
    "time": "2-3 h",
    "cost": "$$",
    "why": "More than 120,000 works, with Canadian, First Nations and Inuit art alongside European collections and a center devoted to Henry Moore. Frank Gehry, who was born in Toronto, redesigned the building.",
-   "tip": "Walk the long glass and wood Galleria Italia above Dundas Street. An annual pass costs only $10 more than a single ticket, so buy it if you may come back.",
+   "tip": "Walk the long glass and wood Galleria Italia above Dundas Street. An annual pass costs only CAD 10 more than a single ticket, so buy it if you may come back.",
    "wiki": "Art Gallery of Ontario",
    "closed_mon": true,
    "address": "317 Dundas Street West, Toronto",
    "hours": "Tue-Sun from 10:30, Wed and Fri to 21:00, other days to about 17:30; closed Mondays",
-   "price": "$30 ($32 on some 2027 dates); free under 10, and on the first Wednesday night of the month from 18:00 to 21:00",
+   "price": "CAD 30 (CAD 32 on some 2027 dates); free under 10, and on the first Wednesday night of the month from 18:00 to 21:00",
    "booking": "Recommended",
    "book_how": "Tickets for the free first Wednesday night are released online at 10:00 on the Monday before.",
    "url": "https://ago.ca/visit/hours-location-admission"
@@ -144,7 +144,7 @@
    "closed_mon": false,
    "address": "Distillery District, Mill Street, Toronto",
    "hours": "Lanes open daily; shops from about 10:00. Winter Village to 3 Jan 2027, closed December 25",
-   "price": "Free; Winter Village evening tickets from $16 plus tax",
+   "price": "Free; Winter Village evening tickets from CAD 16 plus tax",
    "booking": "Not needed",
    "url": "https://www.thedistillerydistrict.com/"
   },
@@ -175,7 +175,7 @@
    "closed_mon": false,
    "address": "1 Austin Terrace, Toronto",
    "hours": "Daily 9:30-17:00, last entry 16:30",
-   "price": "$45 including tax",
+   "price": "CAD 45 including tax",
    "booking": "Recommended",
    "book_how": "Tickets are for a set date and sold online. Evenings are often given over to events, so check the calendar if you plan to come late.",
    "url": "https://casaloma.ca/planyourvisit/"
@@ -192,7 +192,7 @@
    "closed_mon": false,
    "address": "30 Yonge Street, Toronto",
    "hours": "Daily 10:00-17:00; from 9:00 during school holidays",
-   "price": "$29.95 plus tax",
+   "price": "CAD 29.95 plus tax",
    "booking": "Not needed",
    "url": "https://www.hhof.com/visit/ticketsandhours.html"
   },
@@ -208,7 +208,7 @@
    "closed_mon": false,
    "address": "1 Blue Jays Way, Toronto",
    "hours": "Home games from 2 Apr 2027 into the fall; tours on set dates",
-   "price": "From $20 (2026 season; 2027 single-game prices not yet published). Stadium tour about $60",
+   "price": "From CAD 20 (2026 season; 2027 single-game prices not yet published). Stadium tour about CAD 60",
    "booking": "Recommended",
    "book_how": "Buyers of multi-game packs get first access to the home opener and Canada Day. For a sold-out game, look at resale sites, where prices move with demand.",
    "url": "https://www.mlb.com/bluejays/ballpark/rogers-centre-tours"
@@ -225,7 +225,7 @@
    "closed_mon": false,
    "address": "288 Bremner Boulevard, Toronto",
    "hours": "Daily, normally 10:00-20:00; sometimes closes early for private events (unconfirmed; check before you go)",
-   "price": "About $44 plus tax (from an undated official page, check the site)",
+   "price": "About CAD 44 plus tax (from an undated official page, check the site)",
    "booking": "Recommended",
    "book_how": "Timed tickets are sold online, which skips the ticket line. Check the hours page for early closings before you pick an evening.",
    "url": "https://www.ripleyaquariums.com/canada/tickets/"
@@ -303,7 +303,7 @@
    "closed_mon": true,
    "address": "77 Wynford Drive, Toronto",
    "hours": "Tue-Sun 10:00-17:30, Wed to 20:00; closed Mondays",
-   "price": "$20; free Wednesdays 16:00-20:00",
+   "price": "CAD 20; free Wednesdays 16:00-20:00",
    "booking": "Not needed",
    "url": "https://agakhanmuseum.org/plan-your-visit/"
   },
@@ -319,7 +319,7 @@
    "closed_mon": false,
    "address": "40 Bay Street, Toronto",
    "hours": "Event days only",
-   "price": "Usually $100-250, set by demand; the cheapest resale seats for January 2027 started at about $90",
+   "price": "Usually CAD 100-250, set by demand; the cheapest resale seats for January 2027 started at about CAD 90",
    "booking": "Recommended",
    "book_how": "Tickets are sold through Ticketmaster, and prices move with demand, opponent and day of the week. Pick a weekday game against a less famous visitor for a cheaper seat.",
    "url": "https://www.scotiabankarena.com/"
@@ -398,7 +398,7 @@
    "closed_mon": false,
    "address": "Queen Street and King Street, Niagara-on-the-Lake, Ontario",
    "hours": "Town always open. Fort George in 2026: daily 10:00-17:00 mid-May to early September, fewer days in spring and fall, closed in winter",
-   "price": "Free to walk; Fort George $14.75 (2026 price); GO train and WEGO bus combo from about $20",
+   "price": "Free to walk; Fort George CAD 14.75 (2026 price); GO train and WEGO bus combo from about CAD 20",
    "booking": "Not needed",
    "url": "https://www.notl.com/"
   },
@@ -430,7 +430,7 @@
    "closed_mon": false,
    "address": "327 Bloor Street West, Toronto",
    "hours": "Mon-Sat 10:00-17:00, Sun 12:00-17:00; closed December 25-26 and January 1",
-   "price": "$16; free on Sundays",
+   "price": "CAD 16; free on Sundays",
    "booking": "Not needed",
    "url": "https://batashoemuseum.ca/visit-us/"
   },
@@ -462,7 +462,7 @@
    "closed_mon": false,
    "address": "189 Yonge Street, Toronto",
    "hours": "Guided tours on set dates, in 2026 mostly on Mondays; 2027 dates not yet published",
-   "price": "$20 for a guided tour (2026 price)",
+   "price": "CAD 20 for a guided tour (2026 price)",
    "booking": "Required",
    "book_how": "Tours run on a few dates and must be reserved ahead; there are no walk-up sales. If none fits, buy a ticket for a show in either theater.",
    "url": "https://www.heritagetrust.on.ca/ewg"
@@ -524,7 +524,7 @@
    "closed_mon": false,
    "address": "440 Danforth Avenue, Toronto",
    "hours": "Mon-Thu 11:00-22:00, Fri-Sat 11:00-23:00, Sun 12:00-22:00",
-   "price": "Souvlaki plate about $16, dinner plates about $29-38 (check the menu)",
+   "price": "Souvlaki plate about CAD 16, dinner plates about CAD 29-38 (check the menu)",
    "booking": "Not needed",
    "url": "https://www.mezes.com/"
   },
@@ -555,7 +555,7 @@
    "closed_mon": false,
    "address": "178 Victoria Street, Toronto",
    "hours": "Concert nights only (unconfirmed; check before you go)",
-   "price": "Unconfirmed, varies by show, check the site; one April 2027 concert was listed from about $115 by a third-party seller",
+   "price": "Unconfirmed, varies by show, check the site; one April 2027 concert was listed from about CAD 115 by a third-party seller",
    "booking": "Recommended",
    "book_how": "Tickets are sold show by show; spring 2027 concerts were already on sale in December 2026. Compare the hall's own price with resale listings before you pay.",
    "url": "https://masseyhall.com"
@@ -587,7 +587,7 @@
    "closed_mon": false,
    "address": "10 Dundas Street East, Toronto",
    "hours": "Sun-Wed 10:00-18:00, Thu-Sat 10:00-21:00; hours can change for private events",
-   "price": "About $39 for a timed ticket (check the site)",
+   "price": "About CAD 39 for a timed ticket (check the site)",
    "booking": "Not needed",
    "url": "https://pocketplanet.ca/toronto/"
   },
@@ -603,7 +603,7 @@
    "closed_mon": false,
    "address": "235 Queens Quay West, Toronto",
    "hours": "Sun-Fri 10:00-18:00, Sat 10:00-20:00 (summer 2026 hours; check the site)",
-   "price": "$15 including tax; free for ages 2 and under",
+   "price": "CAD 15 including tax; free for ages 2 and under",
    "booking": "Recommended",
    "book_how": "Space is limited, so buy online before you go. Tickets are sold at the door only if there is room.",
    "url": "https://www.ontariosciencecentre.ca/plan-your-visit/admission-plus-hours"
@@ -615,12 +615,12 @@
    "time": "1 h",
    "cost": "$$",
    "why": "A locomotive roundhouse from around 1930, right below the CN Tower. Old engines and carriages stand outside, and you can look at them free from the park.",
-   "tip": "Inside there is a full-size diesel cab simulator. A miniature railway also runs in the park, at $10 a ride, but not from November to April.",
+   "tip": "Inside there is a full-size diesel cab simulator. A miniature railway also runs in the park, at CAD 10 a ride, but not from November to April.",
    "wiki": "Roundhouse Park",
    "closed_mon": true,
    "address": "255 Bremner Boulevard, Toronto",
    "hours": "Wed-Sun 12:00-17:30; closed Mondays and Tuesdays, but check the site in summer. Miniature railway closed November to April",
-   "price": "$18; miniature railway $10",
+   "price": "CAD 18; miniature railway CAD 10",
    "booking": "Not needed",
    "url": "https://torontorailwaymuseum.com/visit/"
   },
@@ -652,7 +652,7 @@
    "closed_mon": false,
    "address": "111 Queens Park, Toronto",
    "hours": "Mon-Fri 10:00-18:00, Wed to 21:00, Sat-Sun 10:00-17:00",
-   "price": "$18; free Wednesdays after 16:00",
+   "price": "CAD 18; free Wednesdays after 16:00",
    "booking": "Not needed",
    "url": "https://www.gardinermuseum.on.ca/visit/hours-admission/"
   },
@@ -668,7 +668,7 @@
    "closed_mon": true,
    "address": "158 Sterling Road, Toronto",
    "hours": "Wed-Thu and Sat-Sun 11:00-17:00, Fri 12:00-20:00; closed Mondays and Tuesdays",
-   "price": "$14; first floor free",
+   "price": "CAD 14; first floor free",
    "booking": "Not needed",
    "url": "https://moca.ca/visit/"
   },
@@ -715,7 +715,7 @@
    "closed_mon": false,
    "address": "18 Duncan Street, Toronto",
    "hours": "Mon 16:00-21:30, Tue-Thu 11:45-21:30, Fri-Sat 11:45-22:00, Sun 11:45-21:30",
-   "price": "Khao soi $23.75 plus tax",
+   "price": "Khao soi CAD 23.75 plus tax",
    "booking": "Recommended",
    "book_how": "The restaurant keeps most tables for walk-ins and offers a limited number of reservations on its site. If none are left, join the line early.",
    "url": "https://paitoronto.com/"
@@ -732,7 +732,7 @@
    "closed_mon": false,
    "address": "361A Old Finch Avenue, Toronto",
    "hours": "Daily 9:30-16:30, last entry one hour before closing (winter hours)",
-   "price": "$35 plus tax in peak season, May to October (2026 price); check the site for winter",
+   "price": "CAD 35 plus tax in peak season, May to October (2026 price); check the site for winter",
    "booking": "Recommended",
    "book_how": "Every visitor needs a ticket. Buying more than three days ahead takes 5% off.",
    "url": "https://www.torontozoo.com/tickets/admission"
@@ -749,9 +749,9 @@
    "closed_mon": false,
    "address": "Canada's Wonderland, Vaughan, Ontario",
    "hours": "Seasonal: spring to early September, then select dates to early January; 2027 dates not yet published",
-   "price": "From $45 plus a fee of up to $9.99 and tax (2026 price)",
+   "price": "From CAD 45 plus a fee of up to CAD 9.99 and tax (2026 price)",
    "booking": "Recommended",
-   "book_how": "Tickets are for a chosen date and sold online. If you want two visits, compare the season pass, which was $89 for 2027.",
+   "book_how": "Tickets are for a chosen date and sold online. If you want two visits, compare the season pass, which was CAD 89 for 2027.",
    "url": "https://www.sixflags.com/canadaswonderland/daily-tickets"
   },
   {

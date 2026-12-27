@@ -32,7 +32,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:USS_Constitution_fires_a_17-gun_salute.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "(U.S. Navy photo by Seaman Matthew R. Fairchild/Released) 140704-N-OG138-866"
+  "artist": "U.S. Navy photo by Seaman Matthew R. Fairchild"
  },
  "Boston Public Library": {
   "file": "7.jpg",
@@ -116,7 +116,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:JFK_library_Stitch_Crop.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "Fcb981, this edit (cropped to pano, corrected distortion) by mixpix 18:33, 28 December 2007 (UTC)"
+  "artist": "Fcb981, edited by mixpix"
  },
  "Harvard Art Museums": {
   "file": "21.jpg",
@@ -341,5 +341,12 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "ajay_suresh"
+ },
+ "Museum of Science": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boston_Science_Museum_with_Theodore_Barbarossa_panels.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AndrewTJay"
  }
 }
