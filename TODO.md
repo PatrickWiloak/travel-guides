@@ -16,7 +16,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
-- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 29 finished and 85 written. A guide with `"draft": true` still needs its photos. Order of work:
+- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 32 finished and 94 written. A guide with `"draft": true` still needs its photos. Order of work:
   - Dubai: written, kept a draft: the US rates the UAE "Reconsider travel" (29 Aug 2026). Patrick decides when to publish.
   - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
   - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul
@@ -84,3 +84,8 @@ Every row with `"confidence": "low"` in `research/<slug>/` belongs on this list 
 - [ ] Bologna: Asinelli Tower reopening, opera house 14 Feb 2027, Ferrara castle. Malaga: Menga dolmen, Gibraltar cable car. Tallinn: Patarei 14 June, Kiek in de Kok closure year, Hotel Viru price. Bath: Lacock ticket, Abbey Sunday hours, Parade Gardens fee. York: Castle Howard 2027 price, Clifford's Tower winter days. Glasgow: Tower, Govan Stones, George Square. Warsaw: Rising Museum free day, St. Anne's tower, Polish History Museum. Cologne: cathedral Sunday hours, Falkenlust price
 - [ ] Buenos Aires: Manzana de las Luces tunnels, Palacio Libertad reopening, Bombonera price. Lima: MALI and MAC prices, state of emergency. Cusco: 2027 tourist ticket price, Inti Raymi prices, Machu Picchu bus dispute. Cartagena: cathedral hours, Playa Blanca rules, Gold Museum hours. Cairo: price inside the Great Pyramid (EGP 1,000 or 1,500), Serapeum, NMEC from 1 Apr 2027, whether the UK advice covers Wadi El Natrun
 - [ ] Hanoi: new heritage fees from Jan 2027, Perfume Pagoda cable car, mausoleum closure. Ho Chi Minh City: Museum of History Mondays, cathedral works, Long Thanh airport. Taipei: 2027 Palace Museum price, 10 "Free" places with no source saying so, Pingxi dates. Bali: 18 low rows, Tirta Empul price, Kerta Gosa weekends, 2027 prices
+- [ ] Charleston: Kahal Kadosh adult tour price, Bowens Island prices, IAAM hours, Powder Magazine hours. Savannah: Leopold's, O'Connor home and Crystal Beer Parlor prices, Bananas 2027 dates, Botanical Gardens days, ferry cuts
+- [ ] Nashville: Opry show price, Hermitage hours, entry at Radnor Lake and Natchez Trace, bridge reopening (May 2027). Austin: Veracruz Mon-Tue hours, Broken Spoke Mondays, Franklin and Wildflower Center prices
+- [ ] Delhi: Biennale pass until 21 Mar 2027, Red Fort January closure, Amrit Udyan 2027 dates, foreign prices at Rashtrapati Bhavan, Hauz Khas and Pradhanmantri Sangrahalaya
+- [ ] Denver: 2027 timed entry (Rocky Mountain, Pikes Peak), Mount Blue Sky, Georgetown Loop timetable, Kirkland days, Molly Brown Tuesdays. Portland: 2027 Multnomah Falls permits, Pittock January closure, Lan Su and aerospace museum hours
+- [ ] Honolulu: Missouri price, Pali Lookout parking, Kaena Point access. Auckland: Rangitoto and Tiritiri fares and sailing days, Fish Market, Depot, Stardome, Galbraith's prices

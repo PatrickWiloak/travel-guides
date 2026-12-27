@@ -1,0 +1,273 @@
+[
+ {
+  "n": 1,
+  "name": "Walk the Squares",
+  "address": "Johnson Square, Bull Street, Savannah, GA",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Squares_of_Savannah,_Georgia",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Forsyth Park",
+  "address": "Gaston Street and Bull Street, Savannah, GA",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Forsyth_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Owens-Thomas House and Slave Quarters",
+  "address": "124 Abercorn Street, Savannah, GA",
+  "hours": "Tue-Sun 10:00-17:00, last tour 16:00; closed Mondays, MLK Day, St. Patrick's Day, Easter, Thanksgiving, 25 Dec and 1 Jan",
+  "price": "$30 adult for all three Telfair sites, valid 7 days; $10 ages 6-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.telfair.org/hours-admission/",
+  "source": "https://www.telfair.org/hours-admission/ ; https://www.telfair.org/visit/owens-thomas/ ; https://www.telfair.org/group-tours/",
+  "confidence": "high"
+ },
+ {
+  "n": 4,
+  "name": "Bonaventure Cemetery",
+  "address": "330 Bonaventure Road, Savannah, GA",
+  "hours": "Daily 8:00-17:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.savannahga.gov/864/Bonaventure-Cemetery",
+  "source": "https://www.savannahga.gov/864/Bonaventure-Cemetery ; https://www.bonaventurehistorical.org/faq/",
+  "confidence": "high"
+ },
+ {
+  "n": 5,
+  "name": "Cathedral Basilica of St. John the Baptist",
+  "address": "222 East Harris Street, Savannah, GA 31401",
+  "hours": "Visits Mon-Sat 9:00-11:30 and 12:45-16:30, Sun 13:00-16:30; not during services. Check the calendar on its site",
+  "price": "Free; donation of $3 per adult suggested",
+  "booking": "Not needed",
+  "url": "https://savannahcathedral.org/visit/",
+  "source": "https://savannahcathedral.org/visit/ ; https://savannahcathedral.org/new-homepage-design/new-design-visiting-hours/",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "River Street and Factors Walk",
+  "address": "River Street below City Hall, Savannah, GA",
+  "hours": "Always open (shops and restaurants keep their own hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/River_Street_(Savannah,_Georgia)",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Wormsloe State Historic Site",
+  "address": "Skidaway Road, Isle of Hope, Savannah, GA",
+  "hours": "Daily 9:00-16:45; closed Thanksgiving and 25 Dec",
+  "price": "$12 adult, $9 ages 62 and over, $5.75 ages 6-17, plus tax (2026 price)",
+  "booking": "Not needed",
+  "url": "https://gastateparks.org/Wormsloe",
+  "source": "https://gastateparks.org/Wormsloe ; https://explore.gastateparks.org/info/183093?c=33849775",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "First African Baptist Church",
+  "address": "23 Montgomery Street, Franklin Square, Savannah, GA",
+  "hours": "Tours Mon-Sat 13:00, except during church events; no tours on Sundays",
+  "price": "Tour $15 adult, $12 seniors, students and military (2026 price)",
+  "booking": "Not needed",
+  "url": "https://firstafricanbc.com/tours.php",
+  "source": "https://firstafricanbc.com/tours.php ; https://firstafricanbc.com/tour_payment.php",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Mrs. Wilkes Dining Room",
+  "address": "107 West Jones Street, Savannah, GA",
+  "hours": "Mon-Fri 11:00-14:00; closed weekends, holidays and from 1 Jan to mid-Feb",
+  "price": "$35 ages 13 and over, $17.50 ages 12 and under, tax included (check the site)",
+  "booking": "Not needed",
+  "url": "https://mrswilkes.com/visit/",
+  "source": "https://mrswilkes.com/visit/ ; https://mrswilkes.com/faqs ; https://mrswilkes.com/",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Fort Pulaski National Monument",
+  "address": "Cockspur Island, between Savannah and Tybee Island, GA",
+  "hours": "Daily 9:00-17:00, fort to 16:30, last entry 16:30; closed Thanksgiving, 25 Dec and 1 Jan",
+  "price": "$10 ages 16 and over; free under 16 (2026 price). No cash",
+  "booking": "Not needed",
+  "url": "https://www.nps.gov/fopu/planyourvisit/hours.htm",
+  "source": "https://www.nps.gov/fopu/planyourvisit/hours.htm ; https://www.nps.gov/fopu/planyourvisit/fees.htm",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "Jones Street",
+  "address": "Jones Street at Bull Street, Savannah, GA",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Jones_Street_(Savannah,_Georgia)",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Telfair Academy",
+  "address": "121 Barnard Street, Savannah, GA",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays, MLK Day, St. Patrick's Day, Easter, Thanksgiving, 25 Dec and 1 Jan",
+  "price": "$30 adult for all three Telfair sites, valid 7 days; $10 ages 6-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.telfair.org/visit/telfair-academy/",
+  "source": "https://www.telfair.org/hours-admission/ ; https://www.telfair.org/visit/telfair-academy/ ; https://www.telfair.org/group-tours/",
+  "confidence": "high"
+ },
+ {
+  "n": 13,
+  "name": "Mercer Williams House",
+  "address": "429 Bull Street, Monterey Square, Savannah, GA",
+  "hours": "Mon-Sat 10:00-17:00, tours 10:30-16:10; Sun 11:30-17:00, last tour 16:00; closes 15:00 on 24 and 31 Dec, closed 25 Dec and 1 Jan",
+  "price": "$14.95 adult, $12 students (2026 price)",
+  "booking": "Not needed",
+  "url": "https://mercerhouse.com/visit",
+  "source": "https://mercerhouse.com/visit ; https://mercerhouse.com/",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "Tybee Island Beach and Pier",
+  "address": "Tybee Pier and Pavilion, Tybee Island, GA",
+  "hours": "Always open",
+  "price": "Beach free; parking $4 an hour, daily 8:00-20:00, or $25 a day (2026 price). The city has listed $2 an hour for Nov-Feb",
+  "booking": "Not needed",
+  "url": "https://www.cityoftybee.org/465/Parking-Services",
+  "source": "https://www.cityoftybee.org/465/Parking-Services ; https://www.cityoftybee.org/424/Know-Before-You-Go ; https://www.cityoftybee.org/CivicAlerts.aspx?AID=1170 ; https://visittybee.com/info/parking-tybee-island ; https://en.wikipedia.org/wiki/Tybee_Island,_Georgia",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Tybee Island Light Station",
+  "address": "Tybee Island Light Station, north end of Tybee Island, GA",
+  "hours": "Wed-Mon, tickets sold 9:00-16:30; closed Tuesdays",
+  "price": "$14 adult, $12 ages 6-17 and 62 and over (2025 price)",
+  "booking": "Not needed",
+  "url": "https://www.tybeelighthouse.org/visitor-general-info",
+  "source": "https://www.tybeelighthouse.org/ ; https://www.tybeelighthouse.org/visitor-general-info",
+  "confidence": "high"
+ },
+ {
+  "n": 16,
+  "name": "Davenport House Museum",
+  "address": "324 East State Street, Columbia Square, Savannah, GA",
+  "hours": "Tours Mon-Fri 11:00-15:30, Sat from 10:00 (last tour listed as 14:30 or 16:00, so check); closed Sundays",
+  "price": "$15 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://davenporthousemuseum.org/visit",
+  "source": "https://davenporthousemuseum.org/visit ; https://davenporthousemuseum.org/faq",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Chippewa Square",
+  "address": "Chippewa Square, Bull Street, Savannah, GA",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Chippewa_Square_(Savannah,_Georgia)",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "SCAD Museum of Art",
+  "address": "601 Turner Boulevard, Savannah, GA",
+  "hours": "Mon and Wed-Sat 10:00-17:00, Sun 12:00-17:00; closed Tuesdays, 25 Dec and 1 Jan",
+  "price": "$10 adult, $8 seniors and military; free under 14 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.scadmoa.org/visit",
+  "source": "https://www.scadmoa.org/visit ; https://www.scadmoa.org/programs/scad-define-art-2026-opening-celebration",
+  "confidence": "high"
+ },
+ {
+  "n": 19,
+  "name": "Leopold's Ice Cream",
+  "address": "212 East Broughton Street, Savannah, GA",
+  "hours": "Sun-Thu 12:00-21:00, Fri-Sat 11:00-22:00; listings differ, so check the site",
+  "price": "About $8 a visit (check the site)",
+  "booking": "Not needed",
+  "url": "https://leopoldsicecream.com/our-shops/",
+  "source": "https://leopoldsicecream.com/our-shops/ ; https://www.enprimeurclub.com/restaurants/leopolds-ice-cream-savannah-restaurant",
+  "confidence": "low"
+ },
+ {
+  "n": 20,
+  "name": "Georgia State Railroad Museum",
+  "address": "655 Louisville Road, Savannah, GA",
+  "hours": "Daily 9:00-16:00; closed Thanksgiving, 24 and 25 Dec and 1 Jan",
+  "price": "$20 adult, $14 ages 3-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://chsgeorgia.org/georgia-state-railroad-museum/",
+  "source": "https://chsgeorgia.org/georgia-state-railroad-museum/ ; https://chsgeorgia.org/hours-and-admission/ ; https://chsgeorgia.org/event/georgia-state-railroad-museum-december-2026-train-rides/2026-12-26/",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Jepson Center",
+  "address": "West York Street, Telfair Square, Savannah, GA",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays, MLK Day, St. Patrick's Day, Easter, Thanksgiving, 25 Dec and 1 Jan",
+  "price": "$30 adult for all three Telfair sites, valid 7 days; $10 ages 6-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.telfair.org/visit/jepson-center/",
+  "source": "https://www.telfair.org/hours-admission/ ; https://www.telfair.org/visit/jepson-center/ ; https://www.telfair.org/group-tours/",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "Savannah Belles Ferry",
+  "address": "City Hall landing, River Street, Savannah, GA",
+  "hours": "Daily 7:00-22:00, about every 30 minutes; none on Thanksgiving, 25 Dec and 1 Jan, or in fog or lightning",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.catchacat.org/getting-around/savannah-belles-ferry/",
+  "source": "https://www.catchacat.org/getting-around/savannah-belles-ferry/ ; https://www.wtoc.com/2026/09/24/cat-board-discusses-reducing-savannah-belles-ferry-services-amid-1-million-shortfall/ ; https://en.wikipedia.org/wiki/Savannah_Belles_Ferry",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Juliette Gordon Low Birthplace",
+  "address": "10 East Oglethorpe Avenue, Savannah, GA",
+  "hours": "Daily 10:00-17:00, with limited Wednesday tours and seasonal changes; closed Easter, Thanksgiving and 25 Dec",
+  "price": "$15 adult, $12 seniors, $10 Girl Scouts; free under 5 (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Tickets go on sale up to six months ahead online, and are also sold in person at the tickets building. They often sell out in June, July and school holidays.",
+  "url": "https://www.juliettegordonlowbirthplace.org/en/visit/visitor-information/hours-and-admission.html",
+  "source": "https://www.juliettegordonlowbirthplace.org/en/visit/visitor-information/hours-and-admission.html ; https://www.juliettegordonlowbirthplace.org/en/visit/visitor-information/faq.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Ralph Mark Gilbert Civil Rights Museum",
+  "address": "460 Martin Luther King Jr. Boulevard, Savannah, GA 31401",
+  "hours": "Tue-Sat 10:00-17:00, last tour 15:30; closed Sundays and Mondays",
+  "price": "$15 adult, $8 seniors, $7 students (2026 price). Cards only",
+  "booking": "Not needed",
+  "url": "https://rmgcivilrightsmuseum.com/tickets/",
+  "source": "https://rmgcivilrightsmuseum.com/tickets/ ; https://rmgcivilrightsmuseum.com/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "Pin Point Heritage Museum",
+  "address": "Pin Point Heritage Museum, Pin Point, Savannah, GA",
+  "hours": "Thu-Sat 9:00-16:00; closed Sunday to Wednesday, Thanksgiving, 24 and 25 Dec and 1 Jan",
+  "price": "$15 adult, $7 ages 3-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://chsgeorgia.org/hours-and-admission/",
+  "source": "https://chsgeorgia.org/hours-and-admission/",
+  "confidence": "high"
+ }
+]
