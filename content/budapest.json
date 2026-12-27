@@ -62,7 +62,8 @@
    "price": "About HUF 13,200 on weekdays and HUF 14,800 at weekends with a locker, about HUF 1,000 more with a cabin (2026 price, check the site)",
    "booking": "Recommended",
    "book_how": "The bath sells day tickets on its own site, with a locker or a private cabin. One ticket seller reports that the women's thermal section is shut for works until November 2027, so check what is open before you pay.",
-   "url": "https://szechenyibath.hu/"
+   "url": "https://szechenyibath.hu/",
+   "image": "File:Budapest Széchenyi Baths R01.jpg"
   },
   {
    "name": "Fisherman's Bastion",
@@ -77,7 +78,8 @@
    "address": "Szentháromság tér, Castle District, Budapest",
    "hours": "Lower terraces always open; ticketed upper terrace about 9:00-19:00, later in summer",
    "price": "Lower terraces free; upper terrace HUF 1,700 adult, HUF 850 reduced (2026 price)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Fisherman's Bastion, Hungary - Budapest (28388298082).jpg"
   },
   {
    "name": "Dohány Street Synagogue",
@@ -94,7 +96,8 @@
    "price": "About HUF 14,500 adult, HUF 12,000 student, HUF 5,500 ages 6-12; price unconfirmed, check the site",
    "booking": "Recommended",
    "book_how": "Tickets are sold online through jegy.hu, where the page also lists the current hours and holiday closures. Check it for your week, since the hours change with the season.",
-   "url": "https://www.jegy.hu/program/felnott-belepojegy-61785?lang=en"
+   "url": "https://www.jegy.hu/program/felnott-belepojegy-61785?lang=en",
+   "image": "File:Dohany.jpg"
   },
   {
    "name": "Danube evening cruise",
@@ -252,7 +255,8 @@
    "address": "Fővám tér, Budapest",
    "hours": "Mon 6:00-17:00, Tue-Fri 6:00-18:00, Sat 6:00-15:00; closed Sundays",
    "price": "Free to enter",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Budapest great market hall.jpg"
   },
   {
    "name": "Citadella and Gellért Hill",
@@ -267,7 +271,8 @@
    "address": "Citadella, Gellért Hill, Budapest",
    "hours": "Park daily 8:00-22:00 Nov-Mar, 6:00-24:00 Apr-Oct; exhibition 10:00-18:00, Fri 12:00-20:00, last entry 80 minutes before closing",
    "price": "Park and lookouts free; Bastion of Freedom exhibition about HUF 4,900 (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Citadella - Budapest.jpg"
   },
   {
    "name": "House of Terror",
@@ -298,7 +303,8 @@
    "address": "Hősök tere, Budapest",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:2022-03 Budapest - Millennium Monument (10).jpg"
   },
   {
    "name": "Margaret Island",
@@ -426,7 +432,8 @@
    "hours": "Town always open; open-air museum Tue-Sun 9:00-17:00 from 25 Mar to 31 Oct 2027",
    "price": "Free to walk around; open-air museum about HUF 4,000 (check the site); train fare extra",
    "booking": "Not needed",
-   "url": "https://www.skanzen.hu/en/plan-your-vist/good-to-know/opening%20hours"
+   "url": "https://www.skanzen.hu/en/plan-your-vist/good-to-know/opening%20hours",
+   "image": "File:Blagovesztenszka-templom (7351. számú műemlék) 4.jpg"
   },
   {
    "name": "Liberty Bridge",
@@ -457,7 +464,8 @@
    "hours": "Tue-Sun 10:00-18:00, last tickets 17:00; closed Mondays. Garden daily 5:30-21:00",
    "price": "HUF 3,500 adult, half price reduced; up to HUF 6,700 with other exhibitions (check the site)",
    "booking": "Not needed",
-   "url": "https://mnm.hu/en/opening-hours"
+   "url": "https://mnm.hu/en/opening-hours",
+   "image": "File:Budapest, Magyar Nemzeti Múzeum.jpg"
   },
   {
    "name": "Goulash at Gettó Gulyás",
@@ -549,7 +557,7 @@
    "tip": "It uses an ordinary city ticket. Ride from Vörösmarty tér to Hősök tere and look at the old stations along the way.",
    "wiki": "Line 1 (Budapest Metro)",
    "closed_mon": false,
-   "image": "File:Budapest, M1 metró, Oktogon, 29.jpg",
+   "image": "File:Budapest, M1 metró, Hősök tere, 18.jpg",
    "address": "Vörösmarty tér station, Budapest",
    "hours": "Daily, early morning to late evening; check the timetable",
    "price": "HUF 500 single ticket from a machine (check the site)",
@@ -618,7 +626,8 @@
    "address": "Szabadság tér, Budapest",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Intereuropabank Budapest 2005 097.jpg"
   },
   {
    "name": "Café Gerbeaud",
@@ -633,7 +642,8 @@
    "address": "Vörösmarty tér 7, Budapest",
    "hours": "About Sun-Thu 9:00-20:00, Fri-Sat 9:00-21:00 (unconfirmed; check before you go)",
    "price": "About HUF 4,550 for a Gerbeaud slice at a table plus 15% service, about HUF 2,190 to take away (2026 price, check the menu)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Café Gerbeaud Budapest.jpg"
   },
   {
    "name": "Lángos at Retró Lángos",
@@ -663,7 +673,8 @@
    "address": "Fellegvár, Visegrád",
    "hours": "Citadel about 9:00-18:00 in season, 9:00-16:00 in winter and only Fri-Sun from 11 Jan 2027; Royal Palace Tue-Sun 8:00-16:00 in winter, closed Mondays (unconfirmed; check before you go)",
    "price": "About HUF 2,900-3,200 for the citadel, price unconfirmed, check the site; Royal Palace HUF 2,200 adult",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Fellegvár (7612. számú műemlék) 3.jpg"
   },
   {
    "name": "Gellért Hill Cave Church",
@@ -695,7 +706,8 @@
    "hours": "Daily 7:00-19:00, Tue to 22:00; ticket sales stop 1 hour before closing",
    "price": "HUF 7,000 adult on weekdays, HUF 8,000 at weekends and holidays; seniors and students HUF 3,800 and HUF 4,900 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.lukacsfurdo.hu/en"
+   "url": "https://www.lukacsfurdo.hu/en",
+   "image": "File:Budapest, Lukács fürdő, 22-24 ℃ fokos medence, 10.jpg"
   },
   {
    "name": "Royal Palace of Gödöllő",
@@ -726,7 +738,8 @@
    "address": "Jászai Mari tér, Budapest",
    "hours": "Daily, early morning to late evening; check the timetable",
    "price": "HUF 500 single ticket from a machine (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:2-es villamos (1340).jpg"
   },
   {
    "name": "Aquincum",
@@ -772,7 +785,8 @@
    "address": "Váci utca 31, Budapest",
    "hours": "Daily 9:00-20:00 (unconfirmed; check before you go)",
    "price": "About HUF 1,500-2,500 or a little more; price unconfirmed, check at the counter",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Budapest-Baumkuchen 6363.jpg"
   },
   {
    "name": "Fiume Road Graveyard",
@@ -787,7 +801,8 @@
    "address": "Fiumei út 16-18, 1086 Budapest",
    "hours": "Daily about 7:30-17:00 in winter, later in summer (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Fiumei Úti Sírkert Deák Ferenc.jpg"
   },
   {
    "name": "Budapest Zoo",
@@ -803,7 +818,8 @@
    "hours": "Daily from 9:00, to 16:00 in Jan-Feb with last entry at 15:00, later in summer; closes at 13:00 on 24 and 31 Dec",
    "price": "HUF 5,900 adult, HUF 4,200 child (check the site)",
    "booking": "Not needed",
-   "url": "https://zoobudapest.com/en/for-visitors/opening-hours/"
+   "url": "https://zoobudapest.com/en/for-visitors/opening-hours/",
+   "image": "File:Elephant House, Budapest Zoo.jpg"
   },
   {
    "name": "Castle Hill Funicular",

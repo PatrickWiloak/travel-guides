@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "name": "Notre-Dame Basilica",
+  "address": "110 Notre-Dame Street West, Montreal",
+  "hours": "Mon-Sat 9:00-16:00, Sun 12:30-16:00; times vary by season",
+  "price": "Adults CAD 16, age 65+ CAD 15, ages 6-16 CAD 10, plus tax. The AURA light show in the evening starts at CAD 37",
+  "booking": "Recommended",
+  "book_how": "Tickets for the day visit and for AURA are sold on the basilica's website. A combined ticket for both starts at CAD 43.50.",
+  "url": "https://www.basiliquenotredame.ca/en/hours-and-rates",
+  "source": "https://www.basiliquenotredame.ca/en/hours-and-rates ; https://www.basiliquenotredame.ca/en/faq",
+  "confidence": "high"
+ },
+ {
+  "n": 2,
+  "name": "Old Montreal",
+  "address": "Rue Saint-Paul and Place Jacques-Cartier, Old Montreal, Montreal",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Old_Montreal",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Mount Royal",
+  "address": "Kondiaronk Belvedere, Mount Royal Park, Montreal",
+  "hours": "Always open; check the hours of the chalet",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://montreal.ca/en/places/parc-du-mont-royal",
+  "source": "https://montreal.ca/en/places/parc-du-mont-royal ; https://montreal.ca/en/places/maison-smith-parc-du-mont-royal ; https://montreal.ca/en/articles/structural-and-electric-work-mount-royal-cross-119534 ; https://en.wikipedia.org/wiki/Mount_Royal",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Jean-Talon Market",
+  "address": "Place du Marché-du-Nord, Little Italy, Montreal",
+  "hours": "Daily: Mon-Sat 8:00-18:00, Sun 8:00-17:00; the market also lists a 9:00 opening, so check",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+  "source": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market ; https://www.marchespublics-mtl.com/en/news/montreals-public-markets-opening-hours",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Montreal Botanical Garden",
+  "address": "4101 Sherbrooke Street East, Montreal",
+  "hours": "Tue-Sun 9:00-17:00; on Mondays the greenhouses are closed but the outdoor gardens open. Longer hours in the warm season; closed 24 and 25 December",
+  "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://espacepourlavie.ca/en/botanical-garden",
+  "source": "https://billets.espacepourlavie.ca/eplv/billetterie/webstore/shop/viewItems.aspx?cg=EPLVREGC&c=JBMHREGC ; https://calendrier.espacepourlavie.ca/en/opening-hours",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Pointe-à-Callière",
+  "address": "Place Royale, Old Montreal, Montreal",
+  "hours": "Tue-Fri 11:00-17:00, Sat-Sun 12:00-17:00; closed Mondays. Longer hours in summer",
+  "price": "Adults CAD 30, age 65+ CAD 27, ages 18-30 CAD 20, ages 5-12 CAD 10",
+  "booking": "Not needed",
+  "url": "https://pacmusee.qc.ca/en/plan-your-visit/hours-and-rates/",
+  "source": "https://pacmusee.qc.ca/en/plan-your-visit/hours-and-rates/",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Montreal Museum of Fine Arts",
+  "address": "1380 Sherbrooke Street West, Montreal",
+  "hours": "Tue-Sun 10:00-17:00; Wednesdays to 21:00 for the major exhibition only; closed Mondays",
+  "price": "CAD 32 for age 26 and over, CAD 30 online; free for age 25 and under. Wednesday evening CAD 16",
+  "booking": "Not needed",
+  "url": "https://www.mbam.qc.ca/en/information/plan-your-visit/",
+  "source": "https://www.mbam.qc.ca/en/information/plan-your-visit/ ; https://www.mbam.qc.ca/en/tickets/",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "Schwartz's Deli",
+  "address": "3895 Saint-Laurent Boulevard, Montreal",
+  "hours": "Sun-Thu 10:00-23:00, Fri-Sat 10:00-24:00",
+  "price": "Smoked meat CAD 17.25 on the deli's online menu, which may be out of date",
+  "booking": "Not needed",
+  "url": "https://schwartzsdeli.com/pages/menu",
+  "source": "https://schwartzsdeli.com/pages/contact ; https://schwartzsdeli.com/pages/menu",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "St-Viateur Bagel",
+  "address": "263 Rue Saint-Viateur West, Montreal",
+  "hours": "Daily 6:00-24:00",
+  "price": "About CAD 1.25 to 1.40 per bagel in recent visitor reviews (check in the shop)",
+  "booking": "Not needed",
+  "url": "https://stviateurbagel.com/pages/locations",
+  "source": "https://stviateurbagel.com/pages/locations ; https://www.restomontreal.ca/resto/st-viateur-bagel-montreal/4797/fr/?k=dozen",
+  "confidence": "low"
+ },
+ {
+  "n": 10,
+  "name": "Saint Joseph's Oratory",
+  "address": "3800 Queen Mary Road, Montreal",
+  "hours": "Daily 6:30-21:00; museum 10:00-16:30, ticket desk to 16:00",
+  "price": "Free; museum CAD 3 for adults",
+  "booking": "Not needed",
+  "url": "https://saint-joseph.org/en/access-to-the-shrine-and-schedule/",
+  "source": "https://saint-joseph.org/en/access-to-the-shrine-and-schedule/ ; https://saint-joseph.org/en/patrimony/",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "Plateau Mont-Royal",
+  "address": "Mont-Royal Avenue East, Montreal",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Le_Plateau-Mont-Royal",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Old Port",
+  "address": "De la Commune Street, Montreal",
+  "hours": "Always open",
+  "price": "Free to walk; rides and attractions cost extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Old_Port_of_Montreal",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Montreal Biodome",
+  "address": "4777 Pierre-De Coubertin Avenue, Montreal",
+  "hours": "Tue-Sun 9:00-17:00; normally closed Mondays, except some holiday weeks. Longer hours in the warm season; closed 24 and 25 December",
+  "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://espacepourlavie.ca/en/biodome",
+  "source": "https://billets.espacepourlavie.ca/eplv/billetterie/webstore/shop/viewItems.aspx?cg=EPLVREGC&c=BIOREGC ; https://espacepourlavie.ca/en/biodome ; https://calendrier.espacepourlavie.ca/en/opening-hours",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "Mile End",
+  "address": "Rue Saint-Viateur West, Montreal",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mile_End,_Montreal",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Montreal Biosphere",
+  "address": "160 Chemin du Tour-de-l'Isle, Montreal",
+  "hours": "Tue-Sun 9:00-17:00; normally closed Mondays, except some holiday weeks. Longer hours in the warm season; closed 24 and 25 December",
+  "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://espacepourlavie.ca/en/biosphere",
+  "source": "https://espacepourlavie.ca/en/admission-fees-one-museum ; https://calendrier.espacepourlavie.ca/en/opening-hours",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Lachine Canal",
+  "address": "Lachine Canal at Atwater Market, Montreal",
+  "hours": "Path always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lachine_Canal",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Montreal International Jazz Festival",
+  "address": "Place des Festivals, Jeanne-Mance Street, Montreal",
+  "hours": "25 June to 4 July 2027; outdoor shows from about noon to midnight",
+  "price": "Outdoor concerts free; indoor concerts are ticketed",
+  "booking": "Not needed",
+  "source": "https://www.bonjourquebec.com/en/listing/events/festival-international-de-jazz-de-montreal/0rgm ; https://www.mtl.org/en/experience/montreals-iconic-jazz-fest-back-summer ; https://en.wikipedia.org/wiki/Montreal_International_Jazz_Festival",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Canadiens Game at the Bell Centre",
+  "address": "1909 Avenue des Canadiens-de-Montréal, Montreal",
+  "hours": "On game days in the hockey season; see the schedule",
+  "price": "Often CAD 100 to 300 a ticket, says Ticketmaster",
+  "booking": "Required",
+  "book_how": "Single-game tickets are sold on Ticketmaster, the team's official seller. On the 15th of each month new tickets come out for games in the following 45 days.",
+  "url": "https://www.nhl.com/canadiens/tickets/single-game-tickets",
+  "source": "https://www.nhl.com/canadiens/tickets/single-game-tickets ; https://www.nhl.com/canadiens/tickets/ ; https://www.ticketmaster.ca/montreal-canadiens-tickets/artist/805975",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Saint-Laurent Boulevard",
+  "address": "Saint-Laurent Boulevard at Rachel Street, Montreal",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Saint_Laurent_Boulevard",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Habitat 67",
+  "address": "2600 Avenue Pierre-Dupuy, Montreal",
+  "hours": "Guided tours on dates from spring to November; none in winter",
+  "price": "Tour CAD 58, taxes included; under 12 free with a parent (2026 price)",
+  "booking": "Required",
+  "book_how": "Tours are sold online only, not at the site. In 2026 tickets came out one month ahead.",
+  "url": "https://www.habitat67.com/en/habitat-67-guided-tours/",
+  "source": "https://www.habitat67.com/en/habitat-67-guided-tours/ ; https://www.safdiearchitects.com/news/news-habitat-67-guided-tours-2026 ; https://www.bonjourquebec.com/en/listing/to-see-and-do/habitat-67/2bmb",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Place d'Armes",
+  "address": "Place d'Armes, Old Montreal, Montreal",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Place_d'Armes",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Atwater Market",
+  "address": "Atwater Avenue at Notre-Dame Street West, Montreal",
+  "hours": "Mon-Fri 9:00-18:00, Sat-Sun 9:00-17:00",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://www.marchespublics-mtl.com/en/markets/atwater-market",
+  "source": "https://www.marchespublics-mtl.com/en/markets/atwater-market ; https://www.marchespublics-mtl.com/en/news/montreals-public-markets-opening-hours",
+  "confidence": "high"
+ },
+ {
+  "n": 23,
+  "name": "Château Ramezay",
+  "address": "280 Notre-Dame Street East, Montreal",
+  "hours": "Daily 10:00-17:00",
+  "price": "Adults CAD 14.99, age 65+ CAD 12.98, ages 5-17 CAD 6, tax included",
+  "booking": "Not needed",
+  "url": "https://www.chateauramezay.qc.ca/en/information/",
+  "source": "https://www.chateauramezay.qc.ca/en/information/",
+  "confidence": "high"
+ },
+ {
+  "n": 24,
+  "name": "McCord Stewart Museum",
+  "address": "690 Sherbrooke Street West, Montreal",
+  "hours": "Tue-Sun 10:00-17:00, Wed to 21:00; closed Mondays except in summer and some holiday weeks",
+  "price": "Adults CAD 20 online, CAD 22 at the door; permanent exhibition free on Wednesdays from 17:00",
+  "booking": "Not needed",
+  "url": "https://www.musee-mccord-stewart.ca/en/admission-fees/",
+  "source": "https://www.musee-mccord-stewart.ca/en/admission-fees/ ; https://www.musee-mccord-stewart.ca/en/news/programming-2026-2027/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "Notre-Dame-de-Bon-Secours Chapel",
+  "address": "400 Saint-Paul Street East, Montreal",
+  "hours": "15 May to 15 October: daily. 16 October to 14 May: Tue-Sat 11:00-17:00, Sun 10:00-17:00, closed Mondays",
+  "price": "Chapel free; museum and archaeological site CAD 16 for adults, age 65+ CAD 14",
+  "booking": "Not needed",
+  "url": "https://margueritebourgeoys.org/en/",
+  "source": "https://margueritebourgeoys.org/en/ ; https://margueritebourgeoys.org/en/media/",
+  "confidence": "high"
+ }
+]

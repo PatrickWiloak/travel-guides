@@ -44,7 +44,7 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "image": "File:CharlesBridgeMalaStranaPragueCzechRepublic.jpg"
+   "image": "File:01 610 Karlsbrücke, Prager Burg.jpg"
   },
   {
    "name": "Prague Castle",
@@ -466,7 +466,8 @@
    "hours": "Mon-Fri 8:00-23:30, Sat-Sun 9:00-23:30 (unconfirmed; check before you go)",
    "price": "Menu prices unconfirmed, check the site",
    "booking": "Not needed",
-   "url": "https://prague.eu/en/objevujte/cafe-louvre/"
+   "url": "https://prague.eu/en/objevujte/cafe-louvre/",
+   "image": "File:Prague Praha 2014 Holmstad cafe Louvre interior interiør 4.JPG"
   },
   {
    "name": "Vltava River Cruise",
@@ -808,7 +809,7 @@
    "tip": "Bring a blanket and come before sunset, when the light is behind the castle side of the city.",
    "wiki": "Vinohrady",
    "closed_mon": false,
-   "image": "File:Riegrovy sady3.jpg",
+   "image": "File:Riegrovy sady (10).jpg",
    "address": "Riegrovy sady, Praha 2",
    "hours": "Always open",
    "price": "Free",

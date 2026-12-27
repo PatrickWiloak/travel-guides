@@ -313,5 +313,40 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "President Rhapsody"
+ },
+ "Besthoff Sculpture Garden": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sculpture_Garden_Noma.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Stockstill, Tiffany"
+ },
+ "New Orleans Jazz Museum": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:EsplanadeOldMintFlagpolemen.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
+ },
+ "Crescent Park and Bywater": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crescent_Park_NOLA_Mch2014_2_bench_2_bikes_Arch_bridge.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Infrogmation of New Orleans"
+ },
+ "Chalmette Battlefield": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ChalmetteBattlefieldBlueCannon1.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
+ },
+ "Vue Orleans": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AlgiersFerry_TJefferson_mid_river.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
  }
 }
