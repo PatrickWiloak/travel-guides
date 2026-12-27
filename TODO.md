@@ -16,7 +16,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
-- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 51 finished and all 100 written. A guide with `"draft": true` still needs its photos. Order of work:
+- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 53 finished and all 100 written. A guide with `"draft": true` still needs its photos. Order of work:
   - Dubai: written, kept a draft: the US rates the UAE "Reconsider travel" (29 Aug 2026). Patrick decides when to publish.
   - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
   - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul

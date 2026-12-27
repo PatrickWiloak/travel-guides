@@ -45,7 +45,8 @@
    "price": "Free outside; one-building ticket from €8.90, all-in La Ciutat ticket €47.75; prices vary by date (2026 price)",
    "booking": "Recommended",
    "book_how": "Prices and hours are set per day on the official calendar. Combined tickets are valid over one, two or three days in a row, with one visit to each building.",
-   "url": "https://cac.es/en/rates/"
+   "url": "https://cac.es/en/rates/",
+   "image": "File:Ciudad de las Artes y las Ciencias - panoramio (10).jpg"
   },
   {
    "name": "Central Market",
@@ -109,7 +110,8 @@
    "hours": "Daily in daylight; one operator lists 10:00-20:00 in summer and 10:00-17:00 in winter, with sunset trips (unconfirmed; check before you go)",
    "price": "About €5 for 40-45 min in a shared boat, about €7 at sunset (operators' own prices; check the site)",
    "booking": "Not needed",
-   "url": "https://www.visitvalencia.com/en/what-to-see-valencia/albufera-natural-park"
+   "url": "https://www.visitvalencia.com/en/what-to-see-valencia/albufera-natural-park",
+   "image": "File:Albufera005.jpg"
   },
   {
    "name": "Las Fallas",
@@ -125,7 +127,8 @@
    "hours": "15-19 Mar 2027. Daily firecracker show at 14:00 from 1 Mar; main monuments in place by 8:00 on 16 Mar; burning on 19 Mar from 20:00 (children's), 22:00 (main) and 23:00 (city hall)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.visitvalencia.com/agenda-valencia/programa-de-fallas-2027"
+   "url": "https://www.visitvalencia.com/agenda-valencia/programa-de-fallas-2027",
+   "image": "File:10 Falla Pediatra J Comín-Nou Campanar 2012 (3).JPG"
   },
   {
    "name": "Oceanogràfic",
@@ -174,7 +177,8 @@
    "price": "€16 online, €18 at the door; free up to age 12; €32 combined with Santos Juanes and the Hortensia Herrero Art Center (2026 price)",
    "booking": "Recommended",
    "book_how": "The ticket is €2 cheaper on the church's own site. If you plan to see Santos Juanes and the Hortensia Herrero Art Center too, the combined ticket saves money.",
-   "url": "https://www.sannicolasvalencia.com/en/compra-tu-entrada/"
+   "url": "https://www.sannicolasvalencia.com/en/compra-tu-entrada/",
+   "image": "File:Interior of San Nicolás church in Valencia, Spain.jpg"
   },
   {
    "name": "Paella at Casa Carmela",
@@ -191,7 +195,8 @@
    "price": "Valencian paella €25 per person, for at least 2 people; minimum spend €50 per person (2026 price)",
    "booking": "Recommended",
    "book_how": "Book on the restaurant's site, as it is often full. Valencian and vegetable paella must be ordered 24 hours ahead.",
-   "url": "https://www.casa-carmela.com/es/en/booking/"
+   "url": "https://www.casa-carmela.com/es/en/booking/",
+   "image": "File:Paella hirviendo.jpg"
   },
   {
    "name": "Climb the Miguelete",
@@ -315,7 +320,8 @@
    "address": "Calle del Rosario, El Cabanyal, 46011 Valencia",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Carrer del Rosari, Cabanyal.JPG"
   },
   {
    "name": "Hortensia Herrero Art Center",
@@ -813,7 +819,8 @@
    "hours": "Museum Tue-Sun 10:00-19:00; closed Mondays, 1 and 6 Jan, 1 May and 25 Dec",
    "price": "Gardens free; museum €2 adult, €1 reduced, free on Sundays and public holidays from 15:00 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.valencia.es/-/infociudad-museo-de-ciencias-naturales"
+   "url": "https://www.valencia.es/-/infociudad-museo-de-ciencias-naturales",
+   "image": "File:Al·losaure (Allosaurus fragilis), Museu de Ciències Naturals de València.JPG"
   },
   {
    "name": "La Tomatina in Buñol",
@@ -830,7 +837,8 @@
    "price": "€15 entry-only ticket for 2027; packages with a bus from Valencia from €55",
    "booking": "Required",
    "book_how": "Tickets for 2027 are already on sale on the official site and must be swapped for a wristband. Bus packages leave from Valencia, Madrid and Barcelona.",
-   "url": "https://tomatina.es/en/tickets-tomatina/"
+   "url": "https://tomatina.es/en/tickets-tomatina/",
+   "image": "File:Tomatina 2006.jpg"
   }
  ],
  "plans": [
