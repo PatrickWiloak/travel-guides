@@ -1,0 +1,352 @@
+{
+ "Fushimi Inari Taisha": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin"
+ },
+ "Kiyomizu-dera": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jordy Meow"
+ },
+ "Kinkaku-ji": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nacaru"
+ },
+ "Gion": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:150124_Gion_Kyoto_Japan01s3.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "663highland"
+ },
+ "Nara Park and Todai-ji": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Wiiii"
+ },
+ "Nijo Castle": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NinomaruPalace.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown"
+ },
+ "Ninenzaka and Sannenzaka": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sannenzaka_street,_Kyoto_(3811257874).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Andrea Schaffer from Sydney, Australia"
+ },
+ "Ginkaku-ji": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ginkakuji_Kyoto03-r.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Oilstreet"
+ },
+ "Sanjusangen-do": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sanjusangendo_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Akonnchiroll"
+ },
+ "Nishiki Market": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_matsuyuki.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "matsuyuki"
+ },
+ "Tenryu-ji": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tenryuji_Kyoto.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "osakaosaka"
+ },
+ "Ryoan-ji": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DXR"
+ },
+ "Nanzen-ji": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:251213_Nanzen-ji_Kyoto_Japan01s3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Tofuku-ji": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TofukujiHondo.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "PlusMinus"
+ },
+ "Byodo-in and Uji": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Martin Falbisoner"
+ },
+ "Philosopher's Path": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Japan_Kyoto_philosophers_walk_DSC00297.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "David Monniaux"
+ },
+ "To-ji": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toji_2015.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kakidai"
+ },
+ "Pontocho": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pontocho_by_Wolfiewolf_in_Nabeyacho,_Kyoto.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Wolfiewolf from Pontocho street in Nakagyo, Kyoto"
+ },
+ "Katsura Imperial Villa": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_(3264799678).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "KimonBerlin"
+ },
+ "Kennin-ji": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:150124_Kenninji_Kyoto_Japan01s3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Kodai-ji": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:170923_Kodaiji_Kyoto_Japan09n.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Miyako Odori": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Miyako_Odori;_cherry_dance_in_Kyoto;_%E9%83%BD%E3%82%92%E3%81%A9%E3%82%8A.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Conveyor belt sushi"
+ },
+ "Saiho-ji (Moss Temple)": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Matsuojingatanicho,_Nishikyo_Ward,_Kyoto,_Kyoto_Prefecture_615-8286,_Japan_-_panoramio_(1).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "kajikawa"
+ },
+ "Kyoto National Museum": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Kurama to Kibune walk": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kifune-jinja_haiden.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "KENPEI"
+ },
+ "Kyoto Imperial Palace": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E3%81%97%E3%81%8D%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "加茂川の民"
+ },
+ "Eikan-do": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eikando_Zenrinji-temple_Tahoto.JPG",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Tomomarusan"
+ },
+ "Yasaka Shrine and Maruyama Park": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yasaka_jinja.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Okochi Sanso": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%C5%8Ckouchi_sansou.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "user:Hiroyuki0904"
+ },
+ "Daitoku-ji and Daisen-in": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:090228_Daitoku-ji_Kyoto_Japan03s5.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Gekkeikan Okura Sake Museum": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E6%A1%82%E5%86%A0%E5%A4%A7%E5%80%89%E8%A8%98%E5%BF%B5%E9%A4%A8_%E9%85%92%E6%A8%BD.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "＋－"
+ },
+ "Dotonbori, Osaka": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_Ebisu_Bridge.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Type specimen"
+ },
+ "Otagi Nenbutsu-ji": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Otagi_nenbutsuji09s3200.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "663highland"
+ },
+ "Ippodo Tea": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gyokuro_img_0067.jpg",
+  "license": "CC BY-SA 2.0 fr",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+  "artist": "Rama"
+ },
+ "Shoren-in": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Dren-in.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christophe95"
+ },
+ "Sanzen-in and Ohara": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sanzen%27in_01.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Kitano Tenmangu": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_Kyoto_Japan41s3s4592.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "663highland"
+ },
+ "Sagano Scenic Railway": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sagano_scenic_railway_hotsukyo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Toshinori baba"
+ },
+ "Nishi Hongwanji": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:170216_Nishi_Honganji_Kyoto_Japan03s4.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "663highland"
+ },
+ "Heian Shrine": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Heian-jing%C5%AB_daigokuden.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "KENPEI"
+ },
+ "Kyoto Railway Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Railway_Museum_entrance_20161017.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Cheng-en Cheng from Taipei City, Taiwan"
+ },
+ "Shimogamo Shrine": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shimogamo_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Mochi at Japanese Wikipedia"
+ },
+ "Funaoka Onsen": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%88%B9%E5%B2%A1%E6%B8%A9%E6%B3%89_Funaoka_hot_springs_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "iloverjoa"
+ },
+ "Arashiyama Monkey Park": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iwatayama_Monkey_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Minseong Kim"
+ },
+ "Arashiyama Bamboo Grove": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Sagano_Bamboo_forest_in_Arashiyama,_Kyoto,_Japan.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Naokijp"
+ },
+ "Tea ceremony at Camellia Flower": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toshihana_tea_ceremony.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "renfield kuroda https://www.flickr.com/people/renfield/"
+ },
+ "Yudofu at Nanzenji Junsei": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yudofu_meal_set_in_Kyoto.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ZhengZhou"
+ },
+ "Inoda Coffee": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E3%82%A4%E3%83%8E%E3%83%80%E6%9C%AC%E5%BA%97%E5%A4%96%E8%A6%B3.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "KCyamazaki"
+ },
+ "Nintendo Museum": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Museum_Entrance.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nagomijirap"
+ },
+ "Kawai Kanjiro's House": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kawai_Kanjiro%27s_House,_Kyoto.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nicholas &amp; Debra Jewell"
+ }
+}

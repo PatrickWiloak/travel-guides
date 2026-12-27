@@ -1,0 +1,352 @@
+{
+ "Schönbrunn Palace": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "St. Stephen's Cathedral": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Upper Belvedere": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palacio_Belvedere,_Viena,_Austria,_2020-02-01,_DD_93-95_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Standing room at the Vienna State Opera": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wiener Staatsoper GmbH"
+ },
+ "Sisi Museum and Imperial Apartments": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG",
+  "license": "CC BY-SA 3.0 at",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "artist": "C.Stadler/Bwag"
+ },
+ "State Hall of the Austrian National Library": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neue_Burg_Vienna_June_2006_271.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Gryffindor"
+ },
+ "Café Central": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palais_Ferstel.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "User:Florian Prischl"
+ },
+ "Schönbrunn Gardens and the Gloriette": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gloriette_Sch%C3%B6nbrunn_Wien.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Thomas Wolf, www.foto-tw.de"
+ },
+ "Imperial Treasury": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Imperial_Crown_Orb_and_Sceptre_of_Austria_(Imperial_Treasury).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bede735c"
+ },
+ "Albertina": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Albertina.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Naschmarkt": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Naschmarkt.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Café Sperl": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Sperl,_front,_2006.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bahnfrend"
+ },
+ "Leopold Museum": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_07_Leopold_Museum_a.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Gugerell"
+ },
+ "Ringstrasse": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_01_Burgring_b.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Gugerell"
+ },
+ "Prater and the Giant Ferris Wheel": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_Riesenrad.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Karlskirche": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Karlskirche_Abendsonne_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Secession": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Secession_2016,_Vienna.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Melk Abbey and the Wachau Valley": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stift_Melk,_Westansicht.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Bitzinger sausage stand": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%A4sekrainer.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Kobako"
+ },
+ "Graben and Kohlmarkt": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Graben_(2).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Musikverein": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Haus_des_Wiener_Musikvereins_(1).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Imperial Crypt": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kapuzinerkirche_77198_in_A-1010_Wien.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Robert Heilinger"
+ },
+ "Wien Museum": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_Museum_Neu.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Christine Koblitz"
+ },
+ "Sachertorte at Café Sacher": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "David Monniaux"
+ },
+ "Natural History Museum": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Naturhistorisches_Museum_(4).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Kahlenberg": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Kahlenberg_(2).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Hundertwasserhaus and KunstHausWien": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_(03).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "MuseumsQuartier courtyards": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MuseumsQuartier_Wien_Sept_2020_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kasa Fue"
+ },
+ "Schnitzel at Figlmüller": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Kobako"
+ },
+ "Central Cemetery": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Simmering_(Wien)_-_Luegerkirche_(1).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Jewish Museum and Judenplatz": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Holocaust-Mahnmal_(2).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Volksgarten and Burggarten": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Volksgarten_(b).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Peterskirche organ recital": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Peterskirche_(1).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Bratislava": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bratislava_-_Burg_(b).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Sigmund Freud Museum": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Sigmund_Freud_Museum_(b).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Austrian Parliament tour": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Parlamentsgeb%C3%A4ude.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Schönbrunn Zoo": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fe_Pandas_Yang_Yang_und_Fu_Long.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel Zupanc"
+ },
+ "City Hall and Rathausplatz": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_Rathaus_hochaufl%C3%B6send.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Mozarthaus Vienna": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien.Mozarthouse02.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Georges Jansoone"
+ },
+ "Danube Island and the Old Danube": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Museum of Military History": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arsenal_Heeresgeschichtliches_Museum-DSC_7920w.jpg",
+  "license": "CC BY-SA 3.0 at",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "artist": "P e z i"
+ },
+ "Klosterneuburg Abbey": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift_(3).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Otto Wagner Church at Steinhof": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Penzing_(Wien)_-_Kirche_am_Steinhof_(2).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Kunsthistorisches Museum": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Manfred Werner - Tsui"
+ },
+ "Spanish Riding School": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spanish_Riding_School_Vienna.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "sparre"
+ },
+ "Heuriger evening at Mayer am Pfarrplatz": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_Heurigen-Lokal_2014_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Otto Domes"
+ },
+ "Vienna Boys' Choir at the Hofburg Chapel": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Hofburgkapelle.JPG",
+  "license": "CC BY-SA 3.0 at",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "artist": "C.Stadler/Bwag"
+ },
+ "Stadtpark and the Strauss Monument": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_Johann_Strauss,_Stadtpark,_Viena,_Austria,_2020-01-31,_DD_95.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "House of Music": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haus_der_Musik_-_Palais_Erzherzog_Karl_-_Innenhof_Wien2008.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Manfred Werner - Tsui"
+ },
+ "Spittelberg": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wien_Spittelberggasse.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Doris Antony, Berlin"
+ }
+}

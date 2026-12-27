@@ -34,7 +34,7 @@ BOOK_AHEAD = ("Required", "Recommended")
 # Hours that sound shut on Mondays: the item must then say so itself (closed_mon true or false),
 # because the "Open Mondays" filter trusts that field and not the wording.
 MONDAY_HINT = re.compile(r"closed (on )?mon|\b(tue|wed|thu|fri|sat|sun)[a-z]*-(sat|sun)", re.I)
-FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}\b")
+FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) 20\d{2}\b")
 SOON_DAYS = 14
 
 # Home page headings, in this order; a new country needs a line here (the build fails without it).

@@ -89,6 +89,14 @@ def test_retry_waits_as_long_as_the_server_asks(no_sleep):
     assert no_sleep == [30, 8]
 
 
+def test_a_wait_of_minutes_is_a_refusal_not_a_wait(no_sleep):
+    ex = OSError("429")
+    ex.headers = {"Retry-After": "600"}
+    with pytest.raises(RuntimeError, match="wider than 960px"):
+        fi.wait(ex, 0)
+    assert no_sleep == []
+
+
 def test_one_failed_download_does_not_stop_the_rest(monkeypatch, tmp_path):
     monkeypatch.setattr(fi, "ROOT", tmp_path)
     write_json(tmp_path / "content" / "x.json", {"items": [item(1, image="File:a.jpg"), item(2, image="File:b.jpg")]})

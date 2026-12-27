@@ -23,9 +23,13 @@ OK_LICENSE = re.compile(r"^(public domain|pd\b|cc0|cc by(-sa)? [0-9.]+|cc by(-sa
 
 
 def wait(ex, attempt):
-    """Back off before a retry: at least as long as a Retry-After header asks."""
+    """Back off before a retry: at least as long as a Retry-After header asks. Minutes means "not this
+    file" (the original of a photo under 960px wide), so give up on it instead."""
     asked = (getattr(ex, "headers", None) or {}).get("Retry-After", "")
-    time.sleep(max(2 ** attempt, int(asked) if asked.isdigit() else 0))
+    seconds = int(asked) if asked.isdigit() else 0
+    if seconds >= 300:
+        raise RuntimeError("refused; pick a photo wider than 960px") from ex
+    time.sleep(max(2 ** attempt, seconds))
 
 
 def api(host, **params):

@@ -346,7 +346,7 @@ def test_monday_closing_must_be_stated(b, fake_root, hours):
 def test_dated_facts_passed_and_due_soon():
     g = guide(quick=[["Note", "Works until 1 Mar 2027"]])
     g["items"][0].update(hours="Winter (to 28 Feb 2027) 9-16", price="€7 (since Jul 2026)")
-    g["items"][1].update(price="€22 from 1 Jan 2027")
+    g["items"][1].update(price="€22 from 1 Jan 2027", why="Named after the rising of 2 May 1808.")
 
     def due(d):
         return build.dated_facts([g], date.fromisoformat(d))
