@@ -232,7 +232,8 @@
    "price": "1-day, one-park ticket $104 to $224, depending on the date (2027 price)",
    "booking": "Recommended",
    "book_how": "Tickets are priced by date, and the cheapest days are the quiet ones. Check the official site for whether your ticket also needs a park reservation.",
-   "url": "https://disneyland.disney.go.com/en-ca/destinations/disneyland/"
+   "url": "https://disneyland.disney.go.com/en-ca/destinations/disneyland/",
+   "image": "File:Castle in bloom (2351687460).jpg"
   },
   {
    "name": "California Science Center",
@@ -320,7 +321,8 @@
    "hours": "Daily 8:00-21:00; stalls keep their own hours",
    "price": "Free to enter; food prices vary by stall",
    "booking": "Not needed",
-   "url": "https://grandcentralmarket.com"
+   "url": "https://grandcentralmarket.com",
+   "image": "File:Grand Central Market.jpg"
   },
   {
    "name": "Walt Disney Concert Hall",
@@ -731,7 +733,7 @@
    "tip": "Start at the Cahuenga Pass end and stop only where parking is allowed. The road is narrow and winding, so let faster locals pass.",
    "wiki": "Mulholland Drive",
    "closed_mon": false,
-   "image": "File:San Fernando Valley from Mulholland Dr.JPG",
+   "image": "File:Stone Canyon Reservoir.jpg",
    "address": "Mulholland Drive at Cahuenga Boulevard, Los Angeles, CA",
    "hours": "Road always open; a western section is closed to cars",
    "price": "Free",
@@ -785,7 +787,8 @@
    "address": "Sixth Street and Alexandria Avenue, Los Angeles, CA",
    "hours": "Always open; restaurants keep their own hours, many until late",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Wilshire Blvd in Koreatown.jpg"
   },
   {
    "name": "The Last Bookstore",

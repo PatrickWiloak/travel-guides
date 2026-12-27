@@ -327,5 +327,19 @@
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "artist": "Matthew T. Bradley"
+ },
+ "National Museum of Anthropology": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Antropolog%C3%ADa_-_Wiki_takes_Antropolog%C3%ADa_095.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Tepoztlán": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Camino_al_Tepozteco.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dacmexico"
  }
 }

@@ -62,7 +62,8 @@
    "price": "€25 adult from January 2027 (was €15), €2 ages 18-25, free under 18",
    "booking": "Required",
    "book_how": "Tickets are released in blocks of several months, about three months ahead; January to April 2027 went on sale in December 2026. Sold out? More are released online every Wednesday at 12:00 for the following week.",
-   "url": "https://cenacolovinciano.org/en/info/"
+   "url": "https://cenacolovinciano.org/en/info/",
+   "image": "File:\"The Last Supper\" by Leonardo da Vinci - Joy of Museums.jpg"
   },
   {
    "name": "Galleria Vittorio Emanuele II",
@@ -190,7 +191,8 @@
    "hours": "Visits Mon-Sat 10:00-12:00 and 14:30-18:00, Sun 15:00-17:00",
    "price": "Free; the treasury museum has its own ticket",
    "booking": "Not needed",
-   "url": "https://www.basilicasantambrogio.it/en/orari"
+   "url": "https://www.basilicasantambrogio.it/en/orari",
+   "image": "File:Sant'Ambrogio (Milan) - Atrium.jpg"
   },
   {
    "name": "Pinacoteca Ambrosiana",
@@ -382,7 +384,8 @@
    "hours": "Wed-Mon 10:00-18:00, last entry 17:30; closed Tuesdays and on some public holidays",
    "price": "€15 adult, €13 over 65 (2026 price)",
    "booking": "Not needed",
-   "url": "https://museopoldipezzoli.it/en/visit/info/"
+   "url": "https://museopoldipezzoli.it/en/visit/info/",
+   "image": "File:Piero Pollaiuolo 001.jpg"
   },
   {
    "name": "Santa Maria presso San Satiro",
@@ -428,7 +431,8 @@
    "hours": "Wed-Mon 9:00-1:15; closed Tuesdays (unconfirmed; check before you go)",
    "price": "Cocktails about €12 (check the menu)",
    "booking": "Not needed",
-   "url": "http://barbasso.com/main"
+   "url": "http://barbasso.com/main",
+   "image": "File:Negroni sbagliato.jpg"
   },
   {
    "name": "Bosco Verticale and Piazza Gae Aulenti",
@@ -569,7 +573,8 @@
    "address": "Piazza Santo Stefano, Milan",
    "hours": "About Mon-Fri 8:00-18:00, Sat 9:30-18:00; church Sun 9:30-12:00, ossuary closed Sundays (unconfirmed)",
    "price": "Free, donations welcome",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:San Bernardino ossuary 2.jpg"
   },
   {
    "name": "Gallerie d'Italia",
@@ -633,7 +638,8 @@
    "hours": "Tue-Sun 10:00-17:30, last entry 16:30; closed Mondays, 1 Jan, 1 May and 25 Dec",
    "price": "€8 adult (2026 price); free on the first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://www.gam-milano.com/it/organizza-la-tua-visita/orari-e-biglietti"
+   "url": "https://www.gam-milano.com/it/organizza-la-tua-visita/orari-e-biglietti",
+   "image": "File:Milano - Villa Reale - facciata sud - 08.jpg"
   },
   {
    "name": "Pirelli HangarBicocca",
