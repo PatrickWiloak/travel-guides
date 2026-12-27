@@ -61,7 +61,8 @@
    "hours": "Gardens: daily 5:00-24:00. National Orchid Garden: daily 8:30-19:00, last entry 18:00",
    "price": "Free; National Orchid Garden SGD 15 (SGD 5 for residents)",
    "booking": "Not needed",
-   "url": "https://sbg.nparks.gov.sg/attractions/national-orchid-garden/"
+   "url": "https://sbg.nparks.gov.sg/attractions/national-orchid-garden/",
+   "image": "File:Bandstand, Singapore Botanic Gardens - 20060805.jpg"
   },
   {
    "name": "Maxwell Food Centre",
@@ -172,7 +173,8 @@
    "address": "Bussorah Street, Singapore",
    "hours": "Always open; shops and cafes keep their own hours",
    "price": "Free to walk",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Kampong Glam Bussorah Pedestrian Mall (Night).jpg"
   },
   {
    "name": "Merlion Park",
@@ -252,7 +254,8 @@
    "hours": "Rain Vortex: daily 10:00-22:00, with evening light shows (20:00, 21:00 and 22:00 at last check)",
    "price": "Free to enter; attractions in the Canopy Park are ticketed, price unconfirmed, check the site",
    "booking": "Not needed",
-   "url": "https://www.jewelchangiairport.com/en/attractions/rain-vortex.html"
+   "url": "https://www.jewelchangiairport.com/en/attractions/rain-vortex.html",
+   "image": "File:JewelSingaporeVortex1.jpg"
   },
   {
    "name": "Lau Pa Sat and Satay Street",
@@ -284,7 +287,8 @@
    "hours": "Visitors: Sat-Thu 10:00-12:00 and 14:00-16:00; closed to visitors on Fridays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://sultanmosque.sg/visitors-info"
+   "url": "https://sultanmosque.sg/visitors-info",
+   "image": "File:Aerial shot of Masjid Sultan - 20250628 - RSKY.jpg"
   },
   {
    "name": "Pulau Ubin",
@@ -300,7 +304,8 @@
    "hours": "Boats run from about 6:00 to 19:00, leaving when full",
    "price": "Boat about SGD 4 each way, plus about SGD 2 for a bicycle; have cash ready. Chek Jawa is free",
    "booking": "Not needed",
-   "url": "https://www.nparks.gov.sg/pulau-ubin/visit/directions-and-map"
+   "url": "https://www.nparks.gov.sg/pulau-ubin/visit/directions-and-map",
+   "image": "File:Pulau Ubin cycle hire.jpg"
   },
   {
    "name": "Singapore River and Clarke Quay",
@@ -316,7 +321,8 @@
    "hours": "Always open; river cruises daily until about 21:00-22:00, first departures vary by jetty",
    "price": "Free to walk; river cruise SGD 28 (2026 price)",
    "booking": "Not needed",
-   "url": "https://rivercruise.com.sg/river-cruise/"
+   "url": "https://rivercruise.com.sg/river-cruise/",
+   "image": "File:CQ @ Clarke Quay April 2024.jpg"
   },
   {
    "name": "Southern Ridges and Henderson Waves",
@@ -332,7 +338,8 @@
    "hours": "Always open; the elevated boardwalk 7:00-19:00",
    "price": "Open public trail; NParks lists no entry fee",
    "booking": "Not needed",
-   "url": "https://www.nparks.gov.sg/visit/parks/telok-blangah-hill-park/special-features/henderson-waves"
+   "url": "https://www.nparks.gov.sg/visit/parks/telok-blangah-hill-park/special-features/henderson-waves",
+   "image": "File:Singapore Southern Ridges Henderson Waves 15.jpg"
   },
   {
    "name": "Raffles Hotel and the Long Bar",
@@ -410,7 +417,7 @@
    "tip": "Find the Singapore Stone, a national treasure dated to between the 10th and 14th centuries. The Life in Singapore galleries upstairs are due back in early 2027, so check if they are open.",
    "wiki": "National Museum of Singapore",
    "closed_mon": false,
-   "image": "File:National Museum of Singapore 3, Dec 06.JPG",
+   "image": "File:2016 Singapur, Museum Planning Area, Narodowe Muzeum Singapuru (02).jpg",
    "address": "93 Stamford Road, Singapore 178897",
    "hours": "Daily 10:00-19:00, last admission 18:30",
    "price": "SGD 24 (foreign visitors, 2026 price)",
@@ -431,7 +438,8 @@
    "hours": "Daily about 5:30-12:00 and 16:00-21:00; sources differ on the midday closing time (unconfirmed; check before you go)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.timeout.com/singapore/things-to-do/sri-veeramakaliamman-temple"
+   "url": "https://www.timeout.com/singapore/things-to-do/sri-veeramakaliamman-temple",
+   "image": "File:Sri Veeramakaliamman Temple.jpg"
   },
   {
    "name": "Fort Canning Park",
@@ -447,7 +455,8 @@
    "hours": "Park: always open. Heritage Gallery: daily 10:00-18:00, closed the last Monday of the month. Spice Gallery: daily 7:00-19:00",
    "price": "Free, including the Heritage Gallery and Spice Gallery",
    "booking": "Not needed",
-   "url": "https://www.nparks.gov.sg/visit/parks/park-detail/fort-canning-park"
+   "url": "https://www.nparks.gov.sg/visit/parks/park-detail/fort-canning-park",
+   "image": "File:Escalators leading to Fort Canning Hill, Singapore - 20100327.jpg"
   },
   {
    "name": "Peranakan Museum",
@@ -506,7 +515,7 @@
    "tip": "The bridge is one-way and shut on Mondays, except public holidays. Start early with plenty of water, and keep food out of sight of the monkeys.",
    "wiki": "Central Catchment Nature Reserve",
    "closed_mon": true,
-   "image": "File:Mcritchie suspbridge3.JPG",
+   "image": "File:HSBC TreeTop Walk 2012 1012.jpg",
    "address": "MacRitchie Reservoir, Singapore",
    "hours": "TreeTop Walk: Tue-Fri 9:00-17:00, Sat-Sun and public holidays 8:30-17:00, last entry 16:45; closed Mondays except public holidays. Reserve: daily 7:00-19:00. The Casuarina entrance is closed until 31 Mar 2027",
    "price": "Free",
@@ -528,7 +537,8 @@
    "price": "SGD 49 (non-resident adult, 2026 price)",
    "booking": "Recommended",
    "book_how": "Buy online before you travel out to Mandai. If you will also see the zoo or River Wonders, compare the multi-park tickets.",
-   "url": "https://www.mandai.com/en/tickets-and-passes/multi-park-admission.html"
+   "url": "https://www.mandai.com/en/tickets-and-passes/multi-park-admission.html",
+   "image": "File:1 bird paradise 2025 black-capped lory.jpg"
   },
   {
    "name": "Ya Kun Kaya Toast",
@@ -561,7 +571,8 @@
    "price": "SGD 83-89 depending on the date (2026 prices)",
    "booking": "Recommended",
    "book_how": "Tickets are tied to a date and cost more on peak days, so choose the day first. Check the opening hours for that date before you buy.",
-   "url": "https://www.rwsentosa.com/en/play/universal-studios-singapore/tickets"
+   "url": "https://www.rwsentosa.com/en/play/universal-studios-singapore/tickets",
+   "image": "File:Battlestar Galactica Human vs Cylon - nested tracks.jpg"
   },
   {
    "name": "Sri Mariamman Temple",
@@ -593,7 +604,8 @@
    "hours": "Tue-Sun 9:30-17:30, last admission 17:00; closed Mondays except public holidays",
    "price": "SGD 9 (tourists and foreign residents); cashless payment only",
    "booking": "Not needed",
-   "url": "https://www.heritage.sg/changichapelmuseum/visit/visitor-information"
+   "url": "https://www.heritage.sg/changichapelmuseum/visit/visitor-information",
+   "image": "File:POW chapel at Changi Prison.jpg"
   },
   {
    "name": "River Wonders",
@@ -610,7 +622,8 @@
    "price": "SGD 43 (non-resident adult, 2026 price)",
    "booking": "Recommended",
    "book_how": "Buy online before you travel out to Mandai, and compare the multi-park tickets if you will also see the zoo next door.",
-   "url": "https://cn.mandai.com/en/tickets-and-passes/single-attractions/river-wonders.html"
+   "url": "https://cn.mandai.com/en/tickets-and-passes/single-attractions/river-wonders.html",
+   "image": "File:Giant panda Jia Jia (cropped).jpg"
   },
   {
    "name": "Singapore Oceanarium",
@@ -627,7 +640,8 @@
    "price": "SGD 55 (2026 price)",
    "booking": "Recommended",
    "book_how": "Timed entry applies in peak periods, so book a slot ahead for weekends and school holidays. Check the hours for your date, as the aquarium sometimes shuts early.",
-   "url": "https://www.singaporeoceanarium.com/en/visit.html"
+   "url": "https://www.singaporeoceanarium.com/en/visit.html",
+   "image": "File:Open Ocean, S.E.A. Aquarium, Marine Life Park, Resorts World Sentosa, Singapore - 20130105-08.JPG"
   },
   {
    "name": "Fort Siloso",
@@ -659,7 +673,8 @@
    "hours": "Daily 10:00-22:00, last admission 21:30; it closed for maintenance for several weeks in spring 2026, so check your dates",
    "price": "SGD 40 (check the site)",
    "booking": "Not needed",
-   "url": "https://www.singaporeflyer.com/"
+   "url": "https://www.singaporeflyer.com/",
+   "image": "File:Singapore Flyer Viewed From Gardens by the Bay.jpg"
   },
   {
    "name": "Tiong Bahru",
@@ -686,7 +701,7 @@
    "tip": "Bring all your food and water, and check the last ferry back before you set off. Boats have been landing on the Lazarus side during repairs to the St John's jetty.",
    "wiki": "Lazarus Island",
    "closed_mon": false,
-   "image": "File:Aerial panorama of Singapore facing the Singapore skyline.jpg",
+   "image": "File:Lazarus Island Beach (2023).jpg",
    "address": "Marina South Pier, Singapore",
    "hours": "Ferries run daily to a timetable that changes; check the operator before you go",
    "price": "Return ferry from SGD 15",
@@ -708,7 +723,8 @@
    "hours": "Daily 9:00-21:00; may close for special events",
    "price": "SGD 6",
    "booking": "Not needed",
-   "url": "https://VisitSingapore.com/see-do-singapore/architecture/modern/pinnacle-at-duxton/"
+   "url": "https://VisitSingapore.com/see-do-singapore/architecture/modern/pinnacle-at-duxton/",
+   "image": "File:The Pinnacle@Duxton.jpg"
   },
   {
    "name": "Hell's Museum at Haw Par Villa",
@@ -740,7 +756,8 @@
    "hours": "Daily 7:00-19:00, last entry 18:30. Part of the Eagle Point boardwalk is closed until 28 Feb 2027",
    "price": "Free for self-guided walks",
    "booking": "Not needed",
-   "url": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+   "url": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+   "image": "File:Sungei Buloh Wetland Reserve 202408.jpg"
   },
   {
    "name": "Orchard Road",
@@ -836,7 +853,8 @@
    "hours": "No official visiting hours; go in daylight (unconfirmed; check before you go)",
    "price": "Free to walk; guided walks cost extra, price unconfirmed",
    "booking": "Not needed",
-   "url": "https://www.klook.com/activity/175690-kampong-lorong-buangkok-singapore-last-kampong"
+   "url": "https://www.klook.com/activity/175690-kampong-lorong-buangkok-singapore-last-kampong",
+   "image": "File:Kampong Lorong Buangkok, 2026 15.jpg"
   }
  ],
  "plans": [

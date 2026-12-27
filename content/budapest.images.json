@@ -313,5 +313,33 @@
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "artist": "Marc Ryckaert (MJJR)"
+ },
+ "Danube evening cruise": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Danubian_structure.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "TheSaturnLover"
+ },
+ "Hospital in the Rock": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:III._sz._k%C3%B3rterem.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Hospital in the Rock Marketing"
+ },
+ "Children's Railway": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Children%27s_railway,_Budapest_at_winter_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Antissimo"
+ },
+ "Andrássy Avenue": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Andr%C3%A1ssy_%C3%BAt,_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christo"
  }
 }

@@ -1,0 +1,272 @@
+[
+ {
+  "n": 26,
+  "name": "Estate Argyros",
+  "address": "Episkopi Gonia, 847 00 Santorini",
+  "hours": "Open all year except national holidays; tour times vary, so check the booking page",
+  "price": "Four-wine tasting about €15 on an older listing (check the site)",
+  "booking": "Recommended",
+  "book_how": "Choose a tour on the winery's booking page: 45 minutes with four wines, or 75 minutes with six. You can turn up without a reservation, but may not find a place.",
+  "url": "https://estateargyros.com/tour/",
+  "source": "https://estateargyros.com/faq/ ; https://estateargyros.com/tour/estate-argyros-welcome/ ; https://santorinidave.com/estate-argyros-winery-santorini",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Akrotiri Lighthouse",
+  "address": "Akrotiri Lighthouse (Faros), Akrotiri, Santorini",
+  "hours": "Grounds always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Akrotiri_Lighthouse",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Vlychada Beach",
+  "address": "Vlychada Beach, Vlychada, Santorini",
+  "hours": "Always open",
+  "price": "Free; sunbeds cost extra",
+  "booking": "Not needed",
+  "source": "https://www.greeka.com/cyclades/santorini/beaches/vlychada/ ; https://santorinidave.com/best-beaches-santorini",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Tomato Industrial Museum",
+  "address": "Vlychada, 847 00 Santorini",
+  "hours": "2026 season from 7 Apr: Tue-Sun 10:00-18:00; closed Mondays. Winter and 2027 dates unconfirmed, check the site",
+  "price": "€12 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.tomatomuseum.gr/",
+  "source": "https://www.tomatomuseum.gr/?p=15496 ; https://www.tomatomuseum.gr/?p=15413 ; https://www.tomatomuseum.gr/?p=15247",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Venetsanos Winery",
+  "address": "Above Athinios port, Megalochori, Santorini",
+  "hours": "Daily 11:00-20:00, last pour 18:30; sunset terrace May-Sep 18:00-22:00; shorter in winter",
+  "price": "Tasting €35-44; in winter four wines €25 or six €30 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book online at least 48 hours ahead, as it is often full. For a place sooner than that, phone the winery.",
+  "url": "https://venetsanoswinery.com/",
+  "source": "https://venetsanoswinery.com/faq/ ; https://venetsanoswinery.com/contact/ ; https://venetsanoswinery.com/book-now/winter-wine-tasting-4-wines/ ; https://venetsanoswinery.com/book-now/winter-wine-tasting-6-wines/",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Firostefani",
+  "address": "Firostefani square, Firostefani, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/best-places-santorini ; https://en.wikipedia.org/wiki/Fira",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Panagia Episkopi",
+  "address": "Mesa Gonia (Episkopi Gonia), Santorini",
+  "hours": "Reported daily 10:00-12:00 and 14:00-17:00; check locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/santorini-panagia-episkopi ; https://en.wikipedia.org/wiki/Panagia_Episkopi",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Cinema Kamari",
+  "address": "Main road at the entrance to Kamari, Santorini",
+  "hours": "Summer nights, film at about 21:30; season dates unconfirmed, check locally",
+  "price": "About €10, cash only (check the site)",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/open-air-cinema-santorini ; https://www.jet2holidays.com/things-to-do/santorini/open-air-cinema-kamari",
+  "confidence": "low"
+ },
+ {
+  "n": 34,
+  "name": "Armeni Bay",
+  "address": "Armeni Bay, Oia, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Oia,_Greece ; https://www.opentable.com/r/armeni-fish-taverna-oia?lang=it",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Naval Maritime Museum",
+  "address": "Oia, 847 02 Santorini",
+  "hours": "Unconfirmed: daily 10:00-18:00 in one report, 10:00-14:00 and 17:00-20:00 with Tuesdays closed in older ones; check before you go",
+  "price": "About €3-6 (check the site)",
+  "booking": "Not needed",
+  "url": "https://santorini.gr/museums/maritime-museum-of-oia/",
+  "source": "https://www.santorinisecrets.com/places/naval-maritime-museum/ ; https://santorini.gr/museums/maritime-museum-of-oia/ ; https://santorinidave.com/santorini-maritime-museum",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Metaxi Mas",
+  "address": "Beside Agios Charalambos church, Exo Gonia, Santorini",
+  "hours": "Reported daily from 14:30 to about 23:00; check the site",
+  "price": "Mains were about €12-15 in 2019 and have likely risen (check the site)",
+  "booking": "Recommended",
+  "book_how": "Phone +30 22860 31323 between 12:00 and 23:00. If dinner is full, ask for a late lunch.",
+  "url": "https://santorini-metaximas.gr/en",
+  "source": "https://santorini-metaximas.gr/en ; https://www.willflyforfood.net/metaxi-mas-the-best-restaurant-in-santorini-according-to-locals/ ; https://tableagent.com/north-aegean/metaxi-mas-santorini/",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Atlantis Books",
+  "address": "Nomikos Cultural Centre, Firostefani, 847 00 Santorini",
+  "hours": "Every day; about 10:00-22:00 in summer and noon to sunset in winter, but hours vary",
+  "price": "Free to look around",
+  "booking": "Not needed",
+  "url": "https://atlantisbooks.org/",
+  "source": "https://atlantisbooks.org/contact/ ; https://atlantisbooks.org/home/opening-hours/ ; https://santorinidave.com/atlantis-books",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Orthodox Metropolitan Cathedral",
+  "address": "Cathedral of Ypapanti, Fira, Santorini",
+  "hours": "Unconfirmed, check locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Fira ; https://en.wikipedia.org/wiki/Museum_of_Prehistoric_Thera",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Catholic Cathedral of St. John the Baptist",
+  "address": "Catholic quarter, Fira, Santorini",
+  "hours": "Unconfirmed, check locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/St._John_the_Baptist_Cathedral,_Santorini ; https://greeka.com/cyclades/santorini/sightseeing/fira-santorini-catholic-cathedral",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Archaeological Museum of Thera",
+  "address": "Fira, 847 00 Santorini (near the cable car)",
+  "hours": "Tue-Sun 8:30-15:30, and to 21:00 on Saturdays in summer; closed Mondays",
+  "price": "€10 adult, €5 reduced (2026 price)",
+  "booking": "Not needed",
+  "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-thira/",
+  "source": "https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-thira/ ; https://www.hh.gr/en/destinations/thera-museum/ ; https://www.yahoo.com/news/iconic-thera-statue-returns-home-121609988.html",
+  "confidence": "high"
+ },
+ {
+  "n": 41,
+  "name": "Lucky's Souvlakis",
+  "address": "Near the main bus station, Fira, Santorini",
+  "hours": "Reported daily from about 11:30 to 23:00",
+  "price": "Two gyros, fries and a drink about €16 in one review (check on site)",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/santorini-restaurant-luckys ; https://www3.santorini-view.com/restaurants/luckys-souvlakis ; https://wanderlog.com/place/details/523681",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Akrotiri Village and Castle",
+  "address": "Castle of Akrotiri, Akrotiri village, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Akrotiri,_Santorini ; https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Santorini Brewing Company",
+  "address": "Mesa Gonia, 847 00 Santorini",
+  "hours": "Summer Mon-Sat about 11:30-17:00; Nov-Apr Mon-Fri 12:00-16:00; closed Sundays",
+  "price": "Free to visit the shop; tasting price unconfirmed, ask when you arrive",
+  "booking": "Not needed",
+  "url": "https://www.santorinibrewingcompany.gr/home",
+  "source": "https://www.santorinibrewingcompany.gr/contact ; https://www.santorinibrewingcompany.gr/the-brewery ; https://santorinidave.com/santorini-donkey-brewery",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "The Cave of Nikolas",
+  "address": "Akrotiri Beach, Akrotiri, Santorini",
+  "hours": "Daily 13:00-23:00 in season, about late March to the end of October",
+  "price": "Seafood platter for two €40; fresh fish by weight (check the site)",
+  "booking": "Not needed",
+  "url": "https://nikolascave.gr/seafood-restaurant-menu/",
+  "source": "https://nikolascave.gr/seafood-restaurant-menu/ ; https://nikolascave.gr/seafood-restaurant-santorini/ ; https://santorinidave.com/santorini-restaurant-cave-nikolas ; https://www.greekgastronomyguide.gr/en/item/spilia-tou-nikola-cave-santorini/",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Koloumbos Beach",
+  "address": "Koloumbos Beach, east of Oia, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/best-beaches-santorini ; https://en.wikipedia.org/wiki/Kolumbo",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Sea Kayaking off Akrotiri",
+  "address": "Akrotiri, Santorini (meeting point given when you book)",
+  "hours": "Trips by arrangement, about 3-5 hours, if the sea allows",
+  "price": "From €115 per person (check the site)",
+  "booking": "Required",
+  "book_how": "Groups are small and trips need a reservation. Ask the operator what happens if wind cancels, and keep a spare day.",
+  "url": "https://www.santoriniseakayak.com/",
+  "source": "https://www.santoriniseakayak.com/ ; https://www.santoriniseakayak.com/tours.html ; https://www.expedia.co.uk/things-to-do/santorini-south-discovery-introduction-to-sea-kayaking.a44513309.activity-details",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Day Trip to Folegandros",
+  "address": "Athinios ferry port, Santorini",
+  "hours": "Ferries 45 min to 3 h; not every day, and few in winter",
+  "price": "Fares from €7 each way, about $32 on average (check the site)",
+  "booking": "Recommended",
+  "book_how": "Fast boats fill first in summer, so book a few weeks ahead. Buy both directions together to be sure of a way back.",
+  "source": "https://www.ferryhopper.com/en/ferry-routes/direct/santorini-folegandros ; https://www.directferries.com/thira_folegandros_ferry.htm",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Day Trip to Naxos",
+  "address": "Athinios ferry port, Santorini",
+  "hours": "Several ferries a day in season, 1 h 10 min to 2 h; fewer in winter",
+  "price": "About €31.50 by regular ferry or €69 by fast boat, each way (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book both directions ahead in summer. If the fast boats are full, the regular ferry takes about two hours and costs less.",
+  "url": "https://www.ferryhopper.com/en/ferry-routes/direct/santorini-to-naxos",
+  "source": "https://www.ferryhopper.com/en/ferry-routes/direct/santorini-to-naxos ; https://www.directferries.com/thira_naxos_ferry.htm",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Day Trip to Paros",
+  "address": "Athinios ferry port, Santorini",
+  "hours": "Up to six ferries a day, 2 to 4 h; fewer in winter",
+  "price": "Fares from about $16 each way; fast boats cost more (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book both directions ahead in summer, and take a fast boat if you want to be back the same day.",
+  "url": "https://www.omio.com/ferries/santorini/paros-mazx8",
+  "source": "https://www.omio.com/ferries/santorini/paros-mazx8",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Day Trip to Anafi",
+  "address": "Athinios ferry port, Santorini",
+  "hours": "About 8 ferries a week in summer and 2 from October to May; 45 min to 1 h 20 min",
+  "price": "Fares from €7 each way, about $32 on average (check the site)",
+  "booking": "Recommended",
+  "book_how": "With so few sailings, fix the ferries first and book a room to match them.",
+  "source": "https://www.ferryscanner.com/en/ferry-routes/ferry-santorini-anafi ; https://www.directferries.com/thira_anafi_ferry.htm",
+  "confidence": "low"
+ }
+]

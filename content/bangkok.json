@@ -44,7 +44,8 @@
    "hours": "Daily 8:30-16:30, tickets sold to 15:30 (sources differ on the closing time); it can close for royal ceremonies",
    "price": "THB 500 for foreign visitors (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.royalgrandpalace.th/en/home"
+   "url": "https://www.royalgrandpalace.th/en/home",
+   "image": "File:(2019) พระบรมหาราชวัง Photographed by Peak Hora-231.jpg"
   },
   {
    "name": "Wat Pho",
@@ -489,7 +490,8 @@
    "address": "Or Tor Kor Market, Kamphaeng Phet MRT station, Chatuchak, Bangkok",
    "hours": "Daily, about 6:00-20:00 (from an older guide); quiet by late afternoon (unconfirmed; check before you go)",
    "price": "Free to enter; you pay per dish",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Persimmon (Diospyros kaki) in Thailand.jpg"
   },
   {
    "name": "Bang Krachao",
@@ -504,7 +506,8 @@
    "address": "Khlong Toei Nok Pier, Khlong Toei, Bangkok",
    "hours": "Always open; ferries about 6:00-20:00",
    "price": "Ferry about THB 10-20 each way; bicycle about THB 50 an hour or 100 a day (check on the spot)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Suan Sri Nakhon Khuenkhan 2.jpg"
   },
   {
    "name": "Khlong Lat Mayom Floating Market",
@@ -597,7 +600,8 @@
    "hours": "Daily 10:00-22:00",
    "price": "Free; the boat from Sathorn pier is about THB 8-12",
    "booking": "Not needed",
-   "url": "https://www.iconsiam.com"
+   "url": "https://www.iconsiam.com",
+   "image": "File:Iconsiam at Night (II).jpg"
   },
   {
    "name": "MOCA Bangkok",
@@ -690,7 +694,8 @@
    "address": "Si Lom Road at Rama IV Road, Bang Rak, Bangkok",
    "hours": "Roof park daily 6:00-22:00",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dusit Central Park 01.JPG"
   },
   {
    "name": "Museum Siam",
@@ -783,7 +788,8 @@
    "address": "Ko Kret, Pak Kret, Nonthaburi",
    "hours": "Always open",
    "price": "Free to visit; small fares for the ferry and a rented bicycle",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ko Kret, Pak Kret District, Nonthaburi 11120, Thailand - panoramio (10).jpg"
   },
   {
    "name": "Afternoon tea at the Mandarin Oriental",

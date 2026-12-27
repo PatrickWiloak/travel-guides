@@ -1,1 +1,352 @@
-{}
+{
+ "Grand Palace": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87_Photographed_by_Peak_Hora-231.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PEAK99"
+ },
+ "Wat Pho": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mastertongapollo"
+ },
+ "Wat Arun": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mastertongapollo"
+ },
+ "Chinatown and Yaowarat Road": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yaowarat_at_night_(32455695783).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ninara from Helsinki, Finland"
+ },
+ "Chatuchak Weekend Market": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Azreey"
+ },
+ "Jim Thompson House": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Don Ramey Logan"
+ },
+ "Wat Saket (Golden Mount)": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:0000009_-_Wat_Sraket_Rajavaravihara_004.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Preecha.MJ"
+ },
+ "Chao Phraya Express Boat": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lunch_at_Rongros,_Bangkok_(Jan_2021)_-_img_05.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Ayutthaya": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya_Thailand_2004.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Evilarry"
+ },
+ "Wat Traimit": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Noppetch"
+ },
+ "Thonburi canals by longtail boat": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(29).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "กสิณธร ราชโอรส"
+ },
+ "Bangkok National Museum": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Siwamok_Phiman_Hall_at_Noon.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Supanut Arunoprayote"
+ },
+ "Muay Thai at Rajadamnern Stadium": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:RajInfront.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Mynameisfootlong"
+ },
+ "Wat Suthat and the Giant Swing": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PEAK99"
+ },
+ "Lumphini Park": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lumphini_Park.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Terence Ong"
+ },
+ "Talat Noi": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Pad thai at Thipsamai": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Takeaway"
+ },
+ "Pak Khlong Talat (Flower Market)": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Flowermarket.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "eric molina from San Francisco, United States"
+ },
+ "King Power Mahanakhon SkyWalk": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MahaNakhon_by_kylehase.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Kyle Hasegawa"
+ },
+ "Wat Benchamabophit (Marble Temple)": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wat_Benjamabophit1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kriengsak Jirasirirojanakorn"
+ },
+ "Loha Prasat (Wat Ratchanatdaram)": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wat_Ratchanatdaram-03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Z3144228"
+ },
+ "Khao San Road": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_Bangkok,_Dystrykt_Phra_Nakhon,_Ulica_Khaosan_(08).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marcin Konsek"
+ },
+ "Erawan Shrine": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Erawan_statue_restored.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Lerdsuwa"
+ },
+ "Wat Paknam": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "กสิณธร ราชโอรส"
+ },
+ "Benjakitti Park": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Benjakitti_Forest_Park_(I).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "Jay Fai": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jay_Fai,_bangkok_20180406.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sais.isa"
+ },
+ "Ancient City (Muang Boran)": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City,Samutprakan_(94).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "กสิณธร ราชโอรส"
+ },
+ "Erawan Museum": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Erawan_museum-001.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ddalbiez"
+ },
+ "Bang Krachao": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Suan_Sri_Nakhon_Khuenkhan_2.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "HAH"
+ },
+ "Khlong Lat Mayom Floating Market": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dharmadana"
+ },
+ "Maeklong Railway Market": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Talad_Rom_Hoop_(II).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "Amphawa Floating Market": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amphawa1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marida1996"
+ },
+ "National Museum of Royal Barges": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Asura_Vayuphak_Barge.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "S.narongphan"
+ },
+ "Kudi Chin and Santa Cruz Church": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santacruise_Church,_BKK_(IV).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "MOCA Bangkok": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Contemporary_Art_(MOCA),_Bangkok,_Thailand_-_20161201-05.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Smuconlaw"
+ },
+ "Bangkok Art and Culture Centre": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BKK_Art_and_Culture_Centre_(II).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "Mango sticky rice at K. Panich": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Dennis Wong from Hong Kong, Hong Kong"
+ },
+ "Boat noodles at Victory Monument": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boat_noodles.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Flickr user Alpha"
+ },
+ "Khlong Saen Saep canal boat": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Khlong_San_Sab_Ferry.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Museum Siam": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_Siam_20250825.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "Sri Maha Mariamman Temple": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sri_Maha_Mariamman_Koyil_Bangkok_(Wat_Khaek_Silom)_2019_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Bridge over the River Kwai": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai_-_tourist_plaza.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PumpkinSky"
+ },
+ "Siriraj Medical Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Siriraj_Bimuksthan_Museum_2023_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Athikhun.suw"
+ },
+ "Wat Ratchabophit": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%B5%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%81%E0%B8%A7%E0%B9%89%E0%B8%B2%E0%B8%87.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mastertongapollo"
+ },
+ "Ko Kret": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kho-kret-Thailand.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "No machine-readable author provided. LigerCommon assumed (based on copyright claims)."
+ },
+ "Afternoon tea at the Mandarin Oriental": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Bangkok_Bang_Rak.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Wat Bowonniwet": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%A7%E0%B8%A3%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A31.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mastertongapollo"
+ },
+ "Or Tor Kor Market": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Persimmon_(Diospyros_kaki)_in_Thailand.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Susan Slater"
+ },
+ "Iconsiam": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iconsiam_at_Night_(II).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Supanut Arunoprayote"
+ },
+ "Dusit Central Park": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dusit_Central_Park_01.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Abasaa"
+ }
+}

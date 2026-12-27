@@ -1,0 +1,267 @@
+[
+ {
+  "n": 1,
+  "name": "Oia",
+  "address": "Nikolaou Nomikou street, Oia, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Oia,_Greece",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Akrotiri Archaeological Site",
+  "address": "Akrotiri, 847 00 Santorini",
+  "hours": "1 Apr-31 Aug daily 8:00-20:00, but Mon and Thu 8:30-15:30; closes earlier in Sep and Oct. 1 Nov-31 Mar 8:30-15:30, closed Tuesdays. Last entry 20 min before closing",
+  "price": "€20 adult, €10 reduced (2026 price); free on set days",
+  "booking": "Recommended",
+  "book_how": "The state sells tickets online through Hellenic Heritage. If you have no ticket, avoid the middle of the day, when cruise groups come.",
+  "url": "https://www.hh.gr/en/destinations/akrotiri-thera/",
+  "source": "https://www.hh.gr/en/destinations/akrotiri-thera/ ; https://cyclades.culture.gov.gr/en/location/the-archaeological-site-of-akrotiri-of-thera/ ; https://tickets.hh.gr/en/venues/akrotiri-thera-tickets",
+  "confidence": "high"
+ },
+ {
+  "n": 3,
+  "name": "Walk from Fira to Oia",
+  "address": "Orthodox Metropolitan Cathedral, Fira, Santorini",
+  "hours": "Always open",
+  "price": "Free; the bus back is about €2-3 (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.thecommonwanderer.com/blog/fira-to-oia-hike-guide ; https://santorinidave.com/fira-oia-hike ; https://www.rome2rio.com/s/Fira/Oía",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Nea Kameni Volcano",
+  "address": "Old Port of Fira (Gialos), Santorini",
+  "hours": "Boat trips mainly from spring to October; times vary by operator. Few run in winter",
+  "price": "Shared boat trips about €48 (check the site), plus about €5 park fee",
+  "booking": "Recommended",
+  "book_how": "Reserve a day or more ahead in summer. Check which port the boat leaves from, and whether the park fee and the cable car are included.",
+  "url": "https://santorinivolcano.gr/",
+  "source": "https://www.klook.com/en-IN/activity/165180-volcano-and-hot-springs-boat-tour-in-santorini/ ; https://thetourguy.com/tours/santorini/volcano-cruise-nea-kameni-hike-and-hot-springs-swim ; https://santorinidave.com/santorini-volcano-boat-tours",
+  "confidence": "low"
+ },
+ {
+  "n": 5,
+  "name": "Fira",
+  "address": "Plateia Theotokopoulou, Fira, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Fira",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Caldera Cruise by Catamaran",
+  "address": "Vlychada Marina, Santorini (some boats leave from Ammoudi Bay)",
+  "hours": "Day and sunset trips, about 5 hours; few in winter",
+  "price": "Shared catamaran from €125 per person, up to €190 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Shared trips take small groups, so book before you travel in summer. If sunset is full, take a day trip on the same kind of boat.",
+  "url": "https://santorinisailing.com/",
+  "source": "https://santorinisailing.com/blog/santorini-catamaran-tour-guide/ ; https://santorinisailing.com/semi-private-tours/triton-semi-private/ ; https://spiridakossailingcruises.travelotopos.com/s/6/1",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Skaros Rock",
+  "address": "Skaros Rock path, Imerovigli, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Skaros",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Ancient Thera",
+  "address": "Mesa Vouno, Kamari, Santorini",
+  "hours": "1 Apr-31 Oct Thu-Tue 8:30-15:30, closed Wednesdays. Nov and Mar Fri-Sun 8:30-15:30, closed Mon-Thu. Dec-Feb by appointment only",
+  "price": "€10 adult, €5 reduced (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hh.gr/en/destinations/ancient-thera/",
+  "source": "https://www.hh.gr/en/destinations/ancient-thera/ ; https://cyclades.culture.gov.gr/en/location/the-archaeological-site-of-ancient-thera/",
+  "confidence": "high"
+ },
+ {
+  "n": 9,
+  "name": "Museum of Prehistoric Thera",
+  "address": "Fira, 847 00 Santorini",
+  "hours": "Wed-Mon 8:30-15:30, last entry 20 min before closing; closed Tuesdays",
+  "price": "€10 adult, €5 reduced (2026 price)",
+  "booking": "Not needed",
+  "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/",
+  "source": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/ ; https://www.hh.gr/en/destinations/prehistoric-thera-museum/",
+  "confidence": "high"
+ },
+ {
+  "n": 10,
+  "name": "Pyrgos",
+  "address": "Main square, Pyrgos Kallistis, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Pyrgos_Kallistis",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Ammoudi Bay",
+  "address": "Ammoudi Bay, Oia, Santorini",
+  "hours": "Always open; the tavernas keep their own hours and season",
+  "price": "Free to visit; fish is sold by weight, so ask first",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Oia,_Greece ; https://www.euronews.com/travel/2026/04/29/santorini-announces-new-restrictions-after-scientists-flagged-volcanic-activity ; https://greektriplanner.me/blog/best-restaurants-in-santorini",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Red Beach",
+  "address": "Red Beach, Akrotiri, Santorini",
+  "hours": "Entry to the beach is banned by the municipality because of rockfalls; view it from the path or a boat. Check for changes",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Red_Beach_(Santorini) ; https://www.odigostoupoliti.eu/apagorefsi-prosvasis-se-perioches-kai-paralies-tis-santorinis/amp/ ; https://en.protothema.gr/2025/02/04/santorinis-red-beach-closed-pieces-of-rocks-fell-due-to-the-earthquakes",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Santo Wines",
+  "address": "Pyrgos, 847 00 Santorini",
+  "hours": "Restaurant daily 14:30-22:30; tasting hours change with the season, so check the site",
+  "price": "Cellar tour with six wines and snacks €54; front-row tables from €30 deposit per person (check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve online or by phone. First-row tables need a minimum fee paid when you book, and a table is held for two hours. You lose it if you are more than 20 minutes late.",
+  "url": "https://santowines.gr/book-online",
+  "source": "https://santowines.gr/component/virtuemart/reservation-prods/predefined-cat/tour-and-6-wine-flight-paired-with-small-variety-detail ; https://santowines.gr/food-and-wine-service ; https://santowines.gr/images/BOOKING-POLICY-TERMS-CONDITIONS-AND-CANCELLATION-POLICY.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Oia Castle",
+  "address": "Castle of Agios Nikolaos, Oia, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Oia,_Greece",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Emporio",
+  "address": "Kasteli of Emporio, Emporio, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Emporeio,_Santorini ; https://www.greeka.com/cyclades/santorini/sightseeing/2/",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Imerovigli",
+  "address": "Imerovigli, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Imerovigli",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Perissa Beach",
+  "address": "Perissa Beach, Perissa, Santorini",
+  "hours": "Always open",
+  "price": "Free; sunbeds cost extra",
+  "booking": "Not needed",
+  "url": "https://visitsantorini.travel/perissa-beach/",
+  "source": "https://visitsantorini.travel/perissa-beach/ ; https://www.greeka.com/cyclades/santorini/beaches/perissa/ ; https://santorinidave.com/best-beaches-santorini",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Thirasia",
+  "address": "Ammoudi harbor, Oia, Santorini (boats to Riva and Korfos)",
+  "hours": "Small boats daily; listed departures from Ammoudi 8:00, 12:45 and 17:20 are unconfirmed, so check with the port",
+  "price": "About €1 each way on an undated listing (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.ferryhopper.com/en/destinations/greece/thirassia",
+  "source": "https://www.exploring-greece.gr/en/show/44906 ; https://www.ferryhopper.com/en/destinations/greece/thirassia ; https://www.davestravelpages.com/santorini-to-thirasia-ferry/",
+  "confidence": "low"
+ },
+ {
+  "n": 19,
+  "name": "Megalochori",
+  "address": "Main square, Megalochori, Santorini",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/best-places-santorini ; https://www.greeka.com/cyclades/santorini/sightseeing/2/ ; https://santorini.gr/villages/",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Santorini Cable Car",
+  "address": "Cable car upper station, Fira, Santorini",
+  "hours": "Daily; Nov and Mar 7:30-10:30 and 14:30-18:00, every 30 min; Dec-Feb from 7:30 with shorter hours; about 7:00-23:00 in summer",
+  "price": "€10 one way, €5 ages 6-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://santorinicablecar.gr/price-list/",
+  "source": "https://santorinicablecar.gr/storage/2026/04/Pricelist_EN_V1.pdf ; https://scc.gr/timetable.htm ; https://en.wikipedia.org/wiki/Santorini_Cable_Car",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Koutsoyannopoulos Wine Museum",
+  "address": "Vothonas, 847 00 Santorini",
+  "hours": "Apr-Oct Mon-Sat 9:00-19:00, Sun 10:00-19:00, last entry 18:00; Nov-Mar Mon-Sat 9:00-17:00, Sun 10:00-17:00, last entry 16:00",
+  "price": "From €25 with four wines, snacks and an audio guide (check the site)",
+  "booking": "Not needed",
+  "url": "https://santoriniwinemuseum.com/",
+  "source": "https://santoriniwinemuseum.com/book-your-wine-experience/wine-tasting ; https://santoriniwinemuseum.com/book-your-wine-experience/wine-museum ; https://santoriniwinemuseum.com/wine-museum-ru ; https://santoriniwinemuseum.com/winery/faq",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Palea Kameni Hot Springs",
+  "address": "Old Port of Fira (Gialos), Santorini",
+  "hours": "Reached by boat trip, mainly from spring to October; few run in winter",
+  "price": "Part of a volcano boat trip, about €48 (check the site)",
+  "booking": "Recommended",
+  "book_how": "It comes with most volcano boat trips and many catamaran cruises. Check that the swim stop is on your route before you pay.",
+  "source": "https://www.klook.com/en-IN/activity/165180-volcano-and-hot-springs-boat-tour-in-santorini/ ; https://thetourguy.com/tours/santorini/volcano-cruise-nea-kameni-hike-and-hot-springs-swim ; https://en.wikipedia.org/wiki/Palea_Kameni",
+  "confidence": "low"
+ },
+ {
+  "n": 23,
+  "name": "Kamari Beach",
+  "address": "Kamari Beach promenade, Kamari, Santorini",
+  "hours": "Always open",
+  "price": "Free; sunbeds cost extra",
+  "booking": "Not needed",
+  "source": "https://santorinidave.com/best-beaches-santorini ; https://www.greeka.com/cyclades/santorini/beaches/",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Karavolades Steps",
+  "address": "Top of the steps to the Old Port, Fira, Santorini",
+  "hours": "Always open, unless shut for safety",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://cruiseindustrynews.com/cruise-news/2026/08/santorini-old-port-pathway-reopens/ ; https://en.wikipedia.org/wiki/Santorini_Cable_Car",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Perivolos Beach",
+  "address": "Perivolos Beach, Perissa, Santorini",
+  "hours": "Always open; beach clubs in the warm months",
+  "price": "Free; sunbeds cost extra",
+  "booking": "Not needed",
+  "source": "https://www.greeka.com/cyclades/santorini/beaches/perissa/ ; https://santorinidave.com/best-beaches-santorini",
+  "confidence": "medium"
+ }
+]

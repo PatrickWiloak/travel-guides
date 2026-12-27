@@ -305,7 +305,8 @@
    "hours": "Mon-Fri 10:00-19:00, Sat-Sun 10:00-18:00; closed 24-26 December and 1 January",
    "price": "Free entry; pay per dish, prices vary by stall",
    "booking": "Not needed",
-   "url": "https://torvehallernekbh.dk/om-os/aabningstider/"
+   "url": "https://torvehallernekbh.dk/om-os/aabningstider/",
+   "image": "File:Torvehallerne 2011-09-09.jpg"
   },
   {
    "name": "Frederiksborg Castle",
@@ -415,7 +416,8 @@
    "address": "Langelinie promenade, Copenhagen",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Kopenhagen Mai 2009 PD 175.JPG"
   },
   {
    "name": "King's Garden",
@@ -639,7 +641,8 @@
    "hours": "April to September daily 10:00-17:00; October to March Tue-Sun 10:00-17:00. Closed 24, 25 and 31 December",
    "price": "DKK 130 adults, under 18 free (current price)",
    "booking": "Not needed",
-   "url": "https://en.natmus.dk/museums-and-palaces/the-museum-of-danish-resistance/tickets-and-opening-hours/"
+   "url": "https://en.natmus.dk/museums-and-palaces/the-museum-of-danish-resistance/tickets-and-opening-hours/",
+   "image": "File:Frihedsmuseet 02.jpg"
   },
   {
    "name": "La Glace",
@@ -816,7 +819,7 @@
    "price": "DKK 145 adults, under 18 free (current price)",
    "booking": "Not needed",
    "url": "https://en.natmus.dk/museums-and-palaces/frilandsmuseet/opening-hours/",
-   "image": "File:Ducks by dam at Frilandsmuseet, Lyngby 5046462437 l.jpg"
+   "image": "File:Frilandsmuseet - Gården fra Lundager, Fyn.jpg"
   },
   {
    "name": "Dragør",

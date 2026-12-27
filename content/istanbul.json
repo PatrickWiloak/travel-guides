@@ -204,7 +204,8 @@
    "hours": "Daily 8:30-18:30, last tickets 18:14; separate evening session from 18:30, with tickets to about 22:00",
    "price": "€30 (2026 price)",
    "booking": "Not needed",
-   "url": "https://galatakulesi.gov.tr/"
+   "url": "https://galatakulesi.gov.tr/",
+   "image": "File:Galata Kulesi 2018-08-21 12.55.47 1791826028.jpg"
   },
   {
    "name": "Kadıköy",
@@ -456,7 +457,8 @@
    "address": "Ortaköy pier square, Beşiktaş, Istanbul",
    "hours": "Daily about 9:00-18:00, closed to visitors at prayer times (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ortaköy Mosque, Istanbul 2019.jpg"
   },
   {
    "name": "Pandeli",
@@ -516,7 +518,7 @@
    "tip": "Admission is free for everyone on Fridays from 18:00 to 22:00. It is closed on Mondays.",
    "wiki": "Pera Museum",
    "closed_mon": true,
-   "image": "File:Peramuzesi nighttime.jpg",
+   "image": "File:PeraMuseum.JPG",
    "address": "Meşrutiyet Caddesi 65, Tepebaşı, Beyoğlu, Istanbul",
    "hours": "Tue-Sat 10:00-19:00, Fri to 22:00, Sun 12:00-18:00; closed Mondays, 1 January and the first day of religious holidays",
    "price": "TRY 450 adult, TRY 250 reduced (check the site); free Fridays 18:00-22:00",

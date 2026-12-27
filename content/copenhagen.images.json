@@ -1,1 +1,352 @@
-{}
+{
+ "Nyhavn": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "European Commission"
+ },
+ "Tivoli Gardens": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20141228-MAT_1324.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MattXDA"
+ },
+ "Rosenborg Castle": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:I12_174_Schloss_Rosenborg.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Falk2"
+ },
+ "Christiansborg Palace": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christiansborg_Kopenhamn_Danmark,_Johannes_Jansson.jpg",
+  "license": "CC BY 2.5 dk",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/dk/deed.en",
+  "artist": "Johannes Jansson"
+ },
+ "Canal boat tour": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nyhavn_in_August,_awash_with_tourists.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dicklyon"
+ },
+ "Louisiana Museum of Modern Art": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Outside_Louisiana_Museum_of_Modern_Art.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Lars Plougmann"
+ },
+ "Amalienborg and the changing of the guard": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amalienborg_Palace_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "European Commission / Joshua Andrew Gross"
+ },
+ "Church of Our Saviour": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Avda"
+ },
+ "National Museum of Denmark": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frederiksholms_Kanal_-_Prinsens_Pal%C3%A6.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Illya Kondratyuk from Warsaw, Poland"
+ },
+ "Smørrebrød at Schønnemann": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ida_Davidsen_udsnit_af_glasmontren.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "User:Nillerdk"
+ },
+ "Round Tower": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Avda"
+ },
+ "Ny Carlsberg Glyptotek": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ny_Carlsberg_Glyptotek_winter_garden_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Cycle the city": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cykelslangen_2026_8.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Kronborg Castle": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_10.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ArildV"
+ },
+ "Designmuseum Danmark": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Designmuseum_Danmark.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Patti Manolis"
+ },
+ "Freetown Christiania": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Freetown_Christiania_-_main_entrance.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Franklin Heijnen"
+ },
+ "Torvehallerne food market": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Israels_Plads_(Copenhagen).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ramblersen"
+ },
+ "Frederiksborg Castle": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frederiksborg_Castle_and_boat_crop.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Casper Moller from London, United Kingdom"
+ },
+ "Christianshavn": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christianshavns_Kanal_-_Kayaks.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Thomas Rousing from Copenhagen, Denmark"
+ },
+ "Marble Church": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marble_church_facade_Copenhagen.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jebulon"
+ },
+ "SMK, the National Gallery": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Statens_Museum_for_Kunst,_K%C3%B8benhavn.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jiří Komárek"
+ },
+ "Harbor swim at Islands Brygge": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Harbour_Bath,_Islands_Brygge.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "milgrammer"
+ },
+ "Kastellet": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kastellet_aerial.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "CucombreLibre from New York, NY, USA"
+ },
+ "King's Garden": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kongens_Have_-_avenue.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "RAYANDBEE from United Kingdom"
+ },
+ "Strøget": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Str%C3%B8get,_Copenhagen.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Olga Itenberg"
+ },
+ "Assistens Cemetery": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Assistens_Kirkeg%C3%A5rd_1.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown"
+ },
+ "Viking Ship Museum": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roskilde_012.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Boatbuilder"
+ },
+ "Roskilde Cathedral": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_aerial_crop.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CucombreLibre from New York, NY, USA"
+ },
+ "Superkilen": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Superkilen_hill-top_view.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Emily"
+ },
+ "Reffen street food": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Reffen_Copenhagen_Street_Food_Market.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Turaids"
+ },
+ "The David Collection": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Davids_Samling.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Orf3us"
+ },
+ "Thorvaldsens Museum": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Thoraldsens_Museum.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Mahlum"
+ },
+ "CopenHill": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amager_Bakke_Copenhagen_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Meatpacking District": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fl%C3%A6skehallen.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "User:Nillerdk"
+ },
+ "Danish Architecture Center": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blox_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Leif Jørgensen"
+ },
+ "Cisterns": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:S%C3%B8ndermarken_-_Cisternerne.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "discosour"
+ },
+ "Museum of Danish Resistance": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Members_of_the_resistance_movement_in_fight_with_German_soldiers_Flakhaven_in_Odense_5th_of_May_1945.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "National Museum of Denmark from Denmark"
+ },
+ "La Glace": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Danish_pastry.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "RhinoMind"
+ },
+ "Black Diamond": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Det_Kongelige_Bibliotek_Copenhagen.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Botanical Garden": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palm_House,_Copenhagen_Botanical_Garden.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Eoghan OLionnain from Brussels, Belgium"
+ },
+ "Frederiksberg Gardens": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frederiksberg_Have_-_Palace.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "malouette from Frederiksberg / Copenhagen, Denmark"
+ },
+ "Bakken": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bakken_entry.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Erkan"
+ },
+ "Deer park at Dyrehaven": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:J%C3%A6gersborg_Dyrehave_-_Hermitage_Pavilion_and_deer.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": ".bastian"
+ },
+ "Grundtvig's Church": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grundtvig%E2%80%99s_Church_02_(level_and_colour_adjust).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Haydn Blackey from Cardiff, Wales"
+ },
+ "Copenhagen City Hall": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Scythian"
+ },
+ "Danish hot dog at DØP": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C3%B8lsevogn_p%C3%A5_N%C3%B8rrebro.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "User:Nillerdk"
+ },
+ "Home of Carlsberg": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elefantporten_(Carlsberg).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Troels Dejgaard Hansen from Copenhagen, Denmark"
+ },
+ "Dragør": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Drag%C3%B8r_strandhotel.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sendelbach (talk)"
+ },
+ "The Little Mermaid": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kopenhagen_Mai_2009_PD_175.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dornum72"
+ },
+ "Open Air Museum": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frilandsmuseet_-_G%C3%A5rden_fra_Lundager,_Fyn.jpg",
+  "license": "CC BY-SA 1.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+  "artist": "Nationalmuseet"
+ }
+}

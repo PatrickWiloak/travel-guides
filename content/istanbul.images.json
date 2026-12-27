@@ -195,13 +195,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Keladawy"
  },
- "Pera Museum": {
-  "file": "31.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Peramuzesi_nighttime.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "Free smyrnan"
- },
  "Eyüp Sultan Mosque": {
   "file": "32.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Eyup_Mosque_7211.jpg",
@@ -327,5 +320,26 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "rob Stoeltje from loenen, netherlands"
+ },
+ "Galata Tower": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galata_Kulesi_2018-08-21_12.55.47_1791826028.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Antonina Vyshnevska"
+ },
+ "Ortaköy Mosque": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ortak%C3%B6y_Mosque,_Istanbul_2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Moataz1997"
+ },
+ "Pera Museum": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PeraMuseum.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CeeGee"
  }
 }

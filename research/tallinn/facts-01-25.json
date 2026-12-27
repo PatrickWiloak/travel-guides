@@ -1,0 +1,273 @@
+[
+ {
+  "n": 1,
+  "name": "Town Hall Square",
+  "address": "Raekoja plats, Old Town, Tallinn",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Raekoja_plats,_Tallinn",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Toompea Hill and its viewpoints",
+  "address": "Kohtuotsa viewing platform, Kohtu 12, Tallinn",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.visittallinn.ee/eng/visitor/see-do/things-to-do/attractions-museums/177800/20-kohtuotsa-viewing-platform",
+  "source": "https://www.visittallinn.ee/eng/visitor/see-do/things-to-do/attractions-museums/177800/20-kohtuotsa-viewing-platform ; https://visittallinn.ee/eng/visitor/near-me/177799/patkuli-viewing-platform ; https://en.wikipedia.org/wiki/Toompea",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Tallinn Town Wall and Viru Gate",
+  "address": "Hellemann Tower, Müürivahe 48, Tallinn",
+  "hours": "Streets and gate always open. Hellemann Tower 16 Apr-14 Oct daily 11:00-18:00, 15 Oct-15 Apr Wed-Mon 11:00-17:00",
+  "price": "Free to see; Hellemann Tower €4 adult",
+  "booking": "Not needed",
+  "url": "https://www.visittallinn.ee/eng/visitor/tallinn-card/tallinn-card/offers/177029/hellemann-tower-and-the-city-wall",
+  "source": "https://www.visittallinn.ee/eng/visitor/tallinn-card/tallinn-card/offers/177029/hellemann-tower-and-the-city-wall ; https://visitestonia.com/en/hellemann-tower-and-town-wall",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Seaplane Harbour",
+  "address": "Vesilennuki 6, Tallinn",
+  "hours": "May-Sep daily 10:00-19:00, Oct-Apr Tue-Sun 10:00-18:00; closed Mondays from October to April. Ticket sales end 30 minutes before closing",
+  "price": "€20 adult; €30 with Fat Margaret, valid one week (2026 price)",
+  "booking": "Not needed",
+  "url": "https://meremuuseum.ee/lennusadam/en/tickets",
+  "source": "https://meremuuseum.ee/lennusadam/en/tickets ; https://meremuuseum.ee/lennusadam/en/opening-times ; https://meremuuseum.ee/paksmargareeta/en/visitor-information/ticket-prices/",
+  "confidence": "high"
+ },
+ {
+  "n": 5,
+  "name": "Alexander Nevsky Cathedral",
+  "address": "Lossi plats 10, 10130 Tallinn",
+  "hours": "Mon-Fri and Sun 8:00-18:00, Sat 8:00-19:00; services take place in these hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://visitestonia.com/en/tallinn-alexander-nevsky-cathedral",
+  "source": "https://visitestonia.com/en/tallinn-alexander-nevsky-cathedral ; https://visittallinn.ee/eng/visitor/see-do/things-to-do/attractions-museums/307/alexander-nevsky-cathedral",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Kumu Art Museum",
+  "address": "Weizenbergi 34 / Valge 1, Tallinn",
+  "hours": "Tue-Wed and Fri-Sun 10:00-18:00, Thu 10:00-20:00; closed Mondays, 24 and 25 Dec",
+  "price": "€16 adult; €28 with Kadriorg and Mikkel museums (2026 price)",
+  "booking": "Not needed",
+  "url": "https://kumu.ekm.ee/en/",
+  "source": "https://kumu.ekm.ee/en/ ; https://kunstimuuseum.ekm.ee/en/tickets-museum/",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Kadriorg Palace",
+  "address": "Kadriorg Palace, Kadriorg Park, Tallinn",
+  "hours": "Tue-Wed and Fri-Sun 10:00-18:00, Thu 10:00-20:00; closed Mondays, 24 and 25 Dec",
+  "price": "€15 adult; €28 with Kumu and Mikkel museums (2026 price)",
+  "booking": "Not needed",
+  "url": "https://kadriorumuuseum.ekm.ee/en/",
+  "source": "https://kadriorumuuseum.ekm.ee/en/ ; https://kunstimuuseum.ekm.ee/en/tickets-museum/",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "Kiek in de Kök and the Bastion Passages",
+  "address": "Kiek in de Kök tower, Toompea, Tallinn",
+  "hours": "May-Sep daily 11:00-18:00, rest of the year Tue-Sun 11:00-18:00; closed Mondays outside summer. The site lists the Maiden Tower, Gate Tower and wall walk as closed 4 Jan-4 Mar",
+  "price": "€22 adult combined ticket; €10 for the bastion passages and Carved Stone Museum only (2026 price)",
+  "booking": "Not needed",
+  "url": "https://linnamuuseum.ee/en/kiek-in-de-kok/visitor-info/",
+  "source": "https://linnamuuseum.ee/en/kiek-in-de-kok/visitor-info/ ; https://linnamuuseum.ee/en/kiek-in-de-kok/",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Telliskivi Creative City",
+  "address": "Telliskivi 60a, Tallinn",
+  "hours": "Grounds always open; shops and restaurants keep their own hours",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Telliskivi_Creative_City ; https://www.puhkaeestis.ee/en/fotografiska-tallinn",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Estonian Open Air Museum",
+  "address": "Rocca al Mare, on the shore of Kopli Bay, Tallinn",
+  "hours": "23 Apr-28 Sep daily, most farms to 18:00, park to 20:00; 29 Sep-22 Apr Tue-Sun 10:00-17:00, park to 19:00. Closed Mondays in winter, 24, 25 and 31 Dec and 1 Jan",
+  "price": "€14 adult in winter, €18 in summer (2026-27 prices)",
+  "booking": "Not needed",
+  "url": "https://evm.ee/visitors/opening-hours",
+  "source": "https://evm.ee/ ; https://evm.ee/visitors/opening-hours ; https://evm.ee/events/international-museum-night",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "St. Olaf's Church",
+  "address": "St. Olaf's Church (Oleviste), Old Town, Tallinn",
+  "hours": "Tower 1 Apr-31 Oct daily 10:00-18:00, tickets to 17:30; closed in winter",
+  "price": "Tower €8 adult; the church is free",
+  "booking": "Not needed",
+  "url": "https://oleviste.ee/kirikuhoone/vaateplatvorm/",
+  "source": "https://oleviste.ee/kirikuhoone/vaateplatvorm/ ; https://visitestonia.com/en/st-olafs-church-tower-and-observation-platform",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Lahemaa National Park",
+  "address": "Palmse Manor, Palmse village, Haljala Parish, Lääne-Viru County",
+  "hours": "Park always open. Palmse Manor May-Sep daily 10:00-18:00, Oct-Apr Wed-Sun 10:00-16:00",
+  "price": "Free; Palmse Manor €12 adult in summer, €8 in winter",
+  "booking": "Not needed",
+  "url": "https://virumaamuuseumid.ee/palmse-mois/prices",
+  "source": "https://virumaamuuseumid.ee/palmse-mois/prices ; https://en.wikipedia.org/wiki/Lahemaa_National_Park ; https://en.wikipedia.org/wiki/Palmse",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Kadriorg Park",
+  "address": "Weizenbergi Street, Kadriorg, Tallinn",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kadriorg_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "St. Nicholas' Church",
+  "address": "Niguliste Museum, Old Town, Tallinn",
+  "hours": "Tue-Wed and Fri-Sun 10:00-18:00, Thu 10:00-20:00; closed Mondays from October to April",
+  "price": "€15 adult; ask whether the tower elevator is included (2026 price)",
+  "booking": "Not needed",
+  "url": "https://nigulistemuuseum.ekm.ee/en/",
+  "source": "https://nigulistemuuseum.ekm.ee/en/ ; https://nigulistemuuseum.ekm.ee/en/opening-hours-niguliste-museum/ ; https://nigulistemuuseum.ekm.ee/en/syndmus/closer-to-the-sky-glass-lift-in-the-niguliste-tower/",
+  "confidence": "high"
+ },
+ {
+  "n": 15,
+  "name": "Tallinn Town Hall",
+  "address": "Raekoja plats 1, Tallinn",
+  "hours": "1 Jun-31 Aug Mon-Thu 11:00-18:00, Fri-Sun 11:00-16:00; tower in summer daily 11:00-18:00. Some winter dates, including 2-5 Jan 11:00-17:00. Closed 23-24 Jun and 20 Aug",
+  "price": "€7 adult; €12 with the tower in summer",
+  "booking": "Not needed",
+  "url": "https://raekoda.tallinn.ee/en/visit/",
+  "source": "https://raekoda.tallinn.ee/en/visit/ ; https://raekoda.tallinn.ee/en/visit-tickets-and-fees/ ; https://raekoda.tallinn.ee/en/visit/climb-the-tower/",
+  "confidence": "high"
+ },
+ {
+  "n": 16,
+  "name": "Kalamaja",
+  "address": "Salme Street, Kalamaja, Tallinn",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kalamaja",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Vabamu Museum of Occupations and Freedom",
+  "address": "Toompea 8, Tallinn",
+  "hours": "May-Oct daily 10:00-18:00, Nov-Apr Wed-Sun 11:00-18:00; closed 24-26 Dec and 1 Jan",
+  "price": "€15 adult; €22 with the KGB Prison Cells (2026 price)",
+  "booking": "Not needed",
+  "url": "https://vabamu.ee/en/tickets-info-and-opening-hours/",
+  "source": "https://vabamu.ee/en/tickets-info-and-opening-hours/ ; https://vabamu.ee/en/tickets-info/ ; https://vabamu.ee/en/opening-hours/",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Hotel Viru KGB Museum",
+  "address": "Original Sokos Hotel Viru, Viru Square, Tallinn",
+  "hours": "Guided tours only, about 1 hour. English tours at about 10:00, 11:30, 14:30 and 16:00, varying by day; listings say no tours on Mondays in winter",
+  "price": "About €20 adult (check the site)",
+  "booking": "Required",
+  "book_how": "Tickets must be booked or bought in advance on the Viru site, where each slot shows its language. Popular English slots sell out, so choose one before you travel and look at other days if yours is gone.",
+  "url": "https://viru.ee/en/KgbBooking",
+  "source": "https://viru.ee/en/KgbBooking ; https://www.sokoshotels.fi/en/hotels/tallinn/original-sokos-hotel-viru/hotel-viru-kgb-museum",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "St. Mary's Cathedral",
+  "address": "Toom-Kooli 6, Tallinn",
+  "hours": "Tue-Sun 10:00-16:00; closed Mondays and to visitors during services. The tower opens only when possible",
+  "price": "Church by donation; bell tower €7 adult",
+  "booking": "Not needed",
+  "url": "https://toomkirik.ee/",
+  "source": "https://toomkirik.ee/ ; https://toomkirik.ee/toomkogudus/uldinfo/ ; https://visittallinn.ee/est/k%C3%BClastaja/mida-teha/k%C3%BClasta/muuseumid-vaatamisv%C3%A4%C3%A4rsused/177138/tallinna-piiskoplik-toomkirik-ja-torn",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Balti Jaam Market",
+  "address": "Kopli 1, 10412 Tallinn",
+  "hours": "Mon-Sat 9:00-19:00, Sun 9:00-17:00; street food stays open an hour later",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://en.astri.ee/bjt/aukioloajat",
+  "source": "https://en.astri.ee/bjt/aukioloajat ; https://www.visitestonia.com/en/baltic-station-market ; https://www.inyourpocket.com/tallinn/balti-jaama-turg_7152v",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Great Guild Hall",
+  "address": "Pikk 17, Tallinn",
+  "hours": "Apr-Sep Tue-Sun 10:00-18:00, Oct-Mar Wed-Sun 10:00-18:00; closed Mondays",
+  "price": "€14 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://ajaloomuuseum.ee/great-guild-hall",
+  "source": "https://ajaloomuuseum.ee/plan-a-visit/tickets ; https://ajaloomuuseum.ee/plan-a-visit/opening-hours",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "St. Catherine's Passage",
+  "address": "Between Vene and Müürivahe streets, Old Town, Tallinn",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/St._Catherine's_Monastery,_Tallinn",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Town Hall Pharmacy",
+  "address": "Raekoja plats 11, Tallinn",
+  "hours": "Mon-Sat 10:00-18:00; closed Sundays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://raeapteek.ee/en/contact/",
+  "source": "https://raeapteek.ee/en/contact/ ; https://visitestonia.com/en/town-hall-pharmacy",
+  "confidence": "high"
+ },
+ {
+  "n": 24,
+  "name": "Church of the Holy Spirit",
+  "address": "Pühavaimu 2, 10123 Tallinn",
+  "hours": "From 10 Dec 2026 Mon-Sat 10:00-18:00, Sun 10:00-16:00; summer Mon-Fri 9:00-18:00, Sat 10:00-18:00. On Sundays between services only",
+  "price": "€3 adult",
+  "booking": "Not needed",
+  "url": "https://puhavaimu.ee/piletiinfo/",
+  "source": "https://puhavaimu.ee/piletiinfo/ ; https://puhavaimu.ee/",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Fat Margaret",
+  "address": "Pikk 70, Tallinn",
+  "hours": "May-Sep daily 10:00-19:00, Oct-Apr Tue-Sun 10:00-18:00; closed Mondays from October to April, 24 Dec and 1 Jan",
+  "price": "€16 adult; €30 with the Seaplane Harbour, valid one week (2026 price)",
+  "booking": "Not needed",
+  "url": "https://meremuuseum.ee/paksmargareeta/en/visitor-information/ticket-prices/",
+  "source": "https://meremuuseum.ee/paksmargareeta/en/visitor-information/ticket-prices/ ; https://meremuuseum.ee/paksmargareeta/en/visitor-information/opening-times/",
+  "confidence": "high"
+ }
+]
