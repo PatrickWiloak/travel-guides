@@ -196,7 +196,7 @@ def test_home_page_cards_with_and_without_photo():
     g2 = {**guide(slug="paris"), "city": "Paris", "_images": {}}
     doc = build.home_page([g1, g2])
     assert '<img src="/img/testville/1.jpg" srcset="/img/testville/t/1.jpg 320w, /img/testville/1.jpg 900w"' in doc
-    assert '<a class="card" href="/paris/"><div class="img"></div>' in doc
+    assert '<a class="card" data-q="paris japan" href="/paris/"><div class="img"></div>' in doc
     assert "<title>Nobler Travel: Free city guides, ranked</title>" in doc
 
 
@@ -204,6 +204,12 @@ def test_home_page_groups_cities_by_region_and_skips_empty_ones():
     here = {**guide(), "_images": {}}
     doc = build.home_page([{**here, "country": "Japan"}, {**here, "country": "Italy"}])
     assert re.findall(r'<h2 class="region">([^<]+)', doc) == ["Europe", "Asia"]
+
+
+def test_home_page_search_data_has_no_accents():
+    doc = build.home_page([{**guide(), "city": "Málaga", "country": "Spain", "_images": {}}])
+    assert 'data-q="malaga spain"' in doc and '<section class="place" data-q="europe">' in doc
+    assert 'class="find" hidden' in doc  # shown by script, so no dead box without JavaScript
 
 
 def test_country_without_a_region_fails(b, fake_root):
@@ -443,6 +449,8 @@ def test_real_content_passes_validation_and_renders(tmp_path, monkeypatch, capsy
 def test_yen_price_tiers():
     assert build.costs({"currency": "¥"}) == {
         "Free": "Free", "¥": "Up to ¥1,500", "¥¥": "¥1,500-5,000", "¥¥¥": "Over ¥5,000"}
+    assert build.costs({"currency": "CZK"}) == {
+        "Free": "Free", "$": "Up to CZK 250", "$$": "CZK 250-750", "$$$": "Over CZK 750"}
 
 
 def test_a_draft_stays_off_the_site_until_asked_for(b, fake_root, capsys, monkeypatch):

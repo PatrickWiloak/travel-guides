@@ -16,7 +16,16 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
-- [ ] Next guides: Boston, Osaka and Seville are drafted but half their facts have no source yet
+- [ ] **Goal: 100 destinations** (20 done on 2026-12-27), 50 checked places each. Order of work:
+  - In progress: Boston, Osaka, Seville, Los Angeles, New Orleans, Munich
+  - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
+  - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul
+  - 3: Hong Kong, Marrakech, Cape Town, Reykjavik, Montreal, Vancouver, San Diego, Philadelphia, Melbourne, Rio de Janeiro
+  - 4: Granada, Valencia, Nice, Lyon, Dubrovnik, Salzburg, Hamburg, Helsinki, Zurich, Oslo
+  - 5: Bruges, Santorini, Bologna, Malaga, Tallinn, Bath, York, Glasgow, Warsaw, Cologne
+  - 6: Buenos Aires, Lima, Cusco, Cartagena, Cairo, Hanoi, Ho Chi Minh City, Taipei, Bali, Delhi
+  - 7: Nashville, Austin, Savannah, Charleston, Honolulu, Denver, Portland, Auckland, Queenstown, Quebec City
+  - 8: Riga, Ljubljana, Valletta, Split
 - [ ] Prices marked "(2026 price)" in Florence, Paris and London: re-check once 2027 prices are out
 - [ ] Florence: Bargello and Medici Chapels, €15 from 1 Jan 2027 is press only; confirm on the museum site
 - [ ] London: confirm Dennis Severs' House opening days, Hampton Court closed weekdays, Stonehenge price

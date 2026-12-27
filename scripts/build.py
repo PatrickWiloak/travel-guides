@@ -17,6 +17,7 @@ import json
 import re
 import shutil
 import sys
+import unicodedata
 import urllib.parse
 from datetime import date, datetime
 from pathlib import Path
@@ -28,6 +29,16 @@ SITE = json.loads((ROOT / "site.json").read_text())
 
 REQUIRED = ("name", "cat", "area", "time", "cost", "why", "tip")
 CURRENCIES = {"€": ("10", "30"), "£": ("10", "30"), "$": ("10", "30"), "¥": ("1,500", "5,000")}  # price-tier limits
+# Currencies written as a code: the tiers stay $, $$, $$$ and the label gives local prices ("CZK 250-750").
+CODES = {
+    "CZK": ("250", "750"), "HUF": ("4,000", "12,000"), "PLN": ("40", "130"), "DKK": ("75", "225"),
+    "SEK": ("110", "330"), "NOK": ("120", "350"), "ISK": ("1,500", "4,500"), "CHF": ("10", "30"),
+    "TRY": ("500", "1,500"), "AED": ("40", "120"), "MAD": ("100", "300"), "EGP": ("500", "1,500"),
+    "ZAR": ("200", "600"), "THB": ("350", "1,000"), "KRW": ("15,000", "45,000"), "TWD": ("350", "1,000"),
+    "IDR": ("180,000", "550,000"), "VND": ("300,000", "900,000"), "INR": ("900", "2,700"), "MXN": ("200", "600"),
+    "ARS": ("15,000", "45,000"), "BRL": ("60", "180"), "PEN": ("40", "120"), "COP": ("40,000", "120,000"),
+    "CAD": ("15", "45"), "AUD": ("15", "45"), "NZD": ("20", "55"), "SGD": ("15", "45"),
+    "HKD": ("90", "270")}
 BOOKING = ("Required", "Recommended", "Not needed")
 
 BOOK_AHEAD = ("Required", "Recommended")
@@ -38,9 +49,16 @@ FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|No
 SOON_DAYS = 14
 
 # Home page headings, in this order; a new country needs a line here (the build fails without it).
-REGIONS = {"Europe": ("Austria", "France", "Germany", "Greece", "Ireland", "Italy", "Netherlands", "Portugal", "Spain", "United Kingdom"),
-           "United States": ("United States",),
-           "Asia": ("Japan",)}
+REGIONS = {
+    "Europe": ("Austria", "Belgium", "Croatia", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary",
+     "Iceland", "Ireland", "Italy", "Latvia", "Lithuania", "Malta", "Netherlands", "Norway", "Poland", "Portugal", "Slovenia", "Spain",
+     "Sweden", "Switzerland", "Turkey", "United Kingdom"),
+    "United States": ("United States",),
+    "Canada and Latin America": ("Argentina", "Brazil", "Canada", "Colombia", "Mexico", "Peru"),
+    "Asia": ("China", "India", "Indonesia", "Japan", "Singapore", "South Korea", "Taiwan", "Thailand", "Vietnam"),
+    "Middle East and Africa": ("Egypt", "Morocco", "South Africa", "United Arab Emirates"),
+    "Australia and New Zealand": ("Australia", "New Zealand"),
+}
 
 e = html.escape
 
@@ -48,6 +66,9 @@ e = html.escape
 def costs(g):
     """{tier: label} in the guide's currency, e.g. "££" -> "£10-30"."""
     c = g.get("currency", "€")
+    if c in CODES:
+        low, high = CODES[c]
+        return {"Free": "Free", "$": f"Up to {c} {low}", "$$": f"{c} {low}-{high}", "$$$": f"Over {c} {high}"}
     low, high = CURRENCIES[c]
     return {"Free": "Free", c: f"Up to {c}{low}", c * 2: f"{c}{low}-{high}", c * 3: f"Over {c}{high}"}
 
@@ -70,7 +91,7 @@ def load_guides():
         want = g.get("count", 50)
         if len(g["items"]) != want:
             fail(f"{path.name}: {len(g['items'])} items, expected {want}")
-        if g.get("currency", "€") not in CURRENCIES:
+        if g.get("currency", "€") not in {**CURRENCIES, **CODES}:
             fail(f"{path.name}: unknown currency '{g['currency']}'")
         names = set()
         for i, it in enumerate(g["items"], 1):
@@ -218,6 +239,11 @@ dl.info dd{margin:0;color:var(--fg)}
 dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2px}
 /* home */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:14px 0 10px}
+.find{display:flex;align-items:center;gap:14px;margin:34px 0 0}
+.find input{flex:1;max-width:420px;font:inherit;font-size:16px;color:var(--fg);background:var(--surface);border:1px solid var(--border-h);border-radius:999px;padding:11px 18px}
+.find input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.find span{color:var(--fg3);font-size:14px;white-space:nowrap}
+.find[hidden],.place[hidden],.card[hidden],.nohit[hidden]{display:none}
 .region{margin:34px 0 0;font-size:24px;font-weight:700}
 .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
 .card:hover{border-color:var(--accent);box-shadow:0 0 28px var(--tint2)}
@@ -227,7 +253,8 @@ dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2p
 .card p{margin:0;color:var(--fg3);font-size:14px}
 /* footer */
 footer{border-top:1px solid var(--border);margin-top:64px;padding:36px 0 48px;font-size:14px;color:var(--fg3)}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr;gap:24px}
+footer .all{margin-bottom:28px}footer .all ul{display:block;columns:150px;column-gap:24px}footer .all li{margin-bottom:6px;break-inside:avoid}
 footer h3{color:var(--fg);font-size:14px;font-weight:600;margin:0 0 10px}
 footer a:hover{color:var(--accent-text)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -325,9 +352,9 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
     ld_json = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c") if jsonld else ""
     ld = f'<script type="application/ld+json">{ld_json}</script>' if jsonld else ""
     og = f'<meta property="og:image" content="{e(SITE["url"].rstrip("/") + og_image)}">' if og_image else ""
-    nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path.startswith("/" + g["slug"] + "/") else ""}>{e(g["city"])}</a>' for g in guides)
+    nav = "".join(f'<a href="/{g["slug"]}/"{" class=on" if path.startswith("/" + g["slug"] + "/") else ""}>{e(g["city"])}</a>' for g in sorted(guides, key=lambda g: plain(g["city"])))
     guide_links = "".join(f'<li><a href="{u}">{e(t)}</a></li>' for g in guides
-                          for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + [(u, f"{g['city']}: {t.lower()}" if t.startswith("What") else t) for u, t in subpages(g) if path.startswith(f"/{g['slug']}/")])
+                          for u, t in [(f"/{g['slug']}/", f"{g['city']}")] + [(u, f"{g['city']}: {t.lower()}" if t.startswith("What") else t) for u, t in subpages(g) if path.startswith(f"/{g['slug']}/")])
     return f"""<!doctype html>
 <html lang="en" data-mode="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{MODE_BOOT}
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}">
@@ -339,11 +366,27 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 <header class="top"><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav class="main" aria-label="Guides"><details><summary>Cities</summary><div class="menu">{nav}</div></details></nav>
 <button class="mode" type="button" aria-label="Switch light or dark mode" title="Light / dark">{MODE_ICONS}</button></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_link(title))}">Report a mistake</a></p></div>
-<div><h3>Guides</h3><ul>{guide_links}</ul></div>
+<footer><div class="wrap all"><h3>Guides</h3><ul>{guide_links}</ul></div><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_link(title))}">Report a mistake</a></p></div>
 <div><h3>More from Nobler Works</h3><ul><li><a href="https://gitgood.dev">gitGood.dev</a></li><li><a href="https://semantix.chat">Semantix</a></li><li><a href="https://noblerworks.com">noblerworks.com</a></li></ul></div></div></footer>
 </div><script>{BG_JS}{script}</script></body></html>
 """
+
+
+FIND_JS = """
+(function(){var box=document.querySelector('.find'),inp=box.querySelector('input'),out=box.querySelector('span'),none=document.querySelector('.nohit');
+box.hidden=false;
+function norm(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}
+inp.addEventListener('input',function(){var qs=norm(inp.value).split(/\\s+/).filter(Boolean),n=0;
+document.querySelectorAll('.place').forEach(function(sec){var any=false;
+sec.querySelectorAll('.card').forEach(function(c){var ws=(c.dataset.q+' '+sec.dataset.q).split(' ');
+var ok=qs.every(function(q){return ws.some(function(w){return w.indexOf(q)===0})});c.hidden=!ok;if(ok){any=true;n++}});sec.hidden=!any});
+out.textContent=n===1?'1 guide':n+' guides';none.hidden=n>0})})();
+"""
+
+
+def plain(s):
+    """Lower case without accents: what the home page search compares."""
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower()
 
 
 def maps_query(it, g):
@@ -372,7 +415,7 @@ def subpages(g):
 def subpage(g, guides, path, h1, sub, lede, body, title, description):
     checked = date.fromisoformat(g["checked"]).strftime("%-d %b %Y")
     first = g["_images"].get(g["items"][0]["name"])
-    links = "".join(f'<a class="btn" href="{u}">{e(t)}</a>' for u, t in [(f"/{g['slug']}/", f"Top {len(g['items'])} in {g['city']}")] + subpages(g) if u != path)
+    links = "".join(f'<a class="btn" href="{u}">{e(t)}</a>' for u, t in [(f"/{g['slug']}/", f"{g['city']}")] + subpages(g) if u != path)
     doc = f"""<section class="hero"><div class="crumbs"><a href="/">Guides</a> / <a href="/{g['slug']}/">{e(g['city'])}</a></div>
 <h1>{h1}</h1><p class="sub">{e(sub)}</p><p class="lede">{e(lede)}</p>
 <ul class="checks"><li>Checked <b>{checked}</b></li></ul><div class="subs">{links}</div></section>
@@ -536,20 +579,22 @@ def home_page(guides):
         src = f'/img/{g["slug"]}/'
         img = (f'<img src="{src}{first["file"]}" srcset="{src}t/{first["file"]} 320w, {src}{first["file"]} 900w" sizes="(max-width:560px) 92vw, 340px"'
                ' alt="" loading="lazy" decoding="async">') if first else ""
-        return (f'<a class="card" href="/{g["slug"]}/"><div class="img">{img}</div><div class="t"><h3>{e(g["city"])}</h3>'
+        return (f'<a class="card" data-q="{e(plain(g["city"] + " " + g["country"]))}" href="/{g["slug"]}/"><div class="img">{img}</div><div class="t"><h3>{e(g["city"])}</h3>'
                 f'<p>{e(g["country"])} · Top {len(g["items"])} things to do, ranked</p></div></a>')
 
     sections = []
     for region, countries in REGIONS.items():
         here = [card(g) for g in guides if g["country"] in countries]
         if here:
-            sections.append(f'<h2 class="region">{region}</h2><div class="cards">{"".join(here)}</div>')
+            sections.append(f'<section class="place" data-q="{plain(region)}"><h2 class="region">{region}</h2><div class="cards">{"".join(here)}</div></section>')
     body = f"""<section class="hero"><div class="crumbs">Free travel guides</div>
 <h1>Going somewhere? <span class="g">Start here.</span></h1>
 <p class="sub">{e(SITE['tagline'])}</p><p class="lede">{e(SITE['home_intro'])}</p>
 <ul class="checks"><li>Ranked lists</li><li>Hours and prices</li><li>Google Maps links</li><li>Free, no sign-up</li></ul></section>
+<div class="find" hidden><input type="search" aria-label="Find a city or country" placeholder="Find a city or country" autocomplete="off"><span role="status">{len(guides)} guides</span></div>
+<p class="lede nohit" hidden>No guide matches that yet. Try a country or another city.</p>
 {''.join(sections)}"""
-    return page(f"{SITE['brand']}: {SITE['tagline']}", SITE["home_intro"], "/", body, guides)
+    return page(f"{SITE['brand']}: {SITE['tagline']}", SITE["home_intro"], "/", body, guides, script=FIND_JS)
 
 
 def main():
