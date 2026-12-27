@@ -1,0 +1,270 @@
+[
+ {
+  "n": 26,
+  "name": "Leeum Museum of Art",
+  "address": "Hangangjin Station Exit 1, Hannam-dong, Yongsan-gu, Seoul",
+  "hours": "Tue-Sun 10:00-18:00, ticket sales end 17:30; closed Mondays, 1 Jan, Lunar New Year and Chuseok",
+  "price": "KRW 18,000 for the current special exhibition with the permanent collection (2026 price); varies by exhibition",
+  "booking": "Recommended",
+  "book_how": "Online booking opens 14 days before the visit, for up to 4 people. Without a booking you can get a ticket at the desk, but may wait a long time when it is busy.",
+  "url": "https://www.leeumhoam.org/leeum/info/visit",
+  "source": "https://www.leeumhoam.org/leeum/info/visit ; https://ticket.leeum.org/leeum/personal/exhibitList.do",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Bongeunsa Temple",
+  "address": "531 Bongeunsa-ro, Gangnam-gu, Seoul",
+  "hours": "Unconfirmed, check the site; hours vary with services",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "http://www.bongeunsa.org/",
+  "source": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411 ; https://eng.templestay.com/temple_info.asp?t_id=bongeunsa ; https://en.wikipedia.org/wiki/Bongeunsa",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "Seongsu-dong",
+  "address": "Seongsu Station, Seongdong-gu, Seoul",
+  "hours": "Always open (shops keep their own hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Seongsu-dong",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Banpo Bridge Rainbow Fountain",
+  "address": "Banpo Hangang Park, Seocho-gu, Seoul",
+  "hours": "In season, about April to October (dates change each year), daily at 12:00, 19:30, 20:00, 20:30 and 21:00, also 21:30 in high season; 20 min each",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+  "source": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849 ; https://hangang.seoul.go.kr/www/facility/map.tab?srchCd=9045 ; https://en.wikipedia.org/wiki/Banpo_Bridge",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Nami Island",
+  "address": "1024 Bukhangangbyeon-ro, Gapyeong-gun, Gyeonggi-do (ferry dock)",
+  "hours": "Daily, first ferry 8:00, last 21:00 (2026 timetable); later ferries in summer and autumn",
+  "price": "KRW 19,000 adult with return ferry (2026 price)",
+  "booking": "Not needed",
+  "url": "https://namisum-en.imweb.me/163",
+  "source": "https://namisum-en.imweb.me/163 ; https://namisum-en.imweb.me/165 ; https://namisum-en.imweb.me/35/?bmode=view&idx=7167746",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "National Folk Museum of Korea",
+  "address": "35 Samcheongdong-gil, Jongno-gu, Seoul",
+  "hours": "Daily 9:00-18:00 Mar-Oct, 9:00-17:00 Nov-Feb, last entry 1 h before closing; closed 1 Jan, Lunar New Year and Chuseok",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.nfm.go.kr/english/subIndex/475.do",
+  "source": "https://www.nfm.go.kr/english/subIndex/475.do ; https://en.wikipedia.org/wiki/National_Folk_Museum_of_Korea",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Starfield Library",
+  "address": "513 Yeongdong-daero, Gangnam-gu, Seoul",
+  "hours": "Daily 10:30-22:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "http://www.starfield.co.kr/coexmall/main.do",
+  "source": "https://seoulstart.com/places/starfield-library ; https://info.koreacharts.com/tour/en/2642344/contents.html ; https://mom-mom.net/en/travel/places/6a41ce6d678c79b9c998100f",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Namdaemun Market",
+  "address": "21 Namdaemunsijang 4-gil, Jung-gu, Seoul",
+  "hours": "Mon-Sat, hours vary by shop, some stalls open overnight; closed Sundays",
+  "price": "Free to enter",
+  "booking": "Not needed",
+  "url": "https://english.visitseoul.net/attractions/Namdaemun-Market/ENP000085",
+  "source": "https://english.visitseoul.net/attractions/Namdaemun-Market/ENP000085 ; https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=106358 ; https://english.visitseoul.net/shopping/NamdaemunGalchijorimAlley/ENP041949",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Changgyeonggung Palace",
+  "address": "Honghwamun Gate, Changgyeonggung Palace, Jongno-gu, Seoul",
+  "hours": "Tue-Sun 9:00-21:00, last entry 20:00; closed Mondays (if Monday is a public holiday, closed the day after)",
+  "price": "KRW 1,000 adult (2026 price; an increase is under review)",
+  "booking": "Not needed",
+  "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+  "source": "https://royal.khs.go.kr/ENG/contents/E702000000.do?schGroupCode=cgg&schGroupCodeNm=Changgyeonggung%3Cbr%3EPalace ; https://royal.khs.go.kr/ROYAL/contents/R703000000.do ; https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Noryangjin Fish Market",
+  "address": "674 Nodeul-ro, Dongjak-gu, Seoul",
+  "hours": "Open 24 hours, individual stalls vary; no auctions on Sundays",
+  "price": "Free to enter; seafood sold at the day's price, plus a table and cooking charge upstairs",
+  "booking": "Not needed",
+  "url": "https://www.susansijang.co.kr/nsis/miw/en/intro",
+  "source": "https://www.susansijang.co.kr/nsis/miw/en/intro ; https://english.visitseoul.net/shopping/noryangjin-fisheries-wholesale-market-noryangjin-fish-market/ENP009505 ; https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=91565",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Jjimjilbang at Sparex Dongdaemun",
+  "address": "Good Morning City B3, 247 Jangchungdan-ro, Jung-gu, Seoul",
+  "hours": "Open 24 hours; day rate 5:00-20:00, night rate 20:00-5:00",
+  "price": "About KRW 15,000 by day, KRW 18,000 at night (check the site)",
+  "booking": "Not needed",
+  "source": "https://blog.namanecard.com/en/jjimjilbang-seoul-sparex-entry-price/ ; https://en.wikipedia.org/wiki/Jjimjilbang",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "MMCA Seoul",
+  "address": "30 Samcheong-ro, Jongno-gu, Seoul",
+  "hours": "Sun-Tue, Thu and Fri 10:00-18:00, Wed and Sat 10:00-21:00; closed 1 Jan, Lunar New Year and Chuseok",
+  "price": "Varies by exhibition; combined pass KRW 5,000; free Wed and Sat 18:00-21:00",
+  "booking": "Not needed",
+  "url": "https://www.mmca.go.kr/eng/visitingInfo/seoulInfo.do",
+  "source": "https://www.mmca.go.kr/eng/visitingInfo/seoulInfo.do ; https://m.mmca.go.kr/eng/seoul/viewingInfo/information.do",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Knife-Cut Noodles at Myeongdong Kyoja",
+  "address": "29 Myeongdong 10-gil, Jung-gu, Seoul",
+  "hours": "Daily 10:30-21:00",
+  "price": "About KRW 11,000 for kalguksu (check the site)",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja",
+  "source": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja ; https://www.insight.co.kr/news/461876 ; https://www.asiae.co.kr/en/article/2022020311122540793",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Yeouido Hangang Park",
+  "address": "Yeouinaru Station, Yeongdeungpo-gu, Seoul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Yeouido",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Seonjeongneung Royal Tombs",
+  "address": "Seonjeongneung Royal Tombs, Gangnam-gu, Seoul",
+  "hours": "Tue-Sun 6:00-21:00 Mar-Oct, 6:00-17:30 Nov-Jan, 6:00-18:00 Feb, last entry 1 h before closing; closed Mondays",
+  "price": "KRW 1,000 adult (an increase is under review)",
+  "booking": "Not needed",
+  "url": "https://english.visitseoul.net/attractions/Seonjeongneung-Tomb/ENP001414",
+  "source": "https://english.visitseoul.net/attractions/Seonjeongneung-Tomb/ENP001414 ; https://info.koreacharts.com/tour/en/264106/contents.html ; https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs ; https://en.wikipedia.org/wiki/Royal_Tombs_of_the_Joseon_Dynasty",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Sungnyemun Gate",
+  "address": "Sungnyemun Gate, Sejong-daero, Jung-gu, Seoul",
+  "hours": "Visible at all times from the street",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Namdaemun",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Seoul Forest",
+  "address": "Seoul Forest Station Exit 3, Seongdong-gu, Seoul",
+  "hours": "Open all year",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Seoul_Forest",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Itaewon",
+  "address": "Itaewon Station, Yongsan-gu, Seoul",
+  "hours": "Always open (bars and shops keep their own hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Itaewon",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Inwangsan",
+  "address": "Inwangsan, Jongno-gu, Seoul",
+  "hours": "City wall trail open 24 hours; access to the peak is limited on some days",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=136593 ; https://en.wikipedia.org/wiki/Inwangsan",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Cold Noodles at Woo Lae Oak",
+  "address": "Woo Lae Oak, Jung-gu, Seoul",
+  "hours": "Tue-Sun 11:30-21:00; closed Mondays",
+  "price": "About KRW 16,000 for cold noodles (check the site)",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak",
+  "source": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak ; https://www.autoreserve.com/en/restaurants/M6dfvZ2cAxGniToE7r2F",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Namhansanseong Fortress",
+  "address": "Namhansanseong Emergency Palace, Gwangju-si, Gyeonggi-do",
+  "hours": "Walls always open; palace about 10:00-18:00 Apr-Oct, 10:00-17:00 Nov-Mar, closed Mondays",
+  "price": "Walls free; palace about KRW 2,000 adult (check the site)",
+  "booking": "Not needed",
+  "source": "https://info.koreacharts.com/tour/en/264362/contents.html ; https://www.koreatodo.com/namhansanseong-park-fortress ; https://en.wikipedia.org/wiki/Namhansanseong",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Myeongdong Cathedral",
+  "address": "Myeongdong Cathedral, Jung-gu, Seoul",
+  "hours": "Church daily 7:00-20:00, no visits during Mass; grounds always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592525 ; https://www.mdsd.or.kr/bbs/content.php?co_id=7020",
+  "confidence": "medium",
+  "url": "https://www.mdsd.or.kr/bbs/content.php?co_id=7020"
+ },
+ {
+  "n": 48,
+  "name": "Seoul Museum of History",
+  "address": "55 Saemunan-ro, Jongno-gu, Seoul",
+  "hours": "Tue-Sun 9:00-18:00, Fri to 22:00, last entry 30 min before closing; closed Mondays and 1 Jan",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://museum.seoul.go.kr/eng/visit/visInfo.jsp",
+  "source": "https://museum.seoul.go.kr/eng/visit/visInfo.jsp ; https://en.wikipedia.org/wiki/Seoul_Museum_of_History",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Lotte World",
+  "address": "Jamsil Station, Songpa-gu, Seoul",
+  "hours": "Daily from 10:00, usually to 21:00; hours change by season, check the site",
+  "price": "About KRW 67,000 adult 1-day pass, KRW 55,000 from 16:00 (2026 prices, check the site)",
+  "booking": "Not needed",
+  "url": "http://www.lotteworld.com/",
+  "source": "https://www.haniseoul.com/travels/korea/lotte-world-adventure-tickets-price-guide ; https://en.wikipedia.org/wiki/Lotte_World",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Olympic Park",
+  "address": "424 Olympic-ro, Songpa-gu, Seoul",
+  "hours": "Daily 5:00-22:00; the main square until 24:00",
+  "price": "Free; the museums inside charge",
+  "booking": "Not needed",
+  "url": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a30602000000",
+  "source": "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a30602000000 ; https://english.visitseoul.net/area/Olympic-Park/ENP002139",
+  "confidence": "high"
+ }
+]

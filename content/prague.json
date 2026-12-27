@@ -43,7 +43,8 @@
    "address": "Karlův most, Praha 1",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:CharlesBridgeMalaStranaPragueCzechRepublic.jpg"
   },
   {
    "name": "Prague Castle",
@@ -90,7 +91,8 @@
    "address": "Staroměstské náměstí, Praha 1",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Christmas Old Town Square Prague 2007.jpg"
   },
   {
    "name": "Old Jewish Cemetery and Pinkas Synagogue",
@@ -122,7 +124,8 @@
    "hours": "Jan-Mar daily 10:00-19:00; Apr-Dec daily 9:00-20:00",
    "price": "CZK 350 adults, CZK 230 reduced, CZK 750 family; watching the clock is free",
    "booking": "Not needed",
-   "url": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/"
+   "url": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/",
+   "image": "File:Czech-2013-Prague-Astronomical clock face.jpg"
   },
   {
    "name": "Malá Strana",
@@ -137,7 +140,8 @@
    "address": "Malostranské náměstí, Praha 1",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:PragueCzechRepublicMalaStranaMostecka.jpg"
   },
   {
    "name": "Vyšehrad",
@@ -169,7 +173,8 @@
    "hours": "Daily 9:00-17:00, last entry 16:30; closed 24 and 25 December and Easter Sunday",
    "price": "CZK 220 adults, CZK 110 reduced, CZK 460 family",
    "booking": "Not needed",
-   "url": "https://www.strahovskyklaster.cz/en/for-visitors"
+   "url": "https://www.strahovskyklaster.cz/en/for-visitors",
+   "image": "File:Bibliothèque monastère Strahov 2.jpg"
   },
   {
    "name": "Petřín Lookout Tower",
@@ -216,7 +221,8 @@
    "address": "Letenské sady, Praha 7",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Prager Brücken - panoramio.jpg"
   },
   {
    "name": "Municipal House",
@@ -283,7 +289,8 @@
    "price": "CZK 380 adults, CZK 300 ages 16-26, CZK 230 reduced, CZK 810 family",
    "booking": "Required",
    "book_how": "The only way in is a place on a guided tour, so reserve a time on the Prague City Tourism site. If the day is full, try the earliest tours or another date.",
-   "url": "https://prague.eu/en/objevujte/the-clementinum-astronomical-tower-and-baroque-library/"
+   "url": "https://prague.eu/en/objevujte/the-clementinum-astronomical-tower-and-baroque-library/",
+   "image": "File:Clementinum baroque library 2.jpg"
   },
   {
    "name": "Lobkowicz Palace",
@@ -438,7 +445,7 @@
    "tip": "There are two Mucha venues in the center. This one is at Panská 7; the Mucha Foundation has its own museum in the Savarin Palace on Na Příkopě.",
    "wiki": "Alphonse Mucha",
    "closed_mon": false,
-   "image": "File:Alfons Mucha - 1896 - Summer.jpg",
+   "image": "File:Alfons Mucha - Monaco Monte Carlo.jpg",
    "address": "Panská 7, Praha 1",
    "hours": "Daily 10:00-18:00",
    "price": "CZK 300 adults, CZK 220 children, students and seniors",
@@ -491,7 +498,8 @@
    "hours": "Apr-Oct Mon-Fri 7:00-19:00, Sat-Sun 9:00-19:00; closed Nov-Mar",
    "price": "No admission charge is listed; check the site",
    "booking": "Not needed",
-   "url": "https://prague.eu/en/objevujte/wallenstein-garden-valdstejnska-zahrada/"
+   "url": "https://prague.eu/en/objevujte/wallenstein-garden-valdstejnska-zahrada/",
+   "image": "File:Malá Strana Valdštejnská zahrada a sala terrena 2.jpg"
   },
   {
    "name": "U Zlatého tygra",
@@ -541,7 +549,8 @@
    "hours": "Mar-Nov Tue-Sat 10:00-13:00 and 15:00-17:00, closed Sundays and Mondays; Dec-Feb closed Mondays, Sun 10:30-12:00",
    "price": "Free; a donation of about CZK 50 is suggested",
    "booking": "Not needed",
-   "url": "http://www.tyn.cz/cz/index.php?stranka=informace-pro-nvtvnky"
+   "url": "http://www.tyn.cz/cz/index.php?stranka=informace-pro-nvtvnky",
+   "image": "File:Praha Týn Church Interior 02.jpg"
   },
   {
    "name": "Kampa Island",
@@ -573,7 +582,8 @@
    "price": "Varies by performance and seat; unconfirmed, check the site",
    "booking": "Recommended",
    "book_how": "Tickets go on sale up to 6 months ahead, on the first day of the month at 9:00. If a night is sold out, look at the Estates Theatre or State Opera, run by the same company.",
-   "url": "https://www.narodni-divadlo.cz/en"
+   "url": "https://www.narodni-divadlo.cz/en",
+   "image": "File:Narodni Divadlo, National Theater, Prague - 8799.jpg"
   },
   {
    "name": "Loreta",
@@ -589,7 +599,8 @@
    "hours": "Daily 10:00-17:00",
    "price": "CZK 280 adults, CZK 180 students and seniors, CZK 130 ages 6-15, CZK 650 family",
    "booking": "Not needed",
-   "url": "https://www.loreta.cz/en/loreto-museum/admission-fee"
+   "url": "https://www.loreta.cz/en/loreto-museum/admission-fee",
+   "image": "File:Praha loreto-04-2003 12 24.jpg"
   },
   {
    "name": "Estates Theatre",
@@ -638,7 +649,8 @@
    "hours": "Small Fortress Nov-Mar daily 9:00-16:00, Apr-Oct daily 9:00-17:00; Ghetto Museum daily 9:00-17:00; closed 24-26 December and 1 January",
    "price": "CZK 310 adults, CZK 240 reduced, CZK 630 family for the combined ticket",
    "booking": "Not needed",
-   "url": "https://www.pamatnik-terezin.cz/opening-hours"
+   "url": "https://www.pamatnik-terezin.cz/opening-hours",
+   "image": "File:Terezin CZ Memorial Cemetery 01.JPG"
   },
   {
    "name": "Dancing House",
@@ -686,7 +698,8 @@
    "hours": "Daily from 9:00, to 16:00 in winter and later in summer; check the site for the month",
    "price": "CZK 330 adults, CZK 300 with an e-ticket (check the site)",
    "booking": "Not needed",
-   "url": "https://www.zoopraha.cz/en/before-visit/admission-prices"
+   "url": "https://www.zoopraha.cz/en/before-visit/admission-prices",
+   "image": "File:Addax nasomaculatus in Prague Zoo (1).jpg"
   },
   {
    "name": "Vrtba Garden",

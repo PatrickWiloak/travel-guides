@@ -1,1 +1,142 @@
-{}
+{
+ "French Quarter": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:French_Quarter03_New_Orleans.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sami99tr"
+ },
+ "Preservation Hall": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PreservationHallClosed2.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
+ },
+ "The National WWII Museum": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:16_26_028_WWII_museum.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Dsdugan"
+ },
+ "Jackson Square": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square,_New_Orleans;_September_2019.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bernard Spragg. NZ"
+ },
+ "Live Music on Frenchmen Street": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frenchman_Street_(55148394755).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "St. Charles Avenue Streetcar": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Streetcar_in_New_Orleans,_USA1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Café du Monde": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Beignets_and_Caf%C3%A9_au_Lait_at_Caf%C3%A9_du_Monde,_New_Orleans.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pburka"
+ },
+ "Garden District": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Adam-Jones-House-809.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Elisa.rolle"
+ },
+ "St. Louis Cemetery No. 1": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20101010-DSC_0087-2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Charles Talen"
+ },
+ "City Park": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:City_Park_Bayou_Bridge.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Infrogmation of New Orleans"
+ },
+ "Whitney Plantation": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Big_House_-_Whitney_Plantation_Historic_District_-_2016.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bill Leiser"
+ },
+ "Mardi Gras Parades": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mardi_Gras_Parade,_New_Orleans,_Louisiana_(LOC).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "St. Louis Cathedral": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cathedral_new_orleans.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "No machine-readable author provided. Krakers assumed (based on copyright claims). (Corrected by User:StAn)"
+ },
+ "New Orleans Museum of Art": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Orleans_Museum_of_Art_(55143750313).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Besthoff Sculpture Garden": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Middelheimpark.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jules Grandgagnage"
+ },
+ "The Presbytère": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Presbytere_(55151951579).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "The Cabildo": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cabildo9Jul07SousaphoneFront.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Infrogmation of New Orleans"
+ },
+ "Royal Street": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Street,_New_Orleans_during_French_Quarter_Festival.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MusikAnimal"
+ },
+ "Commander's Palace": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2009-0301-NOLA-001-CommandersPalace.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bobak Ha'Eri"
+ },
+ "Steamboat Natchez": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NatchezFlagCCCNov06.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
+ }
+}

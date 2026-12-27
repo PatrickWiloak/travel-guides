@@ -181,7 +181,7 @@
    "booking": "Required",
    "book_how": "Each departure is limited to 20 people and same-day tickets are not reliable, so book online ahead. If a slot is full, tours leave every 15 minutes, so try the next one.",
    "url": "https://cemeterytourneworleans.com/",
-   "image": "File:St. Louis Cemetery No. 3. New Orleans. 4877.jpg"
+   "image": "File:20101010-DSC 0087-2.jpg"
   },
   {
    "name": "City Park",
@@ -393,7 +393,8 @@
    "hours": "Tue-Sat 9:30-16:30, Sun 10:30-16:30; closed Mondays",
    "price": "Free, ticket required; some special events charge",
    "booking": "Not needed",
-   "url": "https://hnoc.org/visit/our-campus"
+   "url": "https://hnoc.org/visit/our-campus",
+   "image": "File:HNOCRoyal1July2009.JPG"
   },
   {
    "name": "New Orleans Jazz Museum",
@@ -409,7 +410,8 @@
    "hours": "Wed-Mon 9:00-16:00; closed Tuesdays (other official pages list different days, so check)",
    "price": "$15 adult, $13 Louisiana residents, free ages 6 and under (2026 price)",
    "booking": "Not needed",
-   "url": "https://nolajazzmuseum.org/visit"
+   "url": "https://nolajazzmuseum.org/visit",
+   "image": "File:EsplanadeOldMintFlagpolemen.jpg"
   },
   {
    "name": "Bourbon Street",
@@ -755,7 +757,8 @@
    "hours": "Daily 11:00-24:00, ages 21 and up after 18:00",
    "price": "No entry charge; drink prices unconfirmed, check the menu on the site",
    "booking": "Not needed",
-   "url": "https://hotelmonteleone.com/menu/"
+   "url": "https://hotelmonteleone.com/menu/",
+   "image": "File:Hotel Monteleone (55152089335).jpg"
   },
   {
    "name": "Chalmette Battlefield",
@@ -771,7 +774,8 @@
    "hours": "Visitor center and vehicle gates daily 9:30-16:30, open to walkers from sunrise to sunset; closed Mardi Gras Day and most federal holidays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.nps.gov/jela/planyourvisit/chalmette-battlefield.htm"
+   "url": "https://www.nps.gov/jela/planyourvisit/chalmette-battlefield.htm",
+   "image": "File:ChalmetteBattlefieldBlueCannon1.jpg"
   },
   {
    "name": "Longue Vue House and Gardens",
@@ -820,7 +824,8 @@
    "hours": "Thu-Mon 10:00-18:00; closed Tuesdays and Wednesdays (other official pages list daily opening, so check)",
    "price": "$29.95 adult, $23.95 ages 3-12 (2026 price)",
    "booking": "Not needed",
-   "url": "https://vueorleans.com/plan-your-visit"
+   "url": "https://vueorleans.com/plan-your-visit",
+   "image": "File:AlgiersFerry TJefferson mid river.jpg"
   },
   {
    "name": "Lafitte's Blacksmith Shop",

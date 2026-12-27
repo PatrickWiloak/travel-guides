@@ -1,0 +1,269 @@
+[
+ {
+  "n": 26,
+  "name": "Hong Kong Museum of History",
+  "address": "100 Chatham Road South, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "hours": "Mon and Wed-Fri 10:00-18:00, Sat-Sun and public holidays 10:00-19:00; closed Tuesdays",
+  "price": "Free; some special exhibitions charge",
+  "booking": "Not needed",
+  "url": "https://hk.history.museum",
+  "source": "https://www.info.gov.hk/gia/general/202603/31/P2026033100465.htm ; https://lcsd.gov.hk/en/ccpo/75a/openinghours_historymuseum.html",
+  "confidence": "high"
+ },
+ {
+  "n": 27,
+  "name": "Kau Kee",
+  "address": "21 Gough Street, Sheung Wan, Hong Kong",
+  "hours": "About Mon-Sat 12:30-22:30; closed Sundays and public holidays (check before you go)",
+  "price": "About HKD 70 for brisket noodles (older report; check on site)",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/hong-kong-region/hong-kong/restaurant/kau-kee",
+  "source": "https://guide.michelin.com/en/hong-kong-region/hong-kong/restaurant/kau-kee ; https://timeout.com/hong-kong/restaurants/kau-kee ; https://www.misstamchiak.com/kau-kee-restaurant/",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "Hong Kong Museum of Art",
+  "address": "10 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "hours": "Mon-Wed and Fri 10:00-18:00, Sat-Sun and public holidays 10:00-21:00; closed Thursdays",
+  "price": "Free; some special exhibitions charge",
+  "booking": "Not needed",
+  "url": "https://hk.art.museum/en/web/ma/visit/opening-hours-and-admission.html",
+  "source": "https://hk.art.museum/en/web/ma/visit/opening-hours-and-admission.html",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Ladies' Market",
+  "address": "Tung Choi Street, Mong Kok, Kowloon, Hong Kong",
+  "hours": "Daily, busiest in the afternoon and evening (stalls set their own hours)",
+  "price": "Free to enter",
+  "booking": "Not needed",
+  "url": "https://www.discoverhongkong.com/anz/interactive-map/ladies-market.html",
+  "source": "https://www.discoverhongkong.com/anz/interactive-map/ladies-market.html ; https://en.wikipedia.org/wiki/Tung_Choi_Street",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Sai Kung Town",
+  "address": "Sai Kung Town waterfront, Sai Kung, New Territories, Hong Kong",
+  "hours": "Always open",
+  "price": "Free (boats and meals extra)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sai_Kung_Town",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "High Island Reservoir East Dam",
+  "address": "High Island Reservoir East Dam, Sai Kung, New Territories, Hong Kong",
+  "hours": "Always open; minibus 9A on Saturdays, Sundays and public holidays only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.info.gov.hk/gia/general/202610/28/P2026102800285.htm ; https://www.thestandard.com.hk/news/article/181520/Green-minibus-to-High-Island-Reservoirs-East-Dam-starts-full-day-service-on-holidays ; https://en.wikipedia.org/wiki/High_Island_Reservoir",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Ten Thousand Buddhas Monastery",
+  "address": "220 Pai Tau Village, Sha Tin, New Territories, Hong Kong",
+  "hours": "About daily 9:00-17:00 (check before you go)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://travelgoeat.com/?p=296 ; https://travel.sygic.com/en/poi/ten-thousand-buddha-s-monastery-poi:21001 ; https://en.wikipedia.org/wiki/Ten_Thousand_Buddhas_Monastery",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Po Lin Monastery",
+  "address": "Po Lin Monastery, Ngong Ping, Lantau Island, Hong Kong",
+  "hours": "Daily 9:00-18:00; vegetarian kitchen 11:30-16:30",
+  "price": "Free (vegetarian meals extra)",
+  "booking": "Not needed",
+  "url": "https://plm.org.hk/eng/home.php",
+  "source": "https://www.plm.org.hk/eng/visitors.php ; https://en.wikipedia.org/wiki/Tian_Tan_Buddha",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Hong Kong Park",
+  "address": "Hong Kong Park, Cotton Tree Drive, Central, Hong Kong",
+  "hours": "Park daily 6:00-23:00; tea ware museum about 10:00-18:00, closed Tuesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://hkp.lcsd.gov.hk/en/visit",
+  "source": "https://hkp.lcsd.gov.hk/en/visit ; https://hk.art.museum/documents/tea-ware/Application-form/Guided-tour-application-form-updated-202306_fillable.pdf ; https://en.wikipedia.org/wiki/Hong_Kong_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Hong Kong Space Museum",
+  "address": "10 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "hours": "Mon and Wed-Fri 13:00-21:00, Sat-Sun and public holidays 10:00-21:00; closed Tuesdays",
+  "price": "HKD 10 exhibition halls (free on Wednesdays); sky shows HKD 15-40",
+  "booking": "Not needed",
+  "url": "https://hk.space.museum/en/web/spm/visit-and-facilities.html",
+  "source": "https://hk.space.museum/en/web/spm/visit-and-facilities.html ; https://hk.space.museum/en/web/spm/shows.html ; https://www.lcsd.gov.hk/en/facilities/facilitieslist/museums/pass.html",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "Hong Kong Disneyland",
+  "address": "Hong Kong Disneyland Resort, Penny's Bay, Lantau Island, Hong Kong",
+  "hours": "Daily; hours change by date (check the park calendar)",
+  "price": "HKD 669-939 adult, depending on the date (2026 price)",
+  "booking": "Recommended",
+  "book_how": "One-day tickets come in four price tiers set by the park's ticket calendar. A ticket is good for one visit on a day of its tier or a lower one, within 3 months of purchase.",
+  "url": "https://www.hongkongdisneyland.com/offers-discounts/",
+  "source": "https://www.hongkongdisneyland.com/offers-discounts/travel-industry-salute/details/ ; https://www.hongkongdisneyland.com/offers-discounts/travel-industry-salute/",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Ocean Park",
+  "address": "Ocean Park, Wong Chuk Hang, Hong Kong Island",
+  "hours": "Usually daily 10:00-18:30 (check the park calendar)",
+  "price": "HKD 538 adult, HKD 269 child 3-11 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.oceanpark.com.hk/en/park-information",
+  "source": "https://www.oceanpark.com.hk/en/park-information ; https://www.oceanpark.com.hk/en/park-information/park-calendar ; https://www.oceanpark.com.hk/id/faq",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Stanley",
+  "address": "Stanley Market, Stanley New Street, Stanley, Hong Kong",
+  "hours": "Always open (market stalls keep daytime hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Stanley,_Hong_Kong",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "sky100",
+  "address": "100/F, International Commerce Centre, West Kowloon, Hong Kong",
+  "hours": "Daily 10:00-20:30, last entry 20:00",
+  "price": "About HKD 149-169 online, HKD 188-198 at the door (check the site)",
+  "booking": "Recommended",
+  "book_how": "Booking online costs less than the walk-in price. Tickets can be bought up to about a month ahead or on the day, and you show the e-ticket at the ticket center.",
+  "url": "https://sky100.com.hk/en/more/plan-your-visit/ticketing/?q=en/ticket-and-booking/ticket-information/",
+  "source": "https://sky100.com.hk/en/more/plan-your-visit/ticketing/?q=en/ticket-and-booking/ticket-information/ ; https://sky100.com.hk/ticket-information/ ; https://thebettervacation.com/hong-kong/sky100-hong-kong/",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Tai Cheong Bakery",
+  "address": "35 Lyndhurst Terrace, Central, Hong Kong",
+  "hours": "About daily 9:30-20:30 (check before you go)",
+  "price": "About HKD 10-14 per egg tart (check on site)",
+  "booking": "Not needed",
+  "url": "https://www.discoverhongkong.com/uk/plan/qts/shops-results/shops-details.id14845.tai-cheong-bakery.html",
+  "source": "https://www.openrice.com/en/hongkong/r-tai-cheong-bakery-central-hong-kong-style-bakery-r5522 ; https://www.openrice.com/en/hongkong/r-tai-cheong-bakery-central-hong-kong-style-bakery-r5522/reviews ; https://timeout.com/hong-kong/restaurants/tai-cheong-bakery",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Hong Kong Heritage Museum",
+  "address": "1 Man Lam Road, Sha Tin, New Territories, Hong Kong",
+  "hours": "Mon and Wed-Fri 10:00-18:00, Sat-Sun and public holidays 10:00-19:00; closed Tuesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.heritagemuseum.gov.hk/",
+  "source": "https://www.discoverhongkong.com/eng/events/event.id81973.a-man-beyond-the-ordinary-bruce-lee.html ; https://www.heritagemuseum.gov.hk/en/exhibitions/bruce_lee.html",
+  "confidence": "high"
+ },
+ {
+  "n": 42,
+  "name": "Yuen Po Street Bird Garden",
+  "address": "Yuen Po Street, Mong Kok, Kowloon, Hong Kong",
+  "hours": "About daily 7:00-20:00 (check the site)",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.lcsd.gov.hk/en/parks/ypsbg/",
+  "source": "https://www.nextstophongkong.com/bird-garden ; https://www.yonder.fr/cityguides/hong-kong/decouvrir/yuen-po-street-bird-garden ; https://en.wikipedia.org/wiki/Yuen_Po_Street_Bird_Garden",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "PMQ",
+  "address": "35 Aberdeen Street, Central, Hong Kong",
+  "hours": "Studios and shops daily 12:00-19:00; cafes and restaurants 9:00-23:00",
+  "price": "Free; some events are ticketed",
+  "booking": "Not needed",
+  "url": "https://pmq.org.hk/the-site/feature-facilities",
+  "source": "https://pmq.org.hk/the-site/feature-facilities ; https://audiala.com/en/hong-kong/hong-kong/pmq",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Shek O",
+  "address": "Shek O Bus Terminus, Shek O, Hong Kong Island",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Shek_O",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Blue House",
+  "address": "72-74A Stone Nullah Lane, Wan Chai, Hong Kong",
+  "hours": "Always open (view from the street)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Blue_House_(Hong_Kong)",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Sham Shui Po",
+  "address": "Sham Shui Po MTR Station, Kowloon, Hong Kong",
+  "hours": "Always open (markets and shops keep their own hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sham_Shui_Po",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Lion Rock",
+  "address": "Lion Rock Country Park, Kowloon, Hong Kong",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lion_Rock",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Hong Kong Maritime Museum",
+  "address": "Central Pier 8, Central, Hong Kong",
+  "hours": "Mon-Fri 9:30-17:30, Sat-Sun and public holidays 10:00-19:00",
+  "price": "HKD 30 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hkmaritimemuseum.org/plan-your-visit",
+  "source": "https://www.hkmaritimemuseum.org/plan-your-visit ; https://www.hkmaritimemuseum.org/special-ann-4-2026-lcsd-promotion/details",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Ping Shan Heritage Trail",
+  "address": "Ping Shan Tang Clan Gallery, Hang Tau Tsuen, Ping Shan, Yuen Long, Hong Kong",
+  "hours": "Villages always open; gallery about 10:00-17:00, closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.news.gov.hk/isd/ebulletin/en/category/healthandcommunity/070413/html/070413en05003.htm ; https://4travel.jp/os_shisetsu/10412634 ; https://en.wikipedia.org/wiki/Ping_Shan_Heritage_Trail",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Lan Kwai Fong",
+  "address": "Lan Kwai Fong, off D'Aguilar Street, Central, Hong Kong",
+  "hours": "Always open (bars keep their own hours, liveliest at night)",
+  "price": "Free to walk through; drinks extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lan_Kwai_Fong",
+  "confidence": "medium"
+ }
+]

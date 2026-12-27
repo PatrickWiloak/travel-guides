@@ -1,1 +1,352 @@
-{}
+{
+ "Marienplatz and the Glockenspiel": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Steffen Flor"
+ },
+ "English Garden": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Englischer_Garten_from_Monopteros.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Ludmiła Pilecka"
+ },
+ "Munich Residence": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Antiquarium,_M%C3%BCnchner_Residenz.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)"
+ },
+ "Nymphenburg Palace": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Image-Schloss_Nymphenburg_Munich_CC_edit3.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Original: Richard Bartz, Munich aka Makro Freak Derivative work: Crassic"
+ },
+ "Deutsches Museum": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_Portrait_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Burkhard Mücke"
+ },
+ "Viktualienmarkt": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Munich_-_Viktualienmarkt.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shootzurich"
+ },
+ "Alte Pinakothek": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alte_Pinakothek_2009.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Photo: Andreas Praefcke"
+ },
+ "Frauenkirche": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Neuschwanstein Castle": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "AuHaidhausen"
+ },
+ "Dachau Concentration Camp Memorial Site": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arbeit_Macht_Frei_Dachau_8235.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Dorsm365"
+ },
+ "Hofbräuhaus": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hofbrauhaus.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Kiban"
+ },
+ "Eisbach surfers": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Urban_Surfer1.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "Lenbachhaus": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2013-05-04_Lenbachhaus_Muenchen-8.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rufus46"
+ },
+ "St. Peter's Church and tower": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alter_Peter_%26_Christkindlmarkt.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Richard Huber"
+ },
+ "Olympiapark": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Munich_Olympiapark_Public_Viewing_SCG-NED_(0-1).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Roland Moriz"
+ },
+ "Asam Church": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Asamkirche_M%C3%BCnchen.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Schlaier"
+ },
+ "BMW Museum and BMW Welt": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_Welt,_M%C3%BAnich,_Alemania16.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Oktoberfest": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Heribert Pohl --- Thanks for half a million clicks! from Germering bei München, Bayern"
+ },
+ "Königsplatz": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MUC_K%C3%B6nigsplatzpano.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bbb"
+ },
+ "Glyptothek": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Glyptothek_in_M%C3%BCnchen_in_2013.jpg",
+  "license": "CC BY 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "artist": "High Contrast"
+ },
+ "Munich Documentation Centre for the History of National Socialism": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NS-Dokumentationszentrum_M%C3%BCnchen-7619.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Raimond Spekking"
+ },
+ "Pinakothek der Moderne": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pinakothek_der_Moderne_frontal.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alice Wiegand"
+ },
+ "Chinese Tower beer garden": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Munich_English_Gardens_-_Chinese_Tower_Beer_Garden_-_August_2006.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Odeonsplatz and the Feldherrnhalle": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Feldherrnhalle_M%C3%BCnchen.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Thomas Wolf, www.foto-tw.de"
+ },
+ "Theatine Church": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Theatiner_Kirche_Muenchen.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Luidger"
+ },
+ "Augustiner-Keller beer garden": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2013_Augustiner_beermat.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Takeaway"
+ },
+ "White Rose sites at the university": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scholl-Denkmal,_M%C3%BCnchen.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Gryffindor"
+ },
+ "Museum Brandhorst": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_Brandhorst_June_2014_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "Weisswurst at the Schneider Bräuhaus": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fwurst-1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rainer Z ..."
+ },
+ "Zugspitze": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Zugspitze_2.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Octagon"
+ },
+ "Allianz Arena": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_2008-02-09.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "2015 Michael 2015"
+ },
+ "National Theatre": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nationaltheater_Munich.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "xiquinhosilva"
+ },
+ "Hofgarten": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Hofgartentempel.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Oliver Kurmis"
+ },
+ "Bavarian National Museum": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bayerisches_Nationalmuseum_-_Muenchen_-_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Avda"
+ },
+ "Herrenchiemsee": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schloss_Herrenchiemsee.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Michimaya"
+ },
+ "Cuvilliés Theatre": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "AuHaidhausen"
+ },
+ "Isar riverbanks": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Isar_an_der_Wittelsbacher_Bruecke_Muenchen-4.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rufus46"
+ },
+ "State Museum of Egyptian Art": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Staatliches_Museum_%C3%84gyptischer_Kunst_und_HFF.jpg",
+  "license": "CC BY 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "artist": "High Contrast"
+ },
+ "St. Michael's Church": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Michaelskirche_Munich_-_St_Michael%27s_Church_High_Altar.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Hellabrunn Zoo": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ZOO_Hellabrunn,_M%C3%BCnchen_-_sibirski_tigrovi_u_hodu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Silverije"
+ },
+ "Haus der Kunst": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haus_der_Kunst_-_Munich_-_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Avda"
+ },
+ "Villa Stuck": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mueprinzregentenstr60042018c85.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Fentriss"
+ },
+ "Jewish Museum Munich": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_J%C3%BCdisches_Zentrum_und_J%C3%BCdisches_Museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Schwabing": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Siegestor_bei_Nacht.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "Haidhausen": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bordeauxplatz_Haidhausen_M%C3%BCnchen_3.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Schlaier"
+ },
+ "Bavaria statue and Hall of Fame": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bavaria_2.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Hvezd"
+ },
+ "Schleissheim Palace": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schleissheim_Palace.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Carsten Steger"
+ },
+ "Botanical Garden": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Hauptgeb%C3%A4ude_a.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Schlaier"
+ },
+ "Andechs Abbey": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Andechs,_Kloster_Andechs-HB-04.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Boschfoto"
+ },
+ "Dallmayr": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dallmayr-Stammhaus.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Lino Wirag"
+ }
+}
