@@ -16,8 +16,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
-- [ ] **Goal: 100 destinations** (20 done on 2026-12-27), 50 checked places each. Order of work:
-  - In progress: Boston, Osaka, Seville, Los Angeles, New Orleans, Munich
+- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 29 finished and 85 written. A guide with `"draft": true` still needs its photos. Order of work:
   - Dubai: written, kept a draft: the US rates the UAE "Reconsider travel" (29 Aug 2026). Patrick decides when to publish.
   - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
   - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul
@@ -63,3 +62,25 @@ Confirm on the official sites (the pages say "unconfirmed" or "check the site" w
 - [ ] Venice: 2027 access fee dates and rules, Naval Museum closing day, Campanile last entry, San Lazzaro tour, Ca' d'Oro reopening
 - [ ] Vienna: Cafe Central hours after reopening, Belvedere closing time and price, State Hall winter hours, zoo price, Military History Museum halls, Bratislava ticket
 - [ ] Washington DC: White House tour request window, Air and Space completion, cherry blossom dates, Ben's Chili Bowl reopening, Naval Academy ID rule, Holocaust Museum after the redesign starts
+
+## Next batch: facts to confirm on official sites (from 2026-12-27)
+Every row with `"confidence": "low"` in `research/<slug>/` belongs on this list too. The build's `RECHECK:` lines cover facts with a date.
+- [ ] Boston: Bunker Hill climb days, Mike's and Regina hours, Gibson House, 2027 Provincetown and Harbor Islands ferries, Old North in Jan-Feb, Museum of Science closing time, Parker's hours
+- [ ] Osaka: Kaiyukan and Tempozan prices, 2027 sumo prices, Housing Museum after 5 Jan 2027, Yamazaki tours, Weathercock House, Mizuno closing day
+- [ ] Seville: Caridad reopening, Santa Ana, La Campana, Casa Morales on Sundays, cruise pier, Fair entry, Ronda visitor center, Jerez show price, Isla Magica 2027, stadium tours
+- [ ] Los Angeles: Getty Center closes 15 Mar 2027 until spring 2028; Natural History Museum, El Matador, Bradbury, Hollywood Forever
+- [ ] Munich: item 7 drops from EUR 12 to 9 on 6 Apr 2027, Olympic Tower, Lenbachhaus
+- [ ] Prague: Sedlec price. Krakow: museum prices from 1 Mar 2027. Mexico City: INAH fees from Jan 2027. Istanbul: 24 low rows
+- [ ] Las Vegas: Seven Magic Mountains end date, Hoover Dam prices (from 2024), KA show days in 2027, low rows (O, Eiffel, SkyPod, Absinthe, Allegiant, Shark Reef, Adventuredome)
+- [ ] Miami: hours of 34, 35, 37; tram and boat prices. Seoul: DMZ price, Bukhansan hours, N Seoul Tower closed Jan-Mar 2027
+- [ ] Hong Kong: M+ price (HKD 240 or 190), Star Ferry fares from 25 Jan 2027, Ngong Ping closed 12-15 Jan 2027
+- [ ] Cape Town: Robben Island price, Cableway 2027 closure, Groot Constantia, Mount Nelson, Boulders, Kirstenbosch, West Coast fee, Lion's Head, Minstrel Carnival
+- [ ] Marrakech: Agdal hours, YSL and Majorelle prices, La Mamounia access. Reykjavik: volcano and Blue Lagoon status, Golden Circle fee, Snaefellsnes parking
+- [ ] Montreal: Olympic tower, Jazz Festival dates, Redpath. Vancouver: Chinese garden Tuesdays, Maritime Museum Mondays, Bloedel, Kitsilano Pool
+- [ ] San Diego: Torrey Pines closure, zoo closing times, Petco tour. Philadelphia: Eastern State Tuesdays, Franklin Museum, Mutter, Zoo, Independence Hall tickets after 28 Feb 2027
+- [ ] Rio de Janeiro: AquaRio price (2023), Colombo hours. Granada: Alhambra earthquake closures and 2027 price, castle hours. Valencia: 2027 City of Arts prices. Nice: Carnival stand prices
+- [ ] Melbourne: Twelve Apostles fee from 12 Apr 2027, Puffing Billy fare, dome tour price. Lyon: Metro C and funicular closures, macLYON, Lights Festival dates
+- [ ] Hamburg: Elbphilharmonie Plaza fee. Salzburg: funicular 11 Jan-14 Mar. Dubrovnik: 2027 walls price and booking. Helsinki: National Museum price, Amos Rex closure. Bruges: beer prices, BRUSK. Zurich: Grossmunster tower days, Jungfraujoch fare. Oslo: Drobak fare, Holocaust Center price, City Hall Sundays. Santorini: Red Beach ban, tomato museum in winter
+- [ ] Bologna: Asinelli Tower reopening, opera house 14 Feb 2027, Ferrara castle. Malaga: Menga dolmen, Gibraltar cable car. Tallinn: Patarei 14 June, Kiek in de Kok closure year, Hotel Viru price. Bath: Lacock ticket, Abbey Sunday hours, Parade Gardens fee. York: Castle Howard 2027 price, Clifford's Tower winter days. Glasgow: Tower, Govan Stones, George Square. Warsaw: Rising Museum free day, St. Anne's tower, Polish History Museum. Cologne: cathedral Sunday hours, Falkenlust price
+- [ ] Buenos Aires: Manzana de las Luces tunnels, Palacio Libertad reopening, Bombonera price. Lima: MALI and MAC prices, state of emergency. Cusco: 2027 tourist ticket price, Inti Raymi prices, Machu Picchu bus dispute. Cartagena: cathedral hours, Playa Blanca rules, Gold Museum hours. Cairo: price inside the Great Pyramid (EGP 1,000 or 1,500), Serapeum, NMEC from 1 Apr 2027, whether the UK advice covers Wadi El Natrun
+- [ ] Hanoi: new heritage fees from Jan 2027, Perfume Pagoda cable car, mausoleum closure. Ho Chi Minh City: Museum of History Mondays, cathedral works, Long Thanh airport. Taipei: 2027 Palace Museum price, 10 "Free" places with no source saying so, Pingxi dates. Bali: 18 low rows, Tirta Empul price, Kerta Gosa weekends, 2027 prices
