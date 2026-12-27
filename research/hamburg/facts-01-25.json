@@ -1,0 +1,273 @@
+[
+ {
+  "n": 1,
+  "name": "Elbphilharmonie",
+  "address": "Platz der Deutschen Einheit, 20457 Hamburg",
+  "hours": "Plaza daily 10:00-24:00, last entry 23:30; closed 24 Dec, 31 Dec 10:00-18:00",
+  "price": "Plaza €3 when booked ahead; official pages differ on whether same-day entry is still free, so check the site. Concert prices vary",
+  "booking": "Recommended",
+  "book_how": "Book a Plaza time slot online to skip the line at peak times. No slot left? Ask at the ticket pavilion in front of the building. Concert ticket holders can go up from two hours before the show.",
+  "url": "https://www.elbphilharmonie.de/en/plaza",
+  "source": "https://www.elbphilharmonie.de/en/plaza ; https://www.elbphilharmonie.de/en/presse/25million ; https://www.elbphilharmonie.de/en/faq",
+  "confidence": "low"
+ },
+ {
+  "n": 2,
+  "name": "Miniatur Wunderland",
+  "address": "Kehrwieder, Speicherstadt, 20457 Hamburg",
+  "hours": "Daily, at least 9:30-18:00; often much longer on Tuesdays, weekends and holidays",
+  "price": "€22 adult, €13 under 16 (2026 price)",
+  "booking": "Required",
+  "book_how": "Slots at weekends and in school holidays sell out, above all between 9:00 and 15:00. Tickets are on sale more than a year ahead. If none are left online you can still turn up and wait.",
+  "url": "https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees",
+  "source": "https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees ; https://www.miniatur-wunderland.com/visiting/plan-your-visit/opening-hours ; https://www.miniatur-wunderland.com/visiting/extras/faq ; https://www.miniatur-wunderland.de/files/flyer-wunderland-engl.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 3,
+  "name": "Speicherstadt",
+  "address": "Am Sandtorkai, 20457 Hamburg",
+  "hours": "Always open",
+  "price": "Free to walk; museums inside charge",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Speicherstadt",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Harbor Boat Tour",
+  "address": "St. Pauli Landungsbrücken, Brücke 2, 20359 Hamburg",
+  "hours": "Daily, about every 30-45 minutes from 10:00 to 17:00 or 18:00, depending on season",
+  "price": "One-hour tour from €24-27 adult by date; two-hour tour from €36 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hamburg-tourism.de/buchen/tickets/grosse-hafenrundfahrt/",
+  "source": "https://www.hamburg-tourism.de/buchen/tickets/grosse-hafenrundfahrt/ ; https://www.hamburg-tourism.de/buchen/tickets/hafenrundfahrt-xxl/ ; https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/hafenfaehren-in-hamburg/",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "St. Michael's Church",
+  "address": "Englische Planke, 20459 Hamburg",
+  "hours": "Tower and crypt daily, about 10:00 or 11:00 to 18:00 in winter, later from spring to fall; check the site for the month",
+  "price": "Tower €8 adult, crypt €6, both €10 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.st-michaelis.de/michel-besuch",
+  "source": "https://www.st-michaelis.de/michel-besuch ; https://www.st-michaelis.de/michel-besuch/bauwerk/turm ; https://st-michaelis.de/wp-content/uploads/2026/09/Gemeindebrief_St-Michaelis_Sept-bis-Nov-2026.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Hamburger Kunsthalle",
+  "address": "Glockengießerwall, 20095 Hamburg",
+  "hours": "Tue-Sun 10:00-18:00, Thu to 21:00; closed Mondays; 1 Jan 2027 12:00-18:00",
+  "price": "€18 adult, €9 reduced, free under 18; free first Thu of the month 18:00-21:00 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hamburger-kunsthalle.de/en/prices-tickets-vouchers",
+  "source": "https://www.hamburger-kunsthalle.de/en/opening-hours ; https://www.hamburger-kunsthalle.de/en/prices-tickets-vouchers ; https://www.hamburger-kunsthalle.de/en/first-thursday-us",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Hamburg City Hall",
+  "address": "Rathausmarkt 1, 20095 Hamburg",
+  "hours": "Entrance hall daily. Tours on days when parliament and senate do not need the rooms: German hourly, English about every two hours; check the dates online",
+  "price": "Entrance hall free; tour €8 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hamburg.de/politik-und-verwaltung/senat/rathaus-hamburg/rathausfuehrungen-237546",
+  "source": "https://www.hamburg.de/politik-und-verwaltung/senat/rathaus-hamburg/rathausfuehrungen-237546 ; https://www.hamburg.de/rathausfuehrung/ ; https://www.hamburg.de/resource/blob/44776/39367a86ef044db976c43859e9a82807/hamburger-rathaus-deutsch-data.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "Old Elbe Tunnel",
+  "address": "Bei den St. Pauli-Landungsbrücken, 20359 Hamburg",
+  "hours": "Open 24 hours for pedestrians and cyclists; changes are posted on site",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://hamburg-port-authority.de/en/road-network/information-st-pauli-elbtunnel",
+  "source": "https://www.hamburg-port-authority.de/fileadmin/user_upload/St_Elbtunnel/Eroeffnung_St_Pauli_Elbtunnel_Faktsheet_Flyer.pdf ; https://www.hamburg-port-authority.de/fileadmin/user_upload/St_Elbtunnel/AET_AGB_Mai_2026_A4.pdf ; https://www.hamburg-magazin.de/artikel/alter-elbtunnel",
+  "confidence": "high"
+ },
+ {
+  "n": 9,
+  "name": "Altona Fish Market",
+  "address": "Große Elbstraße 9, 22767 Hamburg",
+  "hours": "Sundays only: 5:00-9:30 from April to October, 7:00-9:30 in winter; city pages differ on the changeover dates",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://www.hamburg.de/politik-und-verwaltung/bezirke/altona/themen/freizeit-kultur/fischmarkt",
+  "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/altona/themen/freizeit-kultur/fischmarkt ; https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/fischmarkt/",
+  "confidence": "high"
+ },
+ {
+  "n": 10,
+  "name": "Reeperbahn",
+  "address": "Reeperbahn, 20359 Hamburg",
+  "hours": "Always open; busiest at night",
+  "price": "Free to walk; clubs and shows charge",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Reeperbahn",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Alster Lakes",
+  "address": "Jungfernstieg, 20354 Hamburg",
+  "hours": "Always open; boat tours all year, with fewer departures in winter",
+  "price": "Free; 50-minute boat tour €25 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://alstertouristik.de/en/",
+  "source": "https://en.wikipedia.org/wiki/Außenalster ; https://alstertouristik.de/en/",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Chilehaus and the Kontorhaus District",
+  "address": "Fischertwiete, 20095 Hamburg",
+  "hours": "Always open (outside); offices inside",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Chilehaus",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "St. Nikolai Memorial",
+  "address": "Mahnmal St. Nikolai, 20457 Hamburg",
+  "hours": "Daily 10:00-18:00; closed 24 and 31 Dec; 1 Jan 12:00-17:00",
+  "price": "€7 adult, €6 reduced, €4.50 child (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.mahnmal-st-nikolai.de/ausstellung-und-aussichtsturm/",
+  "source": "https://www.mahnmal-st-nikolai.de/ausstellung-und-aussichtsturm/",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "Landungsbrücken",
+  "address": "Bei den St. Pauli-Landungsbrücken, 20359 Hamburg",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/St._Pauli_Piers",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "International Maritime Museum",
+  "address": "Koreastraße 1, 20457 Hamburg",
+  "hours": "Daily 10:00-18:00; closed 24 and 31 Dec; 11 Jan 2027 10:00-14:00",
+  "price": "€18 adult, €13 reduced, €9 from 16:30 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://imm-hamburg.de/en/Price-information/",
+  "source": "https://imm-hamburg.de/preise-infos/ ; https://imm-hamburg.de/en/Price-information/",
+  "confidence": "high"
+ },
+ {
+  "n": 16,
+  "name": "Planten un Blomen",
+  "address": "St. Petersburger Straße 28, 20355 Hamburg",
+  "hours": "Open daily all year. In 2026 the water-light concerts ran nightly from 1 May to 30 Sep",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.hamburg.de/kultur/musik/konzerte/wasserlichtkonzerte-306390",
+  "source": "https://en.wikipedia.org/wiki/Planten_un_Blomen ; https://www.hamburg.de/kultur/musik/konzerte/wasserlichtkonzerte-306390 ; https://www.festivalsindeutschland.de/festival/wasserlichtkonzerte-planten-un-blomen-hamburg",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "HafenCity",
+  "address": "Am Sandtorkai, 20457 Hamburg",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/HafenCity",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Fischbrötchen at Brücke 10",
+  "address": "Bei den St. Pauli-Landungsbrücken 10, 20359 Hamburg",
+  "hours": "Unconfirmed, check the site; directories show 10:00-22:00 on Fridays",
+  "price": "Rolls about €5-6 (check the menu)",
+  "booking": "Not needed",
+  "url": "https://www.hamburg-travel.com/shopping-enjoying/restaurants-cafes/bruecke-10",
+  "source": "https://www.hamburg-travel.com/shopping-enjoying/restaurants-cafes/bruecke-10 ; https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/bruecke-10/ ; https://www.speisekarte.de/hamburg/restaurant/bruecke_10/speisekarte",
+  "confidence": "low"
+ },
+ {
+  "n": 19,
+  "name": "Blankenese",
+  "address": "Strandweg, 22587 Hamburg",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Blankenese",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Lübeck",
+  "address": "Holstentor, 23552 Lübeck",
+  "hours": "Old town always open; museums keep their own hours",
+  "price": "Schleswig-Holstein-Ticket €34 for one, also valid in Hamburg (2026 price); museums extra",
+  "booking": "Not needed",
+  "url": "https://www.bahn.de/bahnbusiness/faq/wie-viel-kostet-das-schleswig-holstein-ticket",
+  "source": "https://en.wikipedia.org/wiki/Lübeck ; https://www.bahn.de/bahnbusiness/faq/wie-viel-kostet-das-schleswig-holstein-ticket ; https://www.hamburg-tourism.de/das-ist-hamburg/infos/anreise/schleswig-holstein-ticket/",
+  "confidence": "medium"
+ },
+ {
+  "n": 21,
+  "name": "MK&G Museum of Arts and Crafts",
+  "address": "Steintorplatz, 20099 Hamburg",
+  "hours": "Tue-Sun 10:00-18:00, Thu to 21:00, last entry 30 min before closing; closed Mondays",
+  "price": "€14 adult, €8 reduced and Thu from 18:00, free under 18; free first Thu of the month 18:00-21:00 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.mkg-hamburg.de/en/visit",
+  "source": "https://www.mkg-hamburg.de/en/visit ; https://www.mkg-hamburg.de/en/events/1st-thursday-of-the-month-0",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "Cap San Diego",
+  "address": "Überseebrücke, 20459 Hamburg",
+  "hours": "Daily 10:00-18:00; 31 Dec to 16:00; closed 24 Dec. Closed to visitors when the ship is out on a trip",
+  "price": "€12 adult, including audio guide (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.capsandiego.de/das-schiff/museum",
+  "source": "https://www.capsandiego.de/das-schiff/museum",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Övelgönne and the Elbe Beach",
+  "address": "Neumühlen/Övelgönne ferry pier, 22763 Hamburg",
+  "hours": "Always open",
+  "price": "Free; the ferry takes hvv tickets",
+  "booking": "Not needed",
+  "url": "https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/hafenfaehren-in-hamburg/",
+  "source": "https://en.wikipedia.org/wiki/Othmarschen ; https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/hafenfaehren-in-hamburg/ ; https://hadag.de/en/routes/62/",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Rickmer Rickmers",
+  "address": "Bei den St. Pauli-Landungsbrücken, 20359 Hamburg",
+  "hours": "Daily 10:00-18:00, ticket desk to 17:30; may close early for events",
+  "price": "€7 adult, €5 ages 4-12, €18 family (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.rickmer-rickmers.de/besuch/",
+  "source": "https://www.rickmer-rickmers.de/besuch/ ; https://www.rickmer-rickmers.de/programm/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "St. Pauli Bunker",
+  "address": "Feldstraße, 20359 Hamburg",
+  "hours": "Roof garden daily 9:00-21:00 May to September, 9:00-17:00 October to April",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://hamburgbunker.com/de/bunker/location",
+  "source": "https://hamburgbunker.com/de/bunker/location ; https://www.hamburg-tourism.de/shoppen-geniessen/szene-nachtleben/bunker-feldstrasse/ ; https://www.hamburg.de/tourismus/sehenswuerdigkeiten/bunker-feldstrasse-334472",
+  "confidence": "high"
+ }
+]
