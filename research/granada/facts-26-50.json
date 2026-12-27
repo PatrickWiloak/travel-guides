@@ -1,0 +1,266 @@
+[
+ {
+  "n": 26,
+  "name": "Carmen de los Mártires",
+  "address": "Carmen de los Mártires, Paseo de los Mártires, Granada",
+  "hours": "15 Oct-31 Mar Mon-Fri 10:00-14:00 and 16:00-18:00, Sat-Sun 10:00-18:00; 1 Apr-14 Oct Mon-Fri 10:00-14:00 and 18:00-20:00, Sat-Sun 10:00-20:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.granada.org/inet/wagenda.nsf/wwcetod/Carmen%20de%20los%20M%C3%A1rtires",
+  "source": "https://www.granada.org/inet/wagenda.nsf/wwcetod/Carmen%20de%20los%20M%C3%A1rtires ; https://www.granada.org/inet/wagenda.nsf/xwaa/8F74158F8D230A61C12580D0003DC4A5",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Huerta de San Vicente",
+  "address": "Huerta de San Vicente, Parque Federico García Lorca, Granada",
+  "hours": "1 Oct-31 May Tue-Sat 10:00-17:00, last tour 16:30; 1 Jun-30 Sep Tue-Sat 9:00-15:00; closed Sundays, Mondays and holidays",
+  "price": "€3 adult, €1 reduced; free for the first two hours on Tuesdays (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Tours leave about every 45 minutes with 15 places each. Reserve by phone on 958 849 112, or take the next tour with space.",
+  "url": "http://www.huertadesanvicente.com/visitas.php",
+  "source": "http://www.huertadesanvicente.com/visitas.php ; http://www.huertadesanvicente.com/",
+  "confidence": "high"
+ },
+ {
+  "n": 28,
+  "name": "Palacio de la Madraza",
+  "address": "Palacio de la Madraza, Calle Oficios, Granada",
+  "hours": "Weekdays, at set times; check the hours at the information desk",
+  "price": "Free, with a reserved place",
+  "booking": "Required",
+  "book_how": "Sign up in person at the information desk on Calle Oficios, for one day and up to two places. If it is full, the Baroque front can be seen from the street.",
+  "source": "https://www.elviajedesofi.com/visita-a-la-catedral-de-granada-y-la-capilla-real-precios-horarios-consejos/amp/ ; https://andalucia.org/en/granada-cultural-tourism-palacio-de-la-madraza",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Dar al-Horra",
+  "address": "Palacio de Dar al-Horra, Albaicín, Granada",
+  "hours": "15 Sep-30 Apr daily 10:00-17:00; 1 May-14 Sep daily 9:00-14:30 and 17:00-20:30",
+  "price": "€2, or €8.48 for the ticket to all the Andalusian monuments; free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.alhambra-patronato.es/en/discover/andalusian-monuments/palacio-de-dar-al-horra",
+  "source": "https://www.alhambra-patronato.es/en/discover/andalusian-monuments/palacio-de-dar-al-horra ; https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general ; https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices ; https://cdn.juntadeandalucia.es/boja/2025/142/BOJA25-142-00007-10352-01_00323950.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Archaeological Museum",
+  "address": "Carrera del Darro 41, 18010 Granada",
+  "hours": "16 Sep-15 Jun Tue-Sat 9:00-21:00, Sun and holidays 9:00-15:00; 16 Jun-15 Sep Tue-Sun 9:00-15:00; closed Mondays, 1 and 6 Jan, 1 May, 24, 25 and 31 Dec",
+  "price": "€1.50; free for EU citizens (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.museosdeandalucia.es/web/museoarqueologicodegranada/informacion-general",
+  "source": "https://www.museosdeandalucia.es/web/museoarqueologicodegranada/informacion-general ; https://www.juntadeandalucia.es/organismos/culturaydeporte/servicios/directorio-instituciones/detalle/2640.html",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Sierra Nevada ski resort",
+  "address": "Pradollano, Sierra Nevada, Monachil",
+  "hours": "Ski season about late Nov or early Dec 2026 to late Apr or early May 2027; check the snow report",
+  "price": "About €52 to €69 for an adult day pass (check the site)",
+  "booking": "Not needed",
+  "source": "https://pixidia.com/es/sierra-nevada-2026-2027-temporada-forfaits-granada/ ; https://www.hosteltur.com/179385_primeras-nevadas-en-sierra-nevada-cuando-abre-y-los-precios-de-la-temporada.html ; https://www.onthesnow.co.uk/granada/sierra-nevada/skipass ; https://en.wikipedia.org/wiki/Sierra_Nevada_Ski_Station",
+  "confidence": "low"
+ },
+ {
+  "n": 32,
+  "name": "Sacromonte Abbey",
+  "address": "Abadía del Sacromonte, Camino del Sacromonte, Granada",
+  "hours": "To 28 Mar 2027 daily 10:00-14:00 and 15:00-18:00; summer 2026 was daily 10:00-14:00 and 15:30-19:00; ticket sales stop an hour before closing",
+  "price": "€7 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://abadiasacromonte.org/organiza-tu-visita",
+  "source": "https://abadiasacromonte.org/organiza-tu-visita ; https://abadiasacromonte.org/tickets ; https://turismo.granada.org/en/what-does-granada-card-include-types-and-prices ; https://www.ticketsgranadacristiana.com/en/monumentos/abadia-del-sacromonte/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Plaza Bib-Rambla",
+  "address": "Plaza de Bib-Rambla, 18001 Granada",
+  "hours": "Square always open; Gran Café Bib-Rambla was last listed as open daily 8:00-23:00",
+  "price": "Free to walk around; cafés extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Granada ; https://tablejourney.com/spain/granada/cafes/gran-cafe-bib-rambla/ ; https://www.barcelo.com/guia-turismo/en/spain/granada/things-to-do/plaza-bib-rambla/",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Guadix and its cave houses",
+  "address": "Plaza Padre Poveda, 18500 Guadix",
+  "hours": "Town always open; check the hours of the cave visitor center",
+  "price": "Free to walk around; museums extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Guadix ; https://andalucia.org/en/guadix-cultural-tourism-cueva-museo-centro-de-interpretacion-cuevas-de-guadix",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Los Diamantes",
+  "address": "Calle Navas 28, 18009 Granada",
+  "hours": "Unconfirmed, check before you go",
+  "price": "Unconfirmed; one guide puts it at about €17 to €20 a person",
+  "booking": "Not needed",
+  "source": "https://www.guiarepsol.com/es/comer/soletes/ruta-de-bares-por-granada-mas-alla-de-las-tapas/ ; https://www.directoalpaladar.com/viajes/bar-los-diamantes-de-tapas-por-granada",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Los Italianos",
+  "address": "Gran Vía de Colón 4, 18001 Granada",
+  "hours": "About mid-March to October, daily from late morning to midnight; closed in winter",
+  "price": "Unconfirmed; older reviews put a small cone at a few euros or less",
+  "booking": "Not needed",
+  "source": "https://www.eldebate.com/espana/andalucia/20260312/primavera-granada-heladeria-historia-ciudad-adelanta-apertura_394755.html ; https://tablejourney.com/spain/granada/street-food/heladeria-los-italianos-cassata/ ; https://www.guiarepsol.com/es/fichas/solete/los-italianos-328190/",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Salobreña",
+  "address": "Castillo de Salobreña, Salobreña",
+  "hours": "Town and beaches always open; check the castle hours",
+  "price": "Free to walk around; check the castle ticket",
+  "booking": "Not needed",
+  "url": "https://turismosalobrena.com/en/castle/",
+  "source": "https://en.wikipedia.org/wiki/Salobreña ; https://andalucia.org/en/salobrena-cultural-tourism-castillo-de-salobrena",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Cuarto Real de Santo Domingo",
+  "address": "Plaza de los Campos 6, 18009 Granada",
+  "hours": "Daily 9:30-13:30",
+  "price": "€2 adult, €1 reduced; free on Sundays",
+  "booking": "Not needed",
+  "url": "https://turismo.granada.org/es/sitio-turistico/cuarto-real-santo-domingo",
+  "source": "https://turismo.granada.org/es/sitio-turistico/cuarto-real-santo-domingo ; https://www.spain.info/en/places-of-interest/cuarto-real-santo-domingo/",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Plaza Nueva and the Royal Chancellery",
+  "address": "Plaza Nueva, 18009 Granada",
+  "hours": "Square always open; the court building is a working one",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Granada ; https://en.wikipedia.org/wiki/Albaicín",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Piononos at Casa Ysla",
+  "address": "Casa Ysla, Calle Torre de la Pólvora 55, Granada",
+  "hours": "Unconfirmed; last listed as open daily 9:00-21:00",
+  "price": "€1.60 each, €9.50 for six (2023 price)",
+  "booking": "Not needed",
+  "url": "https://pionono.com/catalogo-pasteleria/piononos/",
+  "source": "https://pionono.com/wp-content/uploads/2023/10/carta-pasteleria-helados-isla-noviembre-2023.pdf ; https://pionono.com/catalogo-pasteleria/piononos/ ; https://www.expatexchange.com/rg/32271/casa-ysla-pastelería-cafetería--piononos",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Los Cahorros gorge",
+  "address": "Calle Huenes, Monachil",
+  "hours": "Always open; check for path closures after heavy rain",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://turismo.granada.org/es/cahorros-monachil",
+  "source": "https://turismo.granada.org/es/cahorros-monachil ; https://www.estiber.com/blog/la-ruta-de-cahorros-de-monachil/ ; https://www.hoteles.net/granada/monachil/ruta-de-los-cahorros-monachil-granada.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Sierra Nevada National Park",
+  "address": "Pradollano, Sierra Nevada, Monachil",
+  "hours": "Always open; high paths are under snow for much of the year",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sierra_Nevada_(Spain)",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Manuel de Falla House Museum",
+  "address": "Calle Antequeruela Alta 11, 18009 Granada",
+  "hours": "Tue-Fri 9:00-14:30, Sat 10:00-15:30; closed Sundays, Mondays and holidays",
+  "price": "€3 adult, €1 reduced; free Wed 9:00-11:00 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://turismo.granada.org/en/manuel-falla-house-museum",
+  "source": "https://www.eldebate.com/espana/andalucia/20260401/asi-espectacular-casa-donde-manuel-falla-creo-obra-granada_401988.html ; https://turismo.granada.org/en/manuel-falla-house-museum",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Holy Week",
+  "address": "Granada Cathedral area, Granada",
+  "hours": "21-28 Mar 2027, mostly afternoons and evenings",
+  "price": "Free to watch from the street",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Holy_Week_in_Spain",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Almuñécar",
+  "address": "Castillo de San Miguel, Almuñécar",
+  "hours": "Town and beaches always open; check the castle hours",
+  "price": "Free to walk around; museums extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Almuñécar",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Centro José Guerrero",
+  "address": "Calle Oficios 8, 18001 Granada",
+  "hours": "Tue-Sat and holidays 10:30-14:00 and 16:30-21:00, Sun 10:30-14:00; closed Mondays, 24, 25 and 31 Dec and 1 Jan",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://centroguerrero.es/en/visits/",
+  "source": "https://centroguerrero.es/en/visits/ ; https://centroguerrero.es/en/education/guided-visits/",
+  "confidence": "high"
+ },
+ {
+  "n": 47,
+  "name": "Alcázar Genil",
+  "address": "Calle Rey Abu Said, 18006 Granada",
+  "hours": "Mon-Fri about 9:00-14:00; closed weekends and holidays. Call before you go",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://audiala.com/es/espana/granada/alcazar-genil ; https://andalucia.org/en/granada-visitas-alcazar-del-genil ; https://granada.org/inet/educa.nsf/223466fbb745b87dc125740a002a8647/691bc2c153253353c1258b6c003a9ecc/$FILE/Bloque-I-5.pdf",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Lorca's birthplace in Fuente Vaqueros",
+  "address": "Calle Poeta García Lorca 4, 18340 Fuente Vaqueros",
+  "hours": "Oct-May tours Tue-Sat hourly 10:00-15:00, Sun hourly 10:00-13:00; Jun-Sep Tue-Sun, check the times; closed Mondays and holidays",
+  "price": "€3 adult, €1.50 reduced; free on Wednesdays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://patronatogarcialorca.org/info.php",
+  "source": "https://patronatogarcialorca.org/info.php ; https://whichmuseum.co.uk/museum/federico-garcia-lorca-birthplace-museum-fuente-vaqueros-36273",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Montefrío",
+  "address": "Plaza de España, 18270 Montefrío",
+  "hours": "Always open",
+  "price": "Free to walk around",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Montefrío",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Alhama de Granada",
+  "address": "Alhama de Granada, province of Granada",
+  "hours": "Town always open; check visits to the old bath with the spa",
+  "price": "Free to walk around; spa extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Alhama_de_Granada",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "n": 1,
+  "name": "Promenade des Anglais",
+  "address": "Promenade des Anglais, 06000 Nice",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Promenade_des_Anglais",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Vieux Nice",
+  "address": "Place Rossetti, 06300 Nice",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.nice.fr/",
+  "source": "https://en.wikipedia.org/wiki/Nice",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Castle Hill",
+  "address": "Parc de la Colline du Château, 06300 Nice",
+  "hours": "Daily 8:30-20:00 from 1 Apr to 31 Oct, 8:30-18:00 from 1 Nov to 31 Mar",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.nice.fr/lieux/parc-de-la-colline-du-chateau/",
+  "source": "https://www.nice.fr/lieux/parc-de-la-colline-du-chateau/ ; https://www.explorenicecotedazur.com/en/culture/parc-de-la-colline-du-chateau/",
+  "confidence": "high"
+ },
+ {
+  "n": 4,
+  "name": "Cours Saleya Market",
+  "address": "Cours Saleya, 06300 Nice",
+  "hours": "Flower market Tue-Sun, best in the morning; Mondays 7:00-18:00 antiques market instead",
+  "price": "Free to browse",
+  "booking": "Not needed",
+  "url": "https://www.explorenicecotedazur.com/en/event/marche-aux-fleurs-cours-saleya/",
+  "source": "https://www.explorenicecotedazur.com/en/event/marche-aux-fleurs-cours-saleya/ ; https://www.explorenicecotedazur.com/en/event/marche-a-la-brocante-saleya/ ; https://www.nice.fr/ressources/reglement-general-des-marches-traditionnels-de-la-ville-de-nice/",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Musée National Marc Chagall",
+  "address": "Avenue Docteur Ménard, 06000 Nice",
+  "hours": "1 Nov-30 Apr Wed-Mon 10:00-17:00, 2 May-31 Oct 10:00-18:00, closed 13:00-14:30 through April 2027; closed Tuesdays, 1 Jan, 1 May and 25 Dec",
+  "price": "€12 adult during exhibitions (the current one runs to 23 May 2027), €10 at other times; free on the first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://musees-nationaux-alpesmaritimes.fr/chagall/en/practical-information",
+  "source": "https://musees-nationaux-alpesmaritimes.fr/chagall/en/practical-information ; https://www.explorenicecotedazur.com/en/culture/musee-national-marc-chagall/",
+  "confidence": "high"
+ },
+ {
+  "n": 6,
+  "name": "Musée Matisse",
+  "address": "164 Avenue des Arènes de Cimiez, 06000 Nice",
+  "hours": "1 Nov-31 Mar Wed-Mon 10:00-17:00, 1 Apr-31 Oct 10:00-18:00, tickets until 30 min before closing; closed Tuesdays, 1 Jan, Easter Sunday, 1 May and 25 Dec",
+  "price": "€10 adult; €15 city museum pass (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.musee-matisse-nice.org/en/practical-information/",
+  "source": "https://www.musee-matisse-nice.org/en/practical-information/ ; https://www.nice.fr/lieux/musee-matisse/",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Monaco-Ville",
+  "address": "Place du Palais, Monaco-Ville, 98000 Monaco",
+  "hours": "Always open",
+  "price": "Free to walk; the palace and museums charge",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Monaco-Ville ; https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_Immaculate",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Èze Village",
+  "address": "Èze Village, 06360 Èze",
+  "hours": "Village always open; Jardin Exotique daily from 9:00, to 16:30 in winter, 18:30 in spring and 19:30 from July to September",
+  "price": "Village free; Jardin Exotique €10 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.explorenicecotedazur.com/culture/jardin-exotique-deze/",
+  "source": "https://www.explorenicecotedazur.com/culture/jardin-exotique-deze/ ; https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/ ; https://en.wikipedia.org/wiki/Èze",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Villefranche-sur-Mer",
+  "address": "Villefranche-sur-Mer, 06230",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Villefranche-sur-Mer",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Villa Ephrussi de Rothschild",
+  "address": "Villa Ephrussi de Rothschild, 06230 Saint-Jean-Cap-Ferrat",
+  "hours": "1 Feb-31 Oct 2027 daily 10:00-18:00, to 19:00 in July and August; in January weekdays 10:00-16:30, weekends and school holidays 10:00-18:00; last entry 30 min before closing",
+  "price": "€18 adult; €24 with Villa Kérylos",
+  "booking": "Not needed",
+  "url": "https://www.villa-ephrussi.com/en/prepare-your-visit/rates",
+  "source": "https://www.villa-ephrussi.com/en/prepare-your-visit/access-conditions ; https://www.villa-ephrussi.com/en/prepare-your-visit/rates",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "St Nicholas Orthodox Cathedral",
+  "address": "Avenue Nicolas II, 06000 Nice",
+  "hours": "Mon-Fri 10:00-13:30 and 14:00-17:30, Sat 10:00-18:00, Sun 12:00-18:00; closed to visitors during services. Sources differ, so check the site",
+  "price": "About €10 adult, free under 12, as listed by the tourist office; other listings say entry is free, so check the site",
+  "booking": "Not needed",
+  "url": "https://www.sobor.fr/index.php?content=visitors&lang=en",
+  "source": "https://sobor.fr/index.php?category=&content=visitors&id=&lang=fr ; https://www.explorenicecotedazur.com/en/culture/cathedrale-orthodoxe-russe-de-saint-nicolas/",
+  "confidence": "low"
+ },
+ {
+  "n": 12,
+  "name": "Socca at Chez Pipo",
+  "address": "13 Rue Bavastro, 06300 Nice",
+  "hours": "Wed-Sun 11:30-14:30 and 17:30-22:00, also Tuesdays from 1 July to 15 September; closed Mondays",
+  "price": "Dishes €3.50-7.50 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.chezpipo.fr/carte?id=4",
+  "source": "https://www.chezpipo.fr/carte?id=4 ; https://www.chezpipo.fr/blog/article/121 ; https://www.explorenicecotedazur.com/en/restaurant/chez-pipo/",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Place Masséna",
+  "address": "Place Masséna, 06000 Nice",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Place_Masséna",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Palais Lascaris",
+  "address": "15 Rue Droite, 06300 Nice",
+  "hours": "Wed-Mon 10:00-18:00 (some listings give 11:00 or 17:00 in winter); closed Tuesdays, 1 Jan, Easter, 1 May and 25 Dec",
+  "price": "€5 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.nice.fr/lieux/palais-lascaris/",
+  "source": "https://www.nice.fr/lieux/palais-lascaris/ ; https://www.explorenicecotedazur.com/en/culture/palais-lascaris/",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Port Lympia",
+  "address": "Port Lympia, 06300 Nice",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Nice",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Musée Picasso, Antibes",
+  "address": "Château Grimaldi, 06600 Antibes",
+  "hours": "16 Sep-14 Jun Tue-Sun 10:00-13:00 and 14:00-18:00, summer 10:00-18:00, tickets until 30 min before closing; closed Mondays, 1 Jan, 1 May, 1 Nov and 25 Dec",
+  "price": "€12 adult; free for a week from the first Tuesday in February and from the first Tuesday after 1 November",
+  "booking": "Not needed",
+  "url": "https://www.antibes-juanlespins.com/sorties-loisirs/antibes-ville-de-culture/les-musees/le-musee-picasso/preparer-votre-visite",
+  "source": "https://www.antibes-juanlespins.com/sorties-loisirs/antibes-ville-de-culture/les-musees/le-musee-picasso/preparer-votre-visite ; https://cotedazurfrance.fr/offres/musee-picasso-antibes-fr-3001896/",
+  "confidence": "high"
+ },
+ {
+  "n": 17,
+  "name": "Cimiez Arena and Archaeology Museum",
+  "address": "160 Avenue des Arènes de Cimiez, 06000 Nice",
+  "hours": "Wed-Mon 10:00-17:00, to 18:00 from May to October; closed Tuesdays, 1 Jan, Easter, 1 May and 25 Dec",
+  "price": "€5 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.nice.fr/lieux/musee-darcheologie-de-nice-cimiez/",
+  "source": "https://www.nice.fr/lieux/musee-darcheologie-de-nice-cimiez/ ; https://www.explorenicecotedazur.com/en/culture/musee-darcheologie-de-nice-cimiez/",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Cimiez Monastery",
+  "address": "Monastère de Cimiez, 06000 Nice",
+  "hours": "Church daily 8:00-18:00; garden daily 8:30-18:00, to 20:00 from April to October; small museum Mon-Fri 10:00-12:00 (2026 hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.explorenicecotedazur.com/en/culture/musee-franciscain-eglise-et-monastere-de-cimiez/",
+  "source": "https://www.explorenicecotedazur.com/en/culture/musee-franciscain-eglise-et-monastere-de-cimiez/ ; https://www.explorenicecotedazur.com/app/uploads/2026/03/en-nice-practical-guide.pdf ; https://www.nice.fr/lieux/jardin-du-monastere-de-cimiez/",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Menton",
+  "address": "Menton, 06500",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Menton",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Saint-Paul-de-Vence",
+  "address": "Saint-Paul-de-Vence, 06570",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Saint-Paul-de-Vence",
+  "confidence": "medium"
+ },
+ {
+  "n": 21,
+  "name": "Fondation Maeght",
+  "address": "623 Chemin des Gardettes, 06570 Saint-Paul-de-Vence",
+  "hours": "Daily 10:00-18:00, to 19:00 in July and August, last entry 30 min before closing",
+  "price": "€18 adult",
+  "booking": "Not needed",
+  "url": "https://www.fondation-maeght.com/visit/",
+  "source": "https://www.fondation-maeght.com/visit/",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "Villa Masséna",
+  "address": "65 Rue de France, 06000 Nice",
+  "hours": "1 Nov-30 Apr Wed-Mon 11:00-18:00, 2 May-31 Oct 10:00-18:00; closed Tuesdays, 1 Jan, Easter, 1 May and 25 Dec",
+  "price": "€10 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.nice.fr/lieux/musee-massena/",
+  "source": "https://www.nice.fr/lieux/musee-massena/ ; https://www.explorenicecotedazur.com/en/culture/villa-massena-musee-dart-et-dhistoire/",
+  "confidence": "high"
+ },
+ {
+  "n": 23,
+  "name": "Nice Cathedral",
+  "address": "3 Place Rossetti, 06300 Nice",
+  "hours": "Tue-Fri 9:00-12:00 and 14:00-18:00, Sat 9:00-12:00 and 14:00-19:30, Sun 9:00-13:00 and 15:00-18:00; closed Mondays (the tourist office lists it as open)",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://cathedrale-nice.fr/",
+  "source": "https://cathedrale-nice.fr/contact/ ; https://www.explorenicecotedazur.com/en/culture/cathedrale-sainte-reparate/",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Oceanographic Museum of Monaco",
+  "address": "Musée Océanographique, Monaco-Ville, 98000 Monaco",
+  "hours": "Daily 10:00-18:00 from October to March, 10:00-19:00 from April to June and in September, 9:30-20:00 in July and August; last entry 30 min before closing; closed 25 Dec and the Formula 1 Grand Prix weekend",
+  "price": "€20.50 adult (2026 price; up to €22.50 on some dates)",
+  "booking": "Not needed",
+  "url": "https://musee.oceano.org/en/practical-info/",
+  "source": "https://musee.oceano.org/en/practical-info/ ; https://musee.oceano.org/en/you-are-individual/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "Cap Ferrat Coast Walk",
+  "address": "Chemin de la Carrière, 06230 Saint-Jean-Cap-Ferrat",
+  "hours": "Open path, but the stretch between the lighthouse and Passable beach is closed for safety works until further notice",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.saintjeancapferrat-tourisme.fr/balades/",
+  "source": "https://www.saintjeancapferrat-tourisme.fr/balades/ ; https://www.saintjeancapferrat-tourisme.fr/fermeture-partielle-du-sentier-du-tour-du-cap/ ; https://www.explorenicecotedazur.com/en/itinerary/tour-du-cap-ferrat/",
+  "confidence": "high"
+ }
+]

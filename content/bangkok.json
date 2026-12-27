@@ -90,7 +90,8 @@
    "address": "Yaowarat Road, Samphanthawong, Bangkok",
    "hours": "Always open; the food stalls are at their best after dark",
    "price": "Free; you pay per dish",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Yaowarat at night (32455695783).jpg"
   },
   {
    "name": "Chatuchak Weekend Market",
@@ -138,7 +139,8 @@
    "hours": "Daily 7:00-19:00",
    "price": "THB 100 for foreign visitors (check the site)",
    "booking": "Not needed",
-   "url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount"
+   "url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
+   "image": "File:0000009 - Wat Sraket Rajavaravihara 004.jpg"
   },
   {
    "name": "Chao Phraya Express Boat",
@@ -170,7 +172,8 @@
    "hours": "Daily 8:00-18:00",
    "price": "THB 80 per monument for foreign visitors, or THB 300 for a combined ticket to seven (check the site)",
    "booking": "Not needed",
-   "url": "http://virtualhistoricalpark.finearts.go.th/ayutthaya/index.php/en/map.html"
+   "url": "http://virtualhistoricalpark.finearts.go.th/ayutthaya/index.php/en/map.html",
+   "image": "File:Ayutthaya Thailand 2004.jpg"
   },
   {
    "name": "Wat Traimit",
@@ -186,7 +189,8 @@
    "hours": "Daily 8:00-17:00; the museum floors may close on Mondays",
    "price": "THB 100, though the tourist board page also shows THB 40 (check the site)",
    "booking": "Not needed",
-   "url": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram"
+   "url": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram",
+   "image": "File:วิหารหลวงพ่อทองคำ วัดไตรมิตร.jpg"
   },
   {
    "name": "Thonburi canals by longtail boat",
@@ -327,7 +331,8 @@
    "price": "THB 1,000 before 15:30, THB 1,200 after (check the site)",
    "booking": "Recommended",
    "book_how": "Tickets are sold on the official site and cost more from 15:30. Compare the resellers too, and wait for a clear forecast before you pay.",
-   "url": "https://kingpowermahanakhon.co.th/experience/mahanakhon-skywalk"
+   "url": "https://kingpowermahanakhon.co.th/experience/mahanakhon-skywalk",
+   "image": "File:MahaNakhon by kylehase.jpg"
   },
   {
    "name": "Wat Benchamabophit (Marble Temple)",
@@ -357,7 +362,8 @@
    "address": "Maha Chai Road at Ratchadamnoen Klang Avenue, Phra Nakhon, Bangkok",
    "hours": "Daily about 8:00-17:00",
    "price": "About THB 20 for foreign visitors; some guides list it as free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Wat Ratchanatdaram-03.jpg"
   },
   {
    "name": "Khao San Road",
@@ -418,7 +424,8 @@
    "address": "Ratchadaphisek Road, Khlong Toei, Bangkok",
    "hours": "Daily 4:30-22:00",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Benjakitti Forest Park (I).jpg"
   },
   {
    "name": "Jay Fai",
@@ -558,7 +565,8 @@
    "hours": "Daily 9:00-17:00; closed New Year's Day and Songkran",
    "price": "THB 100-200 for foreign visitors (official pages differ, check the site)",
    "booking": "Not needed",
-   "url": "https://www.tourismthailand.org/Attraction/national-museum-of-royal-barges"
+   "url": "https://www.tourismthailand.org/Attraction/national-museum-of-royal-barges",
+   "image": "File:Asura Vayuphak Barge.jpg"
   },
   {
    "name": "Kudi Chin and Santa Cruz Church",
