@@ -314,13 +314,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Alexander Szeremeta"
  },
- "Mapparium": {
-  "file": "34.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Mapparium_postcard.jpg",
-  "license": "Public domain",
-  "license_url": "",
-  "artist": "Christian Science Publishing Society"
- },
  "Boston cream pie at the Parker House": {
   "file": "47.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Boston_cream_torte_Parker_House_Hotel_in_Boston.jpg",
@@ -348,5 +341,12 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "AndrewTJay"
+ },
+ "Mapparium": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Christian_Science_Library_(6223748831).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Hisgett from Birmingham, UK"
  }
 }

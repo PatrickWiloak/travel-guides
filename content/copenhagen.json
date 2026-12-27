@@ -60,7 +60,8 @@
    "price": "DKK 230 adult entry without rides, DKK 115 ages 3-7, under 3 free; varies by date (current price, 2027 not confirmed). Rides cost extra",
    "booking": "Recommended",
    "book_how": "Buy entry online for your date: prices vary by day and sometimes by time of entry. Decide on the ride pass at the same time, since entry is slightly cheaper with it.",
-   "url": "https://www.tivoli.dk/en/opening-hours-and-seasons"
+   "url": "https://www.tivoli.dk/en/opening-hours-and-seasons",
+   "image": "File:20141228-MAT 1324.jpg"
   },
   {
    "name": "Rosenborg Castle",
@@ -93,7 +94,8 @@
    "hours": "Guided tours daily at 11:00 and 13:00; the tower was listed 11:00-21:00 in December 2026. Hours differ by section and season, check the site",
    "price": "DKK 140 Royal Reception Rooms, DKK 75 each for ruins, kitchen or stables, DKK 225 combined ticket; under 18 free. Tower free (current prices)",
    "booking": "Not needed",
-   "url": "https://www.visitcopenhagen.com/copenhagen/planning/christiansborg-palace-gdk420896"
+   "url": "https://www.visitcopenhagen.com/copenhagen/planning/christiansborg-palace-gdk420896",
+   "image": "File:Christiansborg Kopenhamn Danmark, Johannes Jansson.jpg"
   },
   {
    "name": "Canal boat tour",
@@ -110,7 +112,8 @@
    "price": "Stromma Classic Canal Tour from DKK 199, with a discount for booking 3 or more days ahead; Netto Boats listed at DKK 60-80 (check the sites)",
    "booking": "Recommended",
    "book_how": "Stromma lowers the price when you book online at least 3 days ahead. If a departure is full, take a later one or try the other pier.",
-   "url": "https://www.stromma.com/en-dk/copenhagen/sightseeing/sightseeing-by-boat/grand-tour/"
+   "url": "https://www.stromma.com/en-dk/copenhagen/sightseeing/sightseeing-by-boat/grand-tour/",
+   "image": "File:Nyhavn in August, awash with tourists.jpg"
   },
   {
    "name": "Louisiana Museum of Modern Art",
@@ -428,7 +431,8 @@
    "hours": "Open daily; closing time unconfirmed, check on site",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.visitcopenhagen.com/copenhagen/planning/kings-garden-gdk410582"
+   "url": "https://www.visitcopenhagen.com/copenhagen/planning/kings-garden-gdk410582",
+   "image": "File:Kongens Have - avenue.jpg"
   },
   {
    "name": "Strøget",
@@ -475,7 +479,8 @@
    "hours": "1 May to 18 October daily 10:00-17:00; 19 October to 30 April daily 10:00-16:00 (unconfirmed; check before you go)",
    "price": "Entry price unconfirmed, check the site (an older official page says DKK 150); under 18 free. Sailing trip DKK 295 adults (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/opening-hours-and-admission"
+   "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/opening-hours-and-admission",
+   "image": "File:Roskilde 012.JPG"
   },
   {
    "name": "Roskilde Cathedral",
@@ -522,7 +527,8 @@
    "hours": "Closed for winter; reopens March 2027, date and hours not yet announced",
    "price": "Free entry; pay per dish, prices unconfirmed",
    "booking": "Not needed",
-   "url": "https://reffen.dk/en/opening-hours-seasons/"
+   "url": "https://reffen.dk/en/opening-hours-seasons/",
+   "image": "File:Reffen Copenhagen Street Food Market.jpg"
   },
   {
    "name": "The David Collection",
@@ -584,7 +590,8 @@
    "address": "Kødbyen, Vesterbro, Copenhagen",
    "hours": "Always open",
    "price": "Free to walk around",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Flæskehallen.jpg"
   },
   {
    "name": "Danish Architecture Center",
@@ -648,7 +655,8 @@
    "hours": "Mon-Fri 8:30-18:00, Sat 9:00-18:00, Sun 10:00-18:00 (unconfirmed; check before you go)",
    "price": "About DKK 57 a slice of cake (third-party figure, check the site)",
    "booking": "Not needed",
-   "url": "https://www.visitcopenhagen.com/conditori-la-glace-gdk507403"
+   "url": "https://www.visitcopenhagen.com/conditori-la-glace-gdk507403",
+   "image": "File:Danish pastry.JPG"
   },
   {
    "name": "Black Diamond",
@@ -790,7 +798,8 @@
    "hours": "Daily 10:00-18:00, July and August until 20:00; closed 24-26 December and 1 January",
    "price": "DKK 235 adults, DKK 155 ages 6-17, including one drink; varies by season and day",
    "booking": "Not needed",
-   "url": "https://homeofcarlsberg.com/plan-your-visit/"
+   "url": "https://homeofcarlsberg.com/plan-your-visit/",
+   "image": "File:Elefantporten (Carlsberg).jpg"
   },
   {
    "name": "Open Air Museum",
@@ -806,7 +815,8 @@
    "hours": "In season (about Easter to mid-October) Tue-Sun 10:00-16:00; closed Mondays. 2027 dates unconfirmed, check the site",
    "price": "DKK 145 adults, under 18 free (current price)",
    "booking": "Not needed",
-   "url": "https://en.natmus.dk/museums-and-palaces/frilandsmuseet/opening-hours/"
+   "url": "https://en.natmus.dk/museums-and-palaces/frilandsmuseet/opening-hours/",
+   "image": "File:Ducks by dam at Frilandsmuseet, Lyngby 5046462437 l.jpg"
   },
   {
    "name": "Dragør",

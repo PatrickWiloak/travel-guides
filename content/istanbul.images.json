@@ -1,1 +1,331 @@
-{}
+{
+ "Hagia Sophia": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Adli Wahid"
+ },
+ "Topkapı Palace": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20131204_Istanbul_085.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mark Ahsmann"
+ },
+ "Basilica Cistern": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cisterna_Bas%C3%ADlica,_Estambul,_Turqu%C3%ADa,_2024-09-28,_DD_52-54_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Blue Mosque": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Pedro Szekely from Los Angeles, USA"
+ },
+ "Bosphorus Cruise": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20131205_Istanbul_172.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mark Ahsmann"
+ },
+ "Süleymaniye Mosque": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Hunanuk"
+ },
+ "Grand Bazaar": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bazaar_Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1_in_Istanbul,_15.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mickey Mystique"
+ },
+ "Istanbul Archaeology Museums": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbularcheology.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Metuboy"
+ },
+ "Chora Church (Kariye Mosque)": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chora_Church_2024.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Tadam"
+ },
+ "Dolmabahçe Palace": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dolmabahce_Istanbul_Turkey.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "flowcomm"
+ },
+ "Kadıköy": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul,_Turkey_(November_2023)_-_246.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Another Believer"
+ },
+ "Spice Bazaar": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spice_Bazaar_Istanbul_Feb_2020,_img_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Robot8A"
+ },
+ "Hippodrome and Sultanahmet Square": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sultanahmet_Square,_Obelisk_of_Theodosius,_Istanbul_(52121868925).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ninara"
+ },
+ "Rüstem Pasha Mosque": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:077_Istanbul_Rustem_Pasha_mosque-june_2004.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dosseman"
+ },
+ "Museum of Turkish and Islamic Arts": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Turkish_and_Islamic_Museum_1432_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dosseman"
+ },
+ "Balat": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Balat_houses.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Antoloji"
+ },
+ "Çemberlitaş Hamamı": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_%C3%87emberlita%C5%9F_Hamam%C4%B1_Istanbul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksym Kozlenko"
+ },
+ "İstiklal Avenue": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul,_%C4%B0stikl%C3%A2l_Caddesi,_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Antimuonium"
+ },
+ "Istanbul Modern": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul,_Turkey_(November_2023)_-_611.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Another Believer"
+ },
+ "Princes' Islands": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BuyukadaMainSquare.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Metuboy"
+ },
+ "Galata Bridge": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galata_Bridge_from_Galata_Tower.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rrburke"
+ },
+ "Karaköy Güllüoğlu": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2025-03-16_Regio-Messe_L%C3%96_010.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ahmet Düz, Dreiländer- &amp; Oberrheinfotograf"
+ },
+ "Whirling Dervishes at Galata Mevlevi House": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Whirling_Dervishes_at_Hodjapasha.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kemal.kubbe"
+ },
+ "Maiden's Tower": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_K%C4%B1z_Kulesi_(54511155871)_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jorge Franganillo"
+ },
+ "Walls of Constantinople": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Apaleutos25"
+ },
+ "Pandeli": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigara_B%C3%B6rek.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Garrett Ziegler"
+ },
+ "Beylerbeyi Palace": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Beylerbeyi_Palace_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "mayanming"
+ },
+ "Bebek": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bebek_Istanbul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Keladawy"
+ },
+ "Pera Museum": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peramuzesi_nighttime.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Free smyrnan"
+ },
+ "Eyüp Sultan Mosque": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eyup_Mosque_7211.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dosseman"
+ },
+ "Hagia Irene": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hagia_Irene,_Istanbul_(52112279404)_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ninara"
+ },
+ "Yıldız Palace": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_5717.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "User:Darwinek"
+ },
+ "Little Hagia Sophia": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sergius_and_Bacchus.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "fusion-of-horizons"
+ },
+ "Rahmi M. Koç Museum": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Rahmi_M._Ko%C3%A7_Museum_Bentley_2015_0526.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dosseman"
+ },
+ "Museum of Innocence": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Museum_of_Innocence.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Fuzheado (talk)"
+ },
+ "Gülhane Park": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C3%BClhane_Park,_Istanbul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maurice Flesier"
+ },
+ "Ali Muhiddin Hacı Bekir": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TurkishDelightDisplay.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Quick fix"
+ },
+ "Kuzguncuk": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Houses_in_Kuzguncuk.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "İhsan Deniz Kılıçoğlu"
+ },
+ "Çiçek Pasajı": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%87i%C3%A7ek_pasaj%C4%B1.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Menbes1"
+ },
+ "Vefa Bozacısı": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Vefa_Bozaci_4881.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dosseman"
+ },
+ "Sakıp Sabancı Museum": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sakip-Sabanci-Museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Edal"
+ },
+ "Emirgan Park": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tulip_Festival_Emirgan_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Husain007"
+ },
+ "Çamlıca Mosque": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Camlica-2018-06-14.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Håkan Henriksson (Narking)"
+ },
+ "Aqueduct of Valens": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bozdo%C4%A3an_Kemeri_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Laima Gūtmane (simka…"
+ },
+ "Theodosius Cistern (Şerefiye)": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Theodosius_cistern_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Izabela Miszczak"
+ },
+ "Bursa": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bursa,_Turkey_(4505709750).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Christine und Hagen Graf from Fitou, France"
+ },
+ "Edirne and the Selimiye Mosque": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_(15051985908)_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "rob Stoeltje from loenen, netherlands"
+ }
+}

@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "name": "Suomenlinna",
+  "address": "Suomenlinna, Helsinki (HSL ferry from Market Square)",
+  "hours": "The fortress grounds are always open. The HSL ferry runs from about 6:00 to 2:20 every day of the year; the main museum is open all year, the submarine Vesikko and the small museums only in summer",
+  "price": "Grounds free. HSL AB single ticket for the ferry €3.30 (HSL also quotes €3.40-3.50, check the app); buy it before boarding. Suomenlinna Museum €9 adults",
+  "booking": "Not needed",
+  "url": "https://suomenlinna.fi/en/explore/arriving/",
+  "source": "https://www.hsl.fi/en/travelling/visitors/suomenlinna ; https://suomenlinna.fi/en/explore/arriving/ ; https://www.suomenlinna.fi/en/?p=11751",
+  "confidence": "high"
+ },
+ {
+  "n": 2,
+  "name": "Helsinki Cathedral",
+  "address": "Helsinki Cathedral, Senate Square, Helsinki",
+  "hours": "Summer 2026 (June-August): Mon-Thu 9:00-18:00, Fri 9:00-14:00, Sun 12:00-17:00. Other months vary and services close it, check the site",
+  "price": "€8 adults from June to the end of October, under 18 free; the €8 fee is voluntary from November to May (2026 rules, 2027 not confirmed)",
+  "booking": "Not needed",
+  "url": "https://helsingintuomiokirkko.fi/en/",
+  "source": "https://helsingintuomiokirkko.fi/en/ ; https://tuomiokirkko.johku.com/en_US/tuomiokirkon-paasymaksu",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Temppeliaukio Church",
+  "address": "Temppeliaukio Church, Töölö, Helsinki",
+  "hours": "Varies by week, for example Mon-Wed 9:00-16:00 and Sat-Sun 12:00-17:00 at the end of December 2026; entry ends 10 minutes before closing. Closed to visitors during services, weddings and concerts",
+  "price": "€8 adults, under 18 free (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.temppeliaukionkirkko.fi/en/",
+  "source": "https://www.temppeliaukionkirkko.fi/en/index/nimi.html ; https://www.temppeliaukionkirkko.fi/index/tapahtumat.html",
+  "confidence": "high"
+ },
+ {
+  "n": 4,
+  "name": "Löyly",
+  "address": "Löyly, Hernesaari, Helsinki",
+  "hours": "Sauna listed as Mon-Thu 12:00-22:00, Fri 13:00-23:00, Sat 9:00-11:00 and 13:00-23:00, Sun 11:00-21:00; check the site, hours change on holidays",
+  "price": "€29 for 2 hours in the public sauna, with towel, seat liner, shampoo and shower gel; extra hour €12, swimwear rental €8 (current price)",
+  "booking": "Recommended",
+  "book_how": "Löyly advises reserving the public sauna in advance through its online calendar. If your slot is full, Allas Pool and Kotiharjun Sauna are the alternatives.",
+  "url": "https://www.loylyhelsinki.fi/en/public-sauna",
+  "source": "https://www.loylyhelsinki.fi/en/public-sauna ; https://www.loylyhelsinki.fi/en/info ; https://www.nomadotravel.app/en/guides/helsinki-sauna-guide",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Helsinki Central Library Oodi",
+  "address": "Helsinki Central Library Oodi, between the Central Station and Helsinki Music Centre, Helsinki",
+  "hours": "Mon-Fri 8:00-21:00, Sat-Sun 10:00-20:00; closed 1 January and Good Friday, 26 March 2027",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://oodihelsinki.fi/en/arrival",
+  "source": "https://oodihelsinki.fi/en/arrival",
+  "confidence": "high"
+ },
+ {
+  "n": 6,
+  "name": "Market Square",
+  "address": "Market Square (Kauppatori), Helsinki",
+  "hours": "The square is always open; stalls from spring to autumn",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Market_Square,_Helsinki",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Ateneum",
+  "address": "Ateneum, Railway Square (Rautatientori), Helsinki",
+  "hours": "Tue 10:00-18:00, Wed-Thu 10:00-20:00, Fri 10:00-18:00, Sat-Sun 10:00-17:00; closed Mondays, except 11:00-17:00 in July and August. Closed 26 and 29 March and 1 May 2027",
+  "price": "€23 at the door, €21 online, under 18 free (current price). Free days include 11 March, 12 June and 19 August 2027",
+  "booking": "Not needed",
+  "url": "https://ateneum.fi/en/opening-hours-and-tickets/",
+  "source": "https://ateneum.fi/en/opening-hours-and-tickets/ ; https://ateneum.fi/en/yleinen-en/nain-vierailet-ateneumissa-kesalla/",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "Senate Square",
+  "address": "Senate Square (Senaatintori), Helsinki",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Senate_Square,_Helsinki",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Uspenski Cathedral",
+  "address": "Uspenski Cathedral, Katajanokka, Helsinki",
+  "hours": "September-April: Tue-Fri 9:30-16:00, Sat 10:00-15:00, Sun 13:00-16:00. May-August: Tue-Fri until 17:00. Closed Mondays; services can change the hours",
+  "price": "€5 adults, under 18 free",
+  "booking": "Not needed",
+  "url": "https://hos.fi/en/uspenski-cathedral-main-cathedral-of-the-orthodox-parish-of-helsinki-and-the-diocese-of-helsinki/",
+  "source": "https://hos.fi/en/uspenski-cathedral-main-cathedral-of-the-orthodox-parish-of-helsinki-and-the-diocese-of-helsinki/ ; https://hos.fi/kirkot/uspenskin-katedraali/",
+  "confidence": "high"
+ },
+ {
+  "n": 10,
+  "name": "Amos Rex",
+  "address": "Lasipalatsi, Mannerheimintie, Helsinki",
+  "hours": "Mon and Wed-Fri 11:00-20:00, Sat-Sun 11:00-17:00; closed Tuesdays. The site lists exceptions for 22 March to 20 April 2027, so check before a spring visit",
+  "price": "€22 at the door, €20 online; under 30 and students €5, under 18 free (current price)",
+  "booking": "Not needed",
+  "url": "https://amosrex.fi/en/visit-us/",
+  "source": "https://amosrex.fi/en/visit-us/ ; https://amosrex.fi/en/tickets/",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "Old Market Hall",
+  "address": "Eteläranta, Helsinki (beside Market Square)",
+  "hours": "Mon-Sat 8:00-18:00; Sundays in summer and before Christmas only, check the site. Stalls keep their own hours",
+  "price": "Free to enter. Salmon soup about €8-12 (check the site)",
+  "booking": "Not needed",
+  "url": "https://vanhakauppahalli.fi/en/contact-information/",
+  "source": "https://vanhakauppahalli.fi/en/contact-information/ ; https://edit.myhelsinki.fi/node/2750 ; https://www.nomadotravel.app/en/guides/helsinki-market-halls-guide",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Porvoo Old Town",
+  "address": "Porvoo Old Town, Porvoo (buses leave from Kamppi, Helsinki)",
+  "hours": "Streets always open. Cathedral hours: check the site",
+  "price": "Free. Bus from Kamppi about €5-13 each way, about 1 hour (check the operator)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Porvoo ; https://www.rome2rio.com/s/Helsinki/Porvoo ; https://1map.com/routes/fi-helsinki_to_fi-porvoo-11164",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Architecture & Design Museum",
+  "address": "Korkeavuorenkatu 23, Helsinki",
+  "hours": "September-May: Tue 11:00-20:00, Wed-Sun 11:00-18:00; closed Mondays. Summer hours differ, check the site",
+  "price": "€23 adults (30-69), €14 over 70, €6 ages 18-29, under 18 free (current price). Free on the last Tuesday of the month 16:00-20:00, outside the summer",
+  "booking": "Not needed",
+  "url": "https://admuseo.fi/en/visit-us/",
+  "source": "https://admuseo.fi/en/visit-us/",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "National Museum of Finland",
+  "address": "Mannerheimintie 34, Helsinki",
+  "hours": "Closed until 3 April 2027. After reopening: daily 9:00-21:00 (announced)",
+  "price": "€15 adults, €7 ages 7-17 on the museum page (2027 price not confirmed). Fresco Hall, sculpture gallery and café free",
+  "booking": "Not needed",
+  "url": "https://kansallismuseo.fi/en/kansallismuseo/frontpage",
+  "source": "https://yle.fi/a/74-20261703 ; https://www.businesstoday.com.my/2026/12/10/national-museum-of-finland-announces-opening-date-and-first-exhibition-in-new-extension/ ; https://kansallismuseo.fi/en/kansallismuseo/frontpage",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Esplanadi",
+  "address": "Esplanadi park, between Erottaja and Market Square, Helsinki",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Esplanadi",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Allas Pool",
+  "address": "Allas Pool, Katajanokka, Helsinki (beside Market Square)",
+  "hours": "Mon-Fri 6:30-21:00, Sat-Sun 8:00-21:00; swimming ends 20:40, ticket sales end 1 hour before closing",
+  "price": "€19 Monday to Friday 14:00, €24 from Friday 14:00 to Sunday and on holidays; children 3-12 €11/€14. Valid 3 hours (current price)",
+  "booking": "Not needed",
+  "url": "https://www.allaspool.fi/en/pools-and-saunas/",
+  "source": "https://www.allaspool.fi/en/pools-and-saunas/ ; https://www.allaspool.fi/en/info",
+  "confidence": "high"
+ },
+ {
+  "n": 17,
+  "name": "Seurasaari Open-Air Museum",
+  "address": "Seurasaari island, Helsinki",
+  "hours": "15 May to 15 September. May and September: Mon-Fri 9:00-15:00, Sat-Sun 11:00-17:00; June-August daily 11:00-17:00 (2027 hours not confirmed). The island is always open",
+  "price": "€14 adults, €10 reduced, €4 ages 7-17 (current price). The island itself is free",
+  "booking": "Not needed",
+  "url": "https://kansallismuseo.fi/en/seurasaarenulkomuseo",
+  "source": "https://kansallismuseo.fi/en/seurasaarenulkomuseo ; https://palvelukartta.hel.fi/en/unit/54579 ; https://www.helsinkicard.com/page/attractions/1718",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Kiasma",
+  "address": "Kiasma, Mannerheimintie, Helsinki",
+  "hours": "Tue 10:00-20:00, Wed-Thu 10:00-18:00, Fri 10:00-20:00, Sat-Sun 10:00-17:00; closed Mondays. Also closed 26 March, 1 May and 25-26 June 2027",
+  "price": "€23 at the door, €21 online, under 18 free (current price). Free on the first Friday of the month",
+  "booking": "Not needed",
+  "url": "https://kiasma.fi/en/visitor-information/",
+  "source": "https://kiasma.fi/en/visitor-information/ ; https://kiasma.fi/en/events/free-admission-day/",
+  "confidence": "high"
+ },
+ {
+  "n": 19,
+  "name": "Nuuksio National Park",
+  "address": "Nuuksionpää, Espoo (bus 245A from Espoon keskus)",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.luontoon.fi/en/destinations/nuuksio-national-park",
+  "source": "https://en.wikipedia.org/wiki/Nuuksio_National_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "The Aalto House",
+  "address": "Riihitie 20, Helsinki",
+  "hours": "Guided tours only. Winter: Sat-Sun 13:00, 14:00 and 15:00; the timetable changes with the season, check the site",
+  "price": "€32 adults, €16 students and seniors (current price)",
+  "booking": "Required",
+  "book_how": "Buy a timed tour in the online shop; tours take 15 people at most. If the house is full, look at the tours of Studio Aalto.",
+  "url": "https://alvaraalto.fi/en/location/the-aalto-house/",
+  "source": "https://alvaraalto.fi/en/location/the-aalto-house/ ; https://shop.alvaraalto.fi/en/tuote/guided-tour-the-aalto-house/",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Kamppi Chapel",
+  "address": "Narinkka Square, Kamppi, Helsinki",
+  "hours": "Tue-Sat 11:00-18:00, ticket sales end 17:45; closed Sundays and Mondays",
+  "price": "€5 adults, under 18 free",
+  "booking": "Not needed",
+  "source": "https://www.helsinginseurakunnat.fi/uutiset/kamppichapel-discoveraplaceofperfectsilencerightintheheartofhelsinki ; https://www.helsinkicard.com/page/attractions/1759",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Sibelius Monument",
+  "address": "Sibelius Park, Töölö, Helsinki",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sibelius_Monument",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Cafe Regatta",
+  "address": "Merikannontie, Helsinki",
+  "hours": "Daily 9:00-21:00",
+  "price": "No price list found. One visitor paid €17.40 for two cinnamon buns, a coffee and a hot chocolate (check on site)",
+  "booking": "Not needed",
+  "url": "https://caferegatta.fi/in-english",
+  "source": "https://caferegatta.fi/in-english ; https://www.tripadvisor.com/--d1596888.html",
+  "confidence": "low"
+ },
+ {
+  "n": 24,
+  "name": "Kotiharjun Sauna",
+  "address": "Harjutorinkatu 1, Helsinki",
+  "hours": "Tue-Sun 14:00-20:00, bathing until 21:30; closed Mondays",
+  "price": "€16 adults, €13 students and pensioners, €9 ages 12-16 (current price)",
+  "booking": "Not needed",
+  "url": "https://www.kotiharjunsauna.fi/en",
+  "source": "https://www.kotiharjunsauna.fi/en ; https://kotiharjunsauna.fi/en/home",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "Helsinki Central Station",
+  "address": "Kaivokatu 1, Helsinki",
+  "hours": "Open daily; hours unconfirmed, check the site",
+  "price": "Free to enter",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Helsinki_Central_Station",
+  "confidence": "low"
+ }
+]

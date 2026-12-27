@@ -195,13 +195,6 @@
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
   "artist": "BradBeattie at English Wikipedia"
  },
- "Open-Air Museum of Old Japanese Farm Houses": {
-  "file": "39.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:RyokuchiPark_Pond.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "Rei at en.wikipedia"
- },
  "Sumo at Edion Arena": {
   "file": "40.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Osaka_Prefectural_Gymnasium_20191129.jpg",
@@ -348,5 +341,12 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "artist": "yoppy"
+ },
+ "Open-Air Museum of Old Japanese Farm Houses": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Japanese_Farm_House_Museum_Miyazaki.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "hashi photo"
  }
 }

@@ -1,0 +1,263 @@
+[
+ {
+  "n": 26,
+  "name": "Buža Bar",
+  "address": "Crijevićeva 9, 20000 Dubrovnik",
+  "hours": "Hours vary with the weather; closed November to March, shorter days in April and October",
+  "price": "About €6.50 for a beer (check on site); cash only",
+  "booking": "Not needed",
+  "source": "https://www.nomadotravel.app/en/guides/buza-bar-dubrovnik-guide ; https://easybalkantransfers.com/attractions/buza-bar/",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Banje Beach",
+  "address": "Banje Beach, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "War Photo Limited",
+  "address": "War Photo Limited, Old Town, 20000 Dubrovnik",
+  "hours": "April and October daily 10:00-17:00, last entry 16:00; May to September about 10:00-22:00. Closed November to March",
+  "price": "About €10 adult, €6 students (check the site)",
+  "booking": "Not needed",
+  "url": "https://warphotoltd.com/visit-us",
+  "source": "https://warphotoltd.com/visit-us ; https://dubrovnik-tickets.co/war-photo-limited-2/",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Large Onofrio's Fountain",
+  "address": "Large Onofrio's Fountain, Stradun, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Game of Thrones Filming Locations",
+  "address": "Start at Pile Gate, 20000 Dubrovnik",
+  "hours": "Always open (the walls and forts keep their own hours)",
+  "price": "Free to walk; the walls and forts charge",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Game_of_Thrones ; https://en.wikipedia.org/wiki/Dubrovnik ; https://en.wikipedia.org/wiki/Lokrum",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Lazarettos",
+  "address": "Lazareti, Ploče, 20000 Dubrovnik",
+  "hours": "Always open (outside)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lazzarettos_of_Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Maritime Museum",
+  "address": "St John Fortress, Old Port, 20000 Dubrovnik",
+  "hours": "April to October 9:00-18:00, November to March 9:00-16:00; closed Wednesdays, 25 Dec, 1 Jan and 3 Feb",
+  "price": "€10 adult, €7 students; also on the €20 ticket for ten museums (2026 price). Cards only",
+  "booking": "Not needed",
+  "url": "https://www.dumus.hr/en/opening-hours/",
+  "source": "https://www.dumus.hr/en/opening-hours/ ; https://www.dumus.hr/en/entrance-tickets/ ; https://dumus.hr/en/agencies/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Gundulić Square Market",
+  "address": "Gundulićeva poljana, 20000 Dubrovnik",
+  "hours": "Square always open; market hours unconfirmed, so come in the morning",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ivan_Gundulić ; https://www.absolute-croatia.com/dubrovnik/shopping/gundulic-square-market",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Mali Ston Oysters",
+  "address": "Harbor, Mali Ston, Pelješac",
+  "hours": "Each restaurant keeps its own hours (check before you go)",
+  "price": "About €1-2.50 per oyster; a full meal about €40-70 (check the menu)",
+  "booking": "Not needed",
+  "source": "https://bookiscout.com/guides/ston-cost-guide ; https://wanderlog.com/explore/14215/ston ; https://www.visit-croatia.co.uk/blog/spotlight-on-the-oyster-festival-in-mali-ston/",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "Restaurant 360",
+  "address": "Restaurant 360, Old Town, 20000 Dubrovnik",
+  "hours": "Tue-Sun 18:00-24:00; closed Mondays and for a winter break",
+  "price": "Tasting menus; one US guide lists about US$210 (check the site)",
+  "booking": "Required",
+  "book_how": "Tables go weeks ahead in high season and there is a long waiting list. Reserve with the restaurant itself, and try midweek if your date is full.",
+  "url": "https://360dubrovnik.com/",
+  "source": "https://360dubrovnik.com/ ; https://360dubrovnik.com/our-food/ ; https://www.enprimeurclub.com/restaurants/restaurant-360 ; https://hr.gaultmillau.com/en/restaurants/360",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Gruž Harbor and Market",
+  "address": "Gruž harbor, 20000 Dubrovnik",
+  "hours": "Harbor always open; market hours unconfirmed, so come in the morning",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Gruž",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Lapad and Copacabana Beach",
+  "address": "Copacabana Beach, Lapad, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Porporela Breakwater",
+  "address": "Porporela, by St John Fortress, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Red History Museum",
+  "address": "Red History Museum, Gruž, 20000 Dubrovnik",
+  "hours": "April to October daily 10:00-20:00, last entry 19:15; November to March Mon-Sat 11:00-17:00, last entry 16:15, closed Sundays",
+  "price": "€10 adult, €8 students and over 65, €4 ages 10-18 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://redhistorymuseum.com/visitor-info/",
+  "source": "https://redhistorymuseum.com/visitor-info/ ; https://redhistorymuseum.com/online-tickets/",
+  "confidence": "high"
+ },
+ {
+  "n": 40,
+  "name": "Old Synagogue",
+  "address": "Žudioska 5, 20000 Dubrovnik",
+  "hours": "Sources differ: about 9:00 or 10:00 to 20:00 from May to September or October, shorter in winter; may close at weekends (check before you go)",
+  "price": "About €10, cash only (check at the door)",
+  "booking": "Not needed",
+  "source": "https://dubrovnik-tickets.co/?p=17907 ; https://audiala.com/en/croatia/dubrovnik/dubrovnik-synagogue",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Museum of Modern Art",
+  "address": "Put Frana Supila 23, 20000 Dubrovnik",
+  "hours": "Tue-Sun 9:00-20:00; closed Mondays",
+  "price": "€10 adult, €7 students; also on the €20 ticket for ten museums (2026 price)",
+  "booking": "Not needed",
+  "url": "https://ugdubrovnik.hr/en/index.php?file=visit%2Fopening-hours-entrance-tickets",
+  "source": "https://ugdubrovnik.hr/en/index.php?file=visit%2Fopening-hours-entrance-tickets ; https://ugdubrovnik.hr/en/?file=home",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Pelješac Wineries",
+  "address": "Start at Ston, Pelješac",
+  "hours": "Each winery keeps its own hours; many need notice",
+  "price": "Group tours from Dubrovnik about €75-130 (check the operator)",
+  "booking": "Recommended",
+  "book_how": "Book a tour or call a winery ahead, as small family cellars may have nobody free to pour. If a tour is full, ask a winery for a direct tasting.",
+  "source": "https://dubrovnik-tickets.co/tours/wine-tasting/ ; https://www.winedering.com/grand-vineyard-dingac-tasting-experience_d8809_travel",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "D'vino Wine Bar",
+  "address": "Palmotićeva 4a, 20000 Dubrovnik",
+  "hours": "Daily from 10:00 to late; tastings 12:00-21:00",
+  "price": "Tasting flights €15-25",
+  "booking": "Recommended",
+  "book_how": "Reserve a table ahead, as same-day tables are not guaranteed. If you have none, call the bar and ask what is free.",
+  "url": "https://dvino.net/dubrovnik-wine-tastings",
+  "source": "https://dvino.net/dubrovnik-wine-tastings ; https://dvino.net/dubrovnik-wine-tastings-faq ; https://dvino.net/",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Sokol Fortress",
+  "address": "Sokol grad, Dunave, Konavle",
+  "hours": "Daily except 25 Dec; about 10:00-18:00 or 19:00 from April to October, 10:00-16:00 in November and to 15:00 in winter (check the site)",
+  "price": "About €5-10 (check the site)",
+  "booking": "Not needed",
+  "source": "https://citywallsdubrovnik.hr/faq/ ; https://www.inyourpocket.com/dubrovnik/sokol-tower_115780v ; https://www.mylittleadventure.com/best-things/dubrovnik/tours/sokol-tower-admission-ticket-ASrTqdrJnq",
+  "confidence": "low"
+ },
+ {
+  "n": 45,
+  "name": "Rupe Ethnographic Museum",
+  "address": "Rupe Granary, Old Town, 20000 Dubrovnik",
+  "hours": "April to October 9:00-18:00, November to March 9:00-16:00; closed Tuesdays, 25 Dec, 1 Jan and 3 Feb",
+  "price": "€8 adult, €5 students; also on the €20 ticket for ten museums (2026 price). Cards only",
+  "booking": "Not needed",
+  "url": "https://www.dumus.hr/en/opening-hours/",
+  "source": "https://www.dumus.hr/en/opening-hours/ ; https://dumus.hr/en/agencies/",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Ploče Gate and Fort Revelin",
+  "address": "Ploče Gate, 20000 Dubrovnik",
+  "hours": "Always open (gate and bridges)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Čilipi Sunday Folklore",
+  "address": "St Nicholas' Church, Čilipi, Konavle",
+  "hours": "Sundays at 11:15, from Easter to the end of October or early November",
+  "price": "About €11 (check locally; one listing says it is free)",
+  "booking": "Not needed",
+  "source": "https://visitdubrovnik.hr/event-calendar/cilipi-folklore/ ; https://visit.cavtat-konavle.com/en/events/5/cilipi-folklor-folklore-performance ; https://wanderlog.com/place/details/10235244",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Marin Držić House",
+  "address": "House of Marin Držić, Old Town, 20000 Dubrovnik",
+  "hours": "Tue-Sun 9:00-20:30, shorter in winter (check the site); closed Mondays and public holidays",
+  "price": "€8 adult; family ticket €20",
+  "booking": "Not needed",
+  "url": "https://muzej-marindrzic.eu/en/",
+  "source": "https://muzej-marindrzic.eu/en/ ; https://muzej-marindrzic.eu/en/info/",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "St Saviour Church",
+  "address": "Stradun, by Pile Gate, 20000 Dubrovnik",
+  "hours": "Outside always in view; opening times inside unconfirmed, so check locally",
+  "price": "Free from the street",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/St._Saviour_Church,_Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Feast of St Blaise",
+  "address": "Dubrovnik Cathedral and Stradun, 20000 Dubrovnik",
+  "hours": "2-3 February each year; procession on 3 February",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Festivity_of_Saint_Blaise,_the_patron_of_Dubrovnik ; https://www.dumus.hr/en/opening-hours/",
+  "confidence": "medium"
+ }
+]

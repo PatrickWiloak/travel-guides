@@ -1,0 +1,264 @@
+[
+ {
+  "n": 1,
+  "name": "Dubrovnik City Walls",
+  "address": "City Walls entrance at Pile Gate, Stradun, 20000 Dubrovnik",
+  "hours": "Daily except 25 Dec; about 8:00-19:30 in summer, closing earlier in spring and fall, and about 9:00 or 10:00 to 15:00 in winter (check the site)",
+  "price": "€40 adult, €15 ages 7-18, free under 7, March to October (2026 price); about €15 in winter (check the site). 2027 prices were not published when we checked",
+  "booking": "Recommended",
+  "book_how": "The mayor announced compulsory date and time booking from 2026, but later reports said single visitors would not have to reserve. Check the official shop before you go, buy there online, and show the ticket on your phone or on paper at the entrance.",
+  "url": "https://citywallsdubrovnik.hr/the-city-walls/",
+  "source": "https://citywallsdubrovnik.hr/faq/ ; https://dnevnik.hr/vijesti/hrvatska/novo-poskupljenje-ulaznica-za-dubrovacke-zidine---893078.html ; https://www.absolute-croatia.com/dubrovnik/attractions/city-walls ; https://www.kompas.hr/dubrovnik/attractions/city-walls/tickets ; https://www.thedubrovniktimes.com/news/dubrovnik/item/18647-dubrovnik-to-introduce-mandatory-reservations-for-city-walls-visits-in-2026",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Stradun",
+  "address": "Stradun (Placa), 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Stradun_(street)",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Fort Lovrijenac",
+  "address": "Fort Lovrijenac, Pile, 20000 Dubrovnik",
+  "hours": "Daily except 25 Dec; closes about 15:00 from November to March, later in summer (check the site)",
+  "price": "Included with the city walls ticket; about €15 on its own (check the site)",
+  "booking": "Not needed",
+  "url": "https://citywallsdubrovnik.hr/lovrjenac-fortress/",
+  "source": "https://citywallsdubrovnik.hr/faq/ ; https://dubrovnik-tickets.co/fort-lovrijenac-2/ ; https://www.kompas.hr/dubrovnik/attractions/city-walls/tickets",
+  "confidence": "low"
+ },
+ {
+  "n": 4,
+  "name": "Lokrum Island",
+  "address": "Luža ticket window, Old Port, 20000 Dubrovnik",
+  "hours": "Boats from 9:00, every half hour from late March; last boat back 18:00 in spring and fall (2026 timetable). In February and March 2026 boats ran at weekends only",
+  "price": "€30 adult including the return boat (2026 price); reduced for children and students",
+  "booking": "Not needed",
+  "url": "https://www.lokrum.hr/en",
+  "source": "https://www.lokrum.hr/storage/useful-links/Lokrum%20-%20Cjenik%20HR-EN%202026_2.pdf ; https://www.lokrum.hr/storage/useful-links/03-2026%20Lokrum%20-%20Plovidbeni%20red.pdf ; https://www.lokrum.hr/storage/useful-links/09-2026%20Lokrum%20-%20Plovidbeni%20red.pdf ; https://www.lokrum.hr/storage/useful-links/Lokrum%20-%20Plovidbeni%20red%20-%20Zima.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 5,
+  "name": "Mount Srđ and the Cable Car",
+  "address": "Cable car lower station, Petra Krešimira IV 10a, 20000 Dubrovnik",
+  "hours": "April to November daily from 9:00; closes 21:00 in April, 24:00 June to August, 17:00 in November; last ride up 30 min before closing. Closed December to March",
+  "price": "€30 return, €17 one way (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.dubrovnikcablecar.com/timetable-and-prices/",
+  "source": "https://www.dubrovnikcablecar.com/timetable-and-prices/ ; https://www.dubrovnikcablecar.com/contact/",
+  "confidence": "high"
+ },
+ {
+  "n": 6,
+  "name": "Rector's Palace",
+  "address": "Rector's Palace, Old Town, 20000 Dubrovnik",
+  "hours": "April to October daily 9:00-18:00; November to March 9:00-16:00, closed Mondays. Closed 25 Dec, 1 Jan and 3 Feb",
+  "price": "€15 adult, €8 students; €20 ticket for ten museums, valid 7 days (2026 price). Cards only",
+  "booking": "Not needed",
+  "url": "https://www.dumus.hr/en/cultural-history-museum/",
+  "source": "https://www.dumus.hr/en/opening-hours/ ; https://www.dumus.hr/en/entrance-tickets/ ; https://dumus.hr/en/agencies/",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Franciscan Monastery and Old Pharmacy",
+  "address": "Franciscan Monastery, Stradun, 20000 Dubrovnik",
+  "hours": "About 9:00-18:00 from late March to late October, 9:00-14:00 in winter",
+  "price": "About €10 (check at the door)",
+  "booking": "Not needed",
+  "source": "https://tzdubrovnik.hr/lang/en/get/muzeji/5599/franciscan_monastery_museum.html ; https://dubrovnik-tickets.co/tickets/franciscan-monastery-tickets/",
+  "confidence": "low"
+ },
+ {
+  "n": 8,
+  "name": "Jesuit Stairs and St Ignatius Church",
+  "address": "Poljana Ruđera Boškovića, 20000 Dubrovnik",
+  "hours": "Stairs always open; church hours vary with services (check locally)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Collegium_Ragusinum ; https://www.absolute-croatia.com/dubrovnik/attractions/st-ignatius-church",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Old Port",
+  "address": "Old Port, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik ; https://en.wikipedia.org/wiki/Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Dubrovnik Cathedral",
+  "address": "Dubrovnik Cathedral, Old Town, 20000 Dubrovnik",
+  "hours": "Summer Mon-Sat 9:00-17:00, Sun and holidays 11:00-17:00; winter Mon-Sat 10:00-12:00 and 15:00-17:00; no visits during Mass",
+  "price": "Church free; treasury about €3-5 (check at the door)",
+  "booking": "Not needed",
+  "source": "https://tzdubrovnik.hr/lang/en/get/muzeji/5640/mediji.html ; https://www.absolute-croatia.com/dubrovnik/attractions/cathedral-and-treasury ; https://dubrovnik-tickets.co/tickets/cathedral-tickets/",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Elafiti Islands",
+  "address": "Gruž ferry port, 20000 Dubrovnik",
+  "hours": "Jadrolinija ferries daily, fewer on Sundays and holidays; the timetable changes with the season",
+  "price": "Ferry about €5.40 each way in high season, €3.40 the rest of the year (check the site)",
+  "booking": "Recommended",
+  "book_how": "A ticket is for one named departure. Buy it online, in the Jadrolinija app or at the Gruž office, and take a later boat if yours is full.",
+  "source": "https://kompas.hr/dubrovnik/getting-around/elafiti-ferry ; https://www.absolute-croatia.com/dubrovnik/ferries/dubrovnik-to-elaphiti-islands-ferry",
+  "confidence": "low"
+ },
+ {
+  "n": 12,
+  "name": "Luža Square and Orlando's Column",
+  "address": "Luža Square, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubrovnik ; https://en.wikipedia.org/wiki/Dubrovnik_Bell_Tower",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Dominican Monastery",
+  "address": "Dominican Monastery, near Ploče Gate, 20000 Dubrovnik",
+  "hours": "May to October 9:00-18:00; winter 9:00-17:00",
+  "price": "About €5-7 (check at the door)",
+  "booking": "Not needed",
+  "source": "https://tzdubrovnik.hr/lang/en/get/muzeji/5614/o_nama.html ; https://audiala.com/en/croatia/dubrovnik/dominican-church-and-monastery-in-dubrovnik/ ; https://dubrovnik-tickets.co/tickets/dominican-monastery-tickets/",
+  "confidence": "low"
+ },
+ {
+  "n": 14,
+  "name": "Homeland War Museum at Fort Imperial",
+  "address": "Fort Imperial, Mount Srđ, 20000 Dubrovnik",
+  "hours": "Sources differ: about 8:30-22:00 in summer and 9:00-16:00 or 17:00 in winter (check before you go)",
+  "price": "About €5 adult, €3 students (check at the door)",
+  "booking": "Not needed",
+  "source": "https://absolute-croatia.com/dubrovnik/museums/homeland-war-museum ; https://www.timeout.com/croatia/museums/homeland-war-museum ; https://tzdubrovnik.hr/lang/en/get/muzeji/5675/o_nama.html",
+  "confidence": "low"
+ },
+ {
+  "n": 15,
+  "name": "Church of St Blaise",
+  "address": "Luža Square, 20000 Dubrovnik",
+  "hours": "Daily except during Mass",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.inyourpocket.com/dubrovnik/the-church-of-st-blaise_5768v ; https://www.absolute-croatia.com/dubrovnik/attractions/st-blaise-church ; https://en.wikipedia.org/wiki/St_Blaise's_Church",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Sea Kayaking under the Walls",
+  "address": "Pile Bay, below Pile Gate, 20000 Dubrovnik",
+  "hours": "Several tours a day in the warm months, usually 2-3 hours, plus sunset tours; depends on the weather",
+  "price": "About €35-50 per person (check the operator)",
+  "booking": "Recommended",
+  "book_how": "Book online for a set start time and choose one with free cancellation, since wind can stop tours. If one company is full, others leave from the same bay.",
+  "source": "https://www.dubrovnik-online.net/sea-kayaking-in-dubrovnik ; https://www.getyourguide.com/dubrovnik-l513/durovnik-sunset-kayaking-tour-t177486/",
+  "confidence": "low"
+ },
+ {
+  "n": 17,
+  "name": "Mostar and the Old Bridge",
+  "address": "Stari Most, Mostar, Bosnia and Herzegovina",
+  "hours": "Bridge always open; one or two direct buses a day, about 3 h 15 min each way",
+  "price": "Bridge free; bus from about €24 each way (check the site)",
+  "booking": "Recommended",
+  "book_how": "Buy the bus seat both ways before you go, as there are only one or two buses a day. If the times do not fit, take a day tour.",
+  "url": "https://www.flixbus.com/bus-routes/bus-dubrovnik-mostar",
+  "source": "https://www.flixbus.com/bus-routes/bus-dubrovnik-mostar ; https://www.wanderu.com/en-us/bus/hr/dubrovnik/ba-bih/mostar/ ; https://en.wikipedia.org/wiki/Stari_Most",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Kotor",
+  "address": "Old Town, Kotor, Montenegro",
+  "hours": "Old town always open; the walls about 8:00-20:00 in summer, shorter in winter (check locally)",
+  "price": "Old town free; city walls about €15 (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.moonhoneytravel.com/kotor-fortress/ ; https://www.thetraveler.org/kotor-fortress-guide-hiking-san-giovanni-walls-views/ ; https://en.wikipedia.org/wiki/Kotor",
+  "confidence": "low"
+ },
+ {
+  "n": 19,
+  "name": "Cavtat",
+  "address": "Seafront promenade, Cavtat, Konavle",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cavtat",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Mljet National Park",
+  "address": "Mljet National Park, Pomena, Mljet",
+  "hours": "Open every day; boats to the islet depend on the season",
+  "price": "€25 adult in summer, €15 the rest of the year, with one return boat to St Mary's islet (2026 price)",
+  "booking": "Not needed",
+  "url": "https://np-mljet.hr/price-list/?lang=en",
+  "source": "https://np-mljet.hr/wp-content/uploads/2025/11/ENG-Cjenik-ulaznica-za-posjetitelje-za-2026.g.pdf ; https://np-mljet.hr/price-list/?lang=en ; https://np-mljet.hr/mljet-national-park-is-open-every-day/?lang=en",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Walls of Ston",
+  "address": "Walls of Ston, Ston, Pelješac",
+  "hours": "Daily except 25 Dec; about 8:00-19:00 in summer, 9:00-15:00 from November to March (check the site)",
+  "price": "About €10 adult, March to October (check the site)",
+  "booking": "Not needed",
+  "url": "https://citywallsdubrovnik.hr/walls-of-ston/",
+  "source": "https://citywallsdubrovnik.hr/faq/ ; https://www.inyourpocket.com/the-walls-of-ston_125992v ; https://www.timeout.com/croatia/attractions/ston-walls ; https://bookiscout.com/guides/ston-cost-guide",
+  "confidence": "low"
+ },
+ {
+  "n": 22,
+  "name": "Korčula Town",
+  "address": "Old Town, Korčula, island of Korčula",
+  "hours": "Always open",
+  "price": "Free to walk; the boat and any museum are extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Korčula_(town) ; https://en.wikipedia.org/wiki/Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Pile Gate",
+  "address": "Pile Gate, 20000 Dubrovnik",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Sponza Palace",
+  "address": "Sponza Palace, Luža Square, 20000 Dubrovnik",
+  "hours": "About 9:00-21:00 in summer and 10:00-15:00 in winter; may close for events (check at the door)",
+  "price": "About €5 (check at the door); the memorial room is free",
+  "booking": "Not needed",
+  "source": "https://www.timeout.com/croatia/museums/sponza-palace ; https://www.aaa.com/tripcanvas/attraction/sponza-palace-palaca-sponza-VA2719",
+  "confidence": "low"
+ },
+ {
+  "n": 25,
+  "name": "Trsteno Arboretum",
+  "address": "Arboretum, Trsteno, Dubrovnik",
+  "hours": "May to October daily 7:00-19:00; November to April 8:00-16:00",
+  "price": "About €10 adult, €7 students and children (check the site)",
+  "booking": "Not needed",
+  "source": "https://dubrovnik-tickets.co/tickets/trsteno-arboretum-tickets/ ; https://tzdubrovnik.hr/lang/en/get/prirodne_znamenitosti/53070/mediji.html ; https://www.lokrum.hr/en/news/gruz-trsteno-lokrum-with-the-new-boat-lacroma",
+  "confidence": "low"
+ }
+]

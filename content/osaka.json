@@ -668,7 +668,8 @@
    "hours": "Tue-Sun 9:30-17:00, last entry 16:30; closed Mondays (Tuesday if a holiday) and 27 Dec-4 Jan",
    "price": "¥800; high school students ¥300",
    "booking": "Not needed",
-   "url": "https://www.occh.or.jp/minka/"
+   "url": "https://www.occh.or.jp/minka/",
+   "image": "File:Old Japanese Farm House Museum Miyazaki.JPG"
   },
   {
    "name": "Sumo at Edion Arena",
@@ -941,6 +942,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }
