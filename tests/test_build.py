@@ -196,7 +196,7 @@ def test_home_page_cards_with_and_without_photo():
     g2 = {**guide(slug="paris"), "city": "Paris", "_images": {}}
     doc = build.home_page([g1, g2])
     assert '<img src="/img/testville/1.jpg" srcset="/img/testville/t/1.jpg 320w, /img/testville/1.jpg 900w"' in doc
-    assert '<a class="card" data-q="paris japan" href="/paris/"><div class="img"></div>' in doc
+    assert '<a class="card" data-q="paris italy" href="/paris/"><div class="img"></div>' in doc
     assert "<title>Nobler Travel: Free city guides, ranked</title>" in doc
 
 
