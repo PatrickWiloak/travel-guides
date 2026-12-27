@@ -1,0 +1,268 @@
+[
+ {
+  "n": 26,
+  "name": "Liberty Bridge",
+  "address": "Between Fővám tér and Szent Gellért tér, Budapest",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Liberty_Bridge_(Budapest) ; https://en.wikipedia.org/wiki/Gellért_Baths",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Hungarian National Museum",
+  "address": "Múzeum körút 14-16, Budapest",
+  "hours": "Tue-Sun 10:00-18:00, last tickets 17:00; closed Mondays. Garden daily 5:30-21:00",
+  "price": "HUF 3,500 adult, half price reduced; up to HUF 6,700 with other exhibitions (check the site)",
+  "booking": "Not needed",
+  "url": "https://mnm.hu/en/opening-hours",
+  "source": "https://mnm.hu/en/tickets ; https://mnm.hu/en/opening-hours",
+  "confidence": "high"
+ },
+ {
+  "n": 28,
+  "name": "Goulash at Gettó Gulyás",
+  "address": "Wesselényi utca 18, 1077 Budapest",
+  "hours": "Daily 12:00-23:00",
+  "price": "Starters from about HUF 2,990, stews about HUF 4,690",
+  "booking": "Recommended",
+  "source": "https://gettogulyas.hu/en/homepage/ ; https://gettogulyas.hu/en/menu/ ; https://gettogulyas.hu/en/authentic-hungarian-restaurant-budapest-what-to-know-before-you-visit-getto-gulyas/ ; https://welovebudapest.com/cikk/2026/02/26/getto-gulyas-10-eves-magyaros-etterem-budapest/ ; https://hungaryunlocked.com/hr/jeftini-restorani-budimpesta/ ; https://www.afar.com/places/getto-gulyas ; https://en.wikipedia.org/wiki/Goulash",
+  "confidence": "medium",
+  "book_how": "The restaurant advises booking for Thursday to Sunday evenings. For a weekday lunch, booking the same day usually works.",
+  "url": "https://gettogulyas.hu/en/homepage/"
+ },
+ {
+  "n": 29,
+  "name": "Vajdahunyad Castle",
+  "address": "City Park (Városliget), Budapest",
+  "hours": "Grounds open daily; for the museum inside, check the site",
+  "price": "Free to walk around; museum price unconfirmed, check the site",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Vajdahunyad_Castle",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Museum of Ethnography",
+  "address": "Dózsa György út 35, Budapest",
+  "hours": "Tue-Sun 10:00-18:00, ticket office to 17:30; closed Mondays and 1 Jan. Roof garden always open",
+  "price": "HUF 5,500 all exhibitions, HUF 4,900 permanent exhibitions, about half price for ages 6-26 (2027 price); roof garden free",
+  "booking": "Not needed",
+  "url": "https://www.neprajz.hu/en/latogatasok/purchasing-tickets.html",
+  "source": "https://www.neprajz.hu/en/latogatasok/purchasing-tickets.html ; https://www.neprajz.hu/en/latogatasok/nyitvatartas.html ; https://www.neprajz.hu/en/latogatasok/green-roof.html",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Children's Railway",
+  "address": "Hűvösvölgy station, Budapest",
+  "hours": "Runs all year, with different weekday and weekend timetables; check the timetable for your date, Mondays above all",
+  "price": "HUF 1,000 adult and HUF 500 ages 6-18 one way, HUF 5,000 family day ticket (2026 price); cash only",
+  "booking": "Not needed",
+  "url": "https://gyermekvasut.hu/en/prices/",
+  "source": "https://gyermekvasut.hu/en/prices/ ; https://gyermekvasut.hu/en/timetables/b/ ; https://en.wikipedia.org/wiki/Budapest_Children's_Railway",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Danube Promenade",
+  "address": "Vigadó tér, Budapest",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Danube_Promenade",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Millennium Underground (M1)",
+  "address": "Vörösmarty tér station, Budapest",
+  "hours": "Daily, early morning to late evening; check the timetable",
+  "price": "HUF 500 single ticket from a machine (check the site)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/M1_(Budapest_Metro) ; https://www.mementopark.hu/en/information/public-transportation/",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Liszt Academy",
+  "address": "Liszt Ferenc tér 8, Budapest",
+  "hours": "Guided tours on set dates and in the afternoon; check the calendar. Concerts mostly in the evening",
+  "price": "HUF 6,700 for a tour in a foreign language, HUF 4,100 in Hungarian (check the site); concert prices vary",
+  "booking": "Recommended",
+  "book_how": "Look up tour dates and concerts on the academy's own calendar. English tours do not run on a fixed weekly timetable.",
+  "url": "https://concert.lisztacademy.hu/guided-tours",
+  "source": "https://concert.lisztacademy.hu/guided-tours ; https://hungaryunlocked.com/liszt-academy-concerts-budapest/ ; https://en.wikipedia.org/wiki/Franz_Liszt_Academy_of_Music",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Esztergom Basilica",
+  "address": "Esztergom Basilica, Castle Hill, Esztergom",
+  "hours": "Church 8:00-17:00, crypt and treasury 9:00-17:00, dome 9:00-16:00 or later (autumn 2026 hours). Dome, crypt and treasury closed in Jan-Feb 2026, so check for 2027",
+  "price": "HUF 5,600 for the dome, treasury and crypt together; dome alone HUF 3,300, treasury HUF 2,100, crypt HUF 800",
+  "booking": "Not needed",
+  "url": "https://bazilika-esztergom.hu/en/for-visitors/visit/opening-hours.html",
+  "source": "https://bazilika-esztergom.hu/en/for-visitors/visit/opening-hours.html ; https://bazilika-esztergom.hu/en/for-visitors/visit/entry-charges.html ; https://bazilika-esztergom.hu/en/entry-charges.html ; https://www.itimaker.com/blog/esztergom-basilica-ticket-prices ; https://hungaryunlocked.com/discovering-esztergom-one-day-amongst-castles-and-cathedrals/ ; https://en.wikipedia.org/wiki/Esztergom_Basilica",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "House of Music Hungary",
+  "address": "City Park (Városliget), Budapest",
+  "hours": "Exhibition about Tue-Sun 10:00-18:00, Fri to 20:00, last entry well before closing; closed Mondays and the first Tuesday of the month",
+  "price": "About HUF 4,500 for the permanent exhibition; price unconfirmed, check the site",
+  "booking": "Recommended",
+  "book_how": "Entry to the permanent exhibition is in 30-minute slots with limited places. Buy online, and check that the ticket is for the exhibition you want, as temporary shows are sold separately.",
+  "url": "https://zenehaza.hu/en/opening-hours",
+  "source": "https://zenehaza.hu/en/opening-hours ; https://zenehaza.hu/index.php/en/location/permanent-exhibition ; https://www.zenehaza.hu/en/occasion/dimensions-of-sound-musical-journey-through-space-and-time ; https://justbudapest.com/house-of-music-hungary-budapest/ ; https://hungaryunlocked.com/house-of-music-budapest-guide/ ; https://en.wikipedia.org/wiki/City_Park_(Budapest)",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Liberty Square",
+  "address": "Szabadság tér, Budapest",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Liberty_Square_(Budapest)",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Café Gerbeaud",
+  "address": "Vörösmarty tér 7, Budapest",
+  "hours": "About Sun-Thu 9:00-20:00, Fri-Sat 9:00-21:00",
+  "price": "About HUF 4,550 for a Gerbeaud slice at a table plus 15% service, about HUF 2,190 to take away (2026 price, check the menu)",
+  "booking": "Not needed",
+  "source": "https://justbudapest.com/cafe-gerbeaud-budapest-menu-prices-guide/ ; https://www.timeout.com/budapest/restaurants/best-cafes-budapest ; https://en.wikipedia.org/wiki/Café_Gerbeaud",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Lángos at Retró Lángos",
+  "address": "Bajcsy-Zsilinszky út 25, 1065 Budapest",
+  "hours": "About daily 11:00-22:00",
+  "price": "About HUF 3,600 for a classic lángos (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.timeout.com/budapest/restaurants/best-langos ; https://www.foodora.hu/en/restaurant/s6qc/retro-langos-budapest ; https://en.wikipedia.org/wiki/Lángos",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Visegrád",
+  "address": "Fellegvár, Visegrád",
+  "hours": "Citadel about 9:00-18:00 in season, 9:00-16:00 in winter and only Fri-Sun from 11 Jan 2027; Royal Palace Tue-Sun 8:00-16:00 in winter, closed Mondays",
+  "price": "About HUF 2,900-3,200 for the citadel, price unconfirmed, check the site; Royal Palace HUF 2,200 adult",
+  "booking": "Not needed",
+  "source": "https://hungaryunlocked.com/visegrad-hungary-day-trip-from-budapest/ ; https://justbudapest.com/visegrad-day-trip-budapest/ ; https://en.wikipedia.org/wiki/Visegrád,_Hungary",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Gellért Hill Cave Church",
+  "address": "Szent Gellért tér, Budapest",
+  "hours": "Mon-Sat 9:30-19:30, except during the 17:00 Mass; closed to visitors on Sundays",
+  "price": "HUF 1,400 adult, HUF 1,200 student and senior, free under 10",
+  "booking": "Not needed",
+  "source": "https://sziklatemplom.hu/latnivalok/ ; https://hungaryunlocked.com/gellert-hill-cave-church/ ; https://thebettervacation.com/budapest/cave-church/ ; https://en.wikipedia.org/wiki/Gellért_Hill_Cave",
+  "confidence": "high",
+  "url": "https://sziklatemplom.hu/eng/"
+ },
+ {
+  "n": 42,
+  "name": "Lukács Baths",
+  "address": "Lukács Baths, District II, Budapest",
+  "hours": "Daily 7:00-19:00, Tue to 22:00; ticket sales stop 1 hour before closing",
+  "price": "HUF 7,000 adult on weekdays, HUF 8,000 at weekends and holidays; seniors and students HUF 3,800 and HUF 4,900 (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.lukacsfurdo.hu/en/prices ; https://www.lukacsfurdo.hu/en/opening-hours ; https://www.ticketlens.com/en/p31520146 ; https://www.thetraveler.org/lukacs-baths-tickets-guide-types-prices-and-whats-included/ ; https://en.wikipedia.org/wiki/Lukács_Baths",
+  "confidence": "high",
+  "url": "https://www.lukacsfurdo.hu/en"
+ },
+ {
+  "n": 43,
+  "name": "Royal Palace of Gödöllő",
+  "address": "Royal Palace of Gödöllő, Gödöllő",
+  "hours": "Daily 10:00-18:00, ticket office to 17:00, to 31 Jan 2027; shorter winter hours may follow",
+  "price": "HUF 5,000 adult on weekdays, HUF 5,400 at weekends; reduced HUF 2,500 and HUF 2,700; free under 6",
+  "booking": "Not needed",
+  "url": "https://kiralyikastely.hu/opening-hours.html",
+  "source": "https://kiralyikastely.hu/allando-kiallitas-jegyarak.html ; https://kiralyikastely.hu/opening-hours.html ; https://thebettervacation.com/budapest/royal-palace-of-godollo/ ; https://en.wikipedia.org/wiki/Royal_Palace_of_Gödöllő",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Ride tram 2",
+  "address": "Jászai Mari tér, Budapest",
+  "hours": "Daily, early morning to late evening; check the timetable",
+  "price": "HUF 500 single ticket from a machine (check the site)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Trams_in_Budapest ; https://www.mementopark.hu/en/information/public-transportation/",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Aquincum",
+  "address": "Aquincum Museum, Óbuda, Budapest",
+  "hours": "Tue-Sun, 10:00-16:00 Nov-Mar with last entry 15:30, longer in summer; closed Mondays. In winter the ruins open only in dry weather",
+  "price": "About HUF 3,000 adult; price unconfirmed, check the site",
+  "booking": "Not needed",
+  "source": "https://www.aquincum.hu/en/hirek/teli-nyitvatartas-2023-2024/ ; https://hungaryunlocked.com/aquincum-museum-budapest-guide/ ; https://justbudapest.com/aquincum-museum-budapest ; https://en.wikipedia.org/wiki/Aquincum",
+  "confidence": "low",
+  "url": "https://www.aquincum.hu/en/hirek/teli-nyitvatartas-2023-2024/"
+ },
+ {
+  "n": 46,
+  "name": "Tomb of Gül Baba",
+  "address": "Mecset utca 14, Budapest",
+  "hours": "About Tue-Sun 10:00-18:00, to 16:00 in winter; closed Mondays",
+  "price": "Free (check on arrival)",
+  "booking": "Not needed",
+  "source": "https://justbudapest.com/tomb-of-gul-baba-budapest/ ; https://www.budapest.com/en/locations/gul-babas-tomb ; https://en.wikipedia.org/wiki/Tomb_of_Gül_Baba",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Chimney cake at Molnár's",
+  "address": "Váci utca 31, Budapest",
+  "hours": "Daily 9:00-20:00",
+  "price": "About HUF 1,500-2,500 or a little more; price unconfirmed, check at the counter",
+  "booking": "Not needed",
+  "source": "https://hungaryunlocked.com/best-chimney-cake-kurtoskalacs-budapest/ ; https://hungaryunlocked.com/es/comida-callejera-budapest-precios/ ; https://bkk.hu/en/tickets-and-passes/budapest-card/places-of-acceptance/gastronomy/free-molnars-kurtoskalacs-with-plus-upgrade.14678/ ; https://en.wikipedia.org/wiki/Kürtőskalács",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Fiume Road Graveyard",
+  "address": "Fiumei út 16-18, 1086 Budapest",
+  "hours": "Daily about 7:30-17:00 in winter, later in summer",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://hungaryunlocked.com/kerepesi-cemetery-budapest/ ; https://www.inyourpocket.com/hungary/budapest/venues/kerepesi-cemetery ; https://en.wikipedia.org/wiki/Fiume_Road_Graveyard",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Budapest Zoo",
+  "address": "Budapest Zoo, City Park, Budapest",
+  "hours": "Daily from 9:00, to 16:00 in Jan-Feb with last entry at 15:00, later in summer; closes at 13:00 on 24 and 31 Dec",
+  "price": "HUF 5,900 adult, HUF 4,200 child (check the site)",
+  "booking": "Not needed",
+  "url": "https://zoobudapest.com/en/for-visitors/opening-hours/",
+  "source": "https://zoobudapest.com/en/home/ ; https://zoobudapest.com/en/for-visitors/opening-hours/",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Castle Hill Funicular",
+  "address": "Clark Ádám tér, Budapest",
+  "hours": "Daily 8:00-22:00, tickets to 21:50; closed on Mondays in odd-numbered weeks for maintenance",
+  "price": "HUF 4,500 one way, HUF 5,500 return; ages 3-14 HUF 2,000 and HUF 3,000 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.bkv.hu/en/content/buda_castle_funicular",
+  "source": "https://www.bkv.hu/en/content/buda_castle_funicular ; https://www.bkv.hu/en/buda_castle_funicular_/fares_funicular_en",
+  "confidence": "high"
+ }
+]

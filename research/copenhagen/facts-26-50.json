@@ -1,0 +1,270 @@
+[
+ {
+  "n": 26,
+  "name": "Strøget",
+  "address": "Strøget, from City Hall Square to Kongens Nytorv, Copenhagen",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Strøget",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Assistens Cemetery",
+  "address": "Assistens Cemetery, Nørrebro, Copenhagen",
+  "hours": "Open daily; exact hours unconfirmed, check the site",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "http://www.assistens.dk/",
+  "source": "https://en.wikipedia.org/wiki/Assistens_Cemetery_(Copenhagen)",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Viking Ship Museum",
+  "address": "Vindeboder 12, Roskilde",
+  "hours": "1 May to 18 October daily 10:00-17:00; 19 October to 30 April daily 10:00-16:00",
+  "price": "Entry price unconfirmed, check the site (an older official page says DKK 150); under 18 free. Sailing trip DKK 295 adults (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/opening-hours-and-admission",
+  "source": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/opening-hours-and-admission ; https://www.vikingeskibsmuseet.dk/en/visit-the-museum/activities/boat-trips/daily-summer-sailing-trips",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Roskilde Cathedral",
+  "address": "Roskilde Cathedral, Roskilde",
+  "hours": "October to April Mon-Sat 10:00-16:00, Sun 13:00-16:00; June to September Mon-Sat 10:00-18:00, Sun 13:00-16:00; for May check the site. Closed during services",
+  "price": "DKK 80 adults, DKK 60 students and seniors, under 18 free (current price)",
+  "booking": "Not needed",
+  "url": "https://roskildedomkirke.dk/english/tickets",
+  "source": "https://roskildedomkirke.dk/english/tickets ; https://roskildedomkirke.dk/info/aabningstider",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Superkilen",
+  "address": "Superkilen, Nørrebro, Copenhagen",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Superkilen",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Reffen street food",
+  "address": "Reffen, Refshaleøen, Copenhagen",
+  "hours": "Closed for winter; reopens March 2027, date and hours not yet announced",
+  "price": "Free entry; pay per dish, prices unconfirmed",
+  "booking": "Not needed",
+  "url": "https://reffen.dk/en/opening-hours-seasons/",
+  "source": "https://reffen.dk/en/opening-hours-seasons/",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "The David Collection",
+  "address": "Kronprinsessegade 30-32, Copenhagen",
+  "hours": "Tue-Sun 10:00-17:00, Wed until 21:00; closed Mondays. Closed 23-25 and 31 December",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.davidmus.dk/planlaeg-dit-besog?culture=en-us",
+  "source": "https://www.davidmus.dk/planlaeg-dit-besog?culture=en-us",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Thorvaldsens Museum",
+  "address": "Thorvaldsens Museum, Slotsholmen, next to Christiansborg Palace, Copenhagen",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays. Closed 24, 25 and 31 December and 1 January",
+  "price": "DKK 110 adults, under 18 free; free for everyone on Wednesdays",
+  "booking": "Not needed",
+  "url": "https://www.thorvaldsensmuseum.dk/en/visit-the-museet/prices",
+  "source": "https://www.thorvaldsensmuseum.dk/en/visit-the-museet/prices ; https://www.thorvaldsensmuseum.dk/en/om-museet/presse/millionbevilling-sikrer-restaurering-af-thorvaldsens-museums-ikoniske-gard",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "CopenHill",
+  "address": "CopenHill (Amager Bakke), Amager, Copenhagen",
+  "hours": "Unconfirmed, check the site (listings disagree)",
+  "price": "Rooftop and trail free; ski and climbing prices unconfirmed",
+  "booking": "Not needed",
+  "source": "https://www.storyhunt.io/articles/copenhill ; https://en.wikipedia.org/wiki/Amager_Bakke",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "Meatpacking District",
+  "address": "Kødbyen, Vesterbro, Copenhagen",
+  "hours": "Always open",
+  "price": "Free to walk around",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kødbyen",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Danish Architecture Center",
+  "address": "Danish Architecture Center, BLOX, Copenhagen harborfront",
+  "hours": "Daily 10:00-18:00, Mon, Thu and Fri until 21:00; closed 24-25 and 31 December and 1 January",
+  "price": "DKK 135 adults, DKK 60 ages 18-27 and students, under 18 free (current price)",
+  "booking": "Not needed",
+  "url": "https://dac.dk/en/plan-your-visit",
+  "source": "https://dac.dk/en/plan-your-visit ; https://dac.dk/en/frequently-asked-questions",
+  "confidence": "high"
+ },
+ {
+  "n": 37,
+  "name": "Cisterns",
+  "address": "Cisternerne, Søndermarken park, Frederiksberg",
+  "hours": "12 March to 28 November 2027, Tue-Sun from 11:00, closed Mondays; closing times unconfirmed, check the site. Closed in winter",
+  "price": "DKK 115 adults, under 18 free (current price, 2027 not confirmed)",
+  "booking": "Not needed",
+  "url": "https://frederiksbergmuseerne.dk/en/cisternerne/",
+  "source": "https://frederiksbergmuseerne.dk/en/cisternerne/ ; https://shop.frederiksbergmuseerne.dk/en/tickets/cisternerne/",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Museum of Danish Resistance",
+  "address": "Esplanaden 13, Copenhagen",
+  "hours": "April to September daily 10:00-17:00; October to March Tue-Sun 10:00-17:00. Closed 24, 25 and 31 December",
+  "price": "DKK 130 adults, under 18 free (current price)",
+  "booking": "Not needed",
+  "url": "https://en.natmus.dk/museums-and-palaces/the-museum-of-danish-resistance/tickets-and-opening-hours/",
+  "source": "https://en.natmus.dk/museums-and-palaces/the-museum-of-danish-resistance/tickets-and-opening-hours/ ; https://en.natmus.dk/museums-and-palaces/the-museum-of-danish-resistance/",
+  "confidence": "high"
+ },
+ {
+  "n": 39,
+  "name": "La Glace",
+  "address": "Conditori La Glace, Skoubogade, Copenhagen",
+  "hours": "Mon-Fri 8:30-18:00, Sat 9:00-18:00, Sun 10:00-18:00",
+  "price": "About DKK 57 a slice of cake (third-party figure, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.visitcopenhagen.com/conditori-la-glace-gdk507403",
+  "source": "https://www.visitcopenhagen.com/conditori-la-glace-gdk507403 ; https://lex.dk/La_Glace_(konditori) ; https://localwiki.org/cph/La_Glace",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Black Diamond",
+  "address": "The Black Diamond, Søren Kierkegaards Plads, Copenhagen",
+  "hours": "Sun 10:00-16:00; other days vary, check the site. Closed 24-26 December",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.kb.dk/en/visit-us/black-diamond-copenhagen",
+  "source": "https://www.kb.dk/en/visit-us/black-diamond-copenhagen",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Botanical Garden",
+  "address": "Botanical Garden, Øster Voldgade, Copenhagen",
+  "hours": "Garden daily 8:30-16:00 in winter; summer hours on the site. Palm House Tue-Sun 10:00-15:30 in winter and 10:00-17:00 from March to October, with parts possibly closed for renovation until February 2027",
+  "price": "Garden free; Palm House DKK 70 adults, DKK 40 ages 3-17 and students (current price)",
+  "booking": "Not needed",
+  "url": "https://snm.dk/en/opening-hours",
+  "source": "https://snm.dk/en/opening-hours ; https://snm.dk/en/plan-your-visit",
+  "confidence": "high"
+ },
+ {
+  "n": 42,
+  "name": "Frederiksberg Gardens",
+  "address": "Frederiksberg Gardens, main entrance at Frederiksberg Runddel, Frederiksberg",
+  "hours": "Open daily; closing time unconfirmed, check on site",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Frederiksberg_Gardens",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Bakken",
+  "address": "Dyrehavsbakken, Klampenborg",
+  "hours": "Seasonal; opens 19 March 2027. Daily hours vary, check the site",
+  "price": "Free entry; ride and wristband prices unconfirmed, check the site",
+  "booking": "Not needed",
+  "url": "https://www.bakken.dk/planlaeg-dit-besog/abningstider/",
+  "source": "https://www.bakken.dk/planlaeg-dit-besog/abningstider/ ; https://en.wikipedia.org/wiki/Dyrehavsbakken",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Deer park at Dyrehaven",
+  "address": "Klampenborg gate, opposite Klampenborg station",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Jægersborg_Dyrehave",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Grundtvig's Church",
+  "address": "Grundtvig's Church, På Bjerget, Bispebjerg, Copenhagen",
+  "hours": "Tue, Fri and Sat 10:00-15:45, shorter on Wed and Thu; closed Mondays. Sunday hours vary. Check the site, as funerals change them",
+  "price": "No entry charge found; tour and tower prices unconfirmed, check the site",
+  "booking": "Not needed",
+  "url": "https://www.grundtvigskirke.dk/kontakt/abningstideropening-hours",
+  "source": "https://www.grundtvigskirke.dk/kontakt/abningstideropening-hours",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Copenhagen City Hall",
+  "address": "City Hall Square (Rådhuspladsen), Copenhagen",
+  "hours": "World Clock Mon-Fri 9:00-16:00, Sat 9:30-12:45; no Sunday hours listed. English tour Mon-Fri 13:00, Sat 10:00",
+  "price": "Free to enter; tower about DKK 40, guided tour DKK 80 (check the site)",
+  "booking": "Not needed",
+  "url": "https://visitorservice.kk.dk/en/events/guided-tour-at-copenhagen-city-hall",
+  "source": "https://visitorservice.kk.dk/en/events/guided-tour-at-copenhagen-city-hall ; https://www.visitcopenhagen.com/copenhagen/planning/city-hall-tower-gdk688394 ; https://www.visitcopenhagen.com/copenhagen/planning/the-jens-olsen-astronomical-clock-gdk410275",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Danish hot dog at DØP",
+  "address": "DØP stand by the Round Tower, Købmagergade, Copenhagen",
+  "hours": "Daily 11:00-19:00 (listed; check before you go)",
+  "price": "About 5 euros for a hot dog (visitor estimate, check at the stand)",
+  "booking": "Not needed",
+  "url": "https://www.visitcopenhagen.com/copenhagen/planning/dop-gdk412735",
+  "source": "https://www.visitcopenhagen.com/copenhagen/planning/dop-gdk412735 ; https://inyourpocket.com/copenhagen/dp_160477v",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Home of Carlsberg",
+  "address": "Gamle Carlsberg Vej 11, Copenhagen",
+  "hours": "Daily 10:00-18:00, July and August until 20:00; closed 24-26 December and 1 January",
+  "price": "DKK 235 adults, DKK 155 ages 6-17, including one drink; varies by season and day",
+  "booking": "Not needed",
+  "url": "https://homeofcarlsberg.com/plan-your-visit/",
+  "source": "https://homeofcarlsberg.com/plan-your-visit/ ; https://homeofcarlsberg.com/press/press-release-grand-opening-weekend/",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Open Air Museum",
+  "address": "Frilandsmuseet, Kongevejen, Lyngby",
+  "hours": "In season (about Easter to mid-October) Tue-Sun 10:00-16:00; closed Mondays. 2027 dates unconfirmed, check the site",
+  "price": "DKK 145 adults, under 18 free (current price)",
+  "booking": "Not needed",
+  "url": "https://en.natmus.dk/museums-and-palaces/frilandsmuseet/opening-hours/",
+  "source": "https://en.natmus.dk/museums-and-palaces/frilandsmuseet/opening-hours/ ; https://natmus.dk/fileadmin/user_upload/Editor/natmus/frilandsmuseet/kort/Kort_eng_web.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Dragør",
+  "address": "Dragør harbor, Dragør",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dragør",
+  "confidence": "medium"
+ }
+]

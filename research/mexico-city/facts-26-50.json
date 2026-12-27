@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "San Ángel and the Saturday Bazaar",
+  "address": "Plaza San Jacinto 11, San Ángel, Mexico City",
+  "hours": "Bazaar Sat 10:00-19:00; the neighborhood is always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://mexicocity.cdmx.gob.mx/venues/bazar-sabado/?lang=en",
+  "source": "https://mexicocity.cdmx.gob.mx/venues/bazar-sabado/?lang=en ; https://en.wikipedia.org/wiki/San_Ángel",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Angel of Independence",
+  "address": "El Ángel roundabout, Paseo de la Reforma, Cuauhtémoc, Mexico City",
+  "hours": "Always open (seen from the street)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Angel_of_Independence",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Torre Latinoamericana",
+  "address": "Avenida Francisco I. Madero 1, Centro Histórico, Mexico City",
+  "hours": "Daily 9:00-22:00",
+  "price": "MXN 220 adult, MXN 170 ages 4-11 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.miradorlatino.com/en/service-page/boletos-mirador-adulto",
+  "source": "https://www.miradorlatino.com/en/service-page/boletos-mirador-adulto",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Museo Mural Diego Rivera",
+  "address": "Balderas and Colón, Centro, Mexico City",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "MXN 45, cash only; free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museomuraldiegorivera.inba.gob.mx/index.php/informacion-al-visitante",
+  "source": "https://museomuraldiegorivera.inba.gob.mx/index.php/informacion-al-visitante ; https://inba.gob.mx/recinto/46/museo-mural-diego-rivera",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Museo Nacional de Arte",
+  "address": "Tacuba 8, Centro Histórico, Mexico City",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "MXN 95, free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://inba.gob.mx/recinto/33/museo-nacional-de-arte",
+  "source": "https://inba.gob.mx/recinto/33/museo-nacional-de-arte ; https://www.chilango.com/que-hacer/arte-y-cultura/dr-atl-munal-nueva-exposicion-que-obras-puedes-ver/",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Pujol",
+  "address": "Tennyson 133, Polanco, Mexico City",
+  "hours": "Mon-Sat 13:30-21:30; closed Sundays",
+  "price": "Tasting menus about MXN 2,300 to 3,000 without drinks (older prices; check the site)",
+  "booking": "Required",
+  "book_how": "Reservations are required, and the restaurant advises booking five to seven weeks ahead. If tables are gone, ask about the taco bar.",
+  "url": "https://www.pujol.com.mx/en",
+  "source": "https://en.wikipedia.org/wiki/Pujol_(restaurant) ; https://www.opentable.com/r/pujol-tasting-menu-mexico-city ; https://www.elfinanciero.com.mx/buena-vida/lo-que-debes-saber-sobre-pujol-el-mejor-restaurante-de-norteamerica/ ; https://guide.michelin.com/mx/es/ciudad-de-mexico/miguel-hidalgo_1999281/restaurante/pujol",
+  "confidence": "low"
+ },
+ {
+  "n": 32,
+  "name": "Museo Tamayo",
+  "address": "Paseo de la Reforma 51, Bosque de Chapultepec, Mexico City",
+  "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays",
+  "price": "MXN 95, free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.museotamayo.org/en/visita",
+  "source": "https://www.museotamayo.org/en/visita ; https://inba.gob.mx/recinto/30",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Colegio de San Ildefonso",
+  "address": "Justo Sierra 16, Centro Histórico, Mexico City",
+  "hours": "Tue-Sun 11:00-18:00, ticket office closes 17:30; closed Mondays",
+  "price": "MXN 50, free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.sanildefonso.org.mx/visitante/",
+  "source": "https://www.sanildefonso.org.mx/visitante/",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Museo Dolores Olmedo",
+  "address": "Avenida México 5843, La Noria, Xochimilco, Mexico City",
+  "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays",
+  "price": "MXN 432 for foreign visitors, free under 6 (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Buy a dated ticket on the museum site before you go; at the 2026 reopening an online appointment was needed to get in.",
+  "url": "https://museodoloresolmedo.org.mx/en/visita-el-museo/",
+  "source": "https://museodoloresolmedo.org.mx/en/visita-el-museo/ ; https://www.sopitas.com/noticias/reapertura-museo-dolores-olmedo-fecha-horarios-costos-boletos/",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Monumento a la Revolución",
+  "address": "Plaza de la República, Tabacalera, Mexico City",
+  "hours": "Viewpoint Mon-Thu 12:00-20:00, Fri-Sat 12:00-22:00, Sun 10:00-20:00; last entry 30 min before",
+  "price": "Viewpoint from about MXN 120 to 170 (2026 price; check the site)",
+  "booking": "Not needed",
+  "url": "https://www.mrm.mx/",
+  "source": "https://mexicocity.cdmx.gob.mx/venues/monument-to-the-revolution/?lang=es ; https://boletos.mrm.mx/en/ ; https://feverup.com/m/316886/en",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Rosetta",
+  "address": "Colima 166, Roma Norte, Mexico City",
+  "hours": "Mon-Sat from 13:30 until late evening; closed Sundays",
+  "price": "About MXN 600 to 1,200 a head (check the site)",
+  "booking": "Recommended",
+  "book_how": "Contact the restaurant directly to book, as it handles its own reservations. If it is full, the bakery on the same street is the easy alternative.",
+  "url": "https://rosetta.com.mx/en/",
+  "source": "https://guide.michelin.com/us/en/ciudad-de-mexico/cuauhtemoc_1995126/restaurant/rosetta ; https://www.chilango.com/restaurantes/roma-1/rosetta/ ; https://www.zonaturistica.com/restaurante/1263/rosetta-ciudad-de-mexico.html",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Museo Jumex",
+  "address": "Boulevard Miguel de Cervantes Saavedra 303, Ampliación Granada, Mexico City",
+  "hours": "Tue-Fri and Sun 10:00-17:00, Sat 10:00-19:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.fundacionjumex.org/en/visita",
+  "source": "https://www.fundacionjumex.org/en/visita ; https://www.fundacionjumex.org/en",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Ciudadela Craft Market",
+  "address": "Plaza de la Ciudadela, Avenida Balderas, Centro, Mexico City",
+  "hours": "Mon-Sat 10:00-19:00, Sun 10:00-18:00; stalls vary",
+  "price": "Free to browse",
+  "booking": "Not needed",
+  "url": "https://mexicocity.cdmx.gob.mx/venues/la-ciudadela-artisan-market/?lang=en",
+  "source": "https://www.mexicodesconocido.com.mx/mercado-de-la-ciudadela-ciudad-de-mexico.html ; https://mexicocity.cdmx.gob.mx/venues/la-ciudadela-artisan-market/?lang=en ; https://en.wikipedia.org/wiki/Ciudadela_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "San Juan Market",
+  "address": "Ernesto Pugibet 21, Centro, Mexico City",
+  "hours": "Daily, about 9:00-17:00",
+  "price": "Free to enter; pay for what you eat",
+  "booking": "Not needed",
+  "source": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/mercado-de-san-juan ; https://www.chilango.com/comida/mercado-de-san-juan-3/ ; https://en.wikipedia.org/wiki/San_Juan_Market,_Mexico_City",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Plaza Garibaldi",
+  "address": "Plaza Garibaldi, Eje Central Lázaro Cárdenas, Centro Histórico, Mexico City",
+  "hours": "Always open; liveliest late on Fri and Sat",
+  "price": "Free; bands charge by the song",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_Garibaldi",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Puebla",
+  "address": "Zócalo de Puebla, Centro Histórico, Puebla",
+  "hours": "Always open; churches and museums keep their own hours",
+  "price": "Free to walk around; bus fare and museums extra",
+  "booking": "Not needed",
+  "url": "https://www.pueblacapital.gob.mx/",
+  "source": "https://en.wikipedia.org/wiki/Puebla_(city)",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Museo de Arte Popular",
+  "address": "Revillagigedo 11, Centro, Mexico City",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "MXN 60, free on Sundays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.map.cdmx.gob.mx/eventos/evento/destino-mexico",
+  "source": "https://www.map.cdmx.gob.mx/eventos/evento/destino-mexico ; https://www.chilango.com/que-hacer/exposicion-de-pinatas-mexicanas-del-map-2026-fechas-ubicacion-costo-horarios/",
+  "confidence": "high"
+ },
+ {
+  "n": 43,
+  "name": "Biblioteca Vasconcelos",
+  "address": "Eje 1 Norte Mosqueta and Aldama, Buenavista, Mexico City",
+  "hours": "Daily 8:30-19:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://bibliotecavasconcelos.gob.mx/",
+  "source": "https://cityvoyagerhub.com/es/cultura-local/biblioteca-vasconcelos-ciudad-mexico-visita/ ; https://en.wikipedia.org/wiki/Biblioteca_Vasconcelos",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Alameda Central",
+  "address": "Avenida Juárez, Centro, Mexico City",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Alameda_Central",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Plaza de las Tres Culturas",
+  "address": "Plaza de las Tres Culturas, Tlatelolco, Mexico City",
+  "hours": "Square always open; ruins and museum keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_de_las_Tres_Culturas",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Museo Franz Mayer",
+  "address": "Avenida Hidalgo 45, Centro Histórico, Mexico City",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays",
+  "price": "MXN 130; regular displays free on Tuesdays; special shows extra (check the site)",
+  "booking": "Not needed",
+  "url": "https://franzmayer.org.mx/informacion-general/",
+  "source": "https://franzmayer.org.mx/informacion-general/ ; https://boletos.franzmayer.org.mx/en/tickets/boletos-museo-franz-mayer",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Museo Nacional del Virreinato",
+  "address": "Colegio de San Francisco Javier, Centro, Tepotzotlán, State of Mexico",
+  "hours": "Tue-Sat 9:00-18:00 on the INAH site; other guides add Sundays, so check first; closed Mondays",
+  "price": "MXN 210 for foreign visitors (2026 price). INAH raises its fees in January 2027; the first sites to announce went from MXN 210 to 215",
+  "booking": "Not needed",
+  "url": "https://lugares.inah.gob.mx/en/node/4983",
+  "source": "https://lugares.inah.gob.mx/en/node/4983 ; https://www.zonaturistica.com/que-hacer-en-el-lugar-turistico/1007/museo-nacional-del-virreinato-tepotzotlan.html ; https://www.infobae.com/mexico/2026/12/25/inah-anuncia-nuevas-tarifas-para-museos-y-zonas-arqueologicas-en-2027/",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Tepoztlán",
+  "address": "Centro, Tepoztlán, Morelos",
+  "hours": "Town always open; pyramid hours unconfirmed, check before you go",
+  "price": "Free to walk around; bus fare extra, pyramid fee unconfirmed",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Tepoztlán",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Mercado Jamaica",
+  "address": "Congreso de la Unión and Avenida Morelos, Venustiano Carranza, Mexico City",
+  "hours": "Daily; hours unconfirmed, go in the morning",
+  "price": "Free to browse",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mercado_Jamaica",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Cuicuilco",
+  "address": "Avenida Insurgentes Sur and Periférico Sur, Tlalpan, Mexico City",
+  "hours": "Tue-Sun 9:00-17:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://lugares.inah.gob.mx/en/node/4937",
+  "source": "https://lugares.inah.gob.mx/en/node/4937 ; https://cityvoyagerhub.com/es/cultura-local/cuicuilco-ciudad-mexico-visita-arqueologica/",
+  "confidence": "medium"
+ }
+]

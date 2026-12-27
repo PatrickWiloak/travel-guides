@@ -1,0 +1,266 @@
+[
+ {
+  "n": 26,
+  "name": "Museum of the Future from Outside",
+  "address": "Museum of the Future, Sheikh Zayed Road, Dubai",
+  "hours": "Outside always visible; the museum is closed for a refit until some time in 2027",
+  "price": "Free from outside",
+  "booking": "Not needed",
+  "source": "https://www.khaleejtimes.com/uae/dubai-museum-of-the-future-halfway-mark-overhaul-2027-reopening ; https://gulfnews.com/uae/dubai-landmarks-reopening-2027-1.500725510 ; https://www.khaleejtimes.com/uae/museum-of-the-future-close-temporarily-on-september-1-2026?amp=1",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Hatta",
+  "address": "Hatta Heritage Village, Hatta, Dubai",
+  "hours": "Heritage Village daily about 8:00-20:00, from 14:30 on Fridays by some listings; check before going",
+  "price": "Free for the Heritage Village; kayaks and other activities extra",
+  "booking": "Not needed",
+  "url": "https://www.visithatta.com/en/explore-hatta/hatta-must-do",
+  "source": "https://www.visithatta.com/en/explore-hatta/hatta-must-do ; https://gulfnews.com/living-in-uae/ask-us/discover-uae-for-free-top-six-museums-with-no-entry-fee-1.1695733601654 ; https://gulfnews.com/living-in-uae/ask-us/top-summer-activities-in-hatta-that-are-still-open-in-2025-1.500189950",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Sharjah Museum of Islamic Civilization",
+  "address": "Corniche Street, Al Majarrah, Sharjah",
+  "hours": "Sat-Thu 8:00-20:00, Fri 16:00-20:00",
+  "price": "AED 10 adult, AED 5 ages 2-12",
+  "booking": "Not needed",
+  "source": "https://www.bayut.com/mybayut/sharjah-museum-islamic-civilization-guide/ ; https://whichmuseum.com/museum/sharjah-museum-of-islamic-civilization-24000/tickets-prices ; https://www.thenationalnews.com/arts-culture/art-design/2026/07/24/sharjah-islamic-civilisation-best-uae-musuems/",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Al Ustad Special Kabab",
+  "address": "Bahwan Plaza, Al Musallah Road, Mankhool, Bur Dubai",
+  "hours": "Sat-Thu about 11:00-1:00, Fri about 17:30-1:00 (unconfirmed, call ahead)",
+  "price": "About AED 25-45 per person (check before you go)",
+  "booking": "Not needed",
+  "source": "https://www.theworlds50best.com/discovery/Establishments/United-Arab-Emirates/Dubai/Al-Ustad-Special-Kabab.html ; https://whatson.ae/2023/10/local-legend-al-ustad-special-kabab/ ; https://www.eazydiner.com/dubai/al-ustad-special-kabab-meena-bazaar-bur-dubai-628936",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Aquaventure Waterpark",
+  "address": "Atlantis, The Palm, Palm Jumeirah",
+  "hours": "Daily from 10:00 to 18:00 or 18:30, by season",
+  "price": "About AED 310-345 adult for a day pass; the price changes with the season (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Prices at the gate move with the season, so check and buy online first. If it is full or too dear, look at Wild Wadi (number 49) instead.",
+  "url": "https://www.atlantis.com/dubai/atlantis-aquaventure/aquaventure-waterpark",
+  "source": "https://www.atlantis.com/dubai/atlantis-the-palm/faq ; https://www.atlantis.com/dubai/atlantis-aquaventure/aquaventure-waterpark ; https://experiences.visitdubai.com/productDetail/39356 ; https://www.visitdubai.com/en/places-to-visit/aquaventure",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Dhows on the Deira Creekside",
+  "address": "Baniyas Street, along Dubai Creek, Deira",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubai_Creek ; https://en.wikipedia.org/wiki/Deira,_Dubai",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Dubai Miracle Garden",
+  "address": "Al Barsha South 3, Dubailand",
+  "hours": "Until 31 May 2027: Mon-Fri 9:00-21:00, Sat-Sun 9:00-23:00; closed in summer",
+  "price": "AED 100 adult visitor; children AED 80-90, free under 3; tax may be added",
+  "booking": "Not needed",
+  "source": "https://www.khaleejtimes.com/travel/uae-attractions/dubai-miracle-garden-season-15-ticket-prices-opening-hours-best-time-to-visit ; https://gulfnews.com/uae/dubai-miracle-garden-season-15-2026-2027-whats-new-1.500703604",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Dubai Aquarium and Underwater Zoo",
+  "address": "Dubai Mall, Downtown Dubai",
+  "hours": "Mon-Fri 11:00-21:00, Sat-Sun 10:00-21:00, last entry 20:15",
+  "price": "AED 199 for the tunnel and Underwater Zoo; AED 269-399 with extras (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.thedubaiaquarium.com/",
+  "source": "https://www.thedubaiaquarium.com/ ; https://www.thedubaiaquarium.com/tickets/book-tickets/ ; https://entertainment.emaar.com/attraction/dubai-aquarium-and-underwater-zoo",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Madinat Jumeirah",
+  "address": "Madinat Jumeirah, beside the Burj Al Arab, Umm Suqeim",
+  "hours": "Shops and restaurants keep their own hours (unconfirmed, check the site)",
+  "price": "Free to walk around the shops",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Madinat_Jumeirah ; https://en.wikipedia.org/wiki/Jumeirah_Beach",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "JBR Beach and The Walk",
+  "address": "The Walk, Jumeirah Beach Residence, Dubai Marina",
+  "hours": "Always open; shops keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Al Qudra Lakes",
+  "address": "Al Qudra Lakes, Al Marmoom Desert Conservation Reserve, Saih Al Salam, Dubai",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Al_Marmoom_Desert_Conservation_Reserve",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Ravi Restaurant",
+  "address": "Opposite Union Co-op, near Satwa Roundabout, Al Satwa",
+  "hours": "Daily about 5:00-2:00 (unconfirmed, check before you go)",
+  "price": "About AED 25 per person (check before you go)",
+  "booking": "Not needed",
+  "source": "https://www.eazydiner.com/dubai/ravi-restaurant-satwa-satwa-635517 ; https://foodle.pro/restaurants/dubai/ravi-restaurant-satwa ; https://www.emirates.com/uk/english/dubai-experience/restaurants/2116/ravis/",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "Mohammed Bin Rashid Library",
+  "address": "Mohammed Bin Rashid Library, Al Jaddaf, Dubai",
+  "hours": "Mon-Thu and Sat 9:00-21:00, Fri 14:00-21:00; closed Sundays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.mbrl.ae/visit",
+  "source": "https://www.mbrl.ae/visit ; https://pickyourtrail.com/attractions/dubai/mohammed-bin-rashid-library-dubai ; https://insurancemarket.ae/lifestyle/mohammed-bin-rashid-library-in-uae",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Al Seef",
+  "address": "Al Seef promenade, along Dubai Creek, Bur Dubai",
+  "hours": "Promenade always open; shops keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Al_Seef",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Waterfront Market",
+  "address": "Al Khaleej Road and Abu Hail Road, Deira Corniche, Deira",
+  "hours": "Always open; individual stalls and restaurants keep their own hours",
+  "price": "Free to visit",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Waterfront_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Ski Dubai",
+  "address": "Mall of the Emirates, Sheikh Zayed Road, Al Barsha 1",
+  "hours": "Mon-Fri 10:00-24:00, Sat-Sun 9:00-24:00; last tickets between 21:30 and 22:30",
+  "price": "From AED 249 for the Snow Park and AED 250 for 2 hours on the slope (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.skidxb.com/en-ae/ski-dubai/passes-packages/snowpark",
+  "source": "https://www.skidxb.com/en-ae/ski-dubai/passes-packages/snowpark ; https://www.skidxb.com/en-ae/ski-dubai/plan-your-visit/come-prepared ; https://experiences.visitdubai.com/productDetail/9401",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Al Mallah",
+  "address": "2nd December Street, Al Satwa",
+  "hours": "Daily about 7:00-2:00 (unconfirmed, call ahead)",
+  "price": "About AED 8-14 for a shawarma (check before you go)",
+  "booking": "Not needed",
+  "source": "https://thebettervacation.com/dubai/best-shawarma-in-dubai/amp/ ; https://www.propertyfinder.ae/blog/?p=210736 ; https://wheretoeatdubai.pages.dev/blog/best-shawarma-dubai",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "Al Ain Oasis",
+  "address": "West Gate, Al Ain Oasis, Al Mutawaa, Al Ain",
+  "hours": "Daily 9:00-17:00",
+  "price": "Free; bike, buggy and pony hire extra",
+  "booking": "Not needed",
+  "url": "https://www.etihad.com/en-ae/abu-dhabi/attractions/al-ain-oasis",
+  "source": "https://www.etihad.com/en-ae/abu-dhabi/attractions/al-ain-oasis ; https://en.wikipedia.org/wiki/Al_Ain_Oasis",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Dubai Safari Park",
+  "address": "Dubai-Hatta Road, Al Warqa 5",
+  "hours": "Daily 9:00-18:00, last entry 17:00; closed in summer",
+  "price": "AED 50 for ages 3 and over; the Explorer Safari bundle costs more (2026 price)",
+  "booking": "Not needed",
+  "url": "https://dubaisafari.ae/faqs/",
+  "source": "https://www.khaleejtimes.com/uae/dubai-safari-park-reopens-season-7-family-activities-wildlife-animals ; https://gulfnews.com/lifestyle/from-al-maha-to-pogi-the-baboon-first-look-inside-dubai-safari-parks-eighth-season-1.500706201 ; https://dubaisafari.ae/faqs/",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Hindu Temple",
+  "address": "Hindu Temple, Jebel Ali Village, Jebel Ali",
+  "hours": "Daily 6:30-20:30",
+  "price": "Free",
+  "booking": "Recommended",
+  "book_how": "The temple has used an online system for visit times since it opened. Check its site before going, above all at weekends and on festival days.",
+  "source": "https://www.thenationalnews.com/uae/heritage/2022/10/04/dubai-hindu-temple-official-opening-prayer-timings-and-bookings ; https://www.bayut.com/mybayut/hindu-temple-jebel-ali ; https://en.wikipedia.org/wiki/Hindu_Temple,_Dubai",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Bluewaters Island",
+  "address": "Bluewaters Island, off Jumeirah Beach Residence",
+  "hours": "Island always open; the Ain Dubai wheel is closed until further notice",
+  "price": "Free to visit the island",
+  "booking": "Not needed",
+  "url": "https://www.aindubai.com/en",
+  "source": "https://en.wikipedia.org/wiki/Bluewaters_Island ; https://en.wikipedia.org/wiki/Ain_Dubai",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Dubai Metro Ride",
+  "address": "Burj Khalifa/Dubai Mall Metro Station, Sheikh Zayed Road",
+  "hours": "Daily from about 5:00 to 24:00, later on Fridays; from 8:00 on Sundays",
+  "price": "AED 3-7.50 a trip with a Silver Nol card, AED 4-8.50 plus AED 2 for a paper Red ticket",
+  "booking": "Not needed",
+  "url": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai",
+  "source": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai ; https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en ; https://en.wikipedia.org/wiki/Dubai_Metro",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Dubai Canal",
+  "address": "Tolerance Bridge, Dubai Canal, Jumeirah",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Dubai_Canal",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Wild Wadi Waterpark",
+  "address": "Jumeirah Beach Hotel, Jumeirah Street, Umm Suqeim 3",
+  "hours": "Daily 10:00 to 18:00 or 18:30 (unconfirmed, check the site)",
+  "price": "From about AED 149 for UAE residents; visitors may pay more (check the site)",
+  "booking": "Recommended",
+  "book_how": "The park reopened in November 2026 after months closed. Buy online for the advance price, and check the site for closures before you set out.",
+  "source": "https://gulfnews.com/lifestyle/wild-wadi-waterpark-dubai-to-reopen-date-tickets-prices-and-what-to-expect-1.500726546 ; https://www.khaleejtimes.com/uae/dubais-wild-wadi-waterpark-to-reopen-on-november-1-2026",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Legoland Dubai",
+  "address": "Dubai Parks and Resorts, Sheikh Zayed Road, Jebel Ali",
+  "hours": "Opens about 11:00; may be closed on Wednesdays, so check the calendar",
+  "price": "AED 295 online, AED 330 at the gate; AED 355 online with the water park (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Tickets cost less online than at the gate, so buy before you leave. The park reopened in October 2026 after a long closure.",
+  "url": "https://www.legoland.com/dubai/explore/legoland-dubai/",
+  "source": "https://www.legoland.com/dubai/explore/legoland-dubai/ ; https://thebettervacation.com/dubai/legoland-dubai/ ; https://www.khaleejtimes.com/uae/dubai-parks-resorts-reopen-after-summer-break",
+  "confidence": "medium"
+ }
+]

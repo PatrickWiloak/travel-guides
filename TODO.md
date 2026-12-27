@@ -18,6 +18,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
 - [ ] **Goal: 100 destinations** (20 done on 2026-12-27), 50 checked places each. Order of work:
   - In progress: Boston, Osaka, Seville, Los Angeles, New Orleans, Munich
+  - Dubai: written, kept a draft: the US rates the UAE "Reconsider travel" (29 Aug 2026). Patrick decides when to publish.
   - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
   - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul
   - 3: Hong Kong, Marrakech, Cape Town, Reykjavik, Montreal, Vancouver, San Diego, Philadelphia, Melbourne, Rio de Janeiro

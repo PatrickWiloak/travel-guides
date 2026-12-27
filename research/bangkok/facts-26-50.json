@@ -1,0 +1,267 @@
+[
+ {
+  "n": 26,
+  "name": "Jay Fai",
+  "address": "327 Maha Chai Road, Phra Nakhon, Bangkok",
+  "hours": "Closed Sundays; other days and hours vary, so check her Instagram before you go",
+  "price": "Crab omelet from about THB 1,000; cash only",
+  "booking": "Recommended",
+  "book_how": "Sources disagree on whether she takes bookings, and the rules change. Look at the restaurant's Instagram (@jayfaibangkok) for openings; without one, arrive early and queue.",
+  "url": "https://guide.michelin.com/gb/en/bangkok-region/bangkok/restaurant/jay-fai",
+  "source": "https://guide.michelin.com/gb/en/bangkok-region/bangkok/restaurant/jay-fai ; https://www.timeout.com/bangkok/restaurants/10-dos-and-donts-when-at-jay-fai-as-recommended-by-locals ; https://www.nationthailand.com/life/40067784 ; https://en.wikipedia.org/wiki/Jay_Fai",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Ancient City (Muang Boran)",
+  "address": "The Ancient City (Muang Boran), Bang Pu, Samut Prakan",
+  "hours": "Daily 9:00-19:00, ticket sales to 18:00",
+  "price": "THB 800 adult, THB 400 ages 6-14 for foreign visitors; other official pages still show THB 700, so check the site",
+  "booking": "Not needed",
+  "url": "https://www.muangboranmuseum.com/en/ticket/",
+  "source": "https://www.tourismthailand.org/Attraction/ancient-city ; https://www.muangboranmuseum.com/en/ticket/ ; https://muangboranmuseum.com/en/?p=1697 ; https://www.click2gothailand.com/tours/01080 ; https://en.wikipedia.org/wiki/Ancient_Siam",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Erawan Museum",
+  "address": "Erawan Museum, Sukhumvit Road, Samut Prakan",
+  "hours": "Daily 9:00-18:00, ticket counter closes 17:00",
+  "price": "THB 500 adult, THB 250 child",
+  "booking": "Not needed",
+  "url": "https://www.erawanmuseum.com/en/ticket/",
+  "source": "https://www.erawanmuseum.com/en/ticket/ ; https://www.erawanmuseum.com/en/rate/ ; https://en.wikipedia.org/wiki/Erawan_Museum",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Or Tor Kor Market",
+  "address": "Or Tor Kor Market, Kamphaeng Phet MRT station, Chatuchak, Bangkok",
+  "hours": "Daily, about 6:00-20:00 (from an older guide); quiet by late afternoon",
+  "price": "Free to enter; you pay per dish",
+  "booking": "Not needed",
+  "source": "https://www.madmonkeyhostels.com/post/bangkok-markets-guide-bangkoks-best-markets-2017/ ; https://en.wikipedia.org/wiki/Or_Tor_Kor_Market",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Bang Krachao",
+  "address": "Khlong Toei Nok Pier, Khlong Toei, Bangkok",
+  "hours": "Always open; ferries about 6:00-20:00",
+  "price": "Ferry about THB 10-20 each way; bicycle about THB 50 an hour or 100 a day (check on the spot)",
+  "booking": "Not needed",
+  "source": "https://theo-courant.com/en/how-to-get-to-bang-kachao/ ; https://www.bucketlistly.blog/posts/bang-kachao-travel-guide-things-to-do ; https://www.timeout.com/bangkok/things-to-do/bang-kachao-bangkoks-green-escape ; https://en.wikipedia.org/wiki/Bang_Kachao",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Khlong Lat Mayom Floating Market",
+  "address": "Khlong Lat Mayom Floating Market, Bang Ramat Road, Taling Chan, Bangkok",
+  "hours": "Sat, Sun and public holidays, about 8:00-17:00",
+  "price": "Free; boat rides cost extra",
+  "booking": "Not needed",
+  "source": "https://www.thaiholidayguide.com/attraction/khlong-lat-mayom-floating-market/ ; https://www.timeout.com/bangkok/things-to-do/khlong-lat-mayom-floating-market ; https://en.wikipedia.org/wiki/Khlong_Lat_Mayom_Floating_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Maeklong Railway Market",
+  "address": "Maeklong Railway Station, Mae Klong, Samut Songkhram",
+  "hours": "Daily about 6:00-18:00; trains reported at about 8:30, 11:10, 14:30 and 17:40, so confirm on the day",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.fodors.com/community/asia/maeklong-train-schedule-1734701-printthread ; https://thebettervacation.com/bangkok-city/maeklong-railway-market/ ; https://en.wikipedia.org/wiki/Maeklong_Railway",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Amphawa Floating Market",
+  "address": "Amphawa, Samut Songkhram",
+  "hours": "Fri-Sun, from about noon to 20:30 (sources differ); closed Mon-Thu",
+  "price": "Free; shared firefly boat about THB 60-80",
+  "booking": "Not needed",
+  "source": "https://www.thaiholidayguide.com/attraction/amphawa-floating-market/ ; https://www.click2gothailand.com/guides/00030/bangkok-floating-markets-guide ; https://en.wikipedia.org/wiki/Amphawa_Floating_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "National Museum of Royal Barges",
+  "address": "National Museum of Royal Barges, Khlong Bangkok Noi, Bangkok Noi, Bangkok",
+  "hours": "Daily 9:00-17:00; closed New Year's Day and Songkran",
+  "price": "THB 100-200 for foreign visitors (official pages differ, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.tourismthailand.org/Attraction/national-museum-of-royal-barges",
+  "source": "https://www.tourismthailand.org/Attraction/national-museum-of-royal-barges ; http://www.virtualmuseum.finearts.go.th/royalbarges/index.php/en/about-us/contact-us.html ; https://www.thaiholidayguide.com/attraction/national-museum-of-royal-barges/ ; https://www.phuket101.net/bangkok/royal-barges-national-museum/ ; https://en.wikipedia.org/wiki/National_Museum_of_Royal_Barges",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Kudi Chin and Santa Cruz Church",
+  "address": "Santa Cruz Church, Wat Kanlaya, Thon Buri, Bangkok",
+  "hours": "Lanes always open; church hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Church,_Bangkok",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Iconsiam",
+  "address": "299 Charoen Nakhon Road, Khlong San, Bangkok",
+  "hours": "Daily 10:00-22:00",
+  "price": "Free; the boat from Sathorn pier is about THB 8-12",
+  "booking": "Not needed",
+  "url": "https://www.iconsiam.com",
+  "source": "https://thaiest.com/blog/boat-to-iconsiam ; https://www.thaiholidayguide.com/attraction/iconsiam/ ; https://en.wikipedia.org/wiki/Iconsiam",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "MOCA Bangkok",
+  "address": "499 Kamphaeng Phet 6 Road, Chatuchak, Bangkok 10900",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "THB 300 adult, THB 120 student (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.mocabangkok.com/?p=1163",
+  "source": "https://www.thaiholidayguide.com/attraction/moca-bangkok/ ; https://timeout.com/bangkok/art/museum-of-contemporary-art ; https://www.mocabangkok.com/?p=1163 ; https://happeningbkk.com/post/12084",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Bangkok Art and Culture Centre",
+  "address": "939 Rama 1 Road, Pathum Wan, Bangkok 10330",
+  "hours": "Tue-Sun 10:00-20:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.bacc.or.th/en/plan-your-visit",
+  "source": "https://www.bacc.or.th/en/contact ; https://www.bacc.or.th/en/plan-your-visit ; https://blog.wego.com/bangkok-art-biennale/ ; https://en.wikipedia.org/wiki/Bangkok_Art_and_Culture_Centre",
+  "confidence": "high"
+ },
+ {
+  "n": 39,
+  "name": "Mango sticky rice at K. Panich",
+  "address": "K. Panich, Tanao Road, Phra Nakhon, Bangkok",
+  "hours": "Mon-Sat 7:00-18:00 (one listing says 17:00); closed Sundays",
+  "price": "Price unconfirmed, check in the shop",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/k-panich",
+  "source": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/k-panich ; https://www.timeout.com/bangkok/restaurants/kor-panich ; https://en.wikipedia.org/wiki/Mango_sticky_rice",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Boat noodles at Victory Monument",
+  "address": "Boat Noodle Alley, Victory Monument, Ratchathewi, Bangkok",
+  "hours": "Daily about 9:00-20:30; each shop sets its own hours",
+  "price": "About THB 12-20 per small bowl (check on the spot)",
+  "booking": "Not needed",
+  "source": "https://www.visitthailandtoday.com/restaurants/bangkok/boat-noodle-alley-victory-monument ; https://ie.hotels.com/go/thailand/boat-noodles-victory-monument ; https://en.wikipedia.org/wiki/Boat_noodles",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Khlong Saen Saep canal boat",
+  "address": "Panfa Leelard Pier, Pom Prap Sattru Phai, Bangkok",
+  "hours": "Weekdays about 6:15-20:00 from Panfa Leelard; shorter hours at weekends",
+  "price": "About THB 10-20 a ride, cash on board (check at the pier)",
+  "booking": "Not needed",
+  "source": "https://thaiest.com/thailand/bangkok/khlong-boat ; https://www.khaosanroad.com/articles/getting-around-bangkok-from-khao-san-road-boats-bts-tuk-tuks-2026-04-17 ; https://www.thai.lt/thailand-travel/destinations/bangkok/khlong-saen-saep-boat?rCH=2 ; https://www.nationthailand.com/business/economy/40064589 ; https://thethaiger.com/news/bangkok/saen-saep-boat-fares-rise-march-30-2026-diesel-price-jump ; https://en.wikipedia.org/wiki/Khlong_Saen_Saep",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Dusit Central Park",
+  "address": "Si Lom Road at Rama IV Road, Bang Rak, Bangkok",
+  "hours": "Roof park daily 6:00-22:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.malaymail.com/news/money/mediaoutreach/2026/09/22/suan-dusit-arun-marks-a-year-of-positive-urban-impact-recording-more-than-951000-visitors-while-helping-to-create-a-cooler-greener-bangkok/489239 ; https://www.theblondtravels.com/dusit-central-park-bangkok ; https://en.wikipedia.org/wiki/Dusit_Central_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Museum Siam",
+  "address": "Museum Siam, Sanam Chai Road, Phra Nakhon, Bangkok",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "THB 100 for foreign adults",
+  "booking": "Not needed",
+  "url": "https://www.museumsiam.org/museumsiam-visit.php",
+  "source": "https://www.museumsiam.org/museumsiam-visit.php ; https://www.tourismthailand.org/Attraction/museum-siam-a-learning-museum ; https://www.thaiholidayguide.com/attraction/museum-siam-a-learning-museum/ ; https://www.visitthailandtoday.com/temples-culture/bangkok/museum-siam ; https://en.wikipedia.org/wiki/Museum_Siam",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Sri Maha Mariamman Temple",
+  "address": "Sri Maha Mariamman Temple, Si Lom Road at Pan Road, Bang Rak, Bangkok",
+  "hours": "Daily about 6:00-20:00, later on Fridays",
+  "price": "Free; offerings cost extra",
+  "booking": "Not needed",
+  "source": "https://www.thaiholidayguide.com/attraction/sri-maha-mariamman-temple/ ; https://www.timeout.com/bangkok/attractions/sri-maha-mariamman-temple ; https://en.wikipedia.org/wiki/Sri_Maha_Mariamman_Temple,_Bangkok",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Bridge over the River Kwai",
+  "address": "Bridge over the River Kwai, Kanchanaburi",
+  "hours": "Bridge always open; Railway Centre daily 9:00-16:00",
+  "price": "Bridge free; Railway Centre THB 160 adult; train from Thonburi about THB 100 (check the site)",
+  "booking": "Not needed",
+  "url": "https://tbrconline.com/visitor.htm",
+  "source": "https://tbrconline.com/visitor.htm ; https://www.tourismthailand.org/Attraction/thailand-burma-railway-centre ; https://www.thaiholidayguide.com/attraction/thailand-burma-railway-centre/ ; https://www.thelongestwayhome.com/travel-guides/thailand/weekend-train-kanchanaburi-bridge-over-river-kwai.html ; https://thebettervacation.com/bangkok-city/death-railway/ ; https://en.wikipedia.org/wiki/Burma_Railway",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Siriraj Medical Museum",
+  "address": "Siriraj Hospital, Bangkok Noi, Bangkok",
+  "hours": "Wed-Mon 10:00-17:00, last entry 16:00; closed Tuesdays and public holidays",
+  "price": "THB 300 for foreign visitors, THB 50 under 18",
+  "booking": "Not needed",
+  "url": "https://www2.si.mahidol.ac.th/museum/visit",
+  "source": "https://www2.si.mahidol.ac.th/museum/visit ; https://www.timeout.com/bangkok/news/siriraj-medical-museum-bangkoks-museum-of-death-081526 ; https://www.timeout.com/bangkok/museums/siriraj-medical-museum ; https://museum.li.mahidol.ac.th/en/museums/?p=871 ; https://en.wikipedia.org/wiki/Siriraj_Medical_Museum",
+  "confidence": "high"
+ },
+ {
+  "n": 47,
+  "name": "Wat Ratchabophit",
+  "address": "Wat Ratchabophit, Fueang Nakhon Road, Phra Nakhon, Bangkok",
+  "hours": "Daily about 6:00-18:00; the ordination hall is not always open",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "source": "https://www.timeout.com/bangkok/attractions/wat-ratchabophit ; https://www.visitthailandtoday.com/temples-culture/bangkok/wat-ratchabophit ; https://www.nationthailand.com/news/general/40074653 ; https://en.wikipedia.org/wiki/Wat_Ratchabophit",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Ko Kret",
+  "address": "Ko Kret, Pak Kret, Nonthaburi",
+  "hours": "Always open",
+  "price": "Free to visit; small fares for the ferry and a rented bicycle",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ko_Kret",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Afternoon tea at the Mandarin Oriental",
+  "address": "48 Oriental Avenue, Bang Rak, Bangkok 10500",
+  "hours": "Afternoon tea daily 12:00-18:00",
+  "price": "THB 1,980 plus service and tax for the summer 2026 tea; check the site for the current menu",
+  "booking": "Recommended",
+  "book_how": "Ask the hotel for a table before you go, especially at weekends. If the lounge is full, an early start at noon or a weekday may still work.",
+  "url": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-authors-lounge",
+  "source": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-authors-lounge ; https://www.nationthailand.com/pr-news/40067765 ; https://en.wikipedia.org/wiki/Mandarin_Oriental,_Bangkok",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Wat Bowonniwet",
+  "address": "Wat Bowonniwet Vihara, Phra Nakhon, Bangkok",
+  "hours": "Daily about 8:00-17:00",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "url": "http://www.watbowon.org",
+  "source": "https://www.thaiholidayguide.com/attraction/wat-bowon-niwet-ratchawarawihan/ ; https://www.lovethailand.org/travel/en/17-Bangkok/914-Wat-Bowonniwet-Vihara-Ratchaworawihan.html ; https://en.wikipedia.org/wiki/Wat_Bowonniwet_Vihara",
+  "confidence": "medium"
+ }
+]

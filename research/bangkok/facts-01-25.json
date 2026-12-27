@@ -1,0 +1,267 @@
+[
+ {
+  "n": 1,
+  "name": "Grand Palace",
+  "address": "Na Phra Lan Road, Phra Nakhon, Bangkok",
+  "hours": "Daily 8:30-16:30, tickets sold to 15:30 (sources differ on the closing time); it can close for royal ceremonies",
+  "price": "THB 500 for foreign visitors (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.royalgrandpalace.th/en/home",
+  "source": "https://www.royalgrandpalace.th/en/search/palace ; https://go2thailand-com.vercel.app/grand-palace-tickets/ ; https://thebettervacation.com/bangkok-city/grand-palace-official-website/ ; https://www.nationthailand.com/news/general/40067779",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Wat Pho",
+  "address": "Wat Pho, Phra Nakhon, Bangkok",
+  "hours": "Daily 8:00-19:30",
+  "price": "THB 300; children under 120 cm free",
+  "booking": "Not needed",
+  "url": "https://watpho.com/en/contact/plan",
+  "source": "https://watpho.com/en/contact/plan ; https://en.wikipedia.org/wiki/Wat_Pho",
+  "confidence": "high"
+ },
+ {
+  "n": 3,
+  "name": "Wat Arun",
+  "address": "Wat Arun, Bangkok Yai, Bangkok",
+  "hours": "Daily 8:00-18:00, last entry about 17:30",
+  "price": "THB 200 for foreign visitors",
+  "booking": "Not needed",
+  "source": "https://www.travelmyth.com/blog/wat-arun-bangkok ; https://thebettervacation.com/bangkok-city/wat-arun-official-website/ ; https://en.wikipedia.org/wiki/Wat_Arun",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Chinatown and Yaowarat Road",
+  "address": "Yaowarat Road, Samphanthawong, Bangkok",
+  "hours": "Always open; the food stalls are at their best after dark",
+  "price": "Free; you pay per dish",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Yaowarat_Road",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Chatuchak Weekend Market",
+  "address": "Kamphaeng Phet 2 Road, Chatuchak, Bangkok",
+  "hours": "Sat and Sun 9:00-18:00; only some sections, such as plants, open on other days",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://chatuchakmarket.org/?p=1210",
+  "source": "https://www.inyourpocket.com/thailand/bangkok/venues/chatuchak-weekend-market ; https://klook.com/blog/chatuchak-guide-bangkok ; https://chatuchakmarket.org/?p=1210 ; https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Jim Thompson House",
+  "address": "6 Soi Kasemsan 2, Rama 1 Road, Pathum Wan, Bangkok",
+  "hours": "Daily 10:00-17:00, last tour 17:00",
+  "price": "THB 250 adult, THB 150 ages 10-21 with ID, free under 10",
+  "booking": "Not needed",
+  "url": "https://jimthompsonhouse.org/visitor-information/",
+  "source": "https://jimthompsonhouse.org/visitor-information/ ; https://jimthompsonhouse.org/ ; https://en.wikipedia.org/wiki/Jim_Thompson_House",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Wat Saket (Golden Mount)",
+  "address": "Boripat Road, Pom Prap Sattru Phai, Bangkok 10100",
+  "hours": "Daily 7:00-19:00",
+  "price": "THB 100 for foreign visitors (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
+  "source": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount ; https://www.placesofjuma.com/wat-saket-golden-mount-bangkok/ ; https://thaiest.com/thailand/bangkok/wat-saket ; https://en.wikipedia.org/wiki/Wat_Saket",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Chao Phraya Express Boat",
+  "address": "Sathorn Pier, Charoen Krung Road, Bang Rak, Bangkok",
+  "hours": "Daily from about 6:00, to early evening at weekends and later on weekdays",
+  "price": "Orange flag about THB 18 flat; fares changed several times in 2026, so check the site",
+  "booking": "Not needed",
+  "url": "https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en+",
+  "source": "https://www.nationthailand.com/news/general/40073637 ; https://www.nationthailand.com/news/general/40065084 ; https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en+ ; https://en.wikipedia.org/wiki/Chao_Phraya_Express_Boat",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Ayutthaya",
+  "address": "Ayutthaya Historical Park, Phra Nakhon Si Ayutthaya",
+  "hours": "Daily 8:00-18:00",
+  "price": "THB 80 per monument for foreign visitors, or THB 300 for a combined ticket to seven (check the site)",
+  "booking": "Not needed",
+  "url": "http://virtualhistoricalpark.finearts.go.th/ayutthaya/index.php/en/map.html",
+  "source": "http://virtualhistoricalpark.finearts.go.th/ayutthaya/index.php/en/map.html ; https://www.finearts.go.th/promotion/view/63042 ; https://www.nationthailand.com/news/tourism/40075042 ; https://www.thaiholidayguide.com/attraction/wat-mahathat/ ; https://ayutthaya-history.com/ce_admissionfee.html ; https://en.wikipedia.org/wiki/Ayutthaya_Historical_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Wat Traimit",
+  "address": "661 Charoen Krung Road, Samphanthawong, Bangkok",
+  "hours": "Daily 8:00-17:00; the museum floors may close on Mondays",
+  "price": "THB 100, though the tourist board page also shows THB 40 (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram",
+  "source": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram ; https://www.timeout.com/bangkok/attractions/wat-trai-mit-witthayaram-worawihan ; https://www.thaiholidayguide.com/best-temples-bangkok/ ; https://www.inyourpocket.com/bangkok/bangkoks-temples-a-practical-guide_81141f ; https://www.pelago.com/en/bangkok/wat-traimit-c68 ; https://en.wikipedia.org/wiki/Wat_Traimit",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Thonburi canals by longtail boat",
+  "address": "Tha Tien Pier, Maharat Road, Phra Nakhon, Bangkok",
+  "hours": "Daytime; boats leave when hired",
+  "price": "About THB 1,150-1,200 per person for a 2-hour tour, private boats from about THB 5,500 (check the site)",
+  "booking": "Not needed",
+  "source": "https://thebettervacation.com/de/Bangkok-Stadt/Kanalrundfahrt-im-Longtail-Boot-Bangkok/amp/ ; https://www.aaa.com/tripcanvas/thing-to-do/bangkok-canal-tour-2-hour-longtail-boat-ride-112650P5 ; https://bangkokboattour.pages.dev/private-boat-tour-bangkok-longtail/ ; https://en.wikipedia.org/wiki/Khlong_Bangkok_Yai",
+  "confidence": "low"
+ },
+ {
+  "n": 12,
+  "name": "Bangkok National Museum",
+  "address": "4 Na Phra That Road, Phra Nakhon, Bangkok 10200",
+  "hours": "Wed-Sun 8:30-16:00; closed Mondays and Tuesdays, except some public holidays (June 2026 schedule)",
+  "price": "THB 200 for foreign visitors; one guide says THB 240 (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.museumthailand.com/en/museum/National-Museum-Bangkok-Phranakorn",
+  "source": "https://www.finearts.go.th/museumbangkok/view/64012-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3 ; https://www.tourismthailand.org/Attraction/national-museum ; https://www.thaiholidayguide.com/attraction/national-museum/ ; https://www.phuket101.net/national-museum-bangkok ; https://www.inyourpocket.com/thailand/bangkok/venues/bangkok-national-museum ; https://en.wikipedia.org/wiki/Bangkok_National_Museum",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Muay Thai at Rajadamnern Stadium",
+  "address": "1 Ratchadamnoen Avenue, Pom Prap Sattru Phai, Bangkok",
+  "hours": "Fights every evening; doors open 17:00 most days and 18:00 on Saturdays",
+  "price": "From about THB 1,500, ringside more (check the site)",
+  "booking": "Recommended",
+  "book_how": "The stadium sells tickets on its own site, where you can also see which show runs on your night. Book ahead for Saturday or for ringside seats; if those are gone, another night is an easy swap.",
+  "url": "https://rajadamnern.com/tickets",
+  "source": "https://rajadamnern.com/ ; https://rajadamnern.com/blog/where-to-watch-muay-thai/ ; https://rajadamnern.com/tickets ; https://rajadamnern.com/?p=22923 ; https://locotabi.jp/specials/bangkok/rajadamnern-stadium/ ; https://en.wikipedia.org/wiki/Rajadamnern_Stadium",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Wat Suthat and the Giant Swing",
+  "address": "146 Bamrung Mueang Road, Phra Nakhon, Bangkok",
+  "hours": "Daily 8:00-20:00 (some listings differ)",
+  "price": "THB 100 for foreign visitors (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.tourismthailand.org/Attraction/wat-suthatthepwararam-ratchaworamahawihan",
+  "source": "https://www.tourismthailand.org/Attraction/wat-suthatthepwararam-ratchaworamahawihan ; https://www.thaiholidayguide.com/best-temples-bangkok/ ; https://www.inyourpocket.com/bangkok/bangkoks-temples-a-practical-guide_81141f ; https://en.wikipedia.org/wiki/Wat_Suthat",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Lumphini Park",
+  "address": "Rama IV Road, Pathum Wan, Bangkok",
+  "hours": "Daily; the dog park inside opens 4:30-22:00, hours for the whole park unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.nationthailand.com/thailand/bangkok/40062782 ; https://en.wikipedia.org/wiki/Lumphini_Park",
+  "confidence": "low"
+ },
+ {
+  "n": 16,
+  "name": "Talat Noi",
+  "address": "Soi Wanit 2, Talat Noi, Samphanthawong, Bangkok",
+  "hours": "Always open; cafes and shrines mostly by day",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Talat_Noi",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Pad thai at Thipsamai",
+  "address": "Thipsamai, Maha Chai Road, Phra Nakhon, Bangkok",
+  "hours": "Wed-Mon, about 9:00-24:00; closed Tuesdays (one listing opens only from 17:30)",
+  "price": "About THB 150 for the egg-wrapped pad thai (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.trvlogue.com/en/thipsamai-bangkok-pad-thai ; https://www.thaiholidayguide.com/attraction/thipsamai-bangkok/ ; https://www.timeout.com/bangkok/restaurants/thipsamai ; https://en.wikipedia.org/wiki/Pad_thai",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Pak Khlong Talat (Flower Market)",
+  "address": "Chak Phet Road, Phra Nakhon, Bangkok",
+  "hours": "Open 24 hours; busiest before dawn",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Pak_Khlong_Talat",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "King Power Mahanakhon SkyWalk",
+  "address": "114 Naradhiwas Rajanagarindra Road, Bang Rak, Bangkok",
+  "hours": "Daily from 10:00 to at least 19:00, last entry 18:30; some official pages list later closing, so check the site",
+  "price": "THB 1,000 before 15:30, THB 1,200 after (check the site)",
+  "booking": "Recommended",
+  "book_how": "Tickets are sold on the official site and cost more from 15:30. Compare the resellers too, and wait for a clear forecast before you pay.",
+  "url": "https://kingpowermahanakhon.co.th/experience/mahanakhon-skywalk",
+  "source": "https://kingpowermahanakhon.co.th/experience/mahanakhon-skywalk ; https://kingpowermahanakhon.co.th/about-us/mahanakhon-tower ; https://thebettervacation.com/bangkok-city/mahanakhon-skywalk/amp/ ; https://pickyourtrail.com/attractions/bangkok/mahanakhon-observatory-bangkok ; https://en.wikipedia.org/wiki/King_Power_Mahanakhon",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Wat Benchamabophit (Marble Temple)",
+  "address": "Wat Benchamabophit, Dusit, Bangkok",
+  "hours": "Daily 8:00-17:00",
+  "price": "THB 20-100 for foreign visitors (sources differ); unconfirmed, check the site",
+  "booking": "Not needed",
+  "source": "https://www.tourismthailand.org/Attraction/wat-benchamabophit ; https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime ; https://www.thaiholidayguide.com/best-temples-bangkok/ ; https://www.inyourpocket.com/bangkok/bangkoks-temples-a-practical-guide_81141f ; https://en.wikipedia.org/wiki/Wat_Benchamabophit",
+  "confidence": "low"
+ },
+ {
+  "n": 21,
+  "name": "Loha Prasat (Wat Ratchanatdaram)",
+  "address": "Maha Chai Road at Ratchadamnoen Klang Avenue, Phra Nakhon, Bangkok",
+  "hours": "Daily about 8:00-17:00",
+  "price": "About THB 20 for foreign visitors; some guides list it as free",
+  "booking": "Not needed",
+  "source": "https://www.lovethailand.org/travel/fr/17-Bangkok/921-Wat-Ratchanatdaram-Worawihan-(Loha-Prasat).html ; https://thailandmagazine.com/bangkok/temples/wat-ratchanadda/ ; https://www.timeout.com/bangkok/attractions/loha-prasat ; https://en.wikipedia.org/wiki/Wat_Ratchanatdaram",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Khao San Road",
+  "address": "Khao San Road, Phra Nakhon, Bangkok",
+  "hours": "Always open; liveliest from the evening on",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Khaosan_Road",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Erawan Shrine",
+  "address": "Ratchadamri Road at Ratchaprasong intersection, Pathum Wan, Bangkok",
+  "hours": "Daily 6:00-22:00 (some listings say later)",
+  "price": "Free; offerings cost extra",
+  "booking": "Not needed",
+  "url": "https://www.tourismthailand.org/Attraction/erawan-shrine",
+  "source": "https://www.tourismthailand.org/Attraction/erawan-shrine ; https://www.timeout.com/bangkok/attractions/erawan-shrine ; https://en.wikipedia.org/wiki/Erawan_Shrine",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Wat Paknam",
+  "address": "Wat Paknam Bhasicharoen, Phasi Charoen, Bangkok",
+  "hours": "Daily about 8:00-18:00",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "source": "https://www.thaiholidayguide.com/attraction/wat-paknam-phasi-charoen/ ; https://theo-courant.com/en/bangkok-wat-paknam-giant-buddha/ ; https://en.wikipedia.org/wiki/Wat_Paknam_Bhasicharoen",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Benjakitti Park",
+  "address": "Ratchadaphisek Road, Khlong Toei, Bangkok",
+  "hours": "Daily 4:30-22:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Benjakitti_Park",
+  "confidence": "medium"
+ }
+]

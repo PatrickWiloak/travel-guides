@@ -1,0 +1,266 @@
+[
+ {
+  "n": 1,
+  "name": "Hagia Sophia",
+  "address": "Sultanahmet Square, Fatih, Istanbul",
+  "hours": "Tourist route daily about 9:00-19:00, from 8:00 April-September; closed to visitors on Fridays from about 12:00 to 14:30",
+  "price": "About €25 for the upper gallery route, free under 8 with ID (2026 price, check the site); free for worship",
+  "booking": "Not needed",
+  "source": "https://muze.gen.tr/muze-detay/ayasofya ; https://booking.demmuseums.com/ ; https://istanbul.com/hagia-sophia ; https://istanbulclues.com/hagia-sophia-entrance-fee-opening-hours/ ; https://theistanbulinsider.com/hagia-sophia-tickets-and-entrance-fee/",
+  "confidence": "low"
+ },
+ {
+  "n": 2,
+  "name": "Topkapı Palace",
+  "address": "Topkapı Palace, beside Gülhane Park, Fatih, Istanbul",
+  "hours": "Wed-Mon from 9:00 to about 17:00 or 18:00 (sources differ), last entry by 17:00; closed Tuesdays",
+  "price": "TRY 2,750 with the Harem and Hagia Irene, free ages 0-6 (2026 price, check the site)",
+  "booking": "Recommended",
+  "book_how": "The National Palaces office sells e-tickets online, and visits from 1 January 2027 were reported on sale in late 2026. If you have no ticket, use the box office soon after opening.",
+  "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi",
+  "source": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi ; https://www.millisaraylar.gov.tr/Bilet/BiletAl ; https://theistanbulinsider.com/topkapi-palace-tickets-and-entrance-fee/ ; https://istanbul.com/topkapi-palace ; https://www.alomaliye.com/2026/05/18/milli-saraylarda-ziyaret-tahsis-ve-goruntu-alma-esaslari-belirlendi/",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Basilica Cistern",
+  "address": "Yerebatan Caddesi, Sultanahmet, Fatih, Istanbul",
+  "hours": "Daily 9:00-18:00 in winter (since 15 November 2026); evening sessions unconfirmed, check at the ticket office",
+  "price": "About TRY 1,950 by day and TRY 3,000 in the evening (2026 prices; some guides list TRY 2,250 by day, check at the ticket office)",
+  "booking": "Not needed",
+  "source": "https://www.alomaliye.com/2026/11/03/yerebatan-sarnicinda-ziyaret-saatleri-degisiyor/ ; https://yerebatan.com/yerebatan/bilet-fiyatlari/ ; https://www.haberturk.com/bakim-calismalari-tamamlandi-yerebatan-sarnici-yeniden-acildi-3889783 ; https://istanbul.com/basilica-cistern ; https://istanbul-tourist-information.com/basilica-cistern-updated-info/ ; https://thebettervacation.com/istanbul/basilica-cistern-official-website/",
+  "confidence": "low"
+ },
+ {
+  "n": 4,
+  "name": "Blue Mosque",
+  "address": "Sultanahmet Square, Fatih, Istanbul",
+  "hours": "Daily from 8:30 to about 17:00, to about 19:00 April-September, with breaks at prayer times; Fridays from about 14:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.sultanahmetcami.org",
+  "source": "https://istanbul.com/blue-mosque ; https://istanbulclues.com/istanbul-blue-mosque-sultanahmet/",
+  "confidence": "low"
+ },
+ {
+  "n": 5,
+  "name": "Bosphorus Cruise",
+  "address": "Eminönü ferry piers, Fatih, Istanbul",
+  "hours": "Long tour daily at 10:35; short tour listed at 14:40, possibly summer only",
+  "price": "Long tour about TRY 640 return, short tour about TRY 340 (2026 prices, check the site)",
+  "booking": "Not needed",
+  "source": "https://www.feribotseferleri.com.tr/en/guides/sehir-hatlari-istanbul-bogazi-turu ; https://theistanbulinsider.com/what-bosphorus-cruise-tour-to-take-in-istanbul/ ; https://istanbul-tourist-information.com/bosphorus-cruise-tickets/",
+  "confidence": "low"
+ },
+ {
+  "n": 6,
+  "name": "Süleymaniye Mosque",
+  "address": "Süleymaniye Mosque, Süleymaniye, Fatih, Istanbul",
+  "hours": "Daily about 9:00-18:00, with breaks at prayer times; Fridays from about 14:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://istanbul.com/suleymaniye-mosque ; https://istanbulclues.com/istanbul-suleymaniye-mosque/",
+  "confidence": "low"
+ },
+ {
+  "n": 7,
+  "name": "Grand Bazaar",
+  "address": "Grand Bazaar, by the Beyazıt-Kapalıçarşı tram stop, Fatih, Istanbul",
+  "hours": "Mon-Sat about 8:30-19:00; closed Sundays and at the start of religious holidays",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://istanbul.com/blog/exploring-grand-bazaar ; https://thebettervacation.com/istanbul/grand-bazaar/",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Istanbul Archaeology Museums",
+  "address": "Osman Hamdi Bey Yokuşu, Gülhane, Fatih, Istanbul",
+  "hours": "Daily 9:00-18:30 October-March, last tickets 17:30; to 20:00 or later April-September",
+  "price": "€15; Museum Pass Istanbul accepted",
+  "booking": "Not needed",
+  "url": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR",
+  "source": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR ; https://muze.gov.tr/urun-ekle?catalogNo=WEB-PMK01-87-009 ; https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf ; https://www.dailysabah.com/arts/major-restoration-revives-istanbuls-archaeological-museums/news",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Chora Church (Kariye Mosque)",
+  "address": "Kariye Mosque, Edirnekapı, Fatih, Istanbul",
+  "hours": "Sat-Thu 9:00-18:00, with breaks at prayer times; closed to visitors on Fridays",
+  "price": "About €20 (check the site); free for worship",
+  "booking": "Not needed",
+  "source": "https://muze.gen.tr/muze-detay/kariye ; https://istanbul.com/kariye-mosque ; https://thebettervacation.com/istanbul/chora-church-kariye-mosque/",
+  "confidence": "low"
+ },
+ {
+  "n": 10,
+  "name": "Dolmabahçe Palace",
+  "address": "Dolmabahçe Palace, Beşiktaş, Istanbul",
+  "hours": "Tue-Sun 9:00-17:30, ticket office to 17:00; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "TRY 2,000 for the state rooms, Harem and Painting Museum (2026 price, check the site)",
+  "booking": "Recommended",
+  "book_how": "The National Palaces office sells e-tickets on its website and app. They are valid for 90 days, work once and cannot be refunded, so buy once your day is fixed.",
+  "url": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi",
+  "source": "https://www.millisaraylar.gov.tr/Bilet/BiletAl ; https://istanbul.com/dolmabahce-palace ; https://istanbulclues.com/dolmabahce-palace-entrance-fee/ ; https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Galata Tower",
+  "address": "Galata Tower, Galata, Beyoğlu, Istanbul",
+  "hours": "Daily 8:30-18:30, last tickets 18:14; separate evening session from 18:30, with tickets to about 22:00",
+  "price": "€30 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://galatakulesi.gov.tr/",
+  "source": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK ; https://muze.gov.tr/urun-ekle?catalogNo=WEB-PMK01-87-009 ; https://istanbul.com/galata-tower ; https://istanbulclues.com/galata-tower-entrance-fee",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Kadıköy",
+  "address": "Kadıköy ferry pier, Kadıköy, Istanbul",
+  "hours": "Always open; shops keep their own hours",
+  "price": "Free; the ferry is paid with an Istanbulkart",
+  "booking": "Not needed",
+  "source": "https://www.inyourpocket.com/istanbul/ciya-sofrasi_175689v ; https://en.wikipedia.org/wiki/Kad%C4%B1k%C3%B6y ; https://en.wikipedia.org/wiki/Ferries_in_Istanbul",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Spice Bazaar",
+  "address": "Spice Bazaar (Mısır Çarşısı), Eminönü, Fatih, Istanbul",
+  "hours": "Daily about 8:00-19:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.istanbul.com/en/spice-bazaar ; https://guide.michelin.com/us/en/istanbul-province/istanbul/restaurant/pandeli ; https://mesprestiges.com/en/istanbul/places/pandeli",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Hippodrome and Sultanahmet Square",
+  "address": "Sultanahmet Square, Fatih, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Hippodrome_of_Constantinople",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Rüstem Pasha Mosque",
+  "address": "Hasırcılar Çarşısı, Tahtakale, Fatih, Istanbul",
+  "hours": "Daily about 9:00-18:00, closed to visitors at prayer times",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://istanbulclues.com/rustem-pasha-mosque/ ; https://thebettervacation.com/istanbul/rustem-pasha-mosque/ ; https://en.wikipedia.org/wiki/R%C3%BCstem_Pasha_Mosque",
+  "confidence": "low"
+ },
+ {
+  "n": 16,
+  "name": "Museum of Turkish and Islamic Arts",
+  "address": "Ibrahim Pasha Palace, Sultanahmet Square, Fatih, Istanbul",
+  "hours": "Daily 9:00-18:45",
+  "price": "€17 (check the site)",
+  "booking": "Not needed",
+  "url": "https://muze.gov.tr/muze-detay?sectionId=TIE01&distId=TIE",
+  "source": "https://muze.gov.tr/muze-detay?sectionId=TIE01&distId=TIE ; https://muze.gen.tr/muze-detay/tiem",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Balat",
+  "address": "Balat tram stop, Balat, Fatih, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Balat,_Fatih",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Çemberlitaş Hamamı",
+  "address": "By the Çemberlitaş tram stop, Divan Yolu, Fatih, Istanbul",
+  "hours": "Daily 6:00-24:00",
+  "price": "About €55 self-service, about €68 with scrub and foam wash (2026 prices, sources differ, check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve online if you want a set time, and check the hours for men and women when you do. If it is full, ask for an early or late slot.",
+  "source": "https://thebettervacation.com/istanbul/turkish-bath-cemberlitas-hamam/ ; https://istanbul.com/things-to-do/turkish-bath-bookings",
+  "confidence": "low"
+ },
+ {
+  "n": 19,
+  "name": "İstiklal Avenue",
+  "address": "Tünel Square, İstiklal Avenue, Beyoğlu, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Istanbul Modern",
+  "address": "Galataport, Karaköy, Beyoğlu, Istanbul",
+  "hours": "Tue-Sun 10:00-18:00, Fri to 20:00, last entry 30 minutes before closing; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "TRY 1,000 adult, TRY 650 students and ages 65 and over (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.istanbulmodern.org/en/visit/museum",
+  "source": "https://www.istanbulmodern.org/en/visit/museum ; https://bilet.istanbulmodern.org/en",
+  "confidence": "medium"
+ },
+ {
+  "n": 21,
+  "name": "Princes' Islands",
+  "address": "Kabataş ferry pier, Beyoğlu, Istanbul",
+  "hours": "Always open; ferries run daily and the timetable changes with the season",
+  "price": "Ferry about TRY 137 each way with an Istanbulkart (2026 price, check the site)",
+  "booking": "Not needed",
+  "source": "https://www.feribotseferleri.com.tr/en/kabatas-adalar ; https://www.feribotseferleri.com.tr/en/guides/buyukada-gunubirlik-rehberi ; https://en.wikipedia.org/wiki/Princes%27_Islands",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Galata Bridge",
+  "address": "Galata Bridge, Eminönü, Fatih, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Galata_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Karaköy Güllüoğlu",
+  "address": "Kemankeş Caddesi 67, Karaköy, Beyoğlu, Istanbul",
+  "hours": "Daily about 8:00-24:00",
+  "price": "Sold by portion or weight; 1 kg of pistachio baklava is about USD 48 on the shop's website (check in the shop)",
+  "booking": "Not needed",
+  "url": "https://www.karakoygulluoglu.com/en/pistachio-baklavas",
+  "source": "https://www.karakoygulluoglu.com/en/baklava-with-pistachio ; https://www.afar.com/places/karakoy-gulluoglu-istanbul ; https://spinach.guide/venues/karakoy-gulluoglu-210158/ ; https://www.inyourpocket.com/istanbul/karakoy-gulluoglu_175691v",
+  "confidence": "low"
+ },
+ {
+  "n": 24,
+  "name": "Whirling Dervishes at Galata Mevlevi House",
+  "address": "Galata Mevlevi House Museum, Galata, Beyoğlu, Istanbul",
+  "hours": "Museum listed as Tue-Sun 9:00-18:30, last tickets 17:30; closed Mondays in one guide. Ceremony Sundays at 17:00",
+  "price": "Museum about €7; ceremony price unconfirmed (check the site)",
+  "booking": "Recommended",
+  "book_how": "Tickets for the ceremony are sold apart from museum entry and seats are unnumbered. Ask at the museum how early they go on sale; if it is full, commercial sema shows run in the city.",
+  "url": "https://muze.gov.tr/muze-detay?sectionId=GLT01&distId=MRK",
+  "source": "https://muze.gen.tr/muze-detay/galatamevlevi ; https://muze.gov.tr/muze-detay?sectionId=GLT01&distId=MRK ; https://istanbul.com/blog/museums/galata-mevlevi-museum ; https://timeout.com/istanbul/museums/galata-mevlevi-lodge",
+  "confidence": "low"
+ },
+ {
+  "n": 25,
+  "name": "Maiden's Tower",
+  "address": "Boat from Salacak, Üsküdar, Istanbul",
+  "hours": "Daily 9:00-21:00, last tickets 20:00",
+  "price": "€27, plus the boat fare (check the site)",
+  "booking": "Not needed",
+  "url": "https://kizkulesi.gov.tr/en/visit",
+  "source": "https://muze.gov.tr/muze-detay?DistId=MRK&amp=&SectionId=KZK02 ; https://kizkulesi.gov.tr/en/visit ; https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf ; https://muze.gen.tr/muze-detay/kizkulesi ; https://istanbul.com/maidens-tower ; https://thebettervacation.com/istanbul/maidens-tower/amp/",
+  "confidence": "medium"
+ }
+]

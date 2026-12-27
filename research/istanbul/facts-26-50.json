@@ -1,0 +1,263 @@
+[
+ {
+  "n": 26,
+  "name": "Walls of Constantinople",
+  "address": "Edirnekapı, Fatih, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Constantinople",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Ortaköy Mosque",
+  "address": "Ortaköy pier square, Beşiktaş, Istanbul",
+  "hours": "Daily about 9:00-18:00, closed to visitors at prayer times",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://thebettervacation.com/istanbul/ortakoy/ ; https://istanbul.com/ortakoy-mosque ; https://en.wikipedia.org/wiki/Ortak%C3%B6y_Mosque",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "Pandeli",
+  "address": "Pandeli, Spice Bazaar (Mısır Çarşısı), Eminönü, Fatih, Istanbul",
+  "hours": "Mon-Sat 11:30-19:00; closed Sundays",
+  "price": "Mid-range, ₺₺ in the 2026 Michelin guide; dish prices unconfirmed, check with the restaurant",
+  "booking": "Recommended",
+  "book_how": "The restaurant takes its own bookings, so phone ahead. If lunch is full, ask for a table later in the afternoon.",
+  "url": "https://guide.michelin.com/us/en/istanbul-province/istanbul/restaurant/pandeli",
+  "source": "https://guide.michelin.com/us/en/istanbul-province/istanbul/restaurant/pandeli ; https://www.timeout.com/istanbul/restaurants/pandeli ; https://mesprestiges.com/en/istanbul/places/pandeli",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Beylerbeyi Palace",
+  "address": "Beylerbeyi Palace, Beylerbeyi, Üsküdar, Istanbul",
+  "hours": "Tue-Sun 9:00-17:30, last entry about 16:30; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "About TRY 800, garden only about TRY 100 (2026 price, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.millisaraylar.gov.tr/",
+  "source": "https://istanbul.com/beylerbeyi-palace ; https://thebettervacation.com/istanbul/beylerbeyi-palace/",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Bebek",
+  "address": "Bebek Park, Bebek, Beşiktaş, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bebek,_Be%C5%9Fikta%C5%9F",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Pera Museum",
+  "address": "Meşrutiyet Caddesi 65, Tepebaşı, Beyoğlu, Istanbul",
+  "hours": "Tue-Sat 10:00-19:00, Fri to 22:00, Sun 12:00-18:00; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "TRY 450 adult, TRY 250 reduced (check the site); free Fridays 18:00-22:00",
+  "booking": "Not needed",
+  "url": "https://www.peramuseum.org/home/visit",
+  "source": "https://www.peramuseum.org/home/visit ; https://pmtest.peramuseum.org/faq",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Eyüp Sultan Mosque",
+  "address": "Eyüp Sultan Mosque, Eyüp, Istanbul",
+  "hours": "Daily about 9:00-18:00, closed to visitors at prayer times; Fridays from about 14:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://audiala.com/en/turkey/istanbul/eyup-sultan-mosque ; https://istanbul.com/things-to-do/eyup-sultan-mosque ; https://travel.sygic.com/en/poi/eyup-sultan-mosque-poi:1911 ; https://en.wikipedia.org/wiki/Ey%C3%BCp_Sultan_Mosque",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Hagia Irene",
+  "address": "First courtyard of Topkapı Palace, Fatih, Istanbul",
+  "hours": "Wed-Mon about 9:00-17:30; closed Tuesdays",
+  "price": "Included in the combined Topkapı ticket; TRY 1,050 on its own (2026 price, check the site)",
+  "booking": "Not needed",
+  "source": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi ; https://istanbul.com/hagia-irene ; https://muze.gen.tr/muze-detay/ayairini ; https://whichmuseum.com/museum/hagia-irene-istanbul-24161/tickets-prices",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Yıldız Palace",
+  "address": "Yıldız Palace, Beşiktaş, Istanbul",
+  "hours": "Thu-Tue 9:00-17:30, ticket office to about 17:00; closed Wednesdays",
+  "price": "About TRY 850 (check the site)",
+  "booking": "Not needed",
+  "url": "https://millisaraylar.gov.tr/Lokasyon/5/Yildiz-Palace",
+  "source": "https://www.alomaliye.com/2026/05/18/milli-saraylarda-ziyaret-tahsis-ve-goruntu-alma-esaslari-belirlendi/ ; https://www.turkiyegazetesi.com.tr/kultur-sanat/yildiz-sarayinin-ziyaret-gunleri-degisti-1062630 ; https://istanbul-tourist-information.com/tr/yildiz-sarayi/",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "Little Hagia Sophia",
+  "address": "Küçük Ayasofya Mosque, south of Sultanahmet Square, Fatih, Istanbul",
+  "hours": "Daily about 9:00-18:00, closed to visitors at prayer times",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://istanbultourstudio.com/things-to-do/75 ; https://audiala.com/en/turkiye/istanbul/little-hagia-sophia ; https://en.wikipedia.org/wiki/Little_Hagia_Sophia",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Rahmi M. Koç Museum",
+  "address": "Hasköy, Beyoğlu, Istanbul",
+  "hours": "Tue-Fri 9:30-17:30, Sat-Sun 9:30-18:00; closed Mondays, 31 December, 1 January and the start of religious holidays",
+  "price": "TRY 1,000 adult, TRY 500 students (check the site)",
+  "booking": "Not needed",
+  "url": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices",
+  "source": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Museum of Innocence",
+  "address": "Çukurcuma Caddesi, Dalgıç Çıkmazı 2, Beyoğlu, Istanbul",
+  "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "TRY 800 adult (one page of the official site shows an older price, check before you go)",
+  "booking": "Not needed",
+  "url": "https://en.masumiyetmuzesi.org/page/visitinginformation",
+  "source": "https://www.masumiyetmuzesi.org/en/zi-yaret-g%C3%BCn-ve-saatleri ; https://en.masumiyetmuzesi.org/page/visitinginformation ; https://www.masumiyetmuzesi.org/en/ki-tapla-gi-ri-%C5%9F",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Gülhane Park",
+  "address": "Gülhane Park, Fatih, Istanbul",
+  "hours": "Open daily; gate hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/G%C3%BClhane_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Ali Muhiddin Hacı Bekir",
+  "address": "Hamidiye Caddesi, Bahçekapı, Eminönü, Fatih, Istanbul",
+  "hours": "Daily about 8:30-19:30",
+  "price": "About TRY 865 for 250 g of extra-pistachio lokum in the online shop (check in the shop)",
+  "booking": "Not needed",
+  "url": "https://shop.hacibekir.com/en/products/ekstra-antep-fistikli-lokum-250",
+  "source": "https://www.cornucopia.net/guide/listings/shopping/haci-bekir-bahcekapi/ ; https://mesprestiges.com/en/istanbul/places/dilseker ; https://shop.hacibekir.com/en/products/ekstra-antep-fistikli-lokum-250",
+  "confidence": "low"
+ },
+ {
+  "n": 40,
+  "name": "Kuzguncuk",
+  "address": "Kuzguncuk waterfront, Üsküdar, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kuzguncuk",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Çiçek Pasajı",
+  "address": "Çiçek Pasajı, İstiklal Avenue 176, Beyoğlu, Istanbul",
+  "hours": "Daily about 11:00-24:00; each restaurant sets its own hours",
+  "price": "Free to walk through; meals cost extra, so check the menu",
+  "booking": "Not needed",
+  "url": "https://tarihicicekpasaji.com",
+  "source": "https://en.wikipedia.org/wiki/%C3%87i%C3%A7ek_Pasaj%C4%B1 ; https://turkeytravelplanner.com/go/Istanbul/Sights/Beyoglu/CicekPasaji.html ; https://travel.sygic.com/zh/poi/qi-qie-ke-pa-sai-ji-poi:1932",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Vefa Bozacısı",
+  "address": "Vefa Caddesi, Vefa, Fatih, Istanbul",
+  "hours": "Daily to about midnight",
+  "price": "A glass costs a fraction of the 1 liter bottle, listed at about TRY 790 by a price-comparison site (check in the shop)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Vefa ; https://www.akakce.com/vefa.html ; https://www.happycow.net/reviews/vefa-bozacisi-marmara-41667 ; https://artofwayfaring.com/destinations/the-historic-vefa-bozacisi-cafe",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "Sakıp Sabancı Museum",
+  "address": "Sakıp Sabancı Museum, Emirgan, Sarıyer, Istanbul",
+  "hours": "Tue-Sun 10:00-18:00, ticket office to 17:30; closed Mondays, 1 January and the first day of religious holidays",
+  "price": "TRY 450 adult, TRY 330 reduced, TRY 225 students (check the site); free Tuesdays",
+  "booking": "Not needed",
+  "url": "https://www.sakipsabancimuzesi.org/en/visit",
+  "source": "https://www.sakipsabancimuzesi.org/en/visit",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Emirgan Park",
+  "address": "Emirgan Park, Emirgan, Sarıyer, Istanbul",
+  "hours": "Open daily; gate hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Emirgan_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Moda",
+  "address": "Moda Pier, Moda, Kadıköy, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Moda,_Kad%C4%B1k%C3%B6y",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Çamlıca Mosque",
+  "address": "Çamlıca Mosque, Çamlıca Hill, Üsküdar, Istanbul",
+  "hours": "Daily about 9:00-17:30, closed to visitors at prayer times; Fridays from about 14:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://thebettervacation.com/istanbul/camlica-mosque/amp/ ; https://audiala.com/en/turkey/istanbul/camlica-mosque ; https://en.wikipedia.org/wiki/%C3%87aml%C4%B1ca_Mosque",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Aqueduct of Valens",
+  "address": "Atatürk Boulevard, Fatih, Istanbul",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Aqueduct_of_Valens",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Theodosius Cistern (Şerefiye)",
+  "address": "Piyer Loti Caddesi, Fatih, Istanbul",
+  "hours": "Daily 9:00-19:00",
+  "price": "About TRY 900 (2026 price, check the site)",
+  "booking": "Not needed",
+  "source": "https://thebettervacation.com/istanbul/serefiye-cistern/ ; https://istanbulclues.com/serefiye-theodosius-cistern-istanbul/ ; https://en.wikipedia.org/wiki/Theodosius_Cistern",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Bursa",
+  "address": "Grand Mosque (Ulu Cami), Bursa",
+  "hours": "Always open; mosques pause visits at prayer times",
+  "price": "Ferry about TRY 720 each way (2026 price, check the site)",
+  "booking": "Recommended",
+  "book_how": "Fares change with the date and sailing, so buy the ferry ticket online before the day. If the boats are full or cancelled, long-distance buses also run.",
+  "source": "https://www.feribotseferleri.com.tr/en/announcements/budo-mudanya-kabatas-armutlu-guncel-saatler-kasim-2026 ; https://e-yasamrehberi.com/deniz_ulasimi/budo-mudanya-eminonu-deniz-otobusu-seferleri.html ; https://en.wikipedia.org/wiki/Bursa ; https://en.wikipedia.org/wiki/Grand_Mosque_of_Bursa",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Edirne and the Selimiye Mosque",
+  "address": "Selimiye Mosque, Edirne",
+  "hours": "Open for worship; visitor hours unconfirmed, check the site",
+  "price": "Free to enter the mosque; transport from Istanbul costs extra",
+  "booking": "Not needed",
+  "source": "https://www.dailysabah.com/turkiye/turkiye-reopens-sinans-selimiye-mosque-after-major-restoration/news ; https://www.vgm.gov.tr/news/our-president-officially-inaugurated-the-selimiye-mosque ; https://en.wikipedia.org/wiki/Selimiye_Mosque,_Edirne",
+  "confidence": "low"
+ }
+]
