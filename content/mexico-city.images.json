@@ -25,7 +25,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Museo_Frida_Kahlo.JPG",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "No machine-readable author provided. Nachtwächter assumed (based on copyright claims)."
+  "artist": "Nachtwächter"
  },
  "Zócalo": {
   "file": "6.jpg",
@@ -341,5 +341,12 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Dacmexico"
+ },
+ "Plaza de las Tres Culturas": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PLAZA_DE_LAS_TRES_CULTURAS-1.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "JEDIKNIGHT1970"
  }
 }

@@ -1,1 +1,198 @@
-{}
+{
+ "Griffith Observatory": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Matthew Field"
+ },
+ "Santa Monica Pier": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pacific_Park_-_Santa_Monica_Pier.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "APK"
+ },
+ "Universal Studios Hollywood": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:IMGP0299_(4542186234).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Sylvain Kalache from San Francisco, USA"
+ },
+ "Venice Beach Boardwalk": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ocean_Front_Walk,_Venice_LA.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "DanielMichaelPerry"
+ },
+ "The Broad": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nighttime_view_of_the_Broad_in_LA,_corner_dllu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dllu"
+ },
+ "LACMA": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LACMA_BCAM_and_palm_trees.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Alfonso E. Perez-Gonzalez"
+ },
+ "Hollywood Walk of Fame": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Walk_of_Fame,_Hollywood_(20986072759).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fabio Achilli from Milano, Italy"
+ },
+ "Getty Center": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Getty_01.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Vanderven"
+ },
+ "Getty Villa": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:060807-002-GettyVilla001.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bobak Ha'Eri"
+ },
+ "Hollywood Sign": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Gnaphron"
+ },
+ "Academy Museum of Motion Pictures": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Sphere_Academy_Museum_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Downtowngal"
+ },
+ "Disneyland Park": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castle_in_bloom_(2351687460).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "bfurlong"
+ },
+ "California Science Center": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:California_Science_Center_January_2013_001.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "King of Hearts"
+ },
+ "Lucas Museum of Narrative Art": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lucas_Museum_of_Narrative_Art_(2026).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Kriddl"
+ },
+ "Warner Bros. Studio Tour": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:WB_Water_Tower.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jer3808"
+ },
+ "The Huntington": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Desert_garden.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Plane777 at English Wikipedia"
+ },
+ "Grand Central Market": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grand_Central_Market.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Visitor7"
+ },
+ "Walt Disney Concert Hall": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bunker_Hill,_Los_Angeles,_CA,_USA_-_panoramio_(12).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "kajikawa"
+ },
+ "Natural History Museum": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NaturalHistoryMuseumOfLosAngelesCounty.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "David Leigh Ellis"
+ },
+ "Hollywood Bowl": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Bowl_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Edwardrhodes06"
+ },
+ "TCL Chinese Theatre": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "Griffith Park": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_LA_from_GP_Obs.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Boqiang Liao from Athens,Ohio , US"
+ },
+ "Petersen Automotive Museum": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Petersen_Automotive_Museum.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "David Zaitz"
+ },
+ "Olvera Street": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Olvera_Street,_Los_Angeles-4.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Visitor7"
+ },
+ "Santa Catalina Island": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Avalon_Catalina_Island_California_by_Don_Ramey_Logan.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Don Ramey Logan"
+ },
+ "Dodger Stadium": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Spatms"
+ },
+ "Venice Canals": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Highsmithvenicecanals.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "El Matador Beach": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:El_matador_beach_malibu.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Graham"
+ }
+}
