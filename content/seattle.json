@@ -61,7 +61,8 @@
    "price": "$35-55 adult by date and time; $74 with Chihuly Garden and Glass (2026 price)",
    "booking": "Recommended",
    "book_how": "Tickets are for a timed arrival and the price moves with the hour and season. The combined ticket has to be used at both places on the same day, with a time chosen for each.",
-   "url": "https://www.spaceneedle.com/"
+   "url": "https://www.spaceneedle.com/",
+   "image": "File:*DSC 5592-Space Needle-Kerry Park 6-23-13.jpg"
   },
   {
    "name": "Chihuly Garden and Glass",
@@ -94,7 +95,8 @@
    "hours": "Daily sailings. The winter timetable runs to 20 Mar 2027, spring to 12 Jun and summer to 18 Sep, so check it before you go",
    "price": "$11.35 adult on foot, paid leaving Seattle only; under 19 free (Dec 2026 price)",
    "booking": "Not needed",
-   "url": "https://wsdot.wa.gov/travel/washington-state-ferries"
+   "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+   "image": "File:MV Tacoma at Colman Dock, 2024.jpg"
   },
   {
    "name": "Waterfront Park and Overlook Walk",
@@ -126,7 +128,8 @@
    "hours": "Daily 10:00-17:00, first Thursday of the month to 21:00; closed Thanksgiving and Christmas Day",
    "price": "$29 adult; free 17:00-21:00 on first Thursdays (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.museumofflight.org/visit/"
+   "url": "https://www.museumofflight.org/visit/",
+   "image": "File:Boeing 747, Museum of Flight.jpg"
   },
   {
    "name": "Museum of Pop Culture",
@@ -143,7 +146,8 @@
    "price": "About $27-36 adult by date (check the site)",
    "booking": "Recommended",
    "book_how": "The museum prices by date and says the price never goes down once a day is on sale, so book as soon as you know your day.",
-   "url": "https://www.mopop.org/plan-your-visit"
+   "url": "https://www.mopop.org/plan-your-visit",
+   "image": "File:Aerial view of EMPSFM.jpg"
   },
   {
    "name": "Mount Rainier National Park",
@@ -223,7 +227,8 @@
    "price": "About $22 adult (check the site)",
    "booking": "Recommended",
    "book_how": "Buy online or by phone up to two hours before a tour, or at the counter. If your time is gone, there is another tour each hour, and extra ones on the half hour in summer.",
-   "url": "https://undergroundtour.com/"
+   "url": "https://undergroundtour.com/",
+   "image": "File:Seattle Underground - Skylights from underneath current street level.JPG"
   },
   {
    "name": "Seattle Art Museum",
@@ -239,7 +244,8 @@
    "hours": "Wed and Fri-Sun 10:00-17:00, Thu 10:00-20:00; closed Mondays and Tuesdays",
    "price": "$29.99 adult; free on first Thursdays (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.seattleartmuseum.org/visit/seattle-art-museum"
+   "url": "https://www.seattleartmuseum.org/visit/seattle-art-museum",
+   "image": "File:SeattleArtMuseum07expand.jpg"
   },
   {
    "name": "Olympic Sculpture Park",
@@ -255,7 +261,8 @@
    "hours": "Daily, from 30 minutes before sunrise to 30 minutes after sunset; the pavilion keeps shorter hours",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.seattleartmuseum.org/visit/olympic-sculpture-park"
+   "url": "https://www.seattleartmuseum.org/visit/olympic-sculpture-park",
+   "image": "File:Olympic Sculpture Park from Space Needle - Seattle.JPG"
   },
   {
    "name": "Seattle Central Library",
@@ -303,7 +310,8 @@
    "price": "About $50 adult, varies by date (check the site)",
    "booking": "Recommended",
    "book_how": "Tickets are for one date and entry time, and the aquarium advises buying online. A limited number are sold at the door for the next free entry time.",
-   "url": "https://www.seattleaquarium.org/"
+   "url": "https://www.seattleaquarium.org/",
+   "image": "File:Dome area 8843.jpg"
   },
   {
    "name": "Gas Works Park",
@@ -318,7 +326,8 @@
    "address": "2101 North Northlake Way, Seattle, WA 98103",
    "hours": "Daily 6:00-22:00",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Gas Works Park.JPG"
   },
   {
    "name": "Museum of History & Industry",
@@ -414,7 +423,8 @@
    "hours": "Daily 11:00-17:00 (unconfirmed; check before you go)",
    "price": "Clam chowder from about $9.45 (check the menu)",
    "booking": "Not needed",
-   "url": "https://pikeplacechowder.com/post-alley-menu"
+   "url": "https://pikeplacechowder.com/post-alley-menu",
+   "image": "File:Seattle, January 2024 - 131.jpg"
   },
   {
    "name": "Capitol Hill",
@@ -445,7 +455,8 @@
    "hours": "Wed-Sun 10:00-17:00; closed Mondays and Tuesdays, 24-25 Dec and 1 Jan",
    "price": "$25.95 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.wingluke.org/visit"
+   "url": "https://www.wingluke.org/visit",
+   "image": "File:Wing Luke Museum 03.jpg"
   },
   {
    "name": "Fremont Troll",
@@ -460,7 +471,8 @@
    "address": "North 36th Street at Troll Avenue North, Seattle, WA",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Troll Ave Fremont Seattle USA.jpg"
   },
   {
    "name": "Burke Museum",
@@ -492,7 +504,8 @@
    "hours": "Library hours unconfirmed and change with the term, check the site",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.lib.washington.edu/suzzallo/visit/about"
+   "url": "https://www.lib.washington.edu/suzzallo/visit/about",
+   "image": "File:Suzzallo Library 01.jpg"
   },
   {
    "name": "Dick's Drive-In",
@@ -508,7 +521,8 @@
    "hours": "Daily 10:30-2:00; to 18:00 on 24 Dec; closed Thanksgiving and Christmas Day",
    "price": "Deluxe burger $6.45 (2025 price)",
    "booking": "Not needed",
-   "url": "https://ddir.com/locations/wallingford"
+   "url": "https://ddir.com/locations/wallingford",
+   "image": "File:Seattle in October 2022 - 183.jpg"
   },
   {
    "name": "Seattle Center Monorail",
@@ -539,7 +553,8 @@
    "address": "Ballard Avenue NW and NW Market Street, Seattle, WA",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ballard - Starlight.jpg"
   },
   {
    "name": "Leavenworth",
@@ -619,7 +634,8 @@
    "hours": "Sun-Thu 16:00-21:00, Fri-Sat 16:00-22:00 (check the site) (unconfirmed; check before you go)",
    "price": "About $31-50 per person (check the site)",
    "booking": "Not needed",
-   "url": "https://thewalrusbar.com/"
+   "url": "https://thewalrusbar.com/",
+   "image": "File:Annual Oyster Roast And Sock Burning (25959034035).jpg"
   },
   {
    "name": "National Nordic Museum",
@@ -651,7 +667,8 @@
    "hours": "Daily from 4:00, to 22:30 May-September and 23:30 the rest of the year",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://parkways.seattle.gov/2026/04/13/seattle-parks-and-recreation-2026-summer-hours-for-alki-beach-and-golden-gardens/"
+   "url": "https://parkways.seattle.gov/2026/04/13/seattle-parks-and-recreation-2026-summer-hours-for-alki-beach-and-golden-gardens/",
+   "image": "File:Alki - beach volleyball 01.jpg"
   },
   {
    "name": "Smith Tower",
@@ -731,7 +748,8 @@
    "hours": "Daily 6:00-22:00; best in daylight",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://kubotagarden.org/index.html"
+   "url": "https://kubotagarden.org/index.html",
+   "image": "File:Heart Bridge in Kubota Garden.jpg"
   },
   {
    "name": "Golden Gardens Park",
@@ -763,7 +781,8 @@
    "hours": "Daily 9:30-16:00 to 30 Apr 2027, 9:30-18:00 from 1 May 2027; closes at 15:00 on WildLanterns days; closed 25 Dec (unconfirmed; check before you go)",
    "price": "About $23-27 adult (check the site)",
    "booking": "Not needed",
-   "url": "https://zoo.org/visit/"
+   "url": "https://zoo.org/visit/",
+   "image": "File:Brown Bear at Woodland Park Zoo.jpg"
   },
   {
    "name": "Boeing Future of Flight",
@@ -780,7 +799,8 @@
    "price": "$42-46 adult with the factory tour; $14 exhibits only (2026 price)",
    "booking": "Recommended",
    "book_how": "Tours run about every hour, with fewer on Mondays and Thursdays. Check the announcements page for the spring reopening date before you book; without a tour, the exhibits and Sky Deck are still open.",
-   "url": "https://www.boeingfutureofflight.com/"
+   "url": "https://www.boeingfutureofflight.com/",
+   "image": "File:Jetstar's first 787 on the production line (9132370198).jpg"
   },
   {
    "name": "Canlis",
@@ -797,7 +817,8 @@
    "price": "About $185 per person for six courses, drinks extra (check the site)",
    "booking": "Required",
    "book_how": "Tables are released in blocks well ahead: the site gave noon on 1 November as the opening for January dates. If nothing is left, try the lounge, which seats walk-ins.",
-   "url": "https://canlis.com/reservations"
+   "url": "https://canlis.com/reservations",
+   "image": "File:Lake Union From Space Needle (2).jpg"
   },
   {
    "name": "Frye Art Museum",

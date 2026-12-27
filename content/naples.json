@@ -80,7 +80,8 @@
    "price": "€12 adult, €8 ages 18-26, €6 ages 10-17, free up to 9",
    "booking": "Recommended",
    "book_how": "Tickets go online two months ahead, and an extra batch is released two days before each date. They can't be changed or refunded.",
-   "url": "https://www.museosansevero.it/en/plan-your-visit/opening-hours-fees"
+   "url": "https://www.museosansevero.it/en/plan-your-visit/opening-hours-fees",
+   "image": "File:Naples san severo.jpg"
   },
   {
    "name": "Walk Spaccanapoli",
@@ -210,7 +211,8 @@
    "hours": "Daily, tours in Italian at 10:00, 12:00, 14:00, 16:00 and 18:00; check the site for the English departures",
    "price": "€18 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.napolisotterranea.org/en/visiting-hours/"
+   "url": "https://www.napolisotterranea.org/en/visiting-hours/",
+   "image": "File:Napoli Sotterranea 1.jpg"
   },
   {
    "name": "Piazza del Plebiscito",
@@ -356,7 +358,8 @@
    "hours": "Mon-Sat 9:00-18:00, last entry 17:30; closed Sundays and public holidays, apart from special openings",
    "price": "€10 adult, €6 residents, free under 18",
    "booking": "Not needed",
-   "url": "https://www.comune.napoli.it/vivere-il-comune/luoghi/castel-nuovo-maschio-angioino/"
+   "url": "https://www.comune.napoli.it/vivere-il-comune/luoghi/castel-nuovo-maschio-angioino/",
+   "image": "File:Castel Nuovo Napoli.jpg"
   },
   {
    "name": "Via San Gregorio Armeno",
@@ -402,7 +405,8 @@
    "address": "Via Partenope, by Castel dell'Ovo, Naples",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Via CaraccioloNa.jpg"
   },
   {
    "name": "Teatro di San Carlo",
@@ -927,6 +931,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

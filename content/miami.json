@@ -76,7 +76,8 @@
    "address": "Lummus Park, Ocean Drive at 10th Street, Miami Beach, FL 33139",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Miamimetroarea.jpg"
   },
   {
    "name": "Everglades National Park at Shark Valley",
@@ -93,7 +94,8 @@
    "price": "Tram $36 adult, $27 ages 62 and over, $19 ages 3-12 (check the site); park entry extra, $35 per car, valid 7 days",
    "booking": "Recommended",
    "book_how": "The park service strongly advises tram reservations from November to April. Online sales close 48 hours before, so after that phone the operator.",
-   "url": "https://www.sharkvalleytramtours.com/tram-tours/hours-and-rates-for-shark-valley-everglades-tram-tours/"
+   "url": "https://www.sharkvalleytramtours.com/tram-tours/hours-and-rates-for-shark-valley-everglades-tram-tours/",
+   "image": "File:Two American Alligators next to the bike path at Shark Valley.jpg"
   },
   {
    "name": "Wynwood Walls",
@@ -125,7 +127,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.miamiandbeaches.com/neighborhoods/little-havana"
+   "url": "https://www.miamiandbeaches.com/neighborhoods/little-havana",
+   "image": "File:Little Havana Entrance. - panoramio.jpg"
   },
   {
    "name": "Pérez Art Museum Miami",
@@ -158,7 +161,8 @@
    "hours": "Daily 8:00-sundown. Lighthouse Thu-Mon 10:00-12:00",
    "price": "$8 per vehicle with 2-8 people, $4 for a driver alone, $2 on foot or by bike; lighthouse free with entry",
    "booking": "Not needed",
-   "url": "https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park"
+   "url": "https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park",
+   "image": "File:Bill Baggs SP Cape Florida Lighthouse01.jpg"
   },
   {
    "name": "Versailles Restaurant",
@@ -202,7 +206,7 @@
    "tip": "Walk it once in the morning for the buildings and once after dark for the neon. Check menu prices and added service charges before you sit down.",
    "wiki": "Ocean Drive (South Beach)",
    "closed_mon": false,
-   "image": "File:6) Colony (1935).jpg",
+   "image": "File:Colony Hotel Miami Beach Izzy.JPG",
    "address": "Ocean Drive at 5th Street, Miami Beach, FL 33139",
    "hours": "Always open",
    "price": "Free",
@@ -223,7 +227,8 @@
    "price": "Stone crab is sold at market price; the set all-you-can-eat crab and chicken feast is $149.95 a person (check the site)",
    "booking": "Recommended",
    "book_how": "The reservations page offers tables up to 14 days ahead, with a $25 a person fee for late cancellations. The site also describes first-come seating, so arrive early if you have no table.",
-   "url": "https://www.joesstonecrab.com/"
+   "url": "https://www.joesstonecrab.com/",
+   "image": "File:JoesStoneCrabs.JPG"
   },
   {
    "name": "Venetian Pool",
@@ -240,7 +245,8 @@
    "price": "Non-resident adult $23 Apr-Oct and $18 Nov-Mar, child $19 and $13 (2027 fee schedule)",
    "booking": "Recommended",
    "book_how": "Tickets are sold through the city's PlayGables system. Sales end for the day when the pool reaches capacity, so have a second plan on hot weekends.",
-   "url": "https://www.coralgables.com/attractions/venetian-pool"
+   "url": "https://www.coralgables.com/attractions/venetian-pool",
+   "image": "File:Venetian Pool 03.jpg"
   },
   {
    "name": "Rubell Museum",
@@ -274,7 +280,8 @@
    "price": "From $29.95 adult and $24.95 ages 4-11, free 3 and under; busy dates cost more, about $38 in late December (2026 price)",
    "booking": "Recommended",
    "book_how": "Prices change with the date, so check the calendar before you choose a day and buy online.",
-   "url": "https://www.frostscience.org/plan-your-day/"
+   "url": "https://www.frostscience.org/plan-your-day/",
+   "image": "File:Baptist Health South Florida Gallery at Frost Museum of Science in Miami.jpg"
   },
   {
    "name": "Biscayne National Park",
@@ -291,7 +298,8 @@
    "price": "Boca Chita heritage cruise $83 adult, $49 ages 5-11, free 4 and under (check the site)",
    "booking": "Recommended",
    "book_how": "The park's partner, the Biscayne National Park Institute, runs the boat trips and sells them online. Check the departure point when you book.",
-   "url": "https://www.nps.gov/bisc/planyourvisit/hours.htm"
+   "url": "https://www.nps.gov/bisc/planyourvisit/hours.htm",
+   "image": "File:Biscayne underwater NPS1.jpg"
   },
   {
    "name": "Lincoln Road",
@@ -405,7 +413,8 @@
    "price": "Free",
    "booking": "Recommended",
    "book_how": "Reserve free tickets on the museum's site. Without one you may be turned away when the building is full.",
-   "url": "https://icamiami.org/visit/"
+   "url": "https://icamiami.org/visit/",
+   "image": "File:ICA Miami 17-11 2839 03.jpg"
   },
   {
    "name": "Biltmore Hotel",
@@ -516,7 +525,8 @@
    "address": "2057 SW 8th Street, Miami, FL 33135",
    "hours": "Thu-Tue 10:00-18:00; Wednesdays unconfirmed, check the site",
    "price": "About $10-20 a person (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Calle Ocho, Pequeña Habana, Miami Enero 2018 49.jpg"
   },
   {
    "name": "Miami Heat at Kaseya Center",
@@ -614,7 +624,8 @@
    "price": "$70 ages 5 and up, free 4 and under (check the site)",
    "booking": "Recommended",
    "book_how": "Reserve with the Biscayne National Park Institute, which takes no cash on site. If it is full, the longer Boca Chita cruise also passes Stiltsville.",
-   "url": "https://www.biscaynenationalparkinstitute.org/stiltsville-guided-tour-from-coconut-grove/"
+   "url": "https://www.biscaynenationalparkinstitute.org/stiltsville-guided-tour-from-coconut-grove/",
+   "image": "File:Jimmy Ellenburg house.jpg"
   },
   {
    "name": "Ancient Spanish Monastery",
@@ -662,7 +673,8 @@
    "hours": "Daily 10:00-17:00, shorter on Thanksgiving, 25 Dec and some late December days",
    "price": "$28.04 adult, $24.30 ages 3-12, free 2 and under; about $1 less online (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.zoomiami.org"
+   "url": "https://www.zoomiami.org",
+   "image": "File:Afrikanischer Elefant, Zoo Miami 2.jpg"
   },
   {
    "name": "Marlins game at loanDepot park",
@@ -711,7 +723,8 @@
    "hours": "Daily, about 5:30-22:00 during the upgrade works; check service updates",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www8.miamidade.gov/global/transportation/metromover.page"
+   "url": "https://www8.miamidade.gov/global/transportation/metromover.page",
+   "image": "File:Knight Center Downtown Skyscrapers.jpg"
   },
   {
    "name": "The Kampong",
@@ -760,7 +773,8 @@
    "hours": "Daily 8:00-sundown",
    "price": "$6 per vehicle with 2-8 people, $4 for a driver alone, $2 on foot or by bike; kayak rental from about $30",
    "booking": "Not needed",
-   "url": "https://www.floridastateparks.org/parks-and-trails/oleta-river-state-park/hours-fees"
+   "url": "https://www.floridastateparks.org/parks-and-trails/oleta-river-state-park/hours-fees",
+   "image": "File:Beach at Oleta River State Park.jpg"
   },
   {
    "name": "Fontainebleau Miami Beach",
@@ -839,7 +853,8 @@
    "address": "500 17th Street, Miami Beach, FL 33139",
    "hours": "Park open daily; Wallcasts at 19:30 on 30 Jan, 20 Feb and 1 May 2027. Concert dates vary",
    "price": "Wallcasts free; indoor concert tickets vary",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:New World Center - Image01.jpg"
   }
  ],
  "plans": [

@@ -44,7 +44,8 @@
    "hours": "Jun-Aug daily 8:30-18:00; Sep-May daily 10:00-17:00, Wed until 20:00; 31 Dec 10:00-15:00; closed 24-25 Dec",
    "price": "SEK 195 adult Jan-Apr and Oct-Dec, SEK 240 May-Sep; 18 and under free (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.vasamuseet.se/en/visit/hours-and-admission"
+   "url": "https://www.vasamuseet.se/en/visit/hours-and-admission",
+   "image": "File:The Warship Vasa - Bow side.JPG"
   },
   {
    "name": "Gamla Stan",
@@ -124,7 +125,8 @@
    "hours": "Ferries run all year; far fewer boats outside summer, check the timetable",
    "price": "SEK 61-186 adult single, by distance; a return costs two singles (2026 price)",
    "booking": "Not needed",
-   "url": "https://waxholmsbolaget.se/in-english/fares-and-tickets/single-journey-tickets"
+   "url": "https://waxholmsbolaget.se/in-english/fares-and-tickets/single-journey-tickets",
+   "image": "File:Gällnönäs brygga.jpg"
   },
   {
    "name": "Drottningholm Palace",
@@ -140,7 +142,8 @@
    "hours": "2027: daily 10:00-17:00 in summer, 10:00-16:00 in spring and early autumn; winter days vary, see the calendar. Park always open",
    "price": "SEK 170 adult, SEK 250 with the Chinese Pavilion (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.kungligaslotten.se/english/royal-palaces-and-sites/drottningholm-palace/opening-hours.html"
+   "url": "https://www.kungligaslotten.se/english/royal-palaces-and-sites/drottningholm-palace/opening-hours.html",
+   "image": "File:Drottningholm May 2025 01.jpg"
   },
   {
    "name": "Stockholm Metro art",
@@ -156,7 +159,8 @@
    "hours": "Runs daily; see SL for first and last trains",
    "price": "SEK 43 adult for 75 minutes, SEK 26 reduced (ordinary prices unchanged for 2027)",
    "booking": "Not needed",
-   "url": "https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets"
+   "url": "https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets",
+   "image": "File:T Centralen January 2015.jpg"
   },
   {
    "name": "Monteliusvägen",
@@ -172,7 +176,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.visitstockholm.com/o/monteliusvagen/"
+   "url": "https://www.visitstockholm.com/o/monteliusvagen/",
+   "image": "File:Monteliusvägen 2015.jpg"
   },
   {
    "name": "Nationalmuseum",
@@ -205,7 +210,8 @@
    "price": "SEK 269-349 adult (2026 price)",
    "booking": "Recommended",
    "book_how": "Tickets are sold on the museum's website and the price varies. Most guests visit between 10:00 and 15:00, so try later in the day if your first choice has gone.",
-   "url": "https://abbathemuseum.com/en/prices-opening-hours"
+   "url": "https://abbathemuseum.com/en/prices-opening-hours",
+   "image": "File:ABBA the Museum 2017-05-06 - picture 08.jpg"
   },
   {
    "name": "Fotografiska",
@@ -236,7 +242,8 @@
    "address": "Djurgårdsbron, Djurgården, Stockholm",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Djurgarden 10 Stockholm Sweden 2006-04-15.jpg"
   },
   {
    "name": "Moderna Museet",
@@ -347,7 +354,8 @@
    "hours": "Mon-Sat 12:15, Sundays and public holidays 13:15; daily all year, about 40 minutes; times can change",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.forsvarsmakten.se/en/activities/events/the-royal-guards/changing-of-the-guard/"
+   "url": "https://www.forsvarsmakten.se/en/activities/events/the-royal-guards/changing-of-the-guard/",
+   "image": "File:Royal guards sweden.jpg"
   },
   {
    "name": "Södermalm",
@@ -460,7 +468,8 @@
    "price": "Entry from SEK 130, day ride pass from SEK 325, ages 0-3 and 65 and over free; varies by date (current price, check the site)",
    "booking": "Recommended",
    "book_how": "Prices change with the date, so buy online for the day you want. Big concerts draw crowds, so check the concert list before choosing an evening.",
-   "url": "https://www.gronalund.com/en/tickets"
+   "url": "https://www.gronalund.com/en/tickets",
+   "image": "File:Gröna Lund 2010a.jpg"
   },
   {
    "name": "Millesgården",
@@ -476,7 +485,8 @@
    "hours": "Tue-Sun 11:00-17:00; closed Mondays except June to August 2027, when it opens daily; closed 24-25 and 31 Dec and 1 Jan",
    "price": "SEK 180 adult, SEK 160 students, 20 and under free (2027 price)",
    "booking": "Not needed",
-   "url": "https://www.millesgarden.se/en/home"
+   "url": "https://www.millesgarden.se/en/home",
+   "image": "File:Guds hand 2007.jpg"
   },
   {
    "name": "Under the bridges boat tour",
@@ -493,7 +503,8 @@
    "price": "From SEK 385 (current price)",
    "booking": "Recommended",
    "book_how": "Strömma advises booking ahead, above all from April to October, and many of its tickets can be canceled free up to about 24 hours before. If it is full, look at the shorter tours from the same company.",
-   "url": "https://www.stromma.com/en-se/stockholm/sightseeing/sightseeing-by-boat/under-the-bridges-of-stockholm/"
+   "url": "https://www.stromma.com/en-se/stockholm/sightseeing/sightseeing-by-boat/under-the-bridges-of-stockholm/",
+   "image": "File:Västerbron-Northern end.jpg"
   },
   {
    "name": "Uppsala Cathedral",
@@ -525,7 +536,8 @@
    "hours": "Sep-May Tue-Sun 11:00-17:00, Wed until 20:00, closed Mondays; Jun-Aug 10:00-17:00",
    "price": "SEK 180 adult, SEK 90 at reduced times, 18 and under free (2026 price)",
    "booking": "Not needed",
-   "url": "https://historiska.se/en/visit/opening-hours/"
+   "url": "https://historiska.se/en/visit/opening-hours/",
+   "image": "File:Eriksbergskrin1.jpg"
   },
   {
    "name": "Sigtuna",
@@ -558,7 +570,8 @@
    "price": "From SEK 495 for the boat trip from the Stockholm side, SEK 320 from Hovgården (current price)",
    "booking": "Recommended",
    "book_how": "Strömma sells the boat trip online, and 2027 tickets were not yet on sale in December 2026. If the Birka boat does not suit your dates, see the Viking finds at the Swedish History Museum (number 31).",
-   "url": "https://www.stromma.com/en-se/stockholm/excursions/day-trips/birka-the-viking-city/"
+   "url": "https://www.stromma.com/en-se/stockholm/excursions/day-trips/birka-the-viking-city/",
+   "image": "File:Birka hus 2008a.JPG"
   },
   {
    "name": "Prins Eugens Waldemarsudde",
@@ -574,7 +587,8 @@
    "hours": "Tue-Sun 11:00-17:00, Thu until 20:00; closed Mondays, 25 June 2027, 24-25 and 31 Dec",
    "price": "SEK 180 adult, SEK 160 seniors and students, 20 and under free (2027 price)",
    "booking": "Not needed",
-   "url": "https://waldemarsudde.se/en/welcome/priser-och-oppettider/"
+   "url": "https://waldemarsudde.se/en/welcome/priser-och-oppettider/",
+   "image": "File:Waldemars udde stockholm 20 march 2006.jpg"
   },
   {
    "name": "Royal Armoury",
@@ -590,7 +604,8 @@
    "hours": "2027: Jan-Apr Tue-Sun 11:00-17:00, Thu until 20:00; May Tue-Sun 11:00-17:00; Jun-Aug daily 10:00-17:00; closed Mondays outside summer",
    "price": "SEK 180 adult, 18 and under free (2026 price)",
    "booking": "Not needed",
-   "url": "https://livrustkammaren.se/en/opening-hours/"
+   "url": "https://livrustkammaren.se/en/opening-hours/",
+   "image": "File:Lossy-page1-2122px-Hästrustning - Livrustkammaren - 72697 aaa.jpg"
   },
   {
    "name": "Rosendal Garden and Palace Park",
@@ -623,7 +638,8 @@
    "price": "Swedish meatballs SEK 275 (2026 menu)",
    "booking": "Recommended",
    "book_how": "Tables for up to 8 can be reserved online, and the restaurant has to confirm the booking. If it is full, call, or come for lunch.",
-   "url": "https://gyldenefreden.se/en/startpage/"
+   "url": "https://gyldenefreden.se/en/startpage/",
+   "image": "File:Den Gyldene Freden plaque.jpg"
   },
   {
    "name": "Meatballs at Pelikan",
@@ -640,7 +656,8 @@
    "price": "Meatballs about SEK 275 (check the site)",
    "booking": "Recommended",
    "book_how": "Book a table on the restaurant's website, especially for a weekend evening. No table left? Try the weekday lunch.",
-   "url": "https://pelikan.se/en/menu"
+   "url": "https://pelikan.se/en/menu",
+   "image": "File:DSC00045-swedish meatballs.jpg"
   },
   {
    "name": "Kungsträdgården",
@@ -734,7 +751,8 @@
    "address": "Strandvägen, Östermalm, Stockholm",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Strandvägen.jpg"
   },
   {
    "name": "Skeppsholmen",
@@ -781,7 +799,8 @@
    "hours": "Hall: upper floor Mon-Thu 10:00-19:00, Fri 10:00-20:00, Sat 10:00-17:00; lower floor closes an hour earlier Mon-Fri; closed Sundays. Square always open (unconfirmed; check before you go)",
    "price": "Free to enter; fish soup at Kajsas Fisk about SEK 130-155 (check the site)",
    "booking": "Not needed",
-   "url": "https://hotorgshallen.se/oppettider/"
+   "url": "https://hotorgshallen.se/oppettider/",
+   "image": "File:Filmstaden Sergel 2008.jpg"
   },
   {
    "name": "Stockholm City Museum",
@@ -828,7 +847,8 @@
    "address": "Långholmen, Stockholm",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Långholmens spinnhus.jpg"
   }
  ],
  "plans": [
@@ -920,6 +940,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

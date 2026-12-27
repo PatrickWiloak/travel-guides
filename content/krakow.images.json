@@ -1,0 +1,352 @@
+{
+ "Main Market Square": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jorge Lascar"
+ },
+ "Wawel Castle": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Monika Towiańska"
+ },
+ "St. Mary's Basilica": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven,_5_Mariacki_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "Wawel Cathedral": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wawel_katedra2.jpg",
+  "license": "CC BY-SA 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "artist": "Jar.ciurus"
+ },
+ "Auschwitz-Birkenau Memorial": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "File:Auschwitz I (22 May 2010).jpg: xiquinhosilva derivative work: Georgfotoart"
+ },
+ "Kazimierz": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:City_Hall_of_the_former_City_of_Kazimierz,_1_Wolnica_square,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put Zetpe0202"
+ },
+ "Schindler's Factory": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schindler%E2%80%99s_factory,_Krak%C3%B3w,_2011.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jennifer Boyer"
+ },
+ "Wieliczka Salt Mine": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C messier"
+ },
+ "Cloth Hall": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cloth_Hall_(Sukiennice)_interior,_3_Main_Market_Square,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Czartoryski Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Czartoryski_Palace,_17-19_%C5%9Bwi%C4%99tego_Jana_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "Rynek Underground": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kramy_Bogate_w_podziemiach_Rynku_w_Krakowie.JPG",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "bazylek100 / Robin"
+ },
+ "Remuh Synagogue and Old Cemetery": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Remuh_Synagogue,_40_Szeroka_street,_Kazimierz,_Krakow,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "Planty Park": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Planty_Park,_autumn,_Old_Town,_Krakow,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put Zetpe0202"
+ },
+ "Kościuszko Mound": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_2006_195.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Wizzard"
+ },
+ "Collegium Maius": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jagiellonian_University_Collegium_Maius,_courtyard_E,_15_Jagiello%C5%84ska_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Kraków Barbican": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barbican,_Florian_Gate_and_Planty_Park,_Basztowa_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Zapiekanka on Plac Nowy": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Polish_zapiekanka,_June_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MichalPL"
+ },
+ "Franciscan Basilica": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Francis_of_Assisi,_Our_Lady_of_Sorrows_Chapel,_2_Franciszka%C5%84ska_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Eagle Pharmacy and Ghetto Heroes Square": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Or%C5%82em_(Under_the_Eagle),_18_Bohater%C3%B3w_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "Old Synagogue": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_KazimierzWall_G24.jpg",
+  "license": "CC BY-SA 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "artist": "Ludvig14"
+ },
+ "St. Florian's Gate": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Florian%27s_Gate,_Pijarska_street,_Old_Town,_Krakow,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put Zetpe0202"
+ },
+ "Krakus Mound": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wsch%C3%B3d_s%C5%82o%C5%84ca_nad_Kopcem_Krakusa_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Piotr Pawelczyk"
+ },
+ "Wawel Dragon and Dragon's Den": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wawel_2010-6.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Artico2"
+ },
+ "Town Hall Tower": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20200516_Wie%C5%BCa_Ratuszowa_i_Sukiennice_w_Krakowie_0943_9990.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jakub Hałun"
+ },
+ "Nowa Huta": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plac_Centralny_w_rytmie_symetrii.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ptaszek747"
+ },
+ "Obwarzanek krakowski": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Obwarzanek_mak.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Manuel"
+ },
+ "Galicia Jewish Museum": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galicia_Jewish_Museum,_18_Dajw%C3%B3r_Street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Gallery of 19th-Century Polish Art": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galeria_Sztuki_Polskiej_XIX_wieku_w_Sukiennicach_-_sala_Siemiradzkiego_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Pudelek (Marcin Szala)"
+ },
+ "Zakopane": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Zakopane_T58.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jerzy Opioła"
+ },
+ "Kanonicza Street": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kanonicza_Street,_view_from_N,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Bar Mleczny Pod Temidą": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Polish_milk_bar_04.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Ana Paula Hirama"
+ },
+ "National Museum, Main Building": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:GmachG%C5%82%C3%B3wnyMuzeumNarodowego-Aleja3Maja1-Krowodrza-POL,_Krak%C3%B3w.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Mach240390"
+ },
+ "Church of Saints Peter and Paul": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Apostles_Peter_and_Paul,_52a_Grodzka_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Ojców National Park and Pieskowa Skała Castle": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82a_R%C4%99ka_Ojcowski_PN.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Jan Jerszyński"
+ },
+ "Tempel Synagogue": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tempel_(Progressive)_Synagogue,_1860_desig._Ignacy_Hercok,_24_Miodowa_street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "MOCAK": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2727_MOCAK_2011.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mocak"
+ },
+ "Manggha Museum of Japanese Art": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Manggha_Centre_Cracow_1.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "(Nemuri)"
+ },
+ "KL Plaszow Memorial Site": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dawny_ob%C3%B3z_koncentracyjny_P%C5%82asz%C3%B3w_2019a.jpg",
+  "license": "CC BY-SA 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "artist": "Adrian Grycuk"
+ },
+ "Skałka Church and Crypt": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_na_Sk%C5%82ace_od_strony_Wis%C5%82y_2019.jpg",
+  "license": "CC BY-SA 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "artist": "Adrian Grycuk"
+ },
+ "Jama Michalika": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kawiarnia_Jama_Michalika_01_AB.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱"
+ },
+ "Juliusz Słowacki Theatre": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Teatr_Miejski_im._S%C5%82owackiego_w_Krakowie_(2).jpg",
+  "license": "CC BY-SA 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "artist": "Mkos"
+ },
+ "Corpus Christi Basilica": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B9%CE%BA%CE%AE_%CE%9A%CF%8C%CF%81%CF%80%CE%BF%CF%85%CF%82_%CE%9A%CF%81%CE%AF%CF%83%CF%84%CE%B9,_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1_7842.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "C messier"
+ },
+ "Zakrzówek": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Zalew_Zakrz%C3%B3wek_w_Krakowie,_20230910_0846_0774.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jakub Hałun"
+ },
+ "Polish Aviation Museum": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20240511_133116_Muzeum_Lotnictwa_w_Krakowie_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dwxn"
+ },
+ "Wierzynek": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Morsztynowska_tenement_house,_16_Main_Market_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put"
+ },
+ "Divine Mercy Sanctuary": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Divine_Mercy,_3_Siostry_Faustyny_street,_%C5%81agiewniki,_Krak%C3%B3w_Poland.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Igor123121"
+ },
+ "Tyniec Abbey": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20200529_Widok_ze_Ska%C5%82y_Okr%C4%85%C5%BCek_na_Opactwo_w_Ty%C5%84cu_1735_2128.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jakub Hałun"
+ },
+ "Lord's Ark Church": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Queen_of_Poland,_view_from_N,_1_Obro%C5%84c%C3%B3w_Krzy%C5%BCa_Street,_Nowa_Huta,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeremiah Z. Cockroach"
+ },
+ "Botanic Garden of the Jagiellonian University": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Botanical_garden_Krakow_(2006-05-13)_04.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Iwona Grabska"
+ },
+ "Rakowicki Cemetery": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rakowicki_Cemetery,_main_alley,Krakow,Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zygmunt Put Zetpe0202"
+ }
+}

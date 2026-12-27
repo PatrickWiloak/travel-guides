@@ -260,7 +260,8 @@
    "hours": "Mon-Fri 8:00-19:00, Sat 8:00-18:00, restaurants Mon-Sat to midnight; closed Sundays and public holidays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://mercadobolhao.pt/en/faqs/"
+   "url": "https://mercadobolhao.pt/en/faqs/",
+   "image": "File:2025 - 4 jours à Porto et… (54517559944).jpg"
   },
   {
    "name": "Carmo Church and its Hidden House",
@@ -308,7 +309,8 @@
    "address": "Jardins do Palácio de Cristal, Porto",
    "hours": "Open daily, hours unconfirmed, check before an evening visit",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:At Jardins do Palácio de Cristal (22470053233).jpg"
   },
   {
    "name": "Guimarães",
@@ -356,7 +358,8 @@
    "hours": "Mon-Fri 7:30-18:00; Sat-Sun shorter, with a long midday break",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://visitporto.travel/en-GB/poi/5cd04b4af979e000013ddc9b"
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4af979e000013ddc9b",
+   "image": "File:Porto IMG 2264 (17032951156).jpg"
   },
   {
    "name": "Soares dos Reis National Museum",
@@ -372,7 +375,8 @@
    "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays, 1 Jan, Easter Sunday, 1 May, 24 June and 25 Dec",
    "price": "€10 adult, half price ages 13-24 and 65 and over (2026 price)",
    "booking": "Not needed",
-   "url": "https://museusoaresdosreis.gov.pt/en/visit"
+   "url": "https://museusoaresdosreis.gov.pt/en/visit",
+   "image": "File:Museu Nacional de Soares dos Reis (10).JPG"
   },
   {
    "name": "Casa da Música",
@@ -468,7 +472,8 @@
    "hours": "District daily 10:00-1:00; each museum keeps its own hours (Port and Wine Experience Tue-Sun 10:00-19:00, closed 7 Jan to 3 Feb 2027)",
    "price": "Free to enter; museums €20-25 each (older price, check the site)",
    "booking": "Not needed",
-   "url": "https://www.wow.pt/en/"
+   "url": "https://www.wow.pt/en/",
+   "image": "File:Port wine.jpg"
   },
   {
    "name": "Tram Line 1 to Foz",
@@ -501,7 +506,8 @@
    "hours": "Tue-Sun 10:00-18:30 Apr-Sep, 10:00-17:30 Oct-Mar; the museum says closed Mondays, the tourist board lists it as open (unconfirmed; check before you go)",
    "price": "€5 on the museum's site, €10 on the tourist board's (check the site)",
    "booking": "Not needed",
-   "url": "https://www.mmipo.pt/en-gb/paginas/plan-your-visit"
+   "url": "https://www.mmipo.pt/en-gb/paginas/plan-your-visit",
+   "image": "File:Museu da Misericórdia do Porto (37).JPG"
   },
   {
    "name": "Gaia Cable Car",
@@ -533,7 +539,8 @@
    "hours": "Tue-Sun 10:00-17:30; closed Mondays and national holidays",
    "price": "€8 seven-day city museums ticket, €4 reduced; the tourist board lists free entry on Sundays (check the site)",
    "booking": "Not needed",
-   "url": "https://museudoporto.pt/en/estacao/casa-do-infante/"
+   "url": "https://museudoporto.pt/en/estacao/casa-do-infante/",
+   "image": "File:CasaInfante-Porto1.jpg"
   },
   {
    "name": "Portuguese Centre of Photography",
@@ -566,7 +573,8 @@
    "price": "Mains about €25-28, clams €27.50, grilled sea bass for two €50 (2026 takeaway menu)",
    "booking": "Recommended",
    "book_how": "Book a table by phone (+351 229 378 796), above all for weekend lunch. If it is full, other fish restaurants are close by.",
-   "url": "https://restaurante.ogaveto.com/"
+   "url": "https://restaurante.ogaveto.com/",
+   "image": "File:Cervejaria Ramiro (29109096678).jpg"
   },
   {
    "name": "Church of Santo Ildefonso",
@@ -933,6 +941,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

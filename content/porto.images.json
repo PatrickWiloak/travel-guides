@@ -1,1 +1,352 @@
-{}
+{
+ "Dom Luís I Bridge": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Port cellars of Vila Nova de Gaia": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_wine_barrels_(7872306736).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Yellow.Cat from Roma, Italy"
+ },
+ "Ribeira": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_July_2014-34a.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alvesgaspar"
+ },
+ "São Bento Station": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_tren_S%C3%A3o_Bento,_Oporto,_Portugal,_2012-05-09,_DD_05.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Clérigos Tower and Church": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vitoria-Igreja_e_Torre_dos_Cl%C3%A9rigos_(1)_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "António Amen"
+ },
+ "Palácio da Bolsa": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C3%A1tio_das_Na%C3%A7%C3%B5es_(Pal%C3%A1cio_da_Bolsa)_60.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Church of São Francisco": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:West_fa%C3%A7ade_of_Igreja_de_S%C3%A3o_Francisco_(Porto)_11.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Livraria Lello": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stairs_in_Livraria_Lello_49.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Porto Cathedral": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_facade_of_S%C3%A9_do_Porto_896.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Serralves": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Octagonal_fountain_in_Serralves_99.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Douro Valley": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Douro_valley_(3913265326).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Marco Varisco from Albany, New York, USA"
+ },
+ "Jardim do Morro and Serra do Pilar": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Monastery_of_Serra_do_Pilar_2026-12-13.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maciej Nux"
+ },
+ "Francesinha at Café Santiago": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Francesinha_especial_41.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Bolhão Market": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_-_4_jours_%C3%A0_Porto_et%E2%80%A6_(54517559944).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "bDom - artiste - www.bdom.info from Enghien, Belgique"
+ },
+ "Carmo Church and its Hidden House": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_Electrico_22.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Andreas Nagel, München"
+ },
+ "Six Bridges Cruise": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rabelos_en_el_r%C3%ADo_Duero,_Vila_Nova_de_Gaia,_Portugal,_2012-05-09,_DD_10.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Crystal Palace Gardens": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:At_Jardins_do_Pal%C3%A1cio_de_Cristal_(22470053233).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "cat_collector"
+ },
+ "Guimarães": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castelo_de_Guimar%C3%A3es25.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Afsalgado"
+ },
+ "Braga and Bom Jesus do Monte": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stairs_in_Bom_Jesus_from_miradouro_03.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Chapel of Souls (Capela das Almas)": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_IMG_2264_(17032951156).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Mathieu Marquer from Paris, FRANCE"
+ },
+ "Soares dos Reis National Museum": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museu_Nacional_de_Soares_dos_Reis_(10).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joseolgon"
+ },
+ "Casa da Música": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:General_views_of_Casa_da_M%C3%BAsica_66.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Church of Santa Clara": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nave_of_Igreja_de_Santa_Clara_(Porto)_23.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Majestic Café": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Majestic_Cafe_in_Porto_(54046874508).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Frank Kovalchek from USA"
+ },
+ "Avenida dos Aliados and Liberdade Square": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Oporto,_Portugal,_2012-05-09,_DD_03.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Foz do Douro and Felgueiras Lighthouse": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Felgueiras_Lighthouse_Close_Up_4.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "JotaCartas"
+ },
+ "World of Wine (WOW)": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Jon Sullivan"
+ },
+ "Tram Line 1 to Foz": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_tram_218,_Rua_das_Sobreiras.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Alain Gavillet (\"Trams aux fils\")"
+ },
+ "Misericórdia Museum and Church (MMIPO)": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museu_da_Miseric%C3%B3rdia_do_Porto_(37).JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joseolgon"
+ },
+ "Gaia Cable Car": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vila_Nova_de_Gaia,_Portugal_-_panoramio_(4).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Mister No"
+ },
+ "Portuguese Centre of Photography": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Cadeia_da_Rela%C3%A7%C3%A3o_56.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Seafood at O Gaveto, Matosinhos": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cervejaria_Ramiro_(29109096678).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Kent Wang from London, United Kingdom"
+ },
+ "Church of Santo Ildefonso": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_facade_of_the_Igreja_de_Santo_Ildefonso_47.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Bifana at Conga": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto-style_Bifana_sandwich_with_egg.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siliconred"
+ },
+ "Senhor da Pedra Chapel": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Senhordapedra.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Superbrose at English Wikipedia"
+ },
+ "Leça Tidal Pools": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Swimming_Pool_Piscinas_de_Mar%C3%A9s_Le%C3%A7a_da_Palmeira_by_%C3%81lvaro_Siza_foto_Christian_G%C3%A4nshirt.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christian Gänshirt"
+ },
+ "Casa de Chá da Boa Nova": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boa_Nova_Tea_House_Renovation.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joaomorgado"
+ },
+ "FC Porto Museum and Estádio do Dragão": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_Est%C3%A1dio_do_Drag%C3%A3o_2.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Валерий Дед"
+ },
+ "Porto Bridge Climb": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ponte_da_Arr%C3%A1bida_876.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Maria Pia Bridge": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ponte_Maria_Pia_-_Porto.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Joseolgon"
+ },
+ "Fernandine Walls": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_-_Muralhas_Fernandinas_e_funicular.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Concierge.2C"
+ },
+ "Episcopal Palace": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Pa%C3%A7o_Episcopal_do_Porto_914.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kent Wang"
+ },
+ "Porto Tram Museum": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tram8_atPortoTramMuseum.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Roundtheworld"
+ },
+ "Castelo do Queijo": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Castelo_do_Queijo_(4).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joseolgon"
+ },
+ "Batalha Square": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Portogallo_2007_(1516931833).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "ho visto nina volare from Italy"
+ },
+ "Festa de São João": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Festa_de_Sao_Joao_(Porto).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Hugo Cadavez from Portugal"
+ },
+ "Aveiro": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AveiroCanal2.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "endless autumn"
+ },
+ "516 Arouca Bridge": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arouca_bridge_-2_(51232525757).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Luis Ascenso from Lisbon, Portugal"
+ },
+ "Agramonte Cemetery": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jazigo_do_Conde_da_Trindade.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Joduva"
+ },
+ "Casa do Infante": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CasaInfante-Porto1.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Hugo Cadavez from Maia, Portugal"
+ }
+}

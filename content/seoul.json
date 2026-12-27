@@ -44,7 +44,8 @@
    "hours": "Wed-Mon 9:00-18:00 Mar-May and Sep-Oct, 9:00-18:30 Jun-Aug, 9:00-17:00 Nov-Feb; last entry 1 h before closing; closed Tuesdays (if Tuesday is a public holiday, closed the next working day instead)",
    "price": "KRW 3,000 adult (2026 price; an increase is under review with no date set); free in hanbok",
    "booking": "Not needed",
-   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do"
+   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "image": "File:Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg"
   },
   {
    "name": "Changdeokgung Palace and the Secret Garden",
@@ -61,7 +62,8 @@
    "price": "KRW 3,000 palace plus KRW 5,000 Secret Garden, adult (2026 price; an increase is under review)",
    "booking": "Recommended",
    "book_how": "Each garden tour takes 100 people: 50 places are booked online and 50 are sold at the palace on the day. If online places are gone, be at the ticket office when it opens.",
-   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do"
+   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "image": "File:Changdeokgung-Injeongjeon.jpg"
   },
   {
    "name": "DMZ Day Trip",
@@ -126,7 +128,8 @@
    "hours": "Food alley about 9:00-23:00 daily, varies by stall; other shops closed Sundays",
    "price": "Free to enter; bindaetteok about KRW 5,000",
    "booking": "Not needed",
-   "url": "http://www.kwangjangmarket.co.kr/en/"
+   "url": "http://www.kwangjangmarket.co.kr/en/",
+   "image": "File:Dongdaemun Shopping Complex, Seoul 3.jpg"
   },
   {
    "name": "War Memorial of Korea",
@@ -159,7 +162,8 @@
    "price": "KRW 1,000 adult (2026 price; an increase is under review)",
    "booking": "Recommended",
    "book_how": "Weekday entry is with a guided tour at a set time, so check the English times before you go. If they don't suit you, come on a Saturday or Sunday.",
-   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do"
+   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "image": "File:Korean Royal Ancestral Ritual Music-Jongmyo Jeryeak-01.jpg"
   },
   {
    "name": "Myeongdong",
@@ -174,7 +178,8 @@
    "address": "Myeongdong Station, Jung-gu, Seoul",
    "hours": "Always open (shops keep their own hours)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Myeongdong 2012-05-03.jpg"
   },
   {
    "name": "Insadong",
@@ -235,7 +240,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://seoulcitywall.seoul.go.kr/en/index.do"
+   "url": "https://seoulcitywall.seoul.go.kr/en/index.do",
+   "image": "File:서울 한양도성(서울 漢陽都城, Fortress Wall of Seoul) 2011년 11월 대한민국 서울특별시 명소 (Seoul best attractions) 사본 -낙산야경1-1.jpg"
   },
   {
    "name": "Grilled Pork Belly at Geumdwaeji Sikdang",
@@ -251,7 +257,8 @@
    "hours": "Daily 11:30-23:00 (unconfirmed; check before you go)",
    "price": "About KRW 19,000 for 150 g of pork (check the site)",
    "booking": "Not needed",
-   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/geumdwaeji-sikdang"
+   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/geumdwaeji-sikdang",
+   "image": "File:Korean barbeque-Samgyeopsal-05.jpg"
   },
   {
    "name": "Dongdaemun Design Plaza",
@@ -283,7 +290,8 @@
    "hours": "Trails about 4:00-17:00 Mar-Nov, 4:00-16:00 Dec-Feb (check the site); some close in rotation to recover or in bad weather",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://english.visitseoul.net/nature/BukhansanNationalPark/ENP000369"
+   "url": "https://english.visitseoul.net/nature/BukhansanNationalPark/ENP000369",
+   "image": "File:Bukhansan landscape and azalia.jpg"
   },
   {
    "name": "Hwaseong Fortress, Suwon",
@@ -315,7 +323,8 @@
    "hours": "Tue-Sun 9:00-21:00, last entry 20:00; closed Mondays",
    "price": "KRW 1,000 adult (2026 price; an increase is under review)",
    "booking": "Not needed",
-   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do"
+   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "image": "File:Deoksugung Palace 20240409 045.jpg"
   },
   {
    "name": "Seodaemun Prison History Hall",
@@ -345,7 +354,8 @@
    "address": "Ikseon-dong, Jongno-gu, Seoul",
    "hours": "Always open (shops keep their own hours)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ikseon-dong 익선동 October 1 2020 1.jpg"
   },
   {
    "name": "Seoul Sky at Lotte World Tower",
@@ -361,7 +371,8 @@
    "hours": "Sun-Thu 10:30-22:00, Fri-Sat 10:30-23:00, last entry 1 h before closing",
    "price": "KRW 31,000-33,000 adult (official pages differ)",
    "booking": "Not needed",
-   "url": "https://seoulsky.lotteworld.com/price/info/ticket"
+   "url": "https://seoulsky.lotteworld.com/price/info/ticket",
+   "image": "File:Lotte World Tower (22074455581).jpg"
   },
   {
    "name": "Hongdae",
@@ -391,7 +402,8 @@
    "address": "5 Jahamun-ro 5-gil, Jongno-gu, Seoul",
    "hours": "Daily 10:00-22:00, last order 21:00 (unconfirmed; check before you go)",
    "price": "About KRW 18,000-22,000 for the basic soup (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Samgyetang in Korea.jpg"
   },
   {
    "name": "Jogyesa Temple",
@@ -422,7 +434,8 @@
    "address": "Gwanghwamun Square, Sejong-daero, Jongno-gu, Seoul",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:광화문 이순신 동상 2011년 11월 대한민국 서울특별시 명소 (Seoul best attractions) 사본 -1S6O5492.jpg"
   },
   {
    "name": "Leeum Museum of Art",
@@ -455,7 +468,8 @@
    "hours": "Unconfirmed, check the site; hours vary with services (unconfirmed; check before you go)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "http://www.bongeunsa.org/"
+   "url": "http://www.bongeunsa.org/",
+   "image": "File:Korea-Seoul-Bongeunsa-04.jpg"
   },
   {
    "name": "Seongsu-dong",
@@ -502,7 +516,8 @@
    "hours": "Daily, first ferry 8:00, last 21:00 (2026 timetable); later ferries in summer and autumn",
    "price": "KRW 19,000 adult with return ferry (2026 price)",
    "booking": "Not needed",
-   "url": "https://namisum-en.imweb.me/163"
+   "url": "https://namisum-en.imweb.me/163",
+   "image": "File:Nami Island South Korea Travel Photography (253436459).jpeg"
   },
   {
    "name": "National Folk Museum of Korea",
@@ -550,7 +565,8 @@
    "hours": "Mon-Sat, hours vary by shop, some stalls open overnight; closed Sundays",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://english.visitseoul.net/attractions/Namdaemun-Market/ENP000085"
+   "url": "https://english.visitseoul.net/attractions/Namdaemun-Market/ENP000085",
+   "image": "File:Namdaemun shopping street.jpg"
   },
   {
    "name": "Changgyeonggung Palace",
@@ -566,7 +582,8 @@
    "hours": "Tue-Sun 9:00-21:00, last entry 20:00; closed Mondays (if Monday is a public holiday, closed the day after)",
    "price": "KRW 1,000 adult (2026 price; an increase is under review)",
    "booking": "Not needed",
-   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do"
+   "url": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "image": "File:Changgyeonggung, salle du trône 2.jpg"
   },
   {
    "name": "Noryangjin Fish Market",
@@ -613,7 +630,8 @@
    "hours": "Sun-Tue, Thu and Fri 10:00-18:00, Wed and Sat 10:00-21:00; closed 1 Jan, Lunar New Year and Chuseok",
    "price": "Varies by exhibition; combined pass KRW 5,000; free Wed and Sat 18:00-21:00",
    "booking": "Not needed",
-   "url": "https://www.mmca.go.kr/eng/visitingInfo/seoulInfo.do"
+   "url": "https://www.mmca.go.kr/eng/visitingInfo/seoulInfo.do",
+   "image": "File:National Museum of Modern and Contemporary Art, Seoul.jpg"
   },
   {
    "name": "Knife-Cut Noodles at Myeongdong Kyoja",
@@ -629,7 +647,8 @@
    "hours": "Daily 10:30-21:00 (unconfirmed; check before you go)",
    "price": "About KRW 11,000 for kalguksu (check the site)",
    "booking": "Not needed",
-   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja"
+   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja",
+   "image": "File:Korean.noodles-Kalguksu-Jjolmeyon.jpg"
   },
   {
    "name": "Yeouido Hangang Park",
@@ -660,7 +679,8 @@
    "hours": "Tue-Sun 6:00-21:00 Mar-Oct, 6:00-17:30 Nov-Jan, 6:00-18:00 Feb, last entry 1 h before closing; closed Mondays",
    "price": "KRW 1,000 adult (an increase is under review)",
    "booking": "Not needed",
-   "url": "https://english.visitseoul.net/attractions/Seonjeongneung-Tomb/ENP001414"
+   "url": "https://english.visitseoul.net/attractions/Seonjeongneung-Tomb/ENP001414",
+   "image": "File:Korea-Seoul-Royal Tombs 0411-07 King Seongjong.JPG"
   },
   {
    "name": "Sungnyemun Gate",
@@ -736,7 +756,8 @@
    "hours": "Tue-Sun 11:30-21:00; closed Mondays (unconfirmed; check before you go)",
    "price": "About KRW 16,000 for cold noodles (check the site)",
    "booking": "Not needed",
-   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak"
+   "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak",
+   "image": "File:Cold Noodles at Famous Okryu Restaurant (10108835864).jpg"
   },
   {
    "name": "Namhansanseong Fortress",
@@ -751,7 +772,8 @@
    "address": "Namhansanseong Emergency Palace, Gwangju-si, Gyeonggi-do",
    "hours": "Walls always open; palace about 10:00-18:00 Apr-Oct, 10:00-17:00 Nov-Mar, closed Mondays (unconfirmed; check before you go)",
    "price": "Walls free; palace about KRW 2,000 adult (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:남한산성 북문 (2).jpg"
   },
   {
    "name": "Myeongdong Cathedral",
@@ -799,7 +821,8 @@
    "hours": "Daily from 10:00, usually to 21:00; hours change by season, check the site (unconfirmed; check before you go)",
    "price": "About KRW 67,000 adult 1-day pass, KRW 55,000 from 16:00 (2026 prices, check the site)",
    "booking": "Not needed",
-   "url": "http://www.lotteworld.com/"
+   "url": "http://www.lotteworld.com/",
+   "image": "File:Khitai7.jpg"
   },
   {
    "name": "Olympic Park",

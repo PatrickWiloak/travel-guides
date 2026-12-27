@@ -1,1 +1,352 @@
-{}
+{
+ "Pompeii": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_31.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Norbert Nagel"
+ },
+ "National Archaeological Museum": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown authorUnknown author"
+ },
+ "Walk Spaccanapoli": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_spaccanapoli.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Velvet"
+ },
+ "Herculaneum": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Herculano,_Italia,_2023-03-27,_DD_135-138_PAN.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "L'Antica Pizzeria da Michele": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bex Walton from London, England"
+ },
+ "Santa Chiara and its Majolica Cloister": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_-_Santa_Chiara_-_Cloitre_-_Vue_g%C3%A9n%C3%A9rale.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jean-Christophe BENOIST"
+ },
+ "Mount Vesuvius": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Il_cratere_del_Vulcano_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "pietro scerrato"
+ },
+ "Naples Cathedral": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_Cathedral_-_Duomo_di_Napoli,_Fa%C3%A7ade_(5315-Pan).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marco Ober"
+ },
+ "Certosa di San Martino": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:VedutaCertosa.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Baku"
+ },
+ "Napoli Sotterranea": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Napoli_Sotterranea_1.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Photo2023"
+ },
+ "Piazza del Plebiscito": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:P.Plebiscito_Napoli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Baku"
+ },
+ "Capodimonte Museum": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ReggiaCapodimonte.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "IlSistemone"
+ },
+ "Pio Monte della Misericordia": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Sette_opere_di_Misericordia.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Caravaggio"
+ },
+ "Castel Sant'Elmo": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castel_Sant_Elmo_Napoli_lato_ingresso.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Wolfgang Moroder"
+ },
+ "Capri": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Habour_of_Capri.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "JonathanHeu"
+ },
+ "Royal Palace of Naples": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Napoli_2019_-Royal_Palace_-_San_Francesco_di_Paola-_by-RaBoe_074.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "© Ra Boe / Wikipedia"
+ },
+ "Catacombs of San Gennaro": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Catacombe_di_San_Gennaro_021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dominik Matus"
+ },
+ "Quartieri Spagnoli": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:QuartieriSpagnoliNaples.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "IlSistemone"
+ },
+ "Castel Nuovo": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castel_Nuovo_Napoli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Scott Stensland"
+ },
+ "Via San Gregorio Armeno": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_via_dei_pastori_-_particolare_di_un_banco-_Napoli.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Raffaella from Napoli."
+ },
+ "Gesù Nuovo": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Facciata_della_chiesa_del_Ges%C3%B9_Nuovo_(Napoli)_-_BW_2013-05-16.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Berthold Werner"
+ },
+ "Seafront walk to Mergellina": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Via_CaraccioloNa.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Baku"
+ },
+ "Teatro di San Carlo": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Teatro_de_San_Carlos,_N%C3%A1poles,_Italia,_2023-03-25,_DD_184-186_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Procida": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Procida2.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Jamiethearcher at English Wikipedia"
+ },
+ "San Lorenzo Maggiore": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_-_San_Lorenzo_Maggiore_-_Nef.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jean-Christophe BENOIST"
+ },
+ "Galleria Umberto I": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Galleria_Umberto_I._Naples,_Campania,_Italy,_South_Europe.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mstyslav Chernov"
+ },
+ "Castel dell'Ovo": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castel_dell%27_Ovo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PaestumPaestum"
+ },
+ "Sfogliatella at Attanasio": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sfogliatelle_ricce_e_frolle.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Saggittarius A"
+ },
+ "Amalfi Coast": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amalfi_Coast,_Italy_from_a_tour_boat.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Peter K Burian"
+ },
+ "Toledo Metro Station": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toledo_(Metropolitana_di_Napoli_L1).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Zaiar95"
+ },
+ "Gran Caffè Gambrinus": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Il_Bar_Gambrinus.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Armando Mancini"
+ },
+ "Fontanelle Cemetery": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cimitero_delle_Fontanelle_-_DM_-_013.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dominik Matus"
+ },
+ "Rione Sanità": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rione_Sanit%C3%A0_(Naples).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexandre"
+ },
+ "Royal Palace of Caserta": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Campania_Caserta2_tango7174.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tango7174"
+ },
+ "Gallerie d'Italia": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Martyrdom_of_Saint_Ursula.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Caravaggio"
+ },
+ "Bourbon Tunnel": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galleria_borbonica_-_War_refuge_(Naples).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Associazione Culturale Borbonica Sotterranea"
+ },
+ "San Domenico Maggiore": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ChiesaSanDomenicoMaggiore.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "IlSistemone"
+ },
+ "Via dei Tribunali": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_San_Gaetano.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Inviaggiocommons"
+ },
+ "Sant'Anna dei Lombardi": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_altar_-_Sant%27Anna_dei_Lombardi_-_Naples_-_Italy_2015.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "José Luiz"
+ },
+ "Flavian Amphitheater, Pozzuoli": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amfiteatr_Flawiuszy_w_Pozzuoli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wojtek-Rajpold"
+ },
+ "Posillipo": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_Elisa_Napoli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Baku"
+ },
+ "Vomero": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vomero.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Inviaggiocommons"
+ },
+ "Antica Pizzeria Port'Alba": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pizzeria_Port_Alba.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Alexandra Hamer"
+ },
+ "Madre": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_Madre_cour_int.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Velvet"
+ },
+ "Via Toledo": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Via_Toledo_in_Napoli.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Inviaggiocommons"
+ },
+ "Piazza Bellini": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Panoramica_su_Piazza_Bellini.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Armando Mancini"
+ },
+ "Villa Pignatelli": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_Pignatelli_and_its_garden,_Naples.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "jzpresto"
+ },
+ "Botanical Garden": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orto_bot_Napoli_cryptogams.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Cymbella"
+ },
+ "Porta Capuana": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Porta_Capuana_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "August Dominus"
+ },
+ "Cappella Sansevero": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_san_severo.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Velvet"
+ }
+}

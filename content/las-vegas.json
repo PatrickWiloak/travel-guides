@@ -44,7 +44,8 @@
    "hours": "Fountains typically from mid-afternoon on weekdays and about noon on weekends, every 30 min, then every 15 min 20:00-24:00. Conservatory open 24 hours, except about a week between displays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://bellagio.com"
+   "url": "https://bellagio.com",
+   "image": "File:Bellagio Fountains at night.jpg"
   },
   {
    "name": "Las Vegas Strip",
@@ -109,7 +110,8 @@
    "price": "$20 per car, plus a small reservation fee (2026 price)",
    "booking": "Required",
    "book_how": "From 1 October to 31 May you need a timed entry reservation to drive in between 08:00 and 17:00, sold on Recreation.gov. Annual pass holders need one too. If it is sold out, enter before 08:00.",
-   "url": "https://www.recreation.gov/timed-entry/10075177"
+   "url": "https://www.recreation.gov/timed-entry/10075177",
+   "image": "File:A hiker at Red Rock Canyon.jpg"
   },
   {
    "name": "Hoover Dam",
@@ -142,7 +144,8 @@
    "price": "From about $125 (check the site)",
    "booking": "Recommended",
    "book_how": "Tickets for 2027 went on sale in September 2026, and prices move with date and seat. If a weekend is full, look at the late show on Wednesday or Thursday.",
-   "url": "https://www.cirquedusoleil.com/usa/las-vegas/o/buy-tickets"
+   "url": "https://www.cirquedusoleil.com/usa/las-vegas/o/buy-tickets",
+   "image": "File:Bellagio Casino and Hotel at Night.jpg"
   },
   {
    "name": "Neon Museum",
@@ -159,7 +162,8 @@
    "price": "2027 tickets from $21; evening admission was $35 in 2026",
    "booking": "Recommended",
    "book_how": "Tickets are for a set date and time, and a processing fee is added. If evenings are full, a late afternoon slot still shows you the whole yard.",
-   "url": "https://neonmuseum.org/tickets-and-experiences"
+   "url": "https://neonmuseum.org/tickets-and-experiences",
+   "image": "File:Neon Museum - Boneyard Park.jpg"
   },
   {
    "name": "Mob Museum",
@@ -191,7 +195,8 @@
    "hours": "Daily sunrise to sunset, visitor center 09:00-16:00; closed 1-14 December each year",
    "price": "$15 per car from outside Nevada, $10 with Nevada plates (2026 price)",
    "booking": "Not needed",
-   "url": "https://parks.nv.gov/parks/valley-of-fire"
+   "url": "https://parks.nv.gov/parks/valley-of-fire",
+   "image": "File:Rock Formations in the Valley of Fire.jpg"
   },
   {
    "name": "The Venetian and its Canals",
@@ -207,7 +212,8 @@
    "hours": "Resort open 24 hours; indoor gondola rides daily 10:00-23:00. Outdoor rides may be stopped for the season",
    "price": "Free to walk around; gondola $39 per person shared, $156 private",
    "booking": "Not needed",
-   "url": "https://www.venetianlasvegas.com/resort/attractions/gondola-rides.html"
+   "url": "https://www.venetianlasvegas.com/resort/attractions/gondola-rides.html",
+   "image": "File:Las Vegas-5603 (The Venetian).jpg"
   },
   {
    "name": "High Roller",
@@ -273,7 +279,8 @@
    "price": "$99 all-access pass including the Skywalk; $59 sunset pass after 15:00 (2026 price)",
    "booking": "Recommended",
    "book_how": "Every visitor needs a pass, and the price can change with the date. Buying ahead fixes your day, but Skywalk waits still depend on how busy it is.",
-   "url": "https://grandcanyonwest.com/plan-your-visit/"
+   "url": "https://grandcanyonwest.com/plan-your-visit/",
+   "image": "File:Skywalk, Arizona, USA (9536805526).jpg"
   },
   {
    "name": "Welcome to Fabulous Las Vegas Sign",
@@ -319,7 +326,8 @@
    "address": "The Arts Factory, 107 East Charleston Boulevard, Las Vegas, NV",
    "hours": "Always open; shops and galleries keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:18b Arts District sign (2015).jpg"
   },
   {
    "name": "Atomic Museum",
@@ -335,7 +343,8 @@
    "hours": "Daily 09:00-17:00, last admission 16:15",
    "price": "$29 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://atomicmuseum.vegas/visit/plan-your-visit/tickets-and-hours"
+   "url": "https://atomicmuseum.vegas/visit/plan-your-visit/tickets-and-hours",
+   "image": "File:AtomicTestingMuseumB53nuclearbomb.jpg"
   },
   {
    "name": "SkyPod at the Strat",
@@ -383,7 +392,8 @@
    "hours": "Daily about 10:00-21:00, later on Fri-Sat; listings differ, so check first",
    "price": "Free entry; most games cost 25 cents to $1",
    "booking": "Not needed",
-   "url": "https://travelnevada.com/museums/pinball-hall-of-fame/"
+   "url": "https://travelnevada.com/museums/pinball-hall-of-fame/",
+   "image": "File:20080405-Vegas004-PinballHOF02.jpg"
   },
   {
    "name": "KÀ by Cirque du Soleil",
@@ -416,7 +426,8 @@
    "hours": "Mon-Wed 07:00-02:00, last seating 01:15; open 24 hours Thu-Sun",
    "price": "Breakfast plates about $26 (2024 menu)",
    "booking": "Not needed",
-   "url": "https://www.peppermilllasvegas.com/menus"
+   "url": "https://www.peppermilllasvegas.com/menus",
+   "image": "File:Fireside Lounge in Las Vegas (2019).jpg"
   },
   {
    "name": "Lotus of Siam",
@@ -433,7 +444,8 @@
    "price": "$30 and under per person (OpenTable price band)",
    "booking": "Recommended",
    "book_how": "Reserve a table through the restaurant's own site; large groups fill in a separate form. If dinner is full, try lunch, as it stays open all day.",
-   "url": "https://www.lotusofsiamlv.com/"
+   "url": "https://www.lotusofsiamlv.com/",
+   "image": "File:JOH 5231 - Lotus of Siam.jpg"
   },
   {
    "name": "Flamingo Wildlife Habitat",
@@ -449,7 +461,8 @@
    "hours": "Daily 07:00-20:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/"
+   "url": "https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/",
+   "image": "File:Chilean flamingo - Rene Cortin 2.jpg"
   },
   {
    "name": "Hoover Dam Bridge Walkway",
@@ -481,7 +494,8 @@
    "price": "From about $123 with fees (check the site)",
    "booking": "Recommended",
    "book_how": "The tent seats only 750, so weekend shows go first. Check the age limit before you buy: the show's own site says 21 and over, some sellers say 18.",
-   "url": "https://spiegelworld.com/absinthe"
+   "url": "https://spiegelworld.com/absinthe",
+   "image": "File:Caesars Palace and fountains, Las Vegas - April 2026.jpg"
   },
   {
    "name": "Big Apple Coaster",
@@ -530,7 +544,8 @@
    "price": "Main courses about $40-55 (undated guide price; likely higher now)",
    "booking": "Recommended",
    "book_how": "Reserve only through the restaurant's page or OpenTable, as tables are hard to get. If nothing shows, try an early or very late seating midweek.",
-   "url": "https://goldensteer.com/pages/las-vegas"
+   "url": "https://goldensteer.com/pages/las-vegas",
+   "image": "File:A picture of peach.jpg"
   },
   {
    "name": "Lake Mead",
@@ -546,7 +561,8 @@
    "hours": "Open 24 hours daily; visitor center 09:00-16:30",
    "price": "$25 per car for 1-7 days, cards only (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.nps.gov/lake/planyourvisit/basicinfo.htm"
+   "url": "https://www.nps.gov/lake/planyourvisit/basicinfo.htm",
+   "image": "File:At-lake-mead-recreation-area-nevada 25674523003 o.jpg"
   },
   {
    "name": "Seven Magic Mountains",
@@ -562,7 +578,8 @@
    "hours": "Always open; the current run is due to end 31 May 2027",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://sevenmagicmountains.com/"
+   "url": "https://sevenmagicmountains.com/",
+   "image": "File:A rolling dirt and sand road leading to Jean Lake.jpg"
   },
   {
    "name": "Atomic Liquors",
@@ -593,7 +610,8 @@
    "address": "Chinatown Plaza, Spring Mountain Road, Las Vegas, NV",
    "hours": "Always open; restaurants and shops keep their own hours",
    "price": "Free to walk around; meals extra",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:LVChinatownPaifang.jpg"
   },
   {
    "name": "Wynn",
@@ -706,7 +724,8 @@
    "hours": "Casino open 24 hours",
    "price": "Free to walk in",
    "booking": "Not needed",
-   "url": "http://www.elcortezhotelcasino.com/"
+   "url": "http://www.elcortezhotelcasino.com/",
+   "image": "File:El Cortez (Las Vegas, Nevada).jpg"
   },
   {
    "name": "Golden Gate Casino",
@@ -835,7 +854,8 @@
    "hours": "Daily 11:00-23:00 in the holidays; shorter on winter weekdays, check the site (unconfirmed; check before you go)",
    "price": "All-day pass about $60, junior about $30 (check the site)",
    "booking": "Not needed",
-   "url": "https://www.circuscircus.com/attractions/adventuredome/"
+   "url": "https://www.circuscircus.com/attractions/adventuredome/",
+   "image": "File:Canyon Blaster.JPG"
   }
  ],
  "plans": [

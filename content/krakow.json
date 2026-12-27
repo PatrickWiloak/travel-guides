@@ -121,7 +121,7 @@
    "tip": "Start on Szeroka Street, where the Old Synagogue (number 20) and the Remuh Synagogue (number 12) stand. The Jewish Culture Festival fills the district around the end of June.",
    "wiki": "Kazimierz",
    "closed_mon": false,
-   "image": "File:Szeroka street, Kazimierz, Krakow, Poland.jpg",
+   "image": "File:City Hall of the former City of Kazimierz, 1 Wolnica square, Kazimierz, Kraków, Poland.jpg",
    "address": "ulica Szeroka, Kraków",
    "hours": "Always open",
    "price": "Free",
@@ -174,7 +174,8 @@
    "address": "Cloth Hall, Rynek Główny, Kraków",
    "hours": "Passage open daily; stall hours unconfirmed",
    "price": "Free to walk through",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Cloth Hall (Sukiennice) interior, 3 Main Market Square, Kraków, Poland.jpg"
   },
   {
    "name": "Czartoryski Museum",
@@ -270,7 +271,8 @@
    "hours": "Museum Tue-Fri 13:30-16:00, Sat 10:00-15:00, last entry 30 minutes earlier; closed Sundays and Mondays; courtyard daily 9:00-18:00",
    "price": "PLN 17 adults, PLN 10 reduced; guided tour PLN 26, PLN 14 reduced; free on Wednesdays; courtyard free",
    "booking": "Not needed",
-   "url": "https://maius.uj.edu.pl/en_GB/godziny-otwarcia"
+   "url": "https://maius.uj.edu.pl/en_GB/godziny-otwarcia",
+   "image": "File:Jagiellonian University Collegium Maius, courtyard E, 15 Jagiellońska Street, Old Town, Kraków, Poland.jpg"
   },
   {
    "name": "Kraków Barbican",
@@ -318,7 +320,8 @@
    "hours": "Visits Mon-Sat 10:00-16:00, Sun and holidays 13:15-16:00; no visits during services",
    "price": "No entry fee found",
    "booking": "Not needed",
-   "url": "https://franciszkanska.pl/godziny-otwarcia/"
+   "url": "https://franciszkanska.pl/godziny-otwarcia/",
+   "image": "File:Church of St. Francis of Assisi, Our Lady of Sorrows Chapel, 2 Franciszkańska Street, Old Town, Kraków, Poland.jpg"
   },
   {
    "name": "Eagle Pharmacy and Ghetto Heroes Square",
@@ -350,7 +353,8 @@
    "hours": "Mon 10:00-15:00, Tue-Sun 9:00-17:00, last entry 30 minutes before closing",
    "price": "PLN 22 adults, PLN 16 reduced, PLN 44 family; Museum of Krakow prices change on 1 Mar 2027",
    "booking": "Not needed",
-   "url": "https://muzeumkrakowa.pl/en/branches/old-synagogue"
+   "url": "https://muzeumkrakowa.pl/en/branches/old-synagogue",
+   "image": "File:Krakow KazimierzWall G24.jpg"
   },
   {
    "name": "St. Florian's Gate",
@@ -523,7 +527,8 @@
    "hours": "Daily 9:00-20:00 by one guide; unconfirmed, check on site",
    "price": "About PLN 25 for a full meal (check on site)",
    "booking": "Not needed",
-   "url": "https://www.inyourpocket.com/poland/krakow/venues/pod-temida-milk-bar"
+   "url": "https://www.inyourpocket.com/poland/krakow/venues/pod-temida-milk-bar",
+   "image": "File:Polish milk bar 04.jpg"
   },
   {
    "name": "National Museum, Main Building",
@@ -620,7 +625,8 @@
    "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays",
    "price": "PLN 30 adults, PLN 20 reduced; free on Tuesdays",
    "booking": "Not needed",
-   "url": "https://manggha.pl/en/access-admission"
+   "url": "https://manggha.pl/en/access-admission",
+   "image": "File:Manggha Centre Cracow 1.jpg"
   },
   {
    "name": "KL Plaszow Memorial Site",
@@ -632,7 +638,7 @@
    "tip": "Follow the outdoor exhibition, which takes about an hour, and treat the grass as a burial ground. There is no lighting, so finish before dusk.",
    "wiki": "Kraków-Płaszów concentration camp",
    "closed_mon": false,
-   "image": "File:Monument to the Victims of German Fascism (1964 by arch. Witold Cęckiewicz), Kamienskiego street, Kraków, Poland.jpg",
+   "image": "File:Dawny obóz koncentracyjny Płaszów 2019a.jpg",
    "address": "Jerozolimska 3, Kraków",
    "hours": "Always open; not lit at night",
    "price": "Free",
@@ -653,7 +659,8 @@
    "hours": "Crypt daily 10:00-17:00; closed during Mass",
    "price": "Church free; crypt by donation; guided tour PLN 30",
    "booking": "Not needed",
-   "url": "https://skalka.paulini.pl/dla-turystow/"
+   "url": "https://skalka.paulini.pl/dla-turystow/",
+   "image": "File:Kościół na Skłace od strony Wisły 2019.jpg"
   },
   {
    "name": "Jama Michalika",
@@ -686,7 +693,8 @@
    "price": "Guided tour PLN 30 adults, PLN 25 reduced; performance prices vary",
    "booking": "Recommended",
    "book_how": "Pick a tour date in the theater's online ticket system. Group tours in other languages are arranged with the ticket office.",
-   "url": "https://teatrwkrakowie.pl/zwiedzanie-z-przewodnikiem"
+   "url": "https://teatrwkrakowie.pl/zwiedzanie-z-przewodnikiem",
+   "image": "File:Teatr Miejski im. Słowackiego w Krakowie (2).jpg"
   },
   {
    "name": "Corpus Christi Basilica",
@@ -799,7 +807,8 @@
    "hours": "Open around daily services; visiting hours unconfirmed",
    "price": "No entry fee found; unconfirmed",
    "booking": "Not needed",
-   "url": "https://arkapana.pl/"
+   "url": "https://arkapana.pl/",
+   "image": "File:Church of Our Lady Queen of Poland, view from N, 1 Obrońców Krzyża Street, Nowa Huta, Kraków, Poland.jpg"
   },
   {
    "name": "Botanic Garden of the Jagiellonian University",
@@ -927,6 +936,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }
