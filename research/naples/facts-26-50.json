@@ -1,0 +1,268 @@
+[
+ {
+  "n": 26,
+  "name": "San Lorenzo Maggiore",
+  "address": "Piazza San Gaetano, Via dei Tribunali, Naples",
+  "hours": "Daily 9:30-17:30 (one listing gives 13:30 on Sundays)",
+  "price": "About €9 adult, €7 reduced for the excavations and museum (check the site)",
+  "booking": "Not needed",
+  "url": "https://cultura.gov.it/luogo/complesso-monumentale-di-s-lorenzo-maggiore",
+  "source": "https://cultura.gov.it/luogo/complesso-monumentale-di-s-lorenzo-maggiore ; https://www.napolike.it/point/chiesa-di-san-lorenzo-maggiore-napoli ; https://www.museionline.info/musei/museo-dell-opera-di-san-lorenzo-maggiore",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Galleria Umberto I",
+  "address": "Via San Carlo, opposite the Teatro di San Carlo, Naples",
+  "hours": "Open passage; shops and cafes keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Galleria_Umberto_I",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Castel dell'Ovo",
+  "address": "Via Partenope, Naples",
+  "hours": "Outside always open. Inside only on dates announced by the city; no regular hours are published, so check the city's page",
+  "price": "Free",
+  "booking": "Recommended",
+  "book_how": "The city's free tours are booked online in timed slots, and places are limited. Look for the next dates on its website before you go.",
+  "url": "https://www.comune.napoli.it/novita/castel-dellovo-riapre-alla-citta/",
+  "source": "https://www.comune.napoli.it/vivere-il-comune/eventi/ovum-lesperienza-immersiva-nel-cuore-piu-antico-di-napoli/ ; https://www.comune.napoli.it/novita/castel-dellovo-riapre-alla-citta/",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Sfogliatella at Attanasio",
+  "address": "Vico Ferrovia 1, 80142 Naples",
+  "hours": "Tue-Sun 6:30-19:30; closed Mondays",
+  "price": "About €1.50 to €2.50 a pastry (check in the shop)",
+  "booking": "Not needed",
+  "source": "https://www.dissapore.com/locali/sfogliatelle-calde-attanasio-a-napoli-recensione/ ; https://doeatbetterexperience.com/it/blog/sfogliatella-baba-napoli-guida/ ; https://flawless.life/en/italy/naples/pasticceria-attanasio-naples-bakery/",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Amalfi Coast",
+  "address": "Sorrento railway station, Sorrento (NA), for the SITA bus",
+  "hours": "Buses daily; timetables change with the season, so check before you go",
+  "price": "About €12 for a 24-hour bus pass, plus about €4.60 each way for the train to Sorrento (check the sites)",
+  "booking": "Not needed",
+  "url": "https://www.positano.com/en/bus-schedule",
+  "source": "https://www.positano.com/it/orari-autobus ; https://simplyamalficoast.it/?p=6840 ; https://brikette-website.pages.dev/en/help/transport-on-a-budget-amalfi-coast",
+  "confidence": "low"
+ },
+ {
+  "n": 31,
+  "name": "Toledo Metro Station",
+  "address": "Via Toledo at Via Armando Diaz, Naples",
+  "hours": "Daily during Line 1 service; check anm.it for the first and last trains",
+  "price": "About €1.30 for a single ride, €4.50 for a day ticket (check for changes)",
+  "booking": "Not needed",
+  "url": "https://www.anm.it/s/biglietti-e-abbonamenti?language=en_US",
+  "source": "https://www2.anm.it/index.php?Itemid=320&id=1344&option=com_content&task=view ; https://www.anm.it/s/biglietti-e-abbonamenti?language=en_US ; https://en.wikipedia.org/wiki/Toledo_station_(Naples)",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Gran Caffè Gambrinus",
+  "address": "Via Chiaia 1, 80132 Naples",
+  "hours": "Daily 7:00-23:00",
+  "price": "Espresso €5 on the cafe's menu; about €1.20 standing at the bar (2026 price)",
+  "booking": "Not needed",
+  "url": "https://menu.grancaffegambrinus.com/en/",
+  "source": "https://menu.grancaffegambrinus.com/en/ ; https://www.napolike.it/caffe-storici-napoli-tradizione",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Fontanelle Cemetery",
+  "address": "Via Fontanelle, Rione Sanità, Naples",
+  "hours": "Thu-Tue 10:00-18:00, last entry 17:15; closed Wednesdays and 25 December",
+  "price": "From €6 with audio guide, from €8 with a guided tour in Italian",
+  "booking": "Required",
+  "book_how": "Booking is always compulsory, through the cemetery's own site. If your day is full, the Catacombs of San Gennaro are in the same part of town.",
+  "url": "https://cimiterodellefontanelle.it/en/plan-your-visit/",
+  "source": "https://cimiterodellefontanelle.it/en/plan-your-visit/ ; https://www.comune.napoli.it/vivere-il-comune/luoghi/cimitero-delle-fontanelle/",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Rione Sanità",
+  "address": "Piazza Sanità, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Rione_Sanità",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Royal Palace of Caserta",
+  "address": "Viale Douhet, 81100 Caserta",
+  "hours": "Wed-Mon; hours change every month, so check the calendar (in December the park is open 8:30-15:30); closed Tuesdays",
+  "price": "€25 adult for the apartments, park and English Garden, €12 park and garden only (from 1 January 2027)",
+  "booking": "Not needed",
+  "url": "https://reggiadicaserta.cultura.gov.it/en/tickets/",
+  "source": "https://reggiadicaserta.cultura.gov.it/novita-in-arrivo-per-i-biglietti-e-reggiacard2027/ ; https://reggiadicaserta.cultura.gov.it/en/opening-times/ ; https://reggiadicaserta.cultura.gov.it/en/tickets/",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "Gallerie d'Italia",
+  "address": "Via Toledo 177, Naples",
+  "hours": "Tue-Fri 10:00-19:00, Sat-Sun 10:00-20:00, last entry one hour before closing; closed Mondays (open Monday 4 January 2027)",
+  "price": "€8 adult, €4 reduced, free under 26 and over 65 and on the first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://gallerieditalia.com/en/naples/plan-your-visit/",
+  "source": "https://gallerieditalia.com/en/naples/plan-your-visit/",
+  "confidence": "high"
+ },
+ {
+  "n": 37,
+  "name": "Bourbon Tunnel",
+  "address": "Via Domenico Morelli, Naples",
+  "hours": "Standard tour Fri-Sun and public holidays at 10:00, 12:00, 15:00 and 17:00; closed Mon-Thu",
+  "price": "€15 adult, €10 ages 6-18 and over 70, free up to 5",
+  "booking": "Required",
+  "book_how": "Every tour must be booked, online or by phone, with a choice between the Via Morelli and Vico del Grottone entrances. If the weekend is full, private tours run on any day by quote.",
+  "url": "https://www.galleriaborbonica.com/en/tours/standard",
+  "source": "https://www.galleriaborbonica.com/it/percorsi/standard ; https://www.galleriaborbonica.com/en/tours/standard",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "San Domenico Maggiore",
+  "address": "Piazza San Domenico Maggiore, Naples",
+  "hours": "Daily 10:00-18:00",
+  "price": "Church free; about €6 for the sacristy and treasure room (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.italia.it/en/campania/napoli/museums/chiesa-di-san-domenico-maggiore",
+  "source": "https://www.italia.it/en/campania/napoli/museums/chiesa-di-san-domenico-maggiore ; https://www.napolike.it/san-domenico-maggiore-chiesa-obelisco",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Via dei Tribunali",
+  "address": "Via dei Tribunali, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Via_dei_Tribunali,_Naples",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Sant'Anna dei Lombardi",
+  "address": "Piazza Monteoliveto 4, 80134 Naples",
+  "hours": "About Mon-Sat 9:30-18:30, Sun 12:30-17:30 (check before you go)",
+  "price": "About €6 adult (2025 price, check the site)",
+  "booking": "Not needed",
+  "source": "https://1sticket.com/it/biglietteria/monumental-complex-of-st-anne-of-lombardi-ticket ; https://www.museionline.info/tipologie-museo/chiesa-di-sant-anna-dei-lombardi ; https://cultura.gov.it/evento/oltre-il-tempo-proteggere-rinnovare-reinventare-il-patrimonio-a-santanna-dei-lombardi",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Flavian Amphitheater, Pozzuoli",
+  "address": "Anfiteatro Flavio, Pozzuoli (NA)",
+  "hours": "Thu-Tue from 9:00, closing time varies with the season; closed Wednesdays",
+  "price": "€10 adult, €5 reduced",
+  "booking": "Not needed",
+  "url": "https://cultura.gov.it/luogo/parco-archeologico-dei-campi-flegrei-anfiteatro-flavio-puteoli",
+  "source": "https://cultura.gov.it/luogo/parco-archeologico-dei-campi-flegrei-anfiteatro-flavio-puteoli ; https://cultura.gov.it/evento/8-dicembre-2026-apertura-festiva-anfiteatro-flavio-di-pozzuoli ; https://pafleg.cultura.gov.it/getFile.php?id=1470",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Posillipo",
+  "address": "Marechiaro, Posillipo, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Posillipo",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Vomero",
+  "address": "Piazza Vanvitelli, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Vomero",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Antica Pizzeria Port'Alba",
+  "address": "Via Port'Alba 18, Naples",
+  "hours": "About 12:00-24:00, closed Tuesdays on older listings (check before you go)",
+  "price": "About €11 a dish on average (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.quandoo.it/place/antica-pizzeria-port-alba-86247/recensioni ; https://mapthemeal.com/naples/spaccanapoli/antica-pizzeria-portalba ; https://www.wikipedia.com/wiki/Antica_Pizzeria_Port%27Alba",
+  "confidence": "low"
+ },
+ {
+  "n": 45,
+  "name": "Madre",
+  "address": "Via Luigi Settembrini 79, Naples",
+  "hours": "Mon and Wed-Sat 10:00-19:30, Sun 10:00-20:00, last entry one hour before closing; closed Tuesdays",
+  "price": "€10 adult, €5 reduced",
+  "booking": "Not needed",
+  "url": "https://www.madrenapoli.it/en/visit/",
+  "source": "https://www.madrenapoli.it/en/visit/",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Via Toledo",
+  "address": "Piazza Dante, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Via_Toledo",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Piazza Bellini",
+  "address": "Piazza Bellini, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Piazza_Bellini,_Naples",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Villa Pignatelli",
+  "address": "Riviera di Chiaia, Naples",
+  "hours": "Wed-Mon 9:30-17:00, last entry 16:00; closed Tuesdays, 1 January and 25 December",
+  "price": "€5 adult, €17 with the Royal Palace on the same day (2026 price)",
+  "booking": "Not needed",
+  "url": "https://palazzorealedinapoli.org/en/sedi/villa-pignatelli/",
+  "source": "https://cultura.gov.it/luogo/museo-diego-aragona-pignatelli-cortes-e-museo-delle-carrozze ; https://palazzorealedinapoli.org/en/sedi/villa-pignatelli/ ; https://palazzorealedinapoli.org/en/visitor-information/",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Botanical Garden",
+  "address": "Via Foria 223, Naples",
+  "hours": "About Mon, Wed and Fri 9:00-14:00, Tue and Thu 9:00-16:00 (2024 listing, check first); no weekend hours listed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://museionline.info/musei/orto-botanico-di-napoli ; https://en.wikipedia.org/wiki/Botanical_Garden_of_the_University_of_Naples_Federico_II",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Porta Capuana",
+  "address": "Porta Capuana, Naples",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Porta_Capuana",
+  "confidence": "medium"
+ }
+]

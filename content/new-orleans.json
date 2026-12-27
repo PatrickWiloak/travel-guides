@@ -44,7 +44,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.neworleans.com/"
+   "url": "https://www.neworleans.com/",
+   "image": "File:French Quarter03 New Orleans.JPG"
   },
   {
    "name": "Preservation Hall",
@@ -61,7 +62,8 @@
    "price": "Varies by show; one listed series was $20 cash at the door or $40-$50 reserved. Unconfirmed for regular nights, check the calendar",
    "booking": "Recommended",
    "book_how": "Tickets are sold for each set through the calendar on the official site, and some sets are marked sold out. If yours is gone, look at the other sets the same night.",
-   "url": "https://www.preservationhall.com/calendar/"
+   "url": "https://www.preservationhall.com/calendar/",
+   "image": "File:PreservationHallClosed2.jpg"
   },
   {
    "name": "The National WWII Museum",
@@ -78,7 +80,8 @@
    "price": "$37-$42 adult, $34-$39 ages 65 and over, $27 students and military, free under 5; Beyond All Boundaries film $9 extra (2026 price)",
    "booking": "Recommended",
    "book_how": "Adult tickets are listed at $37 to $42, so compare dates online before you choose. The film Beyond All Boundaries is an add-on that runs hourly from 10:00 to 16:00.",
-   "url": "https://www.nationalww2museum.org/visit/plan-your-visit"
+   "url": "https://www.nationalww2museum.org/visit/plan-your-visit",
+   "image": "File:16 26 028 WWII museum.jpg"
   },
   {
    "name": "Jackson Square",
@@ -142,7 +145,8 @@
    "hours": "Sun-Thu 7:15-23:00, Fri-Sat 7:15-24:00",
    "price": "About $5 for three beignets, unconfirmed (press reports, not the official menu)",
    "booking": "Not needed",
-   "url": "https://shop.cafedumonde.com/locations"
+   "url": "https://shop.cafedumonde.com/locations",
+   "image": "File:Beignets and Café au Lait at Café du Monde, New Orleans.jpg"
   },
   {
    "name": "Garden District",
@@ -158,7 +162,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.neworleans.com/"
+   "url": "https://www.neworleans.com/",
+   "image": "File:Adam-Jones-House-809.JPG"
   },
   {
    "name": "St. Louis Cemetery No. 1",
@@ -175,7 +180,8 @@
    "price": "From $29 adult, from $22 ages 3-12, free under 3; night tour from about $49 (2026 price)",
    "booking": "Required",
    "book_how": "Each departure is limited to 20 people and same-day tickets are not reliable, so book online ahead. If a slot is full, tours leave every 15 minutes, so try the next one.",
-   "url": "https://cemeterytourneworleans.com/"
+   "url": "https://cemeterytourneworleans.com/",
+   "image": "File:St. Louis Cemetery No. 3. New Orleans. 4877.jpg"
   },
   {
    "name": "City Park",
@@ -370,7 +376,8 @@
    "hours": "Open daily; gate hours unconfirmed",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.neworleans.com/"
+   "url": "https://www.neworleans.com/",
+   "image": "File:Louis Armstrong Park pond.jpg"
   },
   {
    "name": "The Historic New Orleans Collection",
@@ -434,7 +441,8 @@
    "hours": "Always open; shops keep their own hours",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.neworleans.com/"
+   "url": "https://www.neworleans.com/",
+   "image": "File:Magazine street josephine.jpg"
   },
   {
    "name": "Honey Island Swamp",
@@ -615,7 +623,8 @@
    "price": "$30 adult with the house, $27 without it (2026 price)",
    "booking": "Recommended",
    "book_how": "House tour times are given out when you buy, and you check in 30 minutes before. If house tours are full, the grounds ticket still includes the oaks.",
-   "url": "https://oakalleyplantation.org/admissions-hours/"
+   "url": "https://oakalleyplantation.org/admissions-hours/",
+   "image": "File:Oak alley - view from front.jpg"
   },
   {
    "name": "Algiers Ferry and Algiers Point",
@@ -713,7 +722,8 @@
    "hours": "Wed-Sun 10:00-18:00, unconfirmed, check the site; closed Mondays and Tuesdays",
    "price": "Unconfirmed, check the menu on the site",
    "booking": "Not needed",
-   "url": "https://parkwaypoorboys.com/"
+   "url": "https://parkwaypoorboys.com/",
+   "image": "File:Hot Roast Beef with Gravy po boy, dressed.jpg"
   },
   {
    "name": "Old Ursuline Convent",

@@ -61,7 +61,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en"
+   "url": "https://www.muenchen.de/en",
+   "image": "File:Englischer Garten from Monopteros.JPG"
   },
   {
    "name": "Munich Residence",
@@ -78,7 +79,7 @@
    "price": "Residence Museum €10, Treasury €10, both €15, with the Cuvilliés Theatre €20; under 18 free (2026 prices)",
    "booking": "Not needed",
    "url": "https://www.residenz-muenchen.de/englisch/tourist/admiss.htm",
-   "image": "File:Residenz, München.jpg"
+   "image": "File:Antiquarium, Münchner Residenz.jpg"
   },
   {
    "name": "Nymphenburg Palace",
@@ -128,7 +129,8 @@
    "hours": "Stalls set their own hours; core times Mon-Fri 10:00-18:00 (to 17:00 from November to March), Sat 10:00-15:00; closed Sundays and public holidays",
    "price": "Free to enter; pay per stall",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en/sights/viktualienmarkt"
+   "url": "https://www.muenchen.de/en/sights/viktualienmarkt",
+   "image": "File:Munich - Viktualienmarkt.jpg"
   },
   {
    "name": "Alte Pinakothek",
@@ -193,7 +195,8 @@
    "hours": "Daily 9:00-17:00; former crematorium area closes at 16:30; closed 24 December",
    "price": "Free; guided tour €4; audio guide €5",
    "booking": "Not needed",
-   "url": "https://www.kz-gedenkstaette-dachau.de/en/"
+   "url": "https://www.kz-gedenkstaette-dachau.de/en/",
+   "image": "File:Arbeit Macht Frei Dachau 8235.jpg"
   },
   {
    "name": "Hofbräuhaus",
@@ -225,7 +228,8 @@
    "hours": "Always open to watch; surfing allowed 5:30-22:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en/sights/eisbach-surferwelle"
+   "url": "https://www.muenchen.de/en/sights/eisbach-surferwelle",
+   "image": "File:Urban Surfer1.JPG"
   },
   {
    "name": "Lenbachhaus",
@@ -273,7 +277,8 @@
    "hours": "Park always open; Olympic Tower closed for renovation until 2027, date unconfirmed; work also under way at the Olympic Stadium",
    "price": "Park free",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/int/en/sights/attractions/olympiaturm.html"
+   "url": "https://www.muenchen.de/int/en/sights/attractions/olympiaturm.html",
+   "image": "File:Munich Olympiapark Public Viewing SCG-NED (0-1).jpg"
   },
   {
    "name": "Asam Church",
@@ -289,7 +294,8 @@
    "hours": "Daily 9:00-19:00 from April to October, 9:00-18:00 from November to March; Fridays from 13:00",
    "price": "Free; donations welcome",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en/sights/churches/asam-church-late-baroque-masterpiece-sendlinger-strasse"
+   "url": "https://www.muenchen.de/en/sights/churches/asam-church-late-baroque-masterpiece-sendlinger-strasse",
+   "image": "File:Asamkirche München.jpg"
   },
   {
    "name": "BMW Museum and BMW Welt",
@@ -386,7 +392,8 @@
    "hours": "Tue-Sun 10:00-18:00, Thu until 20:00; closed Mondays",
    "price": "€10, reduced €7, Sundays €1; day ticket for four museums €12, special exhibitions extra (2026 prices)",
    "booking": "Not needed",
-   "url": "https://www.pinakothek-der-moderne.de/en/planning-your-visit/"
+   "url": "https://www.pinakothek-der-moderne.de/en/planning-your-visit/",
+   "image": "File:Pinakothek der Moderne frontal.jpg"
   },
   {
    "name": "Chinese Tower beer garden",
@@ -434,7 +441,8 @@
    "hours": "Open daily, times unconfirmed, check the site; no sightseeing during services",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.theatinerkirche.de/"
+   "url": "https://www.theatinerkirche.de/",
+   "image": "File:Theatiner Kirche Muenchen.jpg"
   },
   {
    "name": "Augustiner-Keller beer garden",
@@ -615,7 +623,8 @@
    "hours": "Varies by season, shorter on weekdays; exact times unconfirmed, check the site",
    "price": "€5, reduced €4; with Residence Museum and Treasury €20 (2026 prices)",
    "booking": "Not needed",
-   "url": "https://www.schloesser.bayern.de/englisch/palace/objects/mu_cuv.htm"
+   "url": "https://www.schloesser.bayern.de/englisch/palace/objects/mu_cuv.htm",
+   "image": "File:Cuvilliés-Theater in Münchner Residenz.jpg"
   },
   {
    "name": "Isar riverbanks",
@@ -631,7 +640,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en"
+   "url": "https://www.muenchen.de/en",
+   "image": "File:Isar an der Wittelsbacher Bruecke Muenchen-4.jpg"
   },
   {
    "name": "State Museum of Egyptian Art",
@@ -663,7 +673,8 @@
    "hours": "Church open daily, times unconfirmed, check the site; crypt hours separate",
    "price": "Church free; crypt charge unconfirmed, check the site",
    "booking": "Not needed",
-   "url": "https://www.st-michael-muenchen.de/"
+   "url": "https://www.st-michael-muenchen.de/",
+   "image": "File:Michaelskirche Munich - St Michael's Church High Altar.jpg"
   },
   {
    "name": "Hellabrunn Zoo",
@@ -679,7 +690,8 @@
    "hours": "Daily 9:00-18:00 from April to October, 9:00-17:00 from November to March",
    "price": "About €23, or €24 with the species protection surcharge; €2 more from 1 October 2027",
    "booking": "Not needed",
-   "url": "https://www.hellabrunn.de/en/park-visit/general-information/admission-fees"
+   "url": "https://www.hellabrunn.de/en/park-visit/general-information/admission-fees",
+   "image": "File:ZOO Hellabrunn, München - sibirski tigrovi u hodu.jpg"
   },
   {
    "name": "Haus der Kunst",
@@ -759,7 +771,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.muenchen.de/en"
+   "url": "https://www.muenchen.de/en",
+   "image": "File:Bordeauxplatz Haidhausen München 3.jpg"
   },
   {
    "name": "Bavaria statue and Hall of Fame",
@@ -775,7 +788,8 @@
    "hours": "Daily 9:00-18:00 from April to 17 October, last entry 17:30; statue until 20:00 during Oktoberfest; closed 18 October to end of March",
    "price": "Statue €5, reduced €4, under 18 free; Hall of Fame free (2026 prices)",
    "booking": "Not needed",
-   "url": "https://www.schloesser.bayern.de/englisch/palace/objects/mu_ruhm.htm"
+   "url": "https://www.schloesser.bayern.de/englisch/palace/objects/mu_ruhm.htm",
+   "image": "File:Bavaria 2.jpg"
   },
   {
    "name": "Schleissheim Palace",
@@ -807,7 +821,8 @@
    "hours": "Greenhouses daily 9:00-16:00 to 27 Mar 2027; in summer 2026 grounds 9:00-18:00 and greenhouses 9:00-17:30; closed 24 and 31 December (unconfirmed; check before you go)",
    "price": "About €5.50 for the greenhouses (city magazine, winter 2025/26), unconfirmed, check the site",
    "booking": "Not needed",
-   "url": "https://botmuc.snsb.de/oeffnungszeiten-und-eintrittspreise/?lang=en"
+   "url": "https://botmuc.snsb.de/oeffnungszeiten-und-eintrittspreise/?lang=en",
+   "image": "File:Botanischer Garten Hauptgebäude a.jpg"
   },
   {
    "name": "Andechs Abbey",

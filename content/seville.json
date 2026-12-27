@@ -605,7 +605,7 @@
    "hours": "Boats daily 11:00-19:00; check departure times on the official site",
    "price": "From €18",
    "booking": "Not needed",
-   "image": "File:Betis Sevilla.jpg"
+   "image": "File:Barcos Sevilla.jpg"
   },
   {
    "name": "Holy Week",
@@ -671,7 +671,8 @@
    "hours": "Horse shows on set dates, usually at 12:00; museums 10:00-14:00 on show days; check the calendar",
    "price": "Show €24 or €31 by seat on an older official page; check the current price",
    "booking": "Recommended",
-   "book_how": "Pick a show date from the school's calendar before you fix the day, and buy on its official ticket site. Same-day tickets are sold from 9:30 to 12:00, up to an hour before the start."
+   "book_how": "Pick a show date from the school's calendar before you fix the day, and buy on its official ticket site. Same-day tickets are sold from 9:30 to 12:00, up to an hour before the start.",
+   "image": "File:Jerez-Real Escuela Andaluza del Arte Ecuestre-picadero-20110914.jpg"
   },
   {
    "name": "Bodega Santa Cruz",

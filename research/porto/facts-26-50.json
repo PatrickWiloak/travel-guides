@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "Foz do Douro and Felgueiras Lighthouse",
+  "address": "Farol de Felgueiras, Foz do Douro, Porto",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Felgueiras_Lighthouse ; https://en.wikipedia.org/wiki/Foz_do_Douro",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "World of Wine (WOW)",
+  "address": "WOW Porto, Vila Nova de Gaia",
+  "hours": "District daily 10:00-1:00; each museum keeps its own hours (Port and Wine Experience Tue-Sun 10:00-19:00, closed 7 Jan to 3 Feb 2027)",
+  "price": "Free to enter; museums €20-25 each (older price, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.wow.pt/en/",
+  "source": "https://www.wow.pt/en/faq ; https://www.wow.pt/en/port-and-wine-experience ; https://visitporto.travel/en-GB/poi/602d4a419296f500016ac8c8 ; https://www.wow.pt/terms-and-conditions",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Tram Line 1 to Foz",
+  "address": "Infante tram stop, Porto",
+  "hours": "Daily; about 9:15-17:45 Oct-Mar and to about 20:35 in summer",
+  "price": "€6 adult, €3.50 ages 4-12, per trip (2026 price for line 22; check line 1)",
+  "booking": "Not needed",
+  "url": "https://stcp.pt/en/frequently-asked-questions",
+  "source": "https://stcp.pt/en/line-22-of-the-historic-tram-car-will-resume-service-in-porto-starting-saturday ; https://stcp.pt/en/stcp-adjusts-operations-during-easter-and-reinforces-lines-with-summer-schedules ; https://www.stcp.pt/fotos/conteudos/desdobravel_porto_tram_city_tour_16689947295164215a46064.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Misericórdia Museum and Church (MMIPO)",
+  "address": "Rua das Flores 15, 4050-265 Porto",
+  "hours": "Tue-Sun 10:00-18:30 Apr-Sep, 10:00-17:30 Oct-Mar; the museum says closed Mondays, the tourist board lists it as open",
+  "price": "€5 on the museum's site, €10 on the tourist board's (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.mmipo.pt/en-gb/paginas/plan-your-visit",
+  "source": "https://www.mmipo.pt/en-gb/paginas/plan-your-visit ; https://visitporto.travel/pt-PT/poi/5cd04b45f979e000018e5a7f",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Gaia Cable Car",
+  "address": "Teleférico de Gaia upper station, Jardim do Morro, Vila Nova de Gaia",
+  "hours": "Daily 10:00-18:00 late Oct to late March, to 19:00 in spring and early autumn, to 20:00 late Apr to late Sep; closed 25 Dec",
+  "price": "€7 one way, €10 return; ages 5-12 half price (2026 price)",
+  "booking": "Not needed",
+  "url": "https://gaiacablecar.com/en/prices-and-timetable/",
+  "source": "https://gaiacablecar.com/en/prices-and-timetable/ ; https://en.wikipedia.org/wiki/Gaia_Cable_Car",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Casa do Infante",
+  "address": "Casa do Infante, Rua da Alfândega, Porto",
+  "hours": "Tue-Sun 10:00-17:30; closed Mondays and national holidays",
+  "price": "€8 seven-day city museums ticket, €4 reduced; the tourist board lists free entry on Sundays (check the site)",
+  "booking": "Not needed",
+  "url": "https://museudoporto.pt/en/estacao/casa-do-infante/",
+  "source": "https://museudoporto.pt/en/estacao/casa-do-infante/ ; https://visitporto.travel/pt-PT/poi/5cd04b4af979e000013ddccf",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Portuguese Centre of Photography",
+  "address": "Centro Português de Fotografia, former Cadeia da Relação, Porto",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays, 1 Jan, Easter Sunday, 1 May and 25 Dec",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://cpf.pt/visitar/",
+  "source": "https://cpf.pt/visitar/ ; https://cpf.pt/horarios/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Seafood at O Gaveto, Matosinhos",
+  "address": "Rua Roberto Ivens 826, Matosinhos",
+  "hours": "Wed-Mon 12:00-23:30; closed Tuesdays",
+  "price": "Mains about €25-28, clams €27.50, grilled sea bass for two €50 (2026 takeaway menu)",
+  "booking": "Recommended",
+  "book_how": "Book a table by phone (+351 229 378 796), above all for weekend lunch. If it is full, other fish restaurants are close by.",
+  "url": "https://restaurante.ogaveto.com/",
+  "source": "https://restaurante.ogaveto.com/ ; https://takeaway.ogaveto.com/categoria-produto/peixes/ ; https://www.timeout.com/porto/restaurants/restaurante-o-gaveto",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Church of Santo Ildefonso",
+  "address": "Praça da Batalha, Porto",
+  "hours": "About 9:00-12:15 and 15:00-17:15, shorter on Sunday; may be closed Monday morning",
+  "price": "Free, according to travel guides (check at the door)",
+  "booking": "Not needed",
+  "url": "https://visitporto.travel/en-GB/poi/5cd04b43f979e000013bee74",
+  "source": "https://en.wikipedia.org/wiki/Church_of_Saint_Ildefonso ; https://dicadeportugal.com/porto/igreja-de-santo-ildefonso-no-porto/ ; https://gs.ctrip.com/html5/you/sight/viladoconde29497/2017806.html",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "Bifana at Conga",
+  "address": "Rua do Bonjardim 318, 4000-115 Porto",
+  "hours": "Mon-Sat 11:30-22:00; closed Sundays",
+  "price": "Bifana about €2.30-3.50 (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.nit.pt/comida/restaurantes/as-bifanas-mais-famosas-do-porto-custam-230e-e-vem-mergulhadas-num-molho-secreto ; https://tablejourney.com/portugal/porto/casual-dining/conga-casa-das-bifanas/ ; https://bellaciao.pt/restaurante/conga/",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Senhor da Pedra Chapel",
+  "address": "Praia do Senhor da Pedra, Miramar, Vila Nova de Gaia",
+  "hours": "Beach always open; chapel hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Miramar,_Portugal",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Leça Tidal Pools",
+  "address": "Avenida da Liberdade, Leça da Palmeira, Matosinhos",
+  "hours": "Summer only, about June to mid-September, daily 9:00-19:00; closed the rest of the year",
+  "price": "About €5-13 adult, depending on the day and half or full day (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.cm-matosinhos.pt/lazer/piscina-das-mares",
+  "source": "https://www.timeout.pt/porto/pt/coisas-para-fazer/piscina-das-mares ; https://www.matosinhosport.pt/matosinhossport/uploads/writer_file/document/1133/mares_rev_11.pdf ; https://en.wikipedia.org/wiki/Tidal_pools_of_Leça_de_Palmeira",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "Casa de Chá da Boa Nova",
+  "address": "Casa de Chá da Boa Nova, Leça da Palmeira, Matosinhos",
+  "hours": "Tue-Sat 12:30-15:00 and 19:30-23:00; closed Sundays and Mondays",
+  "price": "Over €50 a person; menu prices on the restaurant's site",
+  "booking": "Required",
+  "book_how": "Visit Portugal lists reservations as necessary, and the Michelin Guide page takes online bookings. If dinner is full, try for lunch, which also has the sea view.",
+  "url": "https://www.visitportugal.com/en/node/186506",
+  "source": "https://www.visitportugal.com/en/node/186506 ; https://www.timeout.com/porto/restaurants/casa-de-cha-da-boa-nova ; https://www.relaischateaux.com/fr/details/casa-de-cha-da-boa-nova/",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "FC Porto Museum and Estádio do Dragão",
+  "address": "Estádio do Dragão, Porto",
+  "hours": "Museum Tue-Sun 10:00-19:00, Mon 14:30-19:00; stadium tours at set times, on Mondays 15:00-18:00",
+  "price": "€15 museum and stadium tour, €12 age 65 and over, €10 ages 5-12",
+  "booking": "Recommended",
+  "book_how": "Stadium tours leave at set times, so buy a ticket for the day you want through the tourist board's booking site. Check the match calendar first.",
+  "url": "https://booking.visitportoandnorth.travel/en/experiences/museu-fc-porto/tour-fc-porto-museum-stadium/",
+  "source": "https://booking.visitportoandnorth.travel/en/experiences/museu-fc-porto/tour-fc-porto-museum-stadium/ ; https://visitporto.travel/en-GB/poi/5cd04b55f979e000013060ee ; https://v2.ticketline.pt/events/tour-fc-porto-museu-e-estadio?locale=en",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Porto Bridge Climb",
+  "address": "Porto Bridge Climb, Ponte da Arrábida, Porto",
+  "hours": "Daily, about 14:30-19:45; exact slots on the booking site",
+  "price": "€17.50 per person on the tourist board's page, €20 elsewhere (check the site)",
+  "booking": "Recommended",
+  "book_how": "Groups are limited to about 13 people, so reserve online or on +351 929 207 117. If the sunset slot is gone, take an earlier one.",
+  "url": "https://visitporto.travel/en-GB/poi/60a674509296f500019b6e58",
+  "source": "https://visitporto.travel/en-GB/poi/60a674509296f500019b6e58 ; https://en.portosecretspots.com/porto-bridge-climb ; https://www.timeout.com/porto/attractions/arrabida-bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Maria Pia Bridge",
+  "address": "Ponte Maria Pia, Porto",
+  "hours": "Always visible from the riverside; the bridge is closed to the public",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Maria_Pia_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Fernandine Walls",
+  "address": "Muralha Fernandina, beside the Igreja de Santa Clara, Porto",
+  "hours": "Visible at all times from the street and the bridge",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Fernandine_Walls_of_Porto ; https://visitporto.travel/pt-PT/funicular-dos-guindais",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Episcopal Palace",
+  "address": "Paço Episcopal, beside Porto Cathedral, Porto",
+  "hours": "Daily 9:00-13:30 and 14:00-17:30 in winter, to 18:00 in summer; last entry 30 min before closing (the tourist board lists Sunday and Monday as closed)",
+  "price": "€4 adult",
+  "booking": "Not needed",
+  "url": "https://www.diocese-porto.pt/pt/visitas-pa%C3%A7o-episcopal/",
+  "source": "https://www.diocese-porto.pt/pt/visitas-pa%C3%A7o-episcopal/ ; https://visitporto.travel/pt-PT/poi/5cd04b4ef979e00001fe4829",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Porto Tram Museum",
+  "address": "Museu do Carro Eléctrico, Massarelos, Porto",
+  "hours": "Tue-Sun 10:00-18:00; most listings say closed Mondays",
+  "price": "€8 adult, €4 ages 7-25",
+  "booking": "Not needed",
+  "url": "https://www.museudocarroelectrico.pt/en/visitar/",
+  "source": "https://www.museudocarroelectrico.pt/en/visitar/ ; https://whichmuseum.com/museum/porto-tram-museum-46683 ; https://www.introducingporto.com/museu-do-carro-electrico",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Castelo do Queijo",
+  "address": "Praça de Gonçalves Zarco, Porto",
+  "hours": "Tue-Sun 9:00-17:30; listings disagree",
+  "price": "About €3 (check the site)",
+  "booking": "Not needed",
+  "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe4816",
+  "source": "https://www.timeout.pt/porto/pt/atraccoes/forte-de-sao-francisco-xavier ; https://audiala.com/en/portugal/porto/fort-of-sao-francisco-do-queijo ; https://en.wikipedia.org/wiki/Fort_of_São_Francisco_Xavier",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Batalha Square",
+  "address": "Praça da Batalha, Porto",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Batalha_Square ; https://en.wikipedia.org/wiki/São_João_National_Theatre",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Festa de São João",
+  "address": "Cais da Ribeira, Porto",
+  "hours": "Once a year, from the afternoon of 23 June to the morning of 24 June",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Festa_de_São_João_do_Porto ; https://en.wikipedia.org/wiki/Rabelo_boat",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Aveiro",
+  "address": "Canal Central, Rua João Mendonça, Aveiro",
+  "hours": "Town always open; boats daily, times vary by operator",
+  "price": "Boat trip about €14 (check the site); town free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Aveiro,_Portugal ; https://www.expedia.com/things-to-do/aveiro-traditional-moliceiro-boat-tour.a4540369.activity-details ; https://www.expedia.com/things-to-do/aveiro-moliceiro-boat-trip.a4826374.activity-details",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "516 Arouca Bridge",
+  "address": "516 Arouca, Alvarenga, Arouca",
+  "hours": "Guided crossings only; Nov-Mar at 9:30, 11:00, 14:00 and 15:30, more in summer; check the calendar for closed days",
+  "price": "€12 adult, €10 children, students and over 65 (2026 price)",
+  "booking": "Required",
+  "book_how": "Tickets are timed, limited and not sold at the bridge, so buy on the official site. Be at the meeting point 15 minutes early; if your day is sold out, look for a tour that includes entry.",
+  "url": "https://516arouca.pt/en/faqs/",
+  "source": "https://516arouca.pt/en/faqs/ ; https://516arouca.pt/en/?p=3349",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Agramonte Cemetery",
+  "address": "Cemitério de Agramonte, Porto",
+  "hours": "Open daily in daylight hours, exact times unconfirmed, check before a late visit",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Agramonte_Cemetery",
+  "confidence": "low"
+ }
+]

@@ -200,7 +200,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_la_Cartuja,_Sevilla.jpg",
   "license": "CC BY-SA 2.5",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-  "artist": "The original uploader was Asterion at English Wikipedia."
+  "artist": "Asterion at English Wikipedia"
  },
  "Museum of Arts and Traditions": {
   "file": "31.jpg",
@@ -230,13 +230,6 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "artist": "Anual"
  },
- "Guadalquivir river cruise": {
-  "file": "35.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Betis_Sevilla.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Gzzz"
- },
  "Holy Week": {
   "file": "36.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:SemanaSantaSevillaLaLanzada.jpeg",
@@ -249,7 +242,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:19495423168_c324d53029_o_feria_abril_2013.jpg",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "artist": "Sevilla Congress &amp; Convention Bureau"
+  "artist": "Sevilla Congress & Convention Bureau"
  },
  "Ronda": {
   "file": "38.jpg",
@@ -257,13 +250,6 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Andbog"
- },
- "Jerez de la Frontera": {
-  "file": "39.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Jerez-Real_Escuela_Andaluza_del_Arte_Equestre-Puerta_del_picadero-20110914_(cropped).jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Daniel VILLAFRUELA."
  },
  "Bodega Santa Cruz": {
   "file": "40.jpg",
@@ -341,5 +327,26 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Niels98"
+ },
+ "Itálica": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_It%C3%A1lica_(49561257668).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ángel M. Felicísimo from Mérida, España"
+ },
+ "Guadalquivir river cruise": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcos_Sevilla.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CarlosVdeHabsburgo"
+ },
+ "Jerez de la Frontera": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerez-Real_Escuela_Andaluza_del_Arte_Ecuestre-picadero-20110914.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel VILLAFRUELA"
  }
 }

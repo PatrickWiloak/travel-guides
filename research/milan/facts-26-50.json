@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "Bosco Verticale and Piazza Gae Aulenti",
+  "address": "Piazza Gae Aulenti, Milan",
+  "hours": "Always open; no public access to the towers",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bosco_Verticale ; https://en.wikipedia.org/wiki/Piazza_Gae_Aulenti",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Leonardo da Vinci Science Museum",
+  "address": "Via San Vittore 21, 20123 Milan",
+  "hours": "Tue-Fri 9:30-17:00, Sat-Sun 9:30-18:30, last entry 1 h before closing; closed Mondays except some holidays",
+  "price": "€13 adult, €8 ages 3-26; €23 with the submarine (2026 price)",
+  "booking": "Required",
+  "book_how": "The museum asks everyone to reserve. The submarine can only be booked online together with the entry ticket; if it is full, try another weekend.",
+  "url": "https://www.museoscienza.org/en/visiting/tickets",
+  "source": "https://www.museoscienza.org/en/visiting/tickets ; https://www.museoscienza.org/en/visiting/opening-hours ; https://www.museoscienza.org/it/visitare/sottomarino-toti",
+  "confidence": "high"
+ },
+ {
+  "n": 28,
+  "name": "Sant'Eustorgio and the Portinari Chapel",
+  "address": "Piazza Sant'Eustorgio, Milan",
+  "hours": "Museum and chapel Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "Museum and chapel €6 adult, €4 reduced (check the site); church free",
+  "booking": "Not needed",
+  "url": "https://chiostrisanteustorgio.it/luogo/cappella-portinari/",
+  "source": "https://chiostrisanteustorgio.it/luogo/cappella-portinari/ ; https://www.nomadotravel.app/it/attractions/basilica-di-santeustorgio",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "San Siro Stadium",
+  "address": "Piazzale Angelo Moratti, 20151 Milan",
+  "hours": "Museum and tour daily 9:30-17:00 November to March, until 18:00 April to October; hours change around matches",
+  "price": "Museum and tour from €24.50; more with the roof walk (2026 price); match tickets vary",
+  "booking": "Not needed",
+  "url": "https://sansirostadium.com/museumtour/?lang=en",
+  "source": "https://sansirostadium.com/museumtour/?lang=en ; https://sansirostadium.com/opening-calendar/?lang=en ; https://www.ilgiorno.it/milano/cronaca/san-siro-le-date-dove-si-gioca-dw4tw6ol ; https://www.mentelocale.it/milano/98133-san-siro-venduto-a-inter-e-milan-quando-inizia-la-demolizione-del-meazza-e-la-costruzione-del-nuovo-stadio.htm",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Triennale Milano",
+  "address": "Viale Alemagna 6, 20121 Milan",
+  "hours": "Tue-Sun 10:30-20:00, ticket office until 19:00; closed Mondays",
+  "price": "Museum of Italian Design €14 adult; all exhibitions in one day €23 online, €25 at the desk (2026 price)",
+  "booking": "Not needed",
+  "url": "https://triennale.org/en/visit/plan-your-visit",
+  "source": "https://triennale.org/en/visit/plan-your-visit ; https://www.yesmilano.it/en/see-and-do/venues/museo-del-design-italiano ; https://tickets.triennale.org/it/abbonamento/giornaliero-mostre.aspx",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Panzerotti at Luini",
+  "address": "Via Santa Radegonda 16, 20121 Milan",
+  "hours": "About Mon-Sat 10:00-20:00; closed Sundays (unconfirmed)",
+  "price": "A panzerotto about €3-4 (check at the counter)",
+  "booking": "Not needed",
+  "source": "https://flawless.life/it/italia/milano/panificio-luini?p=2212 ; https://doeatbetterexperience.com/it/blog/panzerotti-milano/ ; https://www.sluurpy.it/milano/ristorante/160159/luini ; https://en.wikipedia.org/wiki/Panzerotti",
+  "confidence": "low"
+ },
+ {
+  "n": 32,
+  "name": "Ossobuco at Trattoria Milanese",
+  "address": "Via Santa Marta 11, 20123 Milan",
+  "hours": "About Mon-Sat 12:00-14:30 and 19:00-22:30; closed Sundays (unconfirmed, call ahead)",
+  "price": "About €35-60 per person (older guide price, check the menu)",
+  "booking": "Recommended",
+  "book_how": "Phone 02 86451991 to reserve a table. If it is full, ask for a lunch table instead of dinner.",
+  "source": "https://5vie.it/palce/2734/trattoria-milanese/?lan=en ; https://myartguides.com/leisure/restaurants/milan/trattoria-milanese-dal-1933/ ; https://www.enprimeurclub.com/restaurants/trattoria-milanese-milan-restaurant ; https://www.gillespudlowski.com/?p=428019 ; https://en.wikipedia.org/wiki/Ossobuco ; https://en.wikipedia.org/wiki/Risotto",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Piazza Mercanti",
+  "address": "Piazza Mercanti, 20123 Milan",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Piazza_Mercanti",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "San Bernardino alle Ossa",
+  "address": "Piazza Santo Stefano, Milan",
+  "hours": "About Mon-Fri 8:00-18:00, Sat 9:30-18:00; church Sun 9:30-12:00, ossuary closed Sundays (unconfirmed)",
+  "price": "Free, donations welcome",
+  "booking": "Not needed",
+  "source": "https://www.milanofree.it/turismo/monumenti/san-bernardino-alle-ossa-milano-ossario-orari-e-cosa-vedere.html ; https://www.nomadotravel.app/it/attractions/chiesa-di-san-bernardino-alle-ossa ; https://en.wikipedia.org/wiki/San_Bernardino_alle_Ossa",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "Gallerie d'Italia",
+  "address": "Piazza della Scala 6, Milan",
+  "hours": "Tue-Sun 9:30-19:00, last entry 1 h before closing; closed Mondays except some holidays",
+  "price": "€12 adult, €10 reduced, €6 over 65 (2026 price); free on the first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://gallerieditalia.com/en/milan/plan-your-visit/",
+  "source": "https://gallerieditalia.com/en/milan/plan-your-visit/ ; https://gallerieditalia.com/it/comunicazioni/2026/12/01/musei-aperti-per-festivita-dicembre-e-capodanno-2027/",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "Panettone at Cova",
+  "address": "Via Montenapoleone 8, 20121 Milan",
+  "hours": "Mon-Sat 8:30-20:00, Sun 9:30-19:30; shorter hours in summer",
+  "price": "Panettone from about €27 (2026 price, check the shop)",
+  "booking": "Not needed",
+  "url": "https://pasticceriacova.com/en",
+  "source": "https://pasticceriacova.com/zh/stores/monte-napoleone ; https://www.milanofree.it/milano/cucina/migliori-panettoni-a-milano-2026-dove-comprarli-e-prezzi.html ; https://en.wikipedia.org/wiki/Caffè-Pasticceria_Cova ; https://en.wikipedia.org/wiki/Panettone",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Archaeological Museum",
+  "address": "Corso Magenta 15, 20123 Milan",
+  "hours": "Tue-Sun 10:00-17:30, ticket office until 16:30; closed Mondays",
+  "price": "€5 adult (2026 price); free on the first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://www.museoarcheologicomilano.it/en/prepara-la-tua-visita/orari-e-biglietti",
+  "source": "https://www.museoarcheologicomilano.it/en/prepara-la-tua-visita/orari-e-biglietti ; https://www2.comune.milano.it/web/museo-archeologico-milano/prepara-la-tua-visita/orari-e-biglietti",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Galleria d'Arte Moderna",
+  "address": "Via Palestro 16, 20121 Milan",
+  "hours": "Tue-Sun 10:00-17:30, last entry 16:30; closed Mondays, 1 Jan, 1 May and 25 Dec",
+  "price": "€8 adult (2026 price); free on the first Sunday of the month",
+  "booking": "Not needed",
+  "url": "https://www.gam-milano.com/it/organizza-la-tua-visita/orari-e-biglietti",
+  "source": "https://www.gam-milano.com/it/organizza-la-tua-visita/orari-e-biglietti ; https://www.comune.milano.it/web/gam-galleria-arte-moderna ; https://www.mentelocale.it/milano/120830-musei-civici-di-milano-aumenta-il-prezzo-dei-biglietti-ecco-quanto-coster-l-ingresso-dal-10-maggio-2026",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Pirelli HangarBicocca",
+  "address": "Via Chiese 2, 20126 Milan",
+  "hours": "Thu-Sun 10:30-20:30, last entry 19:30; closed Mondays to Wednesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://pirellihangarbicocca.org/en/useful-information/",
+  "source": "https://pirellihangarbicocca.org/en/hours-and-to-reach-us/ ; https://pirellihangarbicocca.org/en/useful-information/",
+  "confidence": "high"
+ },
+ {
+  "n": 40,
+  "name": "Como",
+  "address": "Como Cathedral, 22100 Como",
+  "hours": "Always open; funicular daily about 6:00-22:30 (check for maintenance closures)",
+  "price": "Free to walk; funicular €3.60 one way, €7.20 return (fare since July 2025)",
+  "booking": "Not needed",
+  "url": "https://www.italia.it/it/lombardia/como/funicolare-como-brunate",
+  "source": "https://en.wikipedia.org/wiki/Como ; https://www.atm.it/it/AltriServizi/Trasporto/Documents/Tariffe%20Funicolare%20Como%20Brunate.pdf ; https://www.italia.it/it/lombardia/como/funicolare-como-brunate",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Memoriale della Shoah",
+  "address": "Memoriale della Shoah, Milano Centrale station, 20124 Milan",
+  "hours": "Sat-Thu 10:00-16:00, last entry 15:30; closed Fridays; hours vary with the season",
+  "price": "€10 adult, €5 students and over 65, free to age 5 (2026 price); free on the last Monday of the month 16:00-19:00",
+  "booking": "Recommended",
+  "book_how": "The memorial advises booking for weekends, above all for a guided visit. Tickets are sold on its own booking site; on weekdays there is usually less pressure.",
+  "url": "https://www.memorialeshoah.it/visits/?lang=en",
+  "source": "https://www.memorialeshoah.it/visits/?lang=en",
+  "confidence": "high"
+ },
+ {
+  "n": 42,
+  "name": "Isola Bella",
+  "address": "Palazzo Borromeo, Isola Bella, Stresa VB",
+  "hours": "Daily 10:00-17:00 (last entry) in season; the 2026 season ran from March to early November, and 2027 dates were not yet published",
+  "price": "€27 adult, €40 with Isola Madre (2026 price); boat extra",
+  "booking": "Not needed",
+  "url": "https://www.isoleborromee.it/en/prices/",
+  "source": "https://www.isoleborromee.it/isola-bella/prezzi-orari/ ; https://www.isoleborromee.it/en/prices/ ; https://en.wikipedia.org/wiki/Isola_Bella_(Lago_Maggiore)",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Giardini Pubblici Indro Montanelli",
+  "address": "Corso Venezia, 20121 Milan",
+  "hours": "Open daily; opening times unconfirmed, check the notice at the gate",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Giardini_Pubblici_Indro_Montanelli",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Palazzo Reale",
+  "address": "Piazza del Duomo 12, Milan",
+  "hours": "Tue-Sun 10:00-19:30, Thu until 22:30, last entry 1 h before closing; closed Mondays",
+  "price": "Varies by exhibition; about €15 adult (Giacometti, 2027)",
+  "booking": "Recommended",
+  "book_how": "Booking is optional but advised for weekends and holidays, when lines form. If a day is sold out, try late on a Thursday.",
+  "url": "https://www.palazzorealemilano.it/en/visit/tickets-and-booking",
+  "source": "https://www.palazzorealemilano.it/en/visit/tickets-and-booking ; https://www.palazzorealemilano.it/en/-/alberto-giacometti-e-l-italia ; https://www.palazzorealemilano.it/en/exhibitions/upcoming-exibitions",
+  "confidence": "high"
+ },
+ {
+  "n": 45,
+  "name": "Museo Bagatti Valsecchi",
+  "address": "Via Gesù 5, 20121 Milan",
+  "hours": "Wed-Sun 10:00-18:00; closed Mondays and Tuesdays",
+  "price": "€14 adult, €10 students and over 65, €6 ages 6-17 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museobagattivalsecchi.org/en/visit",
+  "source": "https://museobagattivalsecchi.org/en/visit ; https://museobagattivalsecchi.org/it/visita",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Chinatown and Via Paolo Sarpi",
+  "address": "Via Paolo Sarpi, 20154 Milan",
+  "hours": "Always open; shops and restaurants keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Chinatown,_Milan",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Chiaravalle Abbey",
+  "address": "Via Sant'Arialdo 102, Milan",
+  "hours": "Visits Tue-Fri 9:00-12:00 and 15:00-17:00, Sat 9:00-12:00; Sunday and holiday afternoons by guided tour; closed Mondays",
+  "price": "Free; guided tours charge",
+  "booking": "Not needed",
+  "url": "https://www.monasterochiaravalle.it/it-it/recapiti.aspx",
+  "source": "https://www.monasterochiaravalle.it/it-it/recapiti.aspx ; https://www.yesmilano.it/en/see-and-do/venues/chiaravalle-abbey-and-mill",
+  "confidence": "high"
+ },
+ {
+  "n": 48,
+  "name": "ADI Design Museum",
+  "address": "Piazza Compasso d'Oro 1, 20154 Milan",
+  "hours": "Sat-Thu 10:30-20:00, last entry 19:15; closed Fridays",
+  "price": "€15 adult, €12 reduced (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.adidesignmuseum.org/en/tickets/",
+  "source": "https://www.adidesignmuseum.org/en/tickets/ ; https://ticket.adidesignmuseum.org/ ; https://www.adidesignmuseum.org/dove-siamo/",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Milano Centrale Station",
+  "address": "Piazza Duca d'Aosta, 20124 Milan",
+  "hours": "Open daily while trains run; night hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Milano_Centrale_railway_station",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Ride a Vintage Tram",
+  "address": "Piazza della Scala, Milan",
+  "hours": "Daily service; check the route planner for times",
+  "price": "€2.20 for 90 minutes on all city transport; €7.60 for 24 hours, €15.50 for 3 days (check for 2027 changes)",
+  "booking": "Not needed",
+  "url": "https://www.atm.it/it/viaggiaconnoi/biglietti/pagine/tipologie.aspx",
+  "source": "https://www.atm.it/it/ViaggiaConNoi/Documents/TARIFFE%20ATM.pdf ; https://www.atm.it/it/ViaggiaConNoi/pagamenti_servizi_digitali/Pagine/biglietto_Contactless.aspx ; https://en.wikipedia.org/wiki/Trams_in_Milan",
+  "confidence": "medium"
+ }
+]
