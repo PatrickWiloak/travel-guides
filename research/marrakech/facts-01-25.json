@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "name": "Jemaa el-Fnaa",
+  "address": "Jemaa el-Fnaa, Medina, Marrakesh",
+  "hours": "Always open",
+  "price": "Free; food stalls and performers charge",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Ben Youssef Madrasa",
+  "address": "Ben Youssef Madrasa, next to the Ben Youssef Mosque, Medina, Marrakesh",
+  "hours": "Daily 9:00-19:00; shorter in Ramadan",
+  "price": "MAD 50 adult, MAD 10 under 12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.medersabenyoussef.ma/en/horaires-et-tarifs",
+  "source": "https://www.medersabenyoussef.ma/en/horaires-et-tarifs ; https://www.medersabenyoussef.ma/en/",
+  "confidence": "high"
+ },
+ {
+  "n": 3,
+  "name": "Souks of the Medina",
+  "address": "Souk Semmarine, north side of Jemaa el-Fnaa, Medina, Marrakesh",
+  "hours": "Lanes always open; shops keep their own hours",
+  "price": "Free to enter",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Landmarks_of_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Bahia Palace",
+  "address": "Bahia Palace, Riad Zitoun Jdid, Medina, Marrakesh",
+  "hours": "Daily 9:00-17:00; shorter in Ramadan, so check the site",
+  "price": "MAD 100 adult, MAD 50 ages 7-13 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+  "source": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia ; https://cityvoyagerhub.com/en/local-culture/bahia-palace-visit-marrakech/ ; https://telquel.ma/instant-t/2025/09/08/marrakech-deux-ans-apres-le-seisme-les-travaux-de-reconstruction-des-palais-badii-et-bahia-acheves-a-40-et-30_1949201/",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Majorelle Garden",
+  "address": "Rue Yves Saint Laurent, Guéliz, 40090 Marrakesh",
+  "hours": "Daily from 8:00, closing between 17:30 and 18:30 by season; check the site",
+  "price": "About MAD 170 for the garden, MAD 60 more for the Berber museum; check the ticket site",
+  "booking": "Required",
+  "book_how": "Tickets are sold online only, for a chosen date and time, on the garden's own ticket site. The ticket offices at the gate have closed, and tickets from unauthorized sites are not accepted.",
+  "url": "https://tickets.jardinmajorelle.com/Visite",
+  "source": "https://www.jardinmajorelle.com/en/thegarden/ ; https://www.jardinmajorelle.com/wp-content/uploads/2023/01/FJM_Press-Release__online_tickets.pdf ; https://tickets.jardinmajorelle.com/Visite ; https://www.museeyslmarrakech.com/en/votre-visite/",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Saadian Tombs",
+  "address": "Saadian Tombs, beside the Kasbah Mosque, Kasbah, Marrakesh",
+  "hours": "Daily 9:00-17:00; shorter in Ramadan",
+  "price": "MAD 100 adult, MAD 50 ages 7-13 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens",
+  "source": "https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens ; https://e-services.minculture.gov.ma/fr/tickets/tombeaux-saadiens",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Koutoubia Mosque",
+  "address": "Avenue Mohammed V, Marrakesh",
+  "hours": "Gardens and square always open; the inside is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "El Badi Palace",
+  "address": "El Badi Palace, Ksibat Nhass, Kasbah, Marrakesh",
+  "hours": "Daily 9:00-17:00; shorter in Ramadan, so check the site",
+  "price": "MAD 100 adult, MAD 50 for children (2026 price)",
+  "booking": "Not needed",
+  "url": "https://e-services.minculture.gov.ma/en/tickets/palais-badii",
+  "source": "https://e-services.minculture.gov.ma/en/tickets/palais-badii ; https://www.klook.com/activity/232417-el-badi-palace-ticket-in-marrakesh/ ; https://www.maroc.ma/en/news/historic-monuments-marrakech-undergo-post-earthquake-rehabilitation",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Dar El Bacha",
+  "address": "Dar El Bacha, Medina, Marrakesh",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "MAD 60 for foreign visitors (2026 price); check the ticket page",
+  "booking": "Not needed",
+  "url": "https://fnm.ma/museums/26",
+  "source": "https://fnm.ma/museums/26 ; https://fnm.ma/billetterie/musee/26",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Le Jardin Secret",
+  "address": "Le Jardin Secret, Medina, Marrakesh",
+  "hours": "Daily: Jan-Mar 9:30-18:30, Apr-Sep 9:30-19:30, Oct 9:30-18:00, Nov-Dec 9:30-17:30; last entry 30 min before closing",
+  "price": "MAD 100 adult, MAD 80 ages 12-24, free under 12; tower MAD 40 more (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.lejardinsecretmarrakech.com/en/essential-information/",
+  "source": "https://www.lejardinsecretmarrakech.com/en/essential-information/ ; https://www.lejardinsecretmarrakech.com/en/faqs/ ; https://lejardinsecretmarrakech.com/boutique/product/full-price/",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "Yves Saint Laurent Museum",
+  "address": "Rue Yves Saint Laurent, Guéliz, Marrakesh",
+  "hours": "Thu-Tue 10:00-18:00, last entry 17:30; closed Wednesdays",
+  "price": "About MAD 135 adult (check the ticket site)",
+  "booking": "Recommended",
+  "book_how": "Buy from the official ticket site shared with the Majorelle Garden, which sends the QR code you need at the door. Tickets from other sites may not be accepted.",
+  "url": "https://www.museeyslmarrakech.com/en/votre-visite/",
+  "source": "https://www.museeyslmarrakech.com/en/votre-visite/ ; https://www.timeout.com/marrakech/things-to-do/musee-yves-saint-laurent",
+  "confidence": "low"
+ },
+ {
+  "n": 12,
+  "name": "Mechoui Alley",
+  "address": "Chez Lamine Hadj Mustapha, Mechoui Alley, off Jemaa el-Fnaa, Marrakesh",
+  "hours": "Lunch daily about 11:00-15:00; evening hours unconfirmed",
+  "price": "About MAD 40-80 a person (check at the stall)",
+  "booking": "Not needed",
+  "source": "https://tablejourney.com/morocco/marrakech/street-food/chez-lamine-hadj-mustapha/ ; https://tabiji.pages.dev/popular-picks/marrakech-street-food ; https://www.lonelyplanet.com/points-of-interest/chez-lamine-hadj-mustapha/1144413 ; https://en.wikipedia.org/wiki/Tangia",
+  "confidence": "low"
+ },
+ {
+  "n": 13,
+  "name": "Hammam de la Rose",
+  "address": "Hammam de la Rose, Medina, Marrakesh",
+  "hours": "Daily 10:00-20:00; shorter in Ramadan",
+  "price": "MAD 300 for the 30-minute Beldi hammam, MAD 500 for 50 minutes (2026 price)",
+  "booking": "Required",
+  "book_how": "Reserve on the spa's site; it asks for a deposit of MAD 250 a person within an hour of the request. If your time is full, try a weekday morning.",
+  "url": "https://www.hammamdelarose.com/hammam/",
+  "source": "https://www.hammamdelarose.com/hammam/ ; https://www.hammamdelarose.com/packages/ ; https://www.hammamdelarose.com/contact/ ; https://hammamdelarose.com/en/booking",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "Imlil and the High Atlas",
+  "address": "Imlil, Al Haouz Province",
+  "hours": "Always open",
+  "price": "Free to visit; transport, guides and mules cost extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Imlil,_Al_Haouz ; https://en.wikipedia.org/wiki/Toubkal",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Essaouira",
+  "address": "Medina of Essaouira, Essaouira",
+  "hours": "Always open",
+  "price": "Free to walk around; the bus and the harbor fort cost extra",
+  "booking": "Recommended",
+  "book_how": "Take the first morning bus with Supratours or CTM and buy the return seat at the same time. If the buses are full, shared day tours run the same route.",
+  "source": "https://en.wikipedia.org/wiki/Essaouira ; https://e-services.minculture.gov.ma/en/tickets/la-sqala-du-port ; https://12go.asia/travel/Marrakech_Supratours_Bus_Station/Essaouira_Supratours_Bus_Station ; https://www.rome2rio.com/s/Essaouira/Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Agafay Desert",
+  "address": "Agafay, southwest of Marrakesh",
+  "hours": "Camps set their own hours; most outings are half-day or evening trips",
+  "price": "Pool and lunch with transfers from about $50 a person (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a camp or tour a few days ahead and check what is included, as quad bikes and camels are often extra. If one camp is full, many others sell the same mix.",
+  "source": "https://www.expedia.com/things-to-do/agafay-desert-pool-day-pass-with-lunch-transfers-from-marrakech.a50875237.activity-details ; https://www.headout.com/day-trips/agafay-desert-camp-with-pool-access-lunch-or-dinner-transfers-e-37591/ ; https://www.civitatis.com/en/marrakech/agafay-deserty-day-trip/",
+  "confidence": "low"
+ },
+ {
+  "n": 17,
+  "name": "Maison de la Photographie",
+  "address": "46 Rue Ahl Fes, Medina, Marrakesh",
+  "hours": "Daily 9:30-19:00",
+  "price": "MAD 100 adult, free under 15, including the Mouassine Museum (2026 price)",
+  "booking": "Not needed",
+  "url": "https://maisondelaphotographie.ma/?lang=en",
+  "source": "https://maisondelaphotographie.ma/?lang=en ; https://maisondelaphotographie.ma/about/?lang=en ; https://museedelamusique.ma/",
+  "confidence": "high"
+ },
+ {
+  "n": 18,
+  "name": "Mellah",
+  "address": "Place des Ferblantiers, Marrakesh",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mellah_of_Marrakesh ; https://en.wikipedia.org/wiki/Landmarks_of_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Mouassine Museum",
+  "address": "Derb el Hammam, Mouassine, Medina, Marrakesh",
+  "hours": "Daily 10:00-19:00",
+  "price": "MAD 100 adult, free under 15, including the Maison de la Photographie (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museedelamusique.ma/",
+  "source": "https://museedelamusique.ma/ ; https://maisondelaphotographie.ma/?lang=en ; https://en.wikipedia.org/wiki/Mouassine_Museum",
+  "confidence": "high"
+ },
+ {
+  "n": 20,
+  "name": "Slat al-Azama Synagogue",
+  "address": "Slat al-Azama Synagogue, Mellah, Marrakesh",
+  "hours": "About 9:00-17:00; Saturday and holiday hours vary, so check locally",
+  "price": "About MAD 10 (check at the door)",
+  "booking": "Not needed",
+  "source": "https://www.nomadotravel.app/en/attractions/synagogue-slat-al-azama ; https://audiala.com/en/morocco/marrakesh/slat-al-azama-synagogue ; https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue",
+  "confidence": "low"
+ },
+ {
+  "n": 21,
+  "name": "Dar Si Said",
+  "address": "Derb El Bahia, Riad Zitoun Jdid, Marrakesh",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "About MAD 30 adult; check the museum page for the price since reopening",
+  "booking": "Not needed",
+  "url": "https://fnm.ma/museums/30",
+  "source": "https://fnm.ma/museums/30 ; https://fr.le360.ma/culture/marrakech-dar-si-said-rouvre-ses-portes-apres-trois-ans-de-fermeture-retour-sur-la-restauration-du_LZD5ODO5XVGFHC5X4L7V2YCC2U/",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Ourika Valley",
+  "address": "Setti Fatma, Ourika Valley, Al Haouz Province",
+  "hours": "Always open",
+  "price": "Free to visit; transport and guides cost extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ourika_Valley",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Menara Gardens",
+  "address": "Menara Gardens, Avenue de la Menara, Marrakesh",
+  "hours": "Daily in daylight hours; exact hours unconfirmed",
+  "price": "Gardens free; the pavilion has a separate ticket",
+  "booking": "Not needed",
+  "url": "https://e-services.minculture.gov.ma/en/tickets/pavillon-de-la-menara",
+  "source": "https://en.wikipedia.org/wiki/Menara_Gardens ; https://e-services.minculture.gov.ma/en/tickets/pavillon-de-la-menara ; https://cityvoyagerhub.com/en/nature-outdoors/menara-gardens-marrakech-visit/",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Ouzoud Falls",
+  "address": "Ouzoud Falls, Ait Taguella, Azilal Province",
+  "hours": "Always open; go in daylight",
+  "price": "Shared day tours from about $10-20 a person (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a shared tour or driver a day or two ahead. If tours are full, a private car costs more but lets you leave early.",
+  "source": "https://www.expedia.com/things-to-do/ouzoud-waterfalls-day-trip-from-marrakech-with-boat-ride.a49978291.activity-details ; https://www.aaa.com/tripcanvas/thing-to-do/ouzoud-waterfalls-guided-hike-and-boat-trip-from-marrakech-7674P21 ; https://en.wikipedia.org/wiki/Ouzoud_Falls",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Aït Benhaddou",
+  "address": "Aït Benhaddou, Ait Zineb, Ouarzazate Province",
+  "hours": "Village always open; go in daylight",
+  "price": "Village free; shared day tours from about $28 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a shared tour or driver a few days ahead, and ask if Telouet is on the route. If tours are full, a private car takes the same road.",
+  "source": "https://travelcostcalculator.org/unesco/ksar-of-ait-ben-haddou ; https://www.expedia.com/things-to-do/ait-ben-haddou-and-telouet-kasbah-guided-day-tour-from-marrakech.a50812653.activity-details ; https://en.wikipedia.org/wiki/Aït_Benhaddou",
+  "confidence": "low"
+ }
+]

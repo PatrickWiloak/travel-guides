@@ -1,0 +1,271 @@
+[
+ {
+  "n": 1,
+  "name": "Hallgrímskirkja",
+  "address": "Hallgrímskirkja, Skólavörðuholt, 101 Reykjavík",
+  "hours": "1 Sep to mid-May daily 10:00-17:00, last tower entry 16:45; summer from 9:00 to 20:00, last tower entry 19:45 (2026 season); shorter on some Sundays and holidays",
+  "price": "Tower ISK 1,500 adult, ISK 1,000 students and seniors, ISK 200 ages 7-16 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.hallgrimskirkja.is/en-gb/opnunartimar",
+  "source": "https://www.hallgrimskirkja.is/en-gb/opnunartimar",
+  "confidence": "high"
+ },
+ {
+  "n": 2,
+  "name": "Þingvellir National Park",
+  "address": "Þingvellir Visitor Center, Hakið, Þingvellir National Park",
+  "hours": "Park always open; service center 1 Nov-31 Mar 9:00-17:00, 1 Apr-31 Oct 9:00-18:00",
+  "price": "No entry fee at present; parking ISK 1,000 per day for a car with up to five seats",
+  "booking": "Not needed",
+  "url": "https://www.thingvellir.is/en/",
+  "source": "https://www.thingvellir.is/en/service/parking-service/ ; https://www.thingvellir.is/en/service/service-centre/ ; https://www.icelandreview.com/news/iceland-nature-fee-delayed-september-2027/",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Strokkur and the Geysir Hot Springs",
+  "address": "Geysir Geothermal Area, Haukadalur",
+  "hours": "Always open",
+  "price": "Free to enter at present; some guides report parking of about ISK 1,000 (check the signs)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Strokkur ; https://guidetoiceland.is/travel-iceland/drive/geysir?a=443351 ; https://www.icelandreview.com/news/iceland-nature-fee-delayed-september-2027/",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Gullfoss",
+  "address": "Gullfoss car park, Bláskógabyggð",
+  "hours": "Falls and viewing paths always open; café and shop hours vary by season",
+  "price": "Free at present; a visitor fee is proposed for 2027",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Gullfoss ; https://guidetoiceland.is/travel-iceland/drive/gullfoss ; https://www.icelandreview.com/news/iceland-nature-fee-delayed-september-2027/",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Harpa",
+  "address": "Austurbakki 2, 101 Reykjavík",
+  "hours": "Sun-Tue 10:00-18:00, Wed-Sat 10:00-20:00; later on event nights",
+  "price": "Public areas free; guided tour ISK 5,200 adult, free for ages 12 and under (2026 price); concerts vary",
+  "booking": "Not needed",
+  "url": "https://www.harpa.is/en",
+  "source": "https://www.harpa.is/en/opening-hours ; https://www.harpa.is/en/events/19354 ; https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+  "confidence": "high"
+ },
+ {
+  "n": 6,
+  "name": "National Museum of Iceland",
+  "address": "Suðurgata 41, 101 Reykjavík",
+  "hours": "Daily 10:00-17:00; shorter hours on 24 and 31 Dec",
+  "price": "ISK 3,300 adult, ISK 1,600 students and seniors, free under 18 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.thjodminjasafn.is/en/visit",
+  "source": "https://www.thjodminjasafn.is/en/midakaup ; https://www.thjodminjasafn.is/en/visit",
+  "confidence": "high"
+ },
+ {
+  "n": 7,
+  "name": "Blue Lagoon",
+  "address": "Blue Lagoon, Svartsengi, Grindavík",
+  "hours": "1 Jan-31 May 8:00-20:00, 1-14 Jun 8:00-22:00, 15 Jun-20 Aug 7:00-23:00, 21 Aug-31 Dec 8:00-22:00; shorter on 24 and 31 Dec; can close at short notice for volcanic activity",
+  "price": "From ISK 12,990 with towel, mud mask and a drink; price changes with date and time (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Entry is sold by date and time, and the price moves with demand, so compare slots online. In past eruptions only people with a booking were let through the checkpoints. No slot left? Try Sky Lagoon in Kópavogur.",
+  "url": "https://www.bluelagoon.com/",
+  "source": "https://www.bluelagoon.com/opening-hours ; https://www.bluelagoon.com/day-visit/the-blue-lagoon ; https://www.bluelagoon.com/stories/seismic-activity-on-the-reykjanes-peninsula ; https://en.vedur.is/about-imo/news/ground-uplift-and-magma-accumulation-continue-beneath-svartsengi",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Laugardalslaug",
+  "address": "Sundlaugavegur 30, 105 Reykjavík",
+  "hours": "Mon-Fri 6:30-22:00, Sat-Sun 8:00-22:00 (another official page says 21:00 at weekends); closed 24, 25 and 31 Dec and 1 Jan",
+  "price": "ISK 2,100 adult, ISK 400 ages 10-17, free under 10 with an adult (from December 2026)",
+  "booking": "Not needed",
+  "url": "https://reykjavik.is/en/laugardalslaug",
+  "source": "https://reykjavik.is/en/laugardalslaug ; https://reykjavik.is/en/swimming-pools/fees ; https://visitreykjavik.is/service/laugardalslaug-pool",
+  "confidence": "high"
+ },
+ {
+  "n": 9,
+  "name": "Sun Voyager",
+  "address": "Sæbraut, 101 Reykjavík",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sun_Voyager",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Sky Lagoon",
+  "address": "Sky Lagoon, Kársnes Harbour, Kópavogur",
+  "hours": "Open daily; hours change with the season and day of the week, so check the site",
+  "price": "Saman pass with ritual and towel ISK 16,990 adult, ISK 8,495 youth",
+  "booking": "Recommended",
+  "book_how": "Tickets are sold online by date and time. If the evening is full, try the first slots of the day, or go to a city pool such as Laugardalslaug instead.",
+  "url": "https://www.skylagoon.com/",
+  "source": "https://www.skylagoon.com/booking/ ; https://www.skylagoon.com/packages/ ; https://www.skylagoon.com/travel-trade/info/",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Perlan",
+  "address": "Perlan, Öskjuhlíð hill, 105 Reykjavík",
+  "hours": "Exhibitions daily 9:00-21:00; shorter around Christmas and New Year",
+  "price": "About ISK 7,100 online and ISK 7,500 at the door for adults in 2026 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Tickets are for a set date and time slot, and buying online costs a little less than at the door. If your slot is gone, take one later the same day.",
+  "url": "https://perlan.is/",
+  "source": "https://perlan.is/ ; https://adventures.is/iceland/attractions/perlan/ ; https://en.wikipedia.org/wiki/Perlan",
+  "confidence": "low"
+ },
+ {
+  "n": 12,
+  "name": "Seljalandsfoss",
+  "address": "Seljalandsfoss car park, Road 249, off Route 1",
+  "hours": "Always open; the path behind the falls closes when icy",
+  "price": "No entry fee; parking about ISK 800-1,000 (check the signs)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Seljalandsfoss ; https://www.iceland-highlights.com/destination/seljalandsfoss-waterfall/ ; https://www.gocampers.is/guides/money/parking-fees-iceland/",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Skógafoss",
+  "address": "Skógafoss car park, Skógar",
+  "hours": "Always open",
+  "price": "No entry fee; parking about ISK 1,000 through the Parka app (check the signs)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Skógafoss ; https://www.gocampers.is/guides/money/parking-fees-iceland/ ; https://www.iceland-highlights.com/destination/skogafoss-waterfall/",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Tjörnin",
+  "address": "Tjörnin, by Reykjavík City Hall, 101 Reykjavík",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Tjörnin",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Whale Watching from the Old Harbour",
+  "address": "Elding, Old Harbour, 101 Reykjavík",
+  "hours": "Daily all year; often 9:00 and 13:00, about 3 hours (times change by season)",
+  "price": "Classic tour ISK 14,500 adult, ISK 7,250 ages 7-15, free under 7",
+  "booking": "Recommended",
+  "book_how": "Book online for a morning early in your stay, so there is time to move it if rough seas cancel the trip. Small-boat tours take only 12 people and run from April to October.",
+  "url": "https://elding.is/tours/whale-watching",
+  "source": "https://elding.is/reykjavik-schedule-prices ; https://elding.is/tours/whale-watching",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Laugavegur",
+  "address": "Laugavegur, 101 Reykjavík",
+  "hours": "Street always open; shop hours vary",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Reykjavík",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Settlement Exhibition",
+  "address": "Aðalstræti 16, 101 Reykjavík",
+  "hours": "Daily; most city museums keep 10:00-17:00, so check the site",
+  "price": "ISK 3,100 adult, free under 18 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://borgarsogusafn.is/en/opening-hours",
+  "source": "https://borgarsogusafn.is/en/rate-list ; https://visitreykjavik.is/buy-reykjavik-city-card ; https://en.wikipedia.org/wiki/The_Settlement_Exhibition",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Grótta Lighthouse",
+  "address": "Grótta, Seltjarnarnes",
+  "hours": "Shore always open; island on foot at low tide only, closed 1 May-15 Jul",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Grótta ; https://thelavatunnel.is/combo-tours/the-lava-tunnel-aurora/",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Bæjarins Beztu Pylsur",
+  "address": "Tryggvagata, by the Old Harbour, 101 Reykjavík",
+  "hours": "Daily from about 10:00 to 1:00, later on Fridays and Saturdays",
+  "price": "Hot dog about ISK 880-920 in 2026",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bæjarins_Beztu_Pylsur ; https://guidetoiceland.is/travel-info/food-prices-in-iceland ; https://atlasobscura.com/places/baejarins-beztu-pylsur-2",
+  "confidence": "low"
+ },
+ {
+  "n": 20,
+  "name": "Reynisfjara Black Sand Beach",
+  "address": "Reynisfjara car park, near Vík í Mýrdal",
+  "hours": "Open in daylight when conditions allow; closed at short notice in dangerous surf",
+  "price": "No entry charge; parking about ISK 750-1,000, paid through Parka (check the site)",
+  "booking": "Not needed",
+  "source": "https://parka.is/pay/reynisfjara/ ; https://icelandmonitor.mbl.is/news/news/2023/07/14/facility_fee_at_reynisfjara_black_beach ; https://www.ferdamalastofa.is/en/news/reynisfjara-recent-changes-due-to-coastal-erosion ; https://en.wikipedia.org/wiki/Reynisfjara",
+  "confidence": "medium",
+  "url": "https://parka.is/pay/reynisfjara/"
+ },
+ {
+  "n": 21,
+  "name": "Snæfellsnes and Snæfellsjökull",
+  "address": "Malarrif Visitor Center, Snæfellsjökull National Park",
+  "hours": "Park always open; Malarrif visitor center in winter daily 11:00-16:00, longer in summer",
+  "price": "No entry ticket; a service fee is charged through parking at every car park in the park (check the signs for the amount)",
+  "booking": "Not needed",
+  "url": "https://snaefellsjokull.is/en/visitor-centers/visitor-center-at-malarrif",
+  "source": "https://snaefellsjokull.is/en/frett/winter-opening-hours-in-snaefellsjokull-national-park ; https://snaefellsjokull.is/en/education/faq ; https://snaefellsjokull.is/en/eclipse-2026-information-for-guests ; https://en.wikipedia.org/wiki/Snæfellsjökull",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Austurvöllur",
+  "address": "Austurvöllur, 101 Reykjavík",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Austurvöllur",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Reykjavík Art Museum",
+  "address": "Hafnarhús, Tryggvagata, 101 Reykjavík",
+  "hours": "Hafnarhús daily 10:00-17:00, Thu to 22:00; Kjarvalsstaðir daily 10:00-17:00; Ásmundarsafn 10:00-17:00 May-Sep, 13:00-17:00 Oct-Apr; holiday closures",
+  "price": "ISK 2,550 adult for all three within 24 hours, ISK 1,550 students, free under 18",
+  "booking": "Not needed",
+  "url": "https://listasafnreykjavikur.is/en",
+  "source": "https://listasafnreykjavikur.is/en/admission ; https://listasafnreykjavikur.is/en/hafnarhus-en ; https://gamli.listasafnreykjavikur.is/en/visit",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Krýsuvík and Seltún Hot Springs",
+  "address": "Seltún car park, Route 42, Krýsuvík",
+  "hours": "Always open",
+  "price": "No entry fee; parking about ISK 750 through the Parka app (check the signs)",
+  "booking": "Not needed",
+  "url": "https://www.visitreykjanes.is/en/travel/places/nature/seltun",
+  "source": "https://en.wikipedia.org/wiki/Krýsuvík_(volcanic_system) ; https://perlan.is/articles/krysuvik ; https://www.rexby.com/arontphotos/t/iceland-parking-and-entrance-fee-guide-updated-2025",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Árbær Open Air Museum",
+  "address": "Árbær Open Air Museum, Árbær, 110 Reykjavík",
+  "hours": "Jun-Aug daily 10:00-17:00; Sep-May daily 13:00-17:00, guided tour 13:00; closed on some holidays",
+  "price": "ISK 2,550 adult, ISK 1,550 students, free under 18 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://reykjavik.is/en/arbaer-open-air-museum",
+  "source": "https://reykjavik.is/en/arbaer-open-air-museum ; https://borgarsogusafn.is/en/rate-list ; https://visitreykjavik.is/service/arbaer-open-air-museum",
+  "confidence": "high"
+ }
+]

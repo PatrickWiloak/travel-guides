@@ -278,7 +278,8 @@
    "hours": "Apr-Sep daily 10:00-18:00, Oct-Mar daily 10:00-17:00; closed Thanksgiving and 25 Dec",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://noma.org/besthoff-sculpture-garden/"
+   "url": "https://noma.org/besthoff-sculpture-garden/",
+   "image": "File:Sculpture Garden Noma.jpg"
   },
   {
    "name": "The Presbytère",
@@ -393,8 +394,7 @@
    "hours": "Tue-Sat 9:30-16:30, Sun 10:30-16:30; closed Mondays",
    "price": "Free, ticket required; some special events charge",
    "booking": "Not needed",
-   "url": "https://hnoc.org/visit/our-campus",
-   "image": "File:HNOCRoyal1July2009.JPG"
+   "url": "https://hnoc.org/visit/our-campus"
   },
   {
    "name": "New Orleans Jazz Museum",
@@ -757,8 +757,7 @@
    "hours": "Daily 11:00-24:00, ages 21 and up after 18:00",
    "price": "No entry charge; drink prices unconfirmed, check the menu on the site",
    "booking": "Not needed",
-   "url": "https://hotelmonteleone.com/menu/",
-   "image": "File:Hotel Monteleone (55152089335).jpg"
+   "url": "https://hotelmonteleone.com/menu/"
   },
   {
    "name": "Chalmette Battlefield",

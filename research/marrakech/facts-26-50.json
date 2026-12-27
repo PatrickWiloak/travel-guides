@@ -1,0 +1,264 @@
+[
+ {
+  "n": 26,
+  "name": "Amal Women's Training Center",
+  "address": "Rue Allal Ben Ahmed and Rue Ibn Sina, Guéliz, Marrakesh",
+  "hours": "Mon-Sat 12:00-15:30; closed Sundays",
+  "price": "Mains about MAD 50-80 (check the menu)",
+  "booking": "Recommended",
+  "book_how": "Call ahead for a Friday table, as couscous day brings two to three times the usual crowd. If it is full, come on another weekday.",
+  "url": "https://www.amalnonprofit.org/gueliz.html",
+  "source": "https://www.amalnonprofit.org/gueliz.html ; https://amalnonprofit.org/gueliz.html ; https://tablejourney.com/morocco/marrakech/restaurants/amal-center-gueliz/",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Moroccan Cooking Class at Amal",
+  "address": "Amal Targa Center, Targa, Marrakesh",
+  "hours": "Mon-Sat 10:00-13:00; no classes on Sundays",
+  "price": "MAD 450 for tagine, MAD 550 for couscous or pastilla (2026 price)",
+  "booking": "Required",
+  "book_how": "Reserve with Amal through its site, and say which dish you want and any diet. If your day is full, ask for another morning, as classes run most of the week.",
+  "url": "https://amalnonprofit.org/targa.html",
+  "source": "https://amalnonprofit.org/targa.html ; https://www.amalnonprofit.org/solutions/the-cooking-class",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Mouassine Mosque and Fountain",
+  "address": "Place Mouassine, Medina, Marrakesh",
+  "hours": "Fountain always visible; the mosque is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mouassine_Mosque ; https://en.wikipedia.org/wiki/Marrakesh ; https://en.wikipedia.org/wiki/Kasbah_Mosque,_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Rahba Kedima and Café des Épices",
+  "address": "75 Rahba Kedima, Medina, Marrakesh",
+  "hours": "Square always open; café daily from about 9:00 until late evening",
+  "price": "Free to visit the square; the café charges for drinks and food",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Landmarks_of_Marrakesh ; https://www.afar.com/places/cafe-des-epices-marrakesh ; https://www.therooftopguide.com/rooftop-bars-in-marrakech/cafe-des-epices",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Walls and Gates of Marrakesh",
+  "address": "Bab Doukkala gate, Marrakesh",
+  "hours": "Always open",
+  "price": "Free to walk; carriage rides cost extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Marrakesh ; https://www.introducingmarrakech.com/horse-drawn-carriage-rides",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Bab Agnaou",
+  "address": "Rue Moulay Ismail, Marrakesh",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bab_Agnaou",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Anima Garden",
+  "address": "ANIMA Garden, Ourika road, southeast of Marrakesh",
+  "hours": "Daily 9:00-18:00; closed on the Eid holidays",
+  "price": "MAD 140 adult, MAD 60 ages 12-16, free under 12 (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Buy online or at the gate, and reserve the free shuttle seats ahead. If the shuttle is full, go by taxi.",
+  "url": "https://www.anima-garden.com/visit/",
+  "source": "https://www.anima-garden.com/visit/ ; https://www.anima-garden.com/shuttle/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "MACAAL",
+  "address": "MACAAL, Al Maaden, Marrakesh",
+  "hours": "Wed-Sun 10:00-18:00, to 15:30 in Ramadan; closed Mondays and Tuesdays",
+  "price": "MAD 120 adult, free for students and under 12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://macaal.org/en/informations-pratiques",
+  "source": "https://macaal.org/en/informations-pratiques ; https://macaal.org/en",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Almoravid Qubba",
+  "address": "Place Ben Youssef, Medina, Marrakesh",
+  "hours": "Daily 9:00-17:00",
+  "price": "MAD 100 adult, MAD 50 for children (2026 price)",
+  "booking": "Not needed",
+  "url": "https://e-services.minculture.gov.ma/en/tickets/coupole-almoravides",
+  "source": "https://e-services.minculture.gov.ma/en/tickets/coupole-almoravides ; https://e-services.minculture.gov.ma/fr/tickets/coupole-almoravides",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Al Fassia",
+  "address": "55 Boulevard Mohamed Zerktouni, Guéliz, Marrakesh",
+  "hours": "Wed-Mon about 12:00-14:30 and 19:00-23:00; closed Tuesdays",
+  "price": "About $30 a person (check the menu)",
+  "booking": "Recommended",
+  "book_how": "Reserve a day or more ahead, especially for dinner. If it is full, ask for lunch or try the Aguedal branch.",
+  "source": "https://www.theworlds50best.com/discovery/Establishments/Morocco/Marrakech/Al-Fassia.html ; https://goop.com/en-ca/place/morocco/gueliz/al-fassia ; https://mapstr.com/place/wzXwD50vzTg",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Bab Debbagh and the Tanneries",
+  "address": "Bab Debbagh, east side of the Medina, Marrakesh",
+  "hours": "Gate always open; tanners work by day",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bab_ad-Debbagh",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Tea at La Mamounia",
+  "address": "Avenue Bab Jdid, 40040 Marrakesh",
+  "hours": "Le Menzeh daily 10:00-18:00",
+  "price": "Special afternoon teas at Le Menzeh have been listed from MAD 680 for two; check the menu",
+  "booking": "Recommended",
+  "book_how": "Contact the hotel a few days ahead and ask for Le Menzeh. Festive periods have special, dearer menus, so choose another week if you want the usual one.",
+  "url": "https://mamounia.com/en/the-tea-rooms/le-menzeh-par-pierre-herme.html",
+  "source": "https://mamounia.com/en/the-tea-rooms/le-menzeh-par-pierre-herme.html ; https://mamounia.com/en/magazine/experience-moroccan-afternoon-tea.html ; https://mamounia.com/en/magazine/romantic-valentines-day-mamounia.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Miaara Jewish Cemetery",
+  "address": "Miaara Cemetery, Mellah, Marrakesh",
+  "hours": "Sun-Fri from about 8:00 or 9:00, closing earlier on Fridays; closed Saturdays. Check locally",
+  "price": "About MAD 10 (check at the gate)",
+  "booking": "Not needed",
+  "source": "https://www.nomadotravel.app/en/attractions/jewish-cemetery-marrakech ; https://audiala.com/en/morocco/marrakesh/jewish-cemetery-of-marrakech/ ; https://en.wikipedia.org/wiki/Jewish_cemetery,_Marrakesh",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Zawiya of Sidi Bel Abbes",
+  "address": "Zawiya of Sidi Bel Abbes, north Medina, Marrakesh",
+  "hours": "Streets around it always open; the shrine is for Muslim worshippers",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Zawiya_of_Sidi_Bel_Abbes",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Criée Berbère Carpet Market",
+  "address": "Criée Berbère, off Rahba Kedima, Medina, Marrakesh",
+  "hours": "Lane always open; shops keep their own hours",
+  "price": "Free to look",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Landmarks_of_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Guéliz",
+  "address": "Avenue Mohammed V, Guéliz, Marrakesh",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Marrakesh ; https://en.wikipedia.org/wiki/Landmarks_of_Marrakesh ; https://en.wikipedia.org/wiki/Marrakesh_Railway_Station",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Kasbah Mosque",
+  "address": "Kasbah Mosque, Kasbah, Marrakesh",
+  "hours": "Outside always visible; the inside is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kasbah_Mosque,_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Agdal Gardens",
+  "address": "Agdal Gardens, south of the Kasbah, Marrakesh",
+  "hours": "Usually open to visitors on Fridays and Sundays only; hours unconfirmed, and it can close without notice, so ask locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.nomadotravel.app/en/attractions/agdal-gardens ; https://audiala.com/en/morocco/marrakesh/agdal-gardens ; https://en.wikipedia.org/wiki/Agdal_Gardens",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Hot-Air Balloon Flight",
+  "address": "Pickup from hotels in Marrakesh",
+  "hours": "Flights around sunrise, weather permitting",
+  "price": "About MAD 2,400 for a classic shared flight (check the site)",
+  "booking": "Required",
+  "book_how": "Reserve several days ahead and compare what each operator includes. If a flight is full or cancelled for wind, ask for the next morning.",
+  "source": "https://www.nomadotravel.app/en/guides/marrakech-hot-air-balloon-guide ; https://www.ytravelblog.com/?p=186204 ; https://www.expedia.com/things-to-do/marrakech-classic-shared-balloon-flight.a4566948.activity-details",
+  "confidence": "low"
+ },
+ {
+  "n": 45,
+  "name": "Palmeraie",
+  "address": "Circuit de la Palmeraie, Marrakesh",
+  "hours": "Always open",
+  "price": "Free to visit; camel rides cost extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Palmeraie_(Marrakesh) ; https://www.aaa.com/tripcanvas/thing-to-do/marrakech-palmeraie-1-hour-camel-ride-167774P6",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Oukaimeden",
+  "address": "Oukaimeden, Al Haouz Province",
+  "hours": "Ski season about December to April, if there is snow",
+  "price": "Lift pass about MAD 100 a day (check at the resort)",
+  "booking": "Not needed",
+  "source": "https://marrakechtricks.com/blog/oukaimeden ; https://www.madein.city/marrakech/en/stories/oukaimeden-ski-resort-all-the-practical-info-you-need-to-know-ox0ovkuu0tbnhlbr2vd6l4ew ; https://en.wikipedia.org/wiki/Oukaimden",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Shrob ou Shouf Fountain",
+  "address": "Shrob ou Shouf Fountain, near the Ben Youssef Madrasa, Medina, Marrakesh",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Shrob_ou_Shouf_Fountain",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Bab Doukkala Mosque",
+  "address": "Bab Doukkala Mosque, Medina, Marrakesh",
+  "hours": "Outside always visible; the inside is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bab_Doukkala_Mosque ; https://en.wikipedia.org/wiki/Kasbah_Mosque,_Marrakesh",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Ben Youssef Mosque",
+  "address": "Place Ben Youssef, Medina, Marrakesh",
+  "hours": "Outside always visible; the inside is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ben_Youssef_Mosque",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Ben Salah Mosque",
+  "address": "Ben Salah Mosque, east Medina, Marrakesh",
+  "hours": "Outside always visible; the inside is for Muslim worshippers only",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ben_Salah_Mosque ; https://en.wikipedia.org/wiki/Kasbah_Mosque,_Marrakesh",
+  "confidence": "medium"
+ }
+]

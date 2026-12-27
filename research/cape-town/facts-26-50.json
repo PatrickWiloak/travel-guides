@@ -1,0 +1,272 @@
+[
+ {
+  "n": 26,
+  "name": "Iziko South African Museum",
+  "address": "Queen Victoria Street, Company's Garden, Cape Town",
+  "hours": "Daily 9:00-17:00; winter weekends 8:30-16:00. Closed 1 May and 25 Dec",
+  "price": "ZAR 100 adult from abroad (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.iziko.org.za/museums/south-african-museum/",
+  "source": "https://www.iziko.org.za/visit/ ; https://www.iziko.org.za/news/new-entrance-fees-2026/ ; https://www.iziko.org.za/museums/south-african-museum/",
+  "confidence": "high"
+ },
+ {
+  "n": 27,
+  "name": "Oranjezicht City Farm Market",
+  "address": "Oranjezicht City Farm Market, V&A Waterfront, Cape Town",
+  "hours": "Wed 16:00-21:00, Sat 8:00-14:00, Sun 8:30-14:00; closed Mondays, Tuesdays, Thursdays and Fridays",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://ozcf.co.za/",
+  "source": "https://www.sapeople.com/?p=293338 ; https://www.capetown.travel/the-oranjezicht-city-farm-market-at-granger-bay/ ; https://www.waterfront.co.za/articles/oranjezicht-market-a-new-chapter-at-the-va-waterfront",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Cape Malay Lunch at Biesmiellah",
+  "address": "2 Wale Street, Bo-Kaap, Cape Town",
+  "hours": "Closed Sundays; other hours unconfirmed, check the site",
+  "price": "Mains from about ZAR 110 in an older listing (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.capetown.travel/attractions/discover-the-authentic-flavours-of-cape-malay-cuisine-at-biesmiellah-restaurant/",
+  "source": "https://www.capetown.travel/attractions/discover-the-authentic-flavours-of-cape-malay-cuisine-at-biesmiellah-restaurant/ ; https://cdn.fodors.com/world/africa-and-middle-east/south-africa/cape-town-and-peninsula/neighborhoods/bo-kaap/restaurants",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Norval Foundation",
+  "address": "4 Steenberg Road, Tokai, Cape Town",
+  "hours": "Wed-Sat 10:00-17:00, Sun and public holidays 10:00-16:00, last entry 30 min before closing; closed Mondays and Tuesdays outside the summer holidays",
+  "price": "ZAR 330 adult from abroad (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.norvalfoundation.org/visitors-information/",
+  "source": "https://www.norvalfoundation.org/visitors-information/ ; https://mapmyway.co.za/places/cape-town-1/southern-suburbs-false-bay-and-tokai-art-craft-museum-route-2025/norval-foundation/ ; https://www.timeout.com/cape-town/news/new-home-for-irma-stern-collection-021626",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Iziko South African National Gallery",
+  "address": "Government Avenue, Company's Garden, Cape Town",
+  "hours": "Daily 9:00-17:00; winter weekends 8:30-16:00. Closed 1 May and 25 Dec",
+  "price": "ZAR 100 adult from abroad (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.iziko.org.za/museums/south-african-national-gallery/",
+  "source": "https://www.iziko.org.za/visit/ ; https://www.iziko.org.za/news/new-entrance-fees-2026/ ; https://www.iziko.org.za/museums/south-african-national-gallery/",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Two Oceans Aquarium",
+  "address": "Dock Road, V&A Waterfront, Cape Town",
+  "hours": "Mon-Fri 9:30-18:00, weekends and holidays 9:00-18:00; last ticket 30 min before closing",
+  "price": "ZAR 280 adult, ZAR 210 ages 14-17, ZAR 130 ages 4-13; ZAR 210 adult after 15:00 at the door",
+  "booking": "Not needed",
+  "url": "https://www.aquarium.co.za/visit-us/plan-your-trip",
+  "source": "https://www.aquarium.co.za/visit-us/plan-your-trip ; https://shop.aquarium.co.za/day-tickets-and-memberships ; https://www.aquarium.co.za/specials/after-3-special",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Seal Cruise to Duiker Island",
+  "address": "Hout Bay Harbour, Hout Bay, Cape Town",
+  "hours": "Daily departures 9:00, 9:45, 10:30 and 15:00, more at weekends; weather dependent",
+  "price": "ZAR 145 adult, ZAR 75 child with Circe Launches (2026 price)",
+  "booking": "Not needed",
+  "url": "https://circelaunches.co.za/",
+  "source": "https://circelaunches.co.za/ ; https://circelaunches.co.za/boat-trips-activities/seal-island-boat-tour/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Babylonstoren",
+  "address": "Babylonstoren estate, Drakenstein Valley, Cape Winelands",
+  "hours": "Daily 9:00-18:00 in summer, 9:00-17:00 in winter, last entry an hour before closing; closed 25 Dec",
+  "price": "ZAR 190 adult, under 18 free",
+  "booking": "Not needed",
+  "url": "https://babylonstoren.com/visitor-information/",
+  "source": "https://babylonstoren.com/visitor-information/ ; https://babylonstoren.com/visit/garden/",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Simon's Town",
+  "address": "St George's Street, Simon's Town, Cape Town",
+  "hours": "Always open; museum hours vary, check locally",
+  "price": "Free to walk",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Simon%27s_Town",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Fish and Chips at Kalky's",
+  "address": "Kalk Bay Harbour, Kalk Bay, Cape Town",
+  "hours": "Daily 10:00-18:00, Thu to 19:00 (2025 listing); unconfirmed, check locally",
+  "price": "From ZAR 55 in older listings; expect to pay more now",
+  "booking": "Not needed",
+  "url": "https://www.capetownmagazine.com/fish-and-chips",
+  "source": "https://www.capetownmagazine.com/fish-and-chips ; https://www.capetownetc.com/food-and-drink/70782/ ; https://www.theinfatuation.com/cape-town/reviews/kalkys",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "Long Street",
+  "address": "Long Street, Cape Town",
+  "hours": "Always open; shops and bars keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Long_Street_(Cape_Town)",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Greenmarket Square",
+  "address": "Greenmarket Square, Cape Town",
+  "hours": "Square always open; stalls trade in the daytime",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Greenmarket_Square",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "St George's Cathedral",
+  "address": "5 Wale Street, Cape Town",
+  "hours": "About Mon-Sat 8:00-17:00, Sun 8:00-13:00; unconfirmed, check before you go",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://audiala.com/en/south-africa/cape-town/st-georges-cathedral ; https://southafrica.net/gl/en/travel/article/a-place-of-refuge-and-faith-at-st-george-s-cathedral ; https://en.wikipedia.org/wiki/St._George%27s_Cathedral,_Cape_Town",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Noordhoek Beach",
+  "address": "Noordhoek Beach, Noordhoek, Cape Town",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Noordhoek,_Cape_Town",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Neighbourgoods Market at the Old Biscuit Mill",
+  "address": "375 Albert Road, Woodstock, Cape Town",
+  "hours": "Market Sat 9:00-18:00 (15:00 on some listings), Sun 10:00-16:00; closed Mondays to Fridays",
+  "price": "Free entry",
+  "booking": "Not needed",
+  "url": "https://www.neighbourgoodsmarket.co.za/visitor-info",
+  "source": "https://www.neighbourgoodsmarket.co.za/visitor-info ; https://theoldbiscuitmill.co.za/visitor-info/ ; https://www.capetownetc.com/archive/the-neighbourgoods-market-in-woodstock/",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Afternoon Tea at the Mount Nelson",
+  "address": "76 Orange Street, Gardens, Cape Town",
+  "hours": "Daily, seatings on the hour from about 11:00 to 15:00",
+  "price": "About ZAR 650 adult; one hotel page shows ZAR 750 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve a seating through the hotel or Dineplan. If your day is full, ask for another hour, since tea is served in slots through the day.",
+  "url": "https://www.belmond.com/hotels/africa/south-africa/cape-town/belmond-mount-nelson-hotel/afternoon-tea",
+  "source": "https://www.belmond.com/hotels/africa/south-africa/cape-town/belmond-mount-nelson-hotel/afternoon-tea ; https://www.belmond.com/en/hotels/africa/south-africa/mount-nelson-cape-town/modal/afternoon-tea ; https://www.dineplan.com/restaurants/afternoon-tea-at-mount-nelson",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "South African Jewish Museum",
+  "address": "88 Hatfield Street, Gardens, Cape Town",
+  "hours": "Sun-Thu 10:00-17:00, Fri 10:00-14:00; closed Saturdays and Jewish holidays",
+  "price": "ZAR 300 adult, students ZAR 50",
+  "booking": "Not needed",
+  "url": "https://www.sajewishmuseum.co.za/",
+  "source": "https://www.sajewishmuseum.co.za/ ; https://citysightseeing.co.za/cape-town/sa-jewish-museum ; https://www.tiqets.com/en/cape-town-attractions-c82923/tickets-for-south-african-jewish-museum-p1093618/",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "West Coast National Park",
+  "address": "R27 gate, West Coast National Park, near Yzerfontein",
+  "hours": "Daily 7:00-18:00 in August and 7:00-19:00 in September; other months vary, check the site. Postberg 9:00-17:00 in flower season only",
+  "price": "About ZAR 166 adult from abroad, about ZAR 352 in flower season (Nov 2026 to Oct 2027)",
+  "booking": "Not needed",
+  "url": "https://www.sanparks.org/parks/west-coast/travel/entrance-gates",
+  "source": "https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf ; https://www.sanparks.org/parks/west-coast/travel/entrance-gates ; https://www.sanparks.org/news/west-coast-national-park-welcomes-visitors-to-the-2026-wildflower-season",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Rhodes Memorial",
+  "address": "Rhodes Memorial, Devil's Peak, Cape Town",
+  "hours": "Daily in daylight; closed sunset to sunrise",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.sanparks.org/parks/table-mountain/explore/heritage/rhodes-memorial",
+  "source": "https://en.wikipedia.org/wiki/Rhodes_Memorial ; https://www.nomadotravel.app/en/attractions/rhodes-memorial",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Stony Point Penguins, Betty's Bay",
+  "address": "Stony Point Nature Reserve, Betty's Bay",
+  "hours": "Daily 8:00-16:30, last permits 15:45",
+  "price": "ZAR 45 adult, ZAR 30 child",
+  "booking": "Not needed",
+  "url": "https://www.capenature.co.za/reserves/stony-point-nature-reserve",
+  "source": "https://www.capenature.co.za/reserves/stony-point-nature-reserve ; https://www.thetripverdict.com/stony-point-penguin-colony-bettys-bay",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Gatsby at Super Fisheries",
+  "address": "63 Old Klipfontein Road, Athlone, Cape Town",
+  "hours": "Mon-Fri 8:30-18:00, with a midday break on Fridays, Sat 8:00-15:00; closed Sundays. Unconfirmed, check before you go",
+  "price": "From about ZAR 75 in older listings; expect to pay more now",
+  "booking": "Not needed",
+  "url": "https://www.capetownmagazine.com/gatsby-sandwich",
+  "source": "https://www.capetown.travel/where-to-grab-a-gatsby-in-cape-town/ ; https://www.capetownmagazine.com/gatsby-sandwich ; https://www.eatout.co.za/?p=267917 ; https://www.timeout.com/cape-town/news/where-the-all-blacks-should-be-eating-in-athlone-080326",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "City Hall and the Mandela Balcony",
+  "address": "Grand Parade, Darling Street, Cape Town",
+  "hours": "Outside always visible; inside opens for concerts and events",
+  "price": "Free from outside",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cape_Town_City_Hall",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Heart of Cape Town Museum",
+  "address": "Old Main Building, Groote Schuur Hospital, Main Road, Observatory, Cape Town",
+  "hours": "Guided tours Mon-Fri 9:00, 11:00 and 13:00, 15:00 by booking; closed weekends except for groups of 6 or more",
+  "price": "ZAR 450 adult from abroad (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Contact the museum to reserve a tour, on 021 404 1967. The 15:00 tour runs only if booked ahead.",
+  "url": "https://heartofcapetown.co.za/tour-information/",
+  "source": "https://heartofcapetown.co.za/tour-information/ ; https://heartofcapetown.co.za/guided-tour-program/",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Bloubergstrand",
+  "address": "Bloubergstrand Beach, Bloubergstrand, Cape Town",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bloubergstrand",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Kaapse Klopse, the Minstrel Carnival",
+  "address": "Somerset Road, Green Point, Cape Town (2027 route)",
+  "hours": "2 January each year; start time announced shortly before",
+  "price": "Free along the street; the later stadium contests sell tickets",
+  "booking": "Not needed",
+  "url": "https://riotimesonline.com/cape-town-minstrel-carnival-tweede-nuwe-jaar-2027",
+  "source": "https://riotimesonline.com/cape-town-minstrel-carnival-tweede-nuwe-jaar-2027 ; https://pixidia.com/en/tweede-nuwe-jaar-cape-town-minstrel-carnival/ ; https://en.wikipedia.org/wiki/Kaapse_Klopse",
+  "confidence": "medium"
+ }
+]

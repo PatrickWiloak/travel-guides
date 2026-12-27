@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "Viðey Island and Imagine Peace Tower",
+  "address": "Viðey ferry, Skarfabakki pier, 104 Reykjavík",
+  "hours": "1 Sep-14 May Sat-Sun, ferry at 13:15, 14:15 and 15:15, last boat back 16:30; daily in summer",
+  "price": "Return ferry ISK 2,500 adult, ISK 2,250 students and seniors, free under 7; free with the Reykjavík City Card",
+  "booking": "Not needed",
+  "url": "https://elding.is/videy-ferry",
+  "source": "https://elding.is/videy-ferry-schedule-prices ; https://elding.is/videy-ferry ; https://reykjavikattractions.is/tour/videy-ferry-from-skarfabakki ; https://en.wikipedia.org/wiki/Viðey",
+  "confidence": "high"
+ },
+ {
+  "n": 27,
+  "name": "Snorkel Silfra",
+  "address": "Silfra, Þingvellir National Park",
+  "hours": "Guided tours only, all year; times vary by operator",
+  "price": "From about ISK 14,400 to 16,000 without pickup (2026 price)",
+  "booking": "Required",
+  "book_how": "You can only go in with a guide here, so reserve a tour online and fill in the medical form early, as some conditions need a doctor's note. If one operator is full, try another, as several work here.",
+  "url": "https://www.dive.is/diving-snorkeling-tours/group-tours/snorkeling-silfra-group-tour",
+  "source": "https://www.dive.is/diving-snorkeling-tours/group-tours/snorkeling-silfra-group-tour ; https://adventures.is/iceland/day-tours/snorkeling-and-diving/into-the-blue/ ; https://www.dive.is/faq",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Einar Jónsson Museum",
+  "address": "Einar Jónsson Museum, Njarðargata, 101 Reykjavík",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays",
+  "price": "ISK 1,500 adult, ISK 1,000 students and seniors, free under 18",
+  "booking": "Not needed",
+  "url": "https://www.lej.is/en/museum/",
+  "source": "https://www.lej.is/en/museum/ ; https://www.lej.is/ ; https://en.wikipedia.org/wiki/Einar_Jónsson",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Sundhöllin",
+  "address": "Sundhöll Reykjavíkur, Barónsstígur, 101 Reykjavík",
+  "hours": "About Mon-Fri 6:30-22:00, Sat-Sun 8:00-21:00; closed 24, 25 and 31 Dec and 1 Jan",
+  "price": "ISK 2,100 adult, ISK 400 ages 10-17, free under 10 with an adult (from December 2026)",
+  "booking": "Not needed",
+  "url": "https://reykjavik.is/en/sundholl-reykjavik-pool",
+  "source": "https://reykjavik.is/en/swimming-pools/fees ; https://guidetoiceland.is/reykjavik-guide/best-swimming-pools-in-reykjavik ; https://en.wikipedia.org/wiki/Sundhöll_Reykjavíkur",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "National Gallery of Iceland",
+  "address": "Fríkirkjuvegur 7, 101 Reykjavík",
+  "hours": "Daily 10:00-17:00; closed 24, 25 and 31 Dec and 1 Jan",
+  "price": "ISK 2,500 adult, ISK 2,900 with the Einar Jónsson Museum, free under 18",
+  "booking": "Not needed",
+  "url": "https://www.listasafn.is/en/",
+  "source": "https://www.listasafn.is/en/visit/museum/ ; https://www.listasafn.is/en/",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "World in Words at Edda",
+  "address": "Edda, Arngrímsgata 5, 107 Reykjavík",
+  "hours": "Tue-Sun 13:00-17:00; closed Mondays",
+  "price": "About ISK 2,500 adult (check the site)",
+  "booking": "Not needed",
+  "url": "https://heimuriordum.is/en",
+  "source": "https://heimuriordum.is/en ; https://reykjavikattractions.is/tour/world-in-words/ ; https://guidetoiceland.is/book-holiday-trips/world-in-words-exhibition-ticket",
+  "confidence": "low"
+ },
+ {
+  "n": 32,
+  "name": "Kaffi Loki",
+  "address": "Lokastígur 28, 101 Reykjavík",
+  "hours": "Daily 8:00-22:00, kitchen to 21:30",
+  "price": "Topped rye bread about ISK 1,650-2,800; Icelandic plates ISK 5,100-5,550",
+  "booking": "Not needed",
+  "url": "https://loki.is/",
+  "source": "https://loki.is/ ; https://loki.is/menu",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Kerið Crater",
+  "address": "Kerið car park, Grímsnes",
+  "hours": "Daylight hours",
+  "price": "ISK 700 per person, ISK 650 in groups of 10 or more",
+  "booking": "Not needed",
+  "url": "https://kerid.is/",
+  "source": "https://kerid.is/kerid-admission/ ; https://kerid.is/ ; https://en.wikipedia.org/wiki/Kerið",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Raufarhólshellir Lava Tunnel",
+  "address": "The Lava Tunnel, Route 39, South Iceland",
+  "hours": "Standard tours daily on the hour, 9:00-17:00",
+  "price": "ISK 8,900 adult; about ISK 14,900 with transport from Reykjavík",
+  "booking": "Recommended",
+  "book_how": "The cave can only be seen on a guided tour. Reserve an hour online, and choose the ticket with transport if you have no car. If your hour is full, the next tour leaves an hour later.",
+  "url": "https://thelavatunnel.is/",
+  "source": "https://thelavatunnel.is/products/thelavatunnel-tour/ ; https://thelavatunnel.is/hours-and-prices/ ; https://thelavatunnel.is/products/standard-tour-with-transport/",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Mount Esja",
+  "address": "Esja trailhead for Þverfellshorn, Esja",
+  "hours": "Always open; check the weather and avalanche forecast in winter",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Esja",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Reykjavík Maritime Museum",
+  "address": "Grandagarður 8, 101 Reykjavík",
+  "hours": "Daily 10:00-17:00",
+  "price": "ISK 2,550 adult, Óðinn tour ISK 1,940, both ISK 3,850, free under 18 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://borgarsogusafn.is/en/reykjavik-maritime-museum",
+  "source": "https://borgarsogusafn.is/en/rate-list ; https://borgarsogusafn.is/en/reykjavik-maritime-museum ; https://visitreykjavik.is/news/easter-reykjavik-exploring-museums-and-icelandic-traditions",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Hlemmur Mathöll",
+  "address": "Hlemmur Mathöll, Hlemmur square, 105 Reykjavík",
+  "hours": "Daily from about 11:30 to 22:00; each kitchen keeps its own hours",
+  "price": "Main dishes about ISK 1,800-4,000",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Hlemmur ; https://guidetoiceland.is/best-of-iceland/the-top-food-halls-in-reykjavik ; https://isnet.is/guides/where-to-eat-in-reykjavik-food-halls-fine-dining",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "Icelandic Phallological Museum",
+  "address": "Hafnartorg, Reykjastræti 4, 101 Reykjavík",
+  "hours": "Daily 10:00-19:00",
+  "price": "ISK 3,900 adult",
+  "booking": "Not needed",
+  "url": "https://www.phallus.is/",
+  "source": "https://www.phallus.is/tickets ; https://www.phallus.is/ ; https://www.phallus.is/history",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Höfði House",
+  "address": "Félagstún 1, 105 Reykjavík",
+  "hours": "Exterior always visible; the house is used for official receptions",
+  "price": "Free to see from outside",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Höfði",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Sandholt Bakery",
+  "address": "Laugavegur 36, 101 Reykjavík",
+  "hours": "Daily 7:30-18:00",
+  "price": "About ISK 2,000-4,000 per person (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.icelandia.com/inspiration/best-bakeries-in-reykjavik ; https://restaurantguru.com/Sandholt-Reykjavik ; https://en.wikipedia.org/wiki/Klenät",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Reykjavík Cathedral",
+  "address": "Dómkirkjan, Austurvöllur, 101 Reykjavík",
+  "hours": "Mon-Fri 10:00-14:00; weekends for services, Sunday service 11:00",
+  "price": "Free; no entry fee listed",
+  "booking": "Not needed",
+  "url": "https://domkirkjan.is/english/",
+  "source": "https://domkirkjan.is/english/ ; https://en.wikipedia.org/wiki/Reykjavík_Cathedral",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Laugardalur and the Botanic Garden",
+  "address": "Reykjavík Botanic Garden, Laugardalur, 104 Reykjavík",
+  "hours": "Garden always open; greenhouse 10:00-15:00 in winter, to 18:00 or 19:00 in summer; closed 24-26 and 31 Dec and 1 Jan",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://reykjavik.is/en/reykjavik-botanic-garden",
+  "source": "https://reykjavik.is/en/reykjavik-botanic-garden ; https://visitreykjavik.is/service/reykjavik-botanical-garden ; https://en.wikipedia.org/wiki/Laugardalur",
+  "confidence": "high"
+ },
+ {
+  "n": 43,
+  "name": "Parliament House",
+  "address": "Alþingishúsið, Austurvöllur, 101 Reykjavík",
+  "hours": "Exterior always visible; public gallery open during sittings, normally Mon-Thu",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.althingi.is/english/information-and-enquiries/visits-to-parliament-house-/",
+  "source": "https://www.althingi.is/english/information-and-enquiries/visits-to-parliament-house-/ ; https://www.althingi.is/pdf/enska.pdf ; https://en.wikipedia.org/wiki/Alþingishúsið",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Dill",
+  "address": "Laugavegur 59, 101 Reykjavík",
+  "hours": "Tue-Sat from 18:00; closed Sundays and Mondays",
+  "price": "Full tasting menu ISK 39,900, short menu ISK 19,950, drinks extra",
+  "booking": "Required",
+  "book_how": "Tables are reserved online and the menu is paid in advance, so choose your date with care. Reserve weeks ahead; if it is full, look at a Tuesday or Wednesday.",
+  "url": "https://www.dillrestaurant.is/en/food-wine/",
+  "source": "https://noona.app/dill ; https://guide.michelin.com/is/en/capital-region-iceland/reykjavik/restaurant/dill1186101 ; https://www.dillrestaurant.is/en/food-wine/",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Nordic House",
+  "address": "Sæmundargata 11, 101 Reykjavík",
+  "hours": "Tue-Sun 10:00-17:00; closed Mondays",
+  "price": "Library and exhibitions free; some events charge",
+  "booking": "Not needed",
+  "url": "https://nordichouse.is/en/opening-hours-and-accessibility/",
+  "source": "https://nordichouse.is/en/opening-hours-and-accessibility/ ; https://visitreykjavik.is/service/nordic-house ; https://en.wikipedia.org/wiki/Nordic_House_(Iceland)",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Landakotskirkja",
+  "address": "Landakotskirkja, Túngata, 101 Reykjavík",
+  "hours": "About 8:00-18:30 daily (Christmas 2026 schedule)",
+  "price": "Free; no entry fee listed",
+  "booking": "Not needed",
+  "url": "https://catholica.is/en/christ-the-king-cathedral-in-reykjavik/",
+  "source": "https://catholica.is/en/christ-the-king-cathedral-in-reykjavik/ ; https://catholica.is/en/messur-og-helgihald/ ; https://en.wikipedia.org/wiki/Christ_the_King_Cathedral_(Reykjavík)",
+  "confidence": "low"
+ },
+ {
+  "n": 47,
+  "name": "Whales of Iceland",
+  "address": "Fiskislóð 23-25, 101 Reykjavík",
+  "hours": "Daily 10:00-17:00; closed 25 Dec",
+  "price": "ISK 4,000 adult, ISK 2,000 ages 7-15, free under 7",
+  "booking": "Not needed",
+  "url": "https://www.whalesoficeland.is/",
+  "source": "https://www.whalesoficeland.is/book ; https://www.whalesoficeland.is/about",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Hafnarfjörður",
+  "address": "Hellisgerði park, Hafnarfjörður",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Hafnarfjörður",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Elliðaárdalur Valley",
+  "address": "Elliðaárdalur, Árbær, 110 Reykjavík",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Elliðaár",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Heiðmörk and the Red Hills",
+  "address": "Rauðhólar, Heiðmörk, Reykjavík",
+  "hours": "Always open; tracks can be snowed in during winter",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Heiðmörk",
+  "confidence": "medium"
+ }
+]

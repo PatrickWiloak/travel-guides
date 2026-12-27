@@ -97,13 +97,6 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "ajay_suresh"
  },
- "Besthoff Sculpture Garden": {
-  "file": "15.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Middelheimpark.jpg",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Jules Grandgagnage"
- },
  "The Presbytère": {
   "file": "16.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:The_Presbytere_(55151951579).jpg",
@@ -138,5 +131,187 @@
   "license": "CC BY 2.5",
   "license_url": "https://creativecommons.org/licenses/by/2.5",
   "artist": "Infrogmation"
+ },
+ "Louis Armstrong Park and Congo Square": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_Park_pond.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SidewalkMD"
+ },
+ "The Historic New Orleans Collection": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MerieultHouse.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Steve Sweet"
+ },
+ "Bourbon Street": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourbon_Street_(55148248359).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Magazine Street": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Magazine_street_josephine.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Keizers"
+ },
+ "Honey Island Swamp": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Honey_Island_Swamp,_Louisiana_(paulmannix).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Photo courtesy of: Paul Mannix"
+ },
+ "Dooky Chase's Restaurant": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dooky_Chase%27s_Restaurant,_New_Orleans,_6_May_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Infrogmation"
+ },
+ "Mardi Gras World": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leviathan_float,_Orpheus,_Mardi_Gras.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Paul Mannix"
+ },
+ "Ogden Museum of Southern Art": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ogden_Museum_of_Southern_Art_(55151866298).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Audubon Park": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AudubonPark1.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Photo by Chad Carson"
+ },
+ "Audubon Zoo": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Audubon_Zoo,_New_Orleans,_Louisiana_-entrance-6June2010.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Clem from Paris, France"
+ },
+ "Audubon Aquarium": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Audubon_Aquarium_(55151703296).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Muffuletta at Central Grocery": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_Grocery,_New_Orleans_-_Home_of_the_Original_Muffuletta_-_July_2008.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Paul Lowry"
+ },
+ "French Market": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:French_Market,_New_Orleans.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MusikAnimal"
+ },
+ "Hermann-Grima House": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hermann%E2%80%93Grima_House_(55150826852).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Oak Alley Plantation": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Oak_alley_-_view_from_front.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Emily Richardson"
+ },
+ "Algiers Ferry and Algiers Point": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Algiers_Point_Canal_Street_Ferry.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "RickyCourtney"
+ },
+ "Tipitina's": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tip%27s_Building_2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tannerocks"
+ },
+ "Backstreet Cultural Museum": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Treme,_New_Orleans,_26_May_2026_-_60.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Infrogmation"
+ },
+ "New Orleans Pharmacy Museum": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Orleans_Pharmacy_Museum.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Allison Meier"
+ },
+ "Po'boys at Parkway Bakery": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hot_Roast_Beef_with_Gravy_po_boy,_dressed.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "T.Tseng"
+ },
+ "Old Ursuline Convent": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UrsulinesFQExtChartresSideFascadeMainDiagonal.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Infrogmation of New Orleans"
+ },
+ "Carousel Bar at Hotel Monteleone": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carousel_Bar_interior.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Chris.j.cook"
+ },
+ "Longue Vue House and Gardens": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Longue_Vue_House_and_Gardens.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Navin75"
+ },
+ "Bayou St. John and Pitot House": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PitotHouseBayouStJohn.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Infrogmation"
+ },
+ "Lafitte's Blacksmith Shop": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lafitte%27s_Blacksmith_Shop,_New_Orleans,_February_2026.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Lafayette Cemetery No. 1": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lafayette_Cemetery_No_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "President Rhapsody"
  }
 }
