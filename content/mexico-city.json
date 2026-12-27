@@ -59,7 +59,8 @@
    "hours": "Tue-Sun 9:00-18:00; closed Mondays",
    "price": "MXN 210 for foreign visitors, Sundays included (2026 price). INAH raises its fees in January 2027; the first sites to announce went from MXN 210 to 215",
    "booking": "Not needed",
-   "url": "https://lugares.inah.gob.mx/en/node/4955"
+   "url": "https://lugares.inah.gob.mx/en/node/4955",
+   "image": "File:Museo Nacional de Antropología - Wiki takes Antropología 095.jpg"
   },
   {
    "name": "Palacio de Bellas Artes",
@@ -806,7 +807,8 @@
    "address": "Centro, Tepoztlán, Morelos",
    "hours": "Town always open; pyramid hours unconfirmed, check before you go",
    "price": "Free to walk around; bus fare extra, pyramid fee unconfirmed",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Camino al Tepozteco.JPG"
   },
   {
    "name": "Mercado Jamaica",

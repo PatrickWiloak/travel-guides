@@ -78,7 +78,8 @@
    "price": "1-day ticket from $109 online, depending on the date (2026 price)",
    "booking": "Recommended",
    "book_how": "Tickets are sold for set dates and cost less online than at the gate. If your day is expensive or gone, try a midweek date.",
-   "url": "https://www.universalstudioshollywood.com"
+   "url": "https://www.universalstudioshollywood.com",
+   "image": "File:IMGP0299 (4542186234).jpg"
   },
   {
    "name": "Venice Beach Boardwalk",
@@ -128,7 +129,8 @@
    "price": "$30 adult, $26 seniors 65+ and students; free for ages 12 and under (2026 price)",
    "booking": "Required",
    "book_how": "All visitors, including those with free entry, reserve a timed ticket on the museum site. The museum also has a ticket office.",
-   "url": "https://www.lacma.org/visit/plan-your-visit"
+   "url": "https://www.lacma.org/visit/plan-your-visit",
+   "image": "File:LACMA BCAM and palm trees.jpg"
   },
   {
    "name": "Hollywood Walk of Fame",
@@ -266,7 +268,7 @@
    "booking": "Required",
    "book_how": "Book timed tickets on lucasmuseum.org, up to 9 per order. The first sale covered visits to 28 February 2027, so check the site for later dates.",
    "url": "https://lucasmuseum.org/plan-your-visit",
-   "image": "File:Lucas Museum of Narrative Art - Los Angeles aug 2022.jpg"
+   "image": "File:Lucas Museum of Narrative Art (2026).jpg"
   },
   {
    "name": "Warner Bros. Studio Tour",
@@ -334,7 +336,8 @@
    "hours": "Self-guided audio tours most days about 10:00-15:00; the schedule changes with performances, check the site",
    "price": "Free audio tour; concert tickets vary",
    "booking": "Not needed",
-   "url": "https://www.musiccenter.org/visit-explore/visit-explore/tours/walt-disney-concert-hall-self-guided-tours/"
+   "url": "https://www.musiccenter.org/visit-explore/visit-explore/tours/walt-disney-concert-hall-self-guided-tours/",
+   "image": "File:Bunker Hill, Los Angeles, CA, USA - panoramio (12).jpg"
   },
   {
    "name": "Natural History Museum",
@@ -561,7 +564,7 @@
    "tip": "The museum closed in July 2026 for about two years, but the park with its pits and model animals stays open during the work. Treat it as a short stop next to LACMA (number 6).",
    "wiki": "La Brea Tar Pits",
    "closed_mon": false,
-   "image": "File:La Brea Tar Pits, 2026.jpg",
+   "image": "File:2013-08-16 Mastodon models in La Brea Tar Pits, Hancock Park.jpg",
    "address": "Hancock Park, Wilshire Boulevard, Los Angeles, CA",
    "hours": "Park open daily, with some areas fenced off for building work; museum closed until about mid-2028",
    "price": "Park free; museum closed",
@@ -599,7 +602,8 @@
    "hours": "Open daily as a working station; exact hours unconfirmed",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.unionstationla.com"
+   "url": "https://www.unionstationla.com",
+   "image": "File:20140830 50 Los Angeles Union Station (15360153108).jpg"
   },
   {
    "name": "Runyon Canyon Park",

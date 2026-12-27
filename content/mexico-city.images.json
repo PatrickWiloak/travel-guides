@@ -1,1 +1,331 @@
-{}
+{
+ "Teotihuacan": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Hdlrosa"
+ },
+ "Palacio de Bellas Artes": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Xavier Quetzalcoatl Contreras Castillo"
+ },
+ "Templo Mayor": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:EagleBuildingBldgATemploMayor.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "Frida Kahlo Museum (Casa Azul)": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Frida_Kahlo.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "No machine-readable author provided. Nachtwächter assumed (based on copyright claims)."
+ },
+ "Zócalo": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo,_Ciudad_de_M%C3%A9xico_(32846556446)_(cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Comisión Mexicana de Filmaciones from México D. F., México"
+ },
+ "Chapultepec Castle": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_Chapultepec_(Museo_Nacional_de_Historia).JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Arturo Chavez"
+ },
+ "Xochimilco Canals": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trajinera_en_canal_Nativitas.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ProtoplasmaKid"
+ },
+ "Mexico City Metropolitan Cathedral": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_y_Sagrario_Metropolitano_33.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ulisesmorales"
+ },
+ "Museo Vivo del Muralismo": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SEPRepArgSideFacadeDF.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thelmadatter"
+ },
+ "Coyoacán": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Puerta_a_Coyoac%C3%A1n.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "DavidGomezChiu"
+ },
+ "Basilica of Our Lady of Guadalupe": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Arne Müseler"
+ },
+ "Colonia Roma": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plaza_R%C3%ADo_de_Janeiro_Colonia_Roma.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jake Galán"
+ },
+ "Casa Luis Barragán": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Luis_Barragan_-_Casa_Luis_Barragan_%E5%BC%B5%E5%9F%BA%E7%BE%A9%E8%80%81%E5%B8%AB%E6%8B%8D%E6%94%9D_010.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "準建築人手札網站 Forgemind ArchiMedia from Taichung, Taiwan, Taiwan"
+ },
+ "Taquería El Califa de León": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Califa_de_Le%C3%B3n_(2026)_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tbhotch"
+ },
+ "Lucha Libre at Arena México": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ArenaMexicoDF.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "Museo Soumaya": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Soumaya,_Ciudad_de_M%C3%A9xico,_M%C3%A9xico,_2015-07-18,_DD_12.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Condesa and Parque México": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PondFountainParqueMexico2.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thelmadatter"
+ },
+ "Churrería El Moro": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Churrer%C3%ADa_El_Moro,_Av._M%C3%A9xico,_Hip%C3%B3dromo,_Condesa,_Nov._2026_(1).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Keizers"
+ },
+ "UNAM Central Library and Campus": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_Library_UNAM_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dead.rabbit"
+ },
+ "Chapultepec Park": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_tribute_to_the_children_heroes.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "https://secure.flickr.com/photos/rutlo/"
+ },
+ "Palacio Postal": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palacio_Postal,_M%C3%A9xico_D.F.,_M%C3%A9xico,_2013-10-16,_DD_54.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Casa de los Azulejos": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Azulejos_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Leon Trotsky House Museum": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MUSEO_CASA_DE_LEON_TROTSKY_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Tonatiuh101"
+ },
+ "Museo Anahuacalli": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anahuacalli3.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AlejandroLinaresGarcia"
+ },
+ "San Ángel and the Saturday Bazaar": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ElCarmenSanAngelDF.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "Angel of Independence": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Angel_de_la_independencia170409.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Carlos Valenzuela"
+ },
+ "Torre Latinoamericana": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Avenida_Francisco_I._Madero,_Centro_Hist%C3%B3rico,_Ciudad_de_M%C3%A9xico_-_Torre_Latinoamericana.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Juan Carlos Fonseca Mata"
+ },
+ "Museo Mural Diego Rivera": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sue%C3%B1o_de_una_tarde_dominical_en_la_Alameda_Central_(Dream_of_a_Sunday_Afternoon_in_the_Alameda_Central).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wikipologus"
+ },
+ "Museo Nacional de Arte": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MUNAL.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SCOTTNICHOLAY"
+ },
+ "Pujol": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pujol_13.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "City Foodsters"
+ },
+ "Museo Tamayo": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Rufino_Tamayo_-_Mexico_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "José Luiz"
+ },
+ "Colegio de San Ildefonso": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Colegio_de_San_Ildefonso_Lateral.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Adrián Cerón"
+ },
+ "Museo Dolores Olmedo": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Dolores_Olmedo,_Xochimilco,_Ciudad_de_M%C3%A9xico_-_Entrada.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Juan Carlos Fonseca Mata"
+ },
+ "Monumento a la Revolución": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_la_Revoluci%C3%B3n_Mexico.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ismael villafranco"
+ },
+ "Rosetta": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Guava_roll_(Rosetta).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tbhotch"
+ },
+ "Museo Jumex": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:DJI_0040-HDR_cropped.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Fundación Jumex"
+ },
+ "Ciudadela Craft Market": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ArtesaniasCiudadela.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "San Juan Market": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:DeliSanJuanDF.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AlejandroLinaresGarcia"
+ },
+ "Plaza Garibaldi": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PLAZA_EN_GARIBALDI.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "JEDIKNIGHT1970"
+ },
+ "Puebla": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Puebla,_M%C3%A9xico,_2013-10-11,_DD_13.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Museo de Arte Popular": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BuildingMAPDF02.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thelmadatter"
+ },
+ "Biblioteca Vasconcelos": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Biblioteca_Vasconcelos,_Ciudad_de_M%C3%A9xico,_M%C3%A9xico,_2015-07-20,_DD_04-06_HDR.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Alameda Central": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fuente_central_de_Parque_Alameda_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bohao Zhao"
+ },
+ "Museo Franz Mayer": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CourtyardFranzMayer.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "Museo Nacional del Virreinato": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FacadeSPATep.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AlejandroLinaresGarcia"
+ },
+ "Mercado Jamaica": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FlowerStallJamaicaMarketDF.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Thelmadatter"
+ },
+ "Cuicuilco": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Western_side_of_the_circular_pyramid_at_Cuicuilco._(32961693441).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Matthew T. Bradley"
+ }
+}

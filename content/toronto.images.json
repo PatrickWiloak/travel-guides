@@ -1,0 +1,345 @@
+{
+ "CN Tower": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz,_Toronto,_Ontario,_2025-08-25_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris Woodrich"
+ },
+ "Royal Ontario Museum": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum_in_Fall_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksim Sokolov (Maxergon)"
+ },
+ "Toronto Islands": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_the_Island_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bohao Zhao"
+ },
+ "Niagara Falls": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Saffron Blaze"
+ },
+ "St. Lawrence Market": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Lawerence_South_Market_Exterior_202112.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Art Gallery of Ontario": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_Ontario_2023.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Distillery District": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Distillery_Historic_District_2021_Christmas_Tree.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Kensington Market": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Art_at_Kensington_Market.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Suwannee.payne"
+ },
+ "Casa Loma": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_Loma_(23170005321).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Larry Koester"
+ },
+ "Hockey Hall of Fame": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hockey_Hall_of_Fame_2025-05-24.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "JK Liu"
+ },
+ "Ripley's Aquarium of Canada": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ripley%27s_Aquarium_of_Canada,_Toronto,_Ontario.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "EuroCarGT"
+ },
+ "Nathan Phillips Square": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nathan_Philips_Square,_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Hutima"
+ },
+ "Mother's Dumplings in Chinatown": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shops_in_Chinatown,_Toronto,_Canada.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "LR.127"
+ },
+ "Graffiti Alley": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Graffiti_Alley_Toronto,_June_24_2026_(02).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dillan Payne"
+ },
+ "High Park": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hillside_Gardens_(24677009128).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jeff Hitchcock from Seattle, WA, USA"
+ },
+ "Aga Khan Museum": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aga_Khan_Museum_2022.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Maple Leafs game at Scotiabank Arena": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_along_Bay_Street,_May_13_2026_(01).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dillan Payne"
+ },
+ "Harbourfront Centre": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HarbourfrontCentre2.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Raysonho @ Open Grid Scheduler / Grid Engine"
+ },
+ "Scarborough Bluffs": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scarborough_Bluffs,_May_4_2026_(07).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dillan Payne"
+ },
+ "Queen West and Trinity Bellwoods Park": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trinity_Bellwoods_Gates_on_Queen_Street,_July_7_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dillan Payne"
+ },
+ "Evergreen Brick Works": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Don_Valley_Brick_Works_(54010434534).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "V. L."
+ },
+ "Niagara-on-the-Lake": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Niagara_on_the_lake.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Paste Let’s have a chat. / Paste at English Wikipedia"
+ },
+ "Fort York": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_York_2008.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Vlad Litvinov from Toronto"
+ },
+ "Bata Shoe Museum": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bata_Shoes_Museum_2023.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "University College": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:University_College_at_UofT,_October_10_2025_(04).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dillan Payne"
+ },
+ "Elgin and Winter Garden Theatres": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elgin_and_Winter_Garden_Theatres_The_Winter_Garden_2022.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Yorkville": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:OldYorkLaneYorkville.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Raysonho @ Open Grid Scheduler / Grid Engine"
+ },
+ "Gooderham Building": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gooderham_Building,_Toronto,_East_view_20170417_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DXR"
+ },
+ "Brookfield Place": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brookfield_Place_2025-05-24.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "JK Liu"
+ },
+ "Mezes in Greektown": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Taste_of_the_Danforth_2012_(7782704616).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "synestheticstrings"
+ },
+ "The Beaches": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Beaches_aerial_view_2023.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Massey Hall": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Massey_Hall_August_2017_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Arild Vågen"
+ },
+ "Old City Hall": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Torontos_Old_City_Hall_2009.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Richard Kang from Canada"
+ },
+ "Pocket Planet Canada": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_Niagara_2025.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Ontario Science Centre at Harbourfront": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ontario_Science_Centre_at_Harbourfront_Centre.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "VCAtOSCToronto"
+ },
+ "Toronto Railway Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canadian_National_6213_in_Toronto.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MyCatIsAChonk"
+ },
+ "Spadina Museum": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spadina_House,_Toronto.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksim Sokolov (Maxergon)"
+ },
+ "Gardiner Museum": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:GardinerMuseum.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Aviad2001"
+ },
+ "Museum of Contemporary Art": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MoCA_Toronto_Lower_Junction_Factory_Building.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Shrinks99"
+ },
+ "Allan Gardens": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Allan_Gardens_Conservatory_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rosco1011"
+ },
+ "Cabbagetown and Riverdale Farm": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toronto_Cabbage_Town_35_(8437635457).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Alain Rouiller"
+ },
+ "Khao soi at PAI": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Toronto Zoo": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TorontoZoo.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Maelwys at English Wikipedia"
+ },
+ "Canada's Wonderland": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canada%27s_Wonderland.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Lucas T Photo"
+ },
+ "Rouge National Urban Park": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rouge_Beach_Pond_Boardwalk_sunrise.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thanujan24"
+ },
+ "Toronto Reference Library": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TorontoReferenceLibrary9.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Raysonho @ Open Grid Scheduler / Grid Engine"
+ },
+ "The Bentway": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Bentway_ice_skating_trail_2024.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "The PATH": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Commerce_Court_Basement_Arcade_2021.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Leslie Street Spit": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tommy_Thompson_Park-Toronto-Ontario_(1).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mhsheikholeslami"
+ }
+}

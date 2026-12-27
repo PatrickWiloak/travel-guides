@@ -40,7 +40,7 @@
    "tip": "Pick a clear day and aim for the hour before sunset. EdgeWalk, a walk around the outside of the main pod, is a separate ticket from CAD 199.",
    "wiki": "CN Tower",
    "closed_mon": false,
-   "image": "File:CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg",
+   "image": "File:Downtown Toronto in September 2018 (Early Sunday Morning, view from a kayak).jpg",
    "address": "290 Bremner Boulevard, Toronto",
    "hours": "Daily 10:00-23:00, last entry 21:00 (December 2026 hours; they change with the season)",
    "price": "CAD 47 plus tax for timed general admission; CAD 59 with The Top; EdgeWalk from CAD 199",
@@ -80,7 +80,8 @@
    "price": "CAD 9.57 round trip by ferry (2026 price)",
    "booking": "Recommended",
    "book_how": "Buy online before a summer weekend to skip the ticket booths. A ticket is good on any day until the end of the calendar year in which you bought it.",
-   "url": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-ticket-passenger-information/"
+   "url": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-ticket-passenger-information/",
+   "image": "File:Avenue of the Island - panoramio.jpg"
   },
   {
    "name": "Niagara Falls",
@@ -146,7 +147,8 @@
    "hours": "Lanes open daily; shops from about 10:00. Winter Village to 3 Jan 2027, closed December 25",
    "price": "Free; Winter Village evening tickets from CAD 16 plus tax",
    "booking": "Not needed",
-   "url": "https://www.thedistillerydistrict.com/"
+   "url": "https://www.thedistillerydistrict.com/",
+   "image": "File:The Distillery Historic District 2021 Christmas Tree.jpg"
   },
   {
    "name": "Kensington Market",
@@ -161,7 +163,8 @@
    "address": "Augusta Avenue and Baldwin Street, Toronto",
    "hours": "Always open; shops keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Art at Kensington Market.jpg"
   },
   {
    "name": "Casa Loma",
@@ -211,7 +214,8 @@
    "price": "From CAD 20 (2026 season; 2027 single-game prices not yet published). Stadium tour about CAD 60",
    "booking": "Recommended",
    "book_how": "Buyers of multi-game packs get first access to the home opener and Canada Day. For a sold-out game, look at resale sites, where prices move with demand.",
-   "url": "https://www.mlb.com/bluejays/ballpark/rogers-centre-tours"
+   "url": "https://www.mlb.com/bluejays/ballpark/rogers-centre-tours",
+   "image": "File:2025 World Series Game 7 2025-11-01.jpg"
   },
   {
    "name": "Ripley's Aquarium of Canada",
@@ -259,7 +263,8 @@
    "hours": "Mon-Fri 11:30-22:00, Sat-Sun 11:15-22:00",
    "price": "Mid-priced ($$ in the Michelin Guide); check the menu for prices",
    "booking": "Not needed",
-   "url": "https://mothersdumplings.com/"
+   "url": "https://mothersdumplings.com/",
+   "image": "File:Shops in Chinatown, Toronto, Canada.jpg"
   },
   {
    "name": "Graffiti Alley",
@@ -338,7 +343,8 @@
    "hours": "Waterfront always open; venues and events keep their own hours",
    "price": "Free; shows are ticketed",
    "booking": "Not needed",
-   "url": "https://harbourfrontcentre.com"
+   "url": "https://harbourfrontcentre.com",
+   "image": "File:HarbourfrontCentre2.jpg"
   },
   {
    "name": "Scarborough Bluffs",
@@ -416,7 +422,8 @@
    "hours": "Wed-Sun 11:00-16:00; closed Mondays and Tuesdays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/fort-york-national-historic-site/?WT.rd_id=%2Ffortyork"
+   "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/fort-york-national-historic-site/?WT.rd_id=%2Ffortyork",
+   "image": "File:Building in Fort York (Toronto).JPG"
   },
   {
    "name": "Bata Shoe Museum",
@@ -465,7 +472,8 @@
    "price": "CAD 20 for a guided tour (2026 price)",
    "booking": "Required",
    "book_how": "Tours run on a few dates and must be reserved ahead; there are no walk-up sales. If none fits, buy a ticket for a show in either theater.",
-   "url": "https://www.heritagetrust.on.ca/ewg"
+   "url": "https://www.heritagetrust.on.ca/ewg",
+   "image": "File:Elgin and Winter Garden Theatres The Winter Garden 2022.jpg"
   },
   {
    "name": "Yorkville",
@@ -480,7 +488,8 @@
    "address": "Village of Yorkville Park, Cumberland Street, Toronto",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:OldYorkLaneYorkville.jpg"
   },
   {
    "name": "Gooderham Building",
@@ -526,7 +535,8 @@
    "hours": "Mon-Thu 11:00-22:00, Fri-Sat 11:00-23:00, Sun 12:00-22:00",
    "price": "Souvlaki plate about CAD 16, dinner plates about CAD 29-38 (check the menu)",
    "booking": "Not needed",
-   "url": "https://www.mezes.com/"
+   "url": "https://www.mezes.com/",
+   "image": "File:Taste of the Danforth 2012 (7782704616).jpg"
   },
   {
    "name": "The Beaches",
@@ -589,7 +599,8 @@
    "hours": "Sun-Wed 10:00-18:00, Thu-Sat 10:00-21:00; hours can change for private events",
    "price": "About CAD 39 for a timed ticket (check the site)",
    "booking": "Not needed",
-   "url": "https://pocketplanet.ca/toronto/"
+   "url": "https://pocketplanet.ca/toronto/",
+   "image": "File:Little Niagara 2025.jpg"
   },
   {
    "name": "Ontario Science Centre at Harbourfront",
@@ -622,7 +633,8 @@
    "hours": "Wed-Sun 12:00-17:30; closed Mondays and Tuesdays, but check the site in summer. Miniature railway closed November to April",
    "price": "CAD 18; miniature railway CAD 10",
    "booking": "Not needed",
-   "url": "https://torontorailwaymuseum.com/visit/"
+   "url": "https://torontorailwaymuseum.com/visit/",
+   "image": "File:Canadian National 6213 in Toronto.jpg"
   },
   {
    "name": "Spadina Museum",
@@ -654,7 +666,8 @@
    "hours": "Mon-Fri 10:00-18:00, Wed to 21:00, Sat-Sun 10:00-17:00",
    "price": "CAD 18; free Wednesdays after 16:00",
    "booking": "Not needed",
-   "url": "https://www.gardinermuseum.on.ca/visit/hours-admission/"
+   "url": "https://www.gardinermuseum.on.ca/visit/hours-admission/",
+   "image": "File:GardinerMuseum.jpg"
   },
   {
    "name": "Museum of Contemporary Art",
@@ -670,7 +683,8 @@
    "hours": "Wed-Thu and Sat-Sun 11:00-17:00, Fri 12:00-20:00; closed Mondays and Tuesdays",
    "price": "CAD 14; first floor free",
    "booking": "Not needed",
-   "url": "https://moca.ca/visit/"
+   "url": "https://moca.ca/visit/",
+   "image": "File:MoCA Toronto Lower Junction Factory Building.jpg"
   },
   {
    "name": "Allan Gardens",
@@ -686,7 +700,8 @@
    "hours": "Daily 10:00-17:00, last entry 16:45",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/allan-gardens-conservatory"
+   "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/allan-gardens-conservatory",
+   "image": "File:Allan Gardens Conservatory 2025.jpg"
   },
   {
    "name": "Cabbagetown and Riverdale Farm",
@@ -752,7 +767,8 @@
    "price": "From CAD 45 plus a fee of up to CAD 9.99 and tax (2026 price)",
    "booking": "Recommended",
    "book_how": "Tickets are for a chosen date and sold online. If you want two visits, compare the season pass, which was CAD 89 for 2027.",
-   "url": "https://www.sixflags.com/canadaswonderland/daily-tickets"
+   "url": "https://www.sixflags.com/canadaswonderland/daily-tickets",
+   "image": "File:Canada's Wonderland.jpg"
   },
   {
    "name": "Rouge National Urban Park",
@@ -767,7 +783,8 @@
    "address": "Rouge Beach, Scarborough, Toronto",
    "hours": "Always open; check the site for trail closures",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Rouge Beach Pond Boardwalk sunrise.jpg"
   },
   {
    "name": "Toronto Reference Library",
@@ -783,7 +800,8 @@
    "hours": "Mon-Fri 9:00-20:30, Sat 9:00-17:00, Sun 12:00-17:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
+   "url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/",
+   "image": "File:TorontoReferenceLibrary9.jpg"
   },
   {
    "name": "The Bentway",
@@ -799,7 +817,8 @@
    "hours": "Always open; skating in winter only",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.thebentway.ca/"
+   "url": "https://www.thebentway.ca/",
+   "image": "File:The Bentway ice skating trail 2024.jpg"
   },
   {
    "name": "The PATH",

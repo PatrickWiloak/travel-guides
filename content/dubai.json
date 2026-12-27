@@ -124,7 +124,8 @@
    "address": "Al Fahidi Fort, Al Fahidi Street, Bur Dubai",
    "hours": "Daily 10:00-20:00",
    "price": "AED 25, including the Coins Museum",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Al abra and al hourey exhibit at the Dubai Museum.jpg"
   },
   {
    "name": "Dubai Gold Souk",
@@ -204,7 +205,8 @@
    "hours": "Lanes always open; stalls usually from about 8:00 to 21:00, shut in the daytime on Fridays",
    "price": "Free to visit",
    "booking": "Not needed",
-   "url": "https://www.visitdubai.com/en/places-to-visit/the-spice-souk"
+   "url": "https://www.visitdubai.com/en/places-to-visit/the-spice-souk",
+   "image": "File:Spice Souq Dubai 13.jpg"
   },
   {
    "name": "Cultural Meal at the Sheikh Mohammed Centre",
@@ -253,7 +255,8 @@
    "price": "AED 50 adult, AED 20 ages 3-12, free under 3",
    "booking": "Recommended",
    "book_how": "Entry is limited to about 200 people an hour, so buy online for weekends and holidays. If your time is gone, come early on a weekday.",
-   "url": "https://dubaiframe.ae/en/plan-your-visit"
+   "url": "https://dubaiframe.ae/en/plan-your-visit",
+   "image": "File:DONIS Dubai Frame Nighttime.jpg"
   },
   {
    "name": "Louvre Abu Dhabi",
@@ -270,7 +273,8 @@
    "price": "AED 70 adult, free under 18 (2026 price)",
    "booking": "Recommended",
    "book_how": "Buy a dated ticket on the museum's site; it is valid only for that day and cannot be changed. The Guggenheim, also AED 70, is an alternative on the same island.",
-   "url": "https://www.louvreabudhabi.ae/visit-us"
+   "url": "https://www.louvreabudhabi.ae/visit-us",
+   "image": "File:LouvreAD cuneiform.jpg"
   },
   {
    "name": "Dubai Marina",
@@ -334,7 +338,8 @@
    "hours": "Sun-Wed 10:00-23:00, Thu-Sat 10:00-24:00; restaurants stay open later",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://thedubaimall.com/en/plan-your-visit/opening-hours"
+   "url": "https://thedubaimall.com/en/plan-your-visit/opening-hours",
+   "image": "File:081106 Dubai Mall - souk.jpg"
   },
   {
    "name": "Etihad Museum",
@@ -349,7 +354,8 @@
    "address": "1 Jumeira Road, Dubai",
    "hours": "Daily 10:00-20:00, last entry 19:00",
    "price": "AED 25 adult",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:متحف الاتحاد في دبي.jpg"
   },
   {
    "name": "Dubai Textile Souk",
@@ -381,7 +387,8 @@
    "hours": "Daily about 7:00-23:00 (unconfirmed, check the site)",
    "price": "About AED 110 or less per person (check the site)",
    "booking": "Not needed",
-   "url": "https://visitdubai.com/cs/places-to-visit/arabian-tea-house"
+   "url": "https://visitdubai.com/cs/places-to-visit/arabian-tea-house",
+   "image": "File:Arabian Tea House-Dubai UAE-Andres Larin.jpg"
   },
   {
    "name": "Global Village",
@@ -429,7 +436,8 @@
    "price": "Free",
    "booking": "Recommended",
    "book_how": "Dubai Municipality has a page for booking visits to its nature reserves. Use it to check that the hide is open on your day.",
-   "url": "https://www.dm.gov.ae/ras-al-khor/book-a-visit/"
+   "url": "https://www.dm.gov.ae/ras-al-khor/book-a-visit/",
+   "image": "File:Flemingos from Rasal khore wildlife sanctuary.JPG"
   },
   {
    "name": "Museum of the Future from Outside",
@@ -507,7 +515,8 @@
    "price": "About AED 310-345 adult for a day pass; the price changes with the season (2026 price)",
    "booking": "Recommended",
    "book_how": "Prices at the gate move with the season, so check and buy online first. If it is full or too dear, look at Wild Wadi (number 49) instead.",
-   "url": "https://www.atlantis.com/dubai/atlantis-aquaventure/aquaventure-waterpark"
+   "url": "https://www.atlantis.com/dubai/atlantis-aquaventure/aquaventure-waterpark",
+   "image": "File:Aquaventure Beach-Dubai UAE-Andres Larin.jpg"
   },
   {
    "name": "Dhows on the Deira Creekside",
@@ -553,7 +562,8 @@
    "hours": "Mon-Fri 11:00-21:00, Sat-Sun 10:00-21:00, last entry 20:15",
    "price": "AED 199 for the tunnel and Underwater Zoo; AED 269-399 with extras (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.thedubaiaquarium.com/"
+   "url": "https://www.thedubaiaquarium.com/",
+   "image": "File:Dubai Aquarium.JPG"
   },
   {
    "name": "Madinat Jumeirah",
@@ -568,7 +578,8 @@
    "address": "Madinat Jumeirah, beside the Burj Al Arab, Umm Suqeim",
    "hours": "Shops and restaurants keep their own hours (unconfirmed, check the site)",
    "price": "Free to walk around the shops",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Madinat Jumeirah-Dubai3303.JPG"
   },
   {
    "name": "JBR Beach and The Walk",
@@ -675,7 +686,8 @@
    "hours": "Mon-Fri 10:00-24:00, Sat-Sun 9:00-24:00; last tickets between 21:30 and 22:30",
    "price": "From AED 249 for the Snow Park and AED 250 for 2 hours on the slope (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.skidxb.com/en-ae/ski-dubai/passes-packages/snowpark"
+   "url": "https://www.skidxb.com/en-ae/ski-dubai/passes-packages/snowpark",
+   "image": "File:Dubai-Ski-Dubai-11.JPG"
   },
   {
    "name": "Al Mallah",
@@ -706,7 +718,8 @@
    "hours": "Daily 9:00-17:00",
    "price": "Free; bike, buggy and pony hire extra",
    "booking": "Not needed",
-   "url": "https://www.etihad.com/en-ae/abu-dhabi/attractions/al-ain-oasis"
+   "url": "https://www.etihad.com/en-ae/abu-dhabi/attractions/al-ain-oasis",
+   "image": "File:Falaj at al ain.jpg"
   },
   {
    "name": "Dubai Safari Park",
@@ -722,7 +735,8 @@
    "hours": "Daily 9:00-18:00, last entry 17:00; closed in summer",
    "price": "AED 50 for ages 3 and over; the Explorer Safari bundle costs more (2026 price)",
    "booking": "Not needed",
-   "url": "https://dubaisafari.ae/faqs/"
+   "url": "https://dubaisafari.ae/faqs/",
+   "image": "File:Dubai Safari Park - Giraffes at the feeding platform.jpg"
   },
   {
    "name": "Hindu Temple",
@@ -770,7 +784,8 @@
    "hours": "Daily from about 5:00 to 24:00, later on Fridays; from 8:00 on Sundays",
    "price": "AED 3-7.50 a trip with a Silver Nol card, AED 4-8.50 plus AED 2 for a paper Red ticket",
    "booking": "Not needed",
-   "url": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai"
+   "url": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai",
+   "image": "File:Alstom Dubai Metro (5101).jpg"
   },
   {
    "name": "Dubai Canal",
@@ -785,7 +800,8 @@
    "address": "Tolerance Bridge, Dubai Canal, Jumeirah",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Tolerance Bridge.jpg"
   },
   {
    "name": "Wild Wadi Waterpark",
@@ -801,7 +817,8 @@
    "hours": "Daily 10:00 to 18:00 or 18:30 (unconfirmed, check the site)",
    "price": "From about AED 149 for UAE residents; visitors may pay more (check the site)",
    "booking": "Recommended",
-   "book_how": "The park reopened in November 2026 after months closed. Buy online for the advance price, and check the site for closures before you set out."
+   "book_how": "The park reopened in November 2026 after months closed. Buy online for the advance price, and check the site for closures before you set out.",
+   "image": "File:Toboggans du Wild Wadi Water Park, Dubaï (2007).jpg"
   },
   {
    "name": "Legoland Dubai",
