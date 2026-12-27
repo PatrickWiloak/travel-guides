@@ -60,7 +60,8 @@
    "price": "€25 adult with three ports, €9 ages 8-17 (2026 price)",
    "booking": "Recommended",
    "book_how": "Taylor's advises booking online to get your day and time, though tickets are also sold on site if places are left. They are non-refundable.",
-   "url": "https://www.taylor.pt/en/visit-taylors/port-cellars"
+   "url": "https://www.taylor.pt/en/visit-taylors/port-cellars",
+   "image": "File:Porto wine barrels (7872306736).jpg"
   },
   {
    "name": "Ribeira",
@@ -90,7 +91,8 @@
    "address": "Praça de Almeida Garrett, Porto",
    "hours": "Open daily during train hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Estación de tren São Bento, Oporto, Portugal, 2012-05-09, DD 05.JPG"
   },
   {
    "name": "Clérigos Tower and Church",
@@ -124,7 +126,8 @@
    "price": "€14 adult, €9.50 student or senior, free to age 12 with an adult (2026 price)",
    "booking": "Recommended",
    "book_how": "Tours can be booked through the Porto and North tourist board's site, but tour times are also given out at the ticket desk. The booking page lists odd closing dates, so check yours first.",
-   "url": "https://palaciodabolsa.com/en/tourism/"
+   "url": "https://palaciodabolsa.com/en/tourism/",
+   "image": "File:Pátio das Nações (Palácio da Bolsa) 60.jpg"
   },
   {
    "name": "Church of São Francisco",
@@ -157,7 +160,8 @@
    "price": "€15.95, redeemable on a Lello Editions book; €23.95 with the Ai Weiwei exhibition (2026 price)",
    "booking": "Recommended",
    "book_how": "Entry is by timed voucher from the shop's own ticket site. You can still buy one while queuing, but not with cash.",
-   "url": "https://livrarialello.pt/en/faqs/"
+   "url": "https://livrarialello.pt/en/faqs/",
+   "image": "File:Stairs in Livraria Lello 49.jpg"
   },
   {
    "name": "Porto Cathedral",
@@ -173,7 +177,8 @@
    "hours": "Daily 9:00-18:30; may vary on public holidays",
    "price": "€4 for the cathedral, cloister, museum and tower, €3 student, free to age 10",
    "booking": "Not needed",
-   "url": "https://visitporto.travel/en-GB/poi/5cd04b4bf979e0000193909e"
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4bf979e0000193909e",
+   "image": "File:Main facade of Sé do Porto 896.jpg"
   },
   {
    "name": "Serralves",
@@ -206,7 +211,8 @@
    "price": "Group day tours about US$100-195 on booking sites (check the site)",
    "booking": "Recommended",
    "book_how": "Compare how many wineries, which lunch and whether the Pinhão boat ride is included. If you wait for the train, check the replacement bus stops with CP.",
-   "url": "https://www.cp.pt/info/pt/w/linha-douro"
+   "url": "https://www.cp.pt/info/pt/w/linha-douro",
+   "image": "File:Douro valley (3913265326).jpg"
   },
   {
    "name": "Jardim do Morro and Serra do Pilar",
@@ -270,7 +276,8 @@
    "hours": "Daily 9:30-17:00 Nov-Mar, 9:30-18:00 Apr-Oct",
    "price": "€8 for the church and hidden house (2026 price)",
    "booking": "Not needed",
-   "url": "https://ordemdocarmo.pt/en/circuito"
+   "url": "https://ordemdocarmo.pt/en/circuito",
+   "image": "File:Porto Electrico 22.jpg"
   },
   {
    "name": "Six Bridges Cruise",
@@ -317,7 +324,8 @@
    "hours": "Palace daily 10:00-18:00, last entry 17:30; closed 1 Jan, Easter Sunday, 1 May, 24 June and 25 Dec",
    "price": "€13 palace and castle, castle alone €5; center free (2026 price)",
    "booking": "Not needed",
-   "url": "https://pacodosduques.gov.pt/planear-visita/bilhetica-horarios/?lang=en"
+   "url": "https://pacodosduques.gov.pt/planear-visita/bilhetica-horarios/?lang=en",
+   "image": "File:Castelo de Guimarães25.jpg"
   },
   {
    "name": "Braga and Bom Jesus do Monte",
@@ -428,7 +436,8 @@
    "address": "Praça da Liberdade, Porto",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ayuntamiento de Oporto, Portugal, 2012-05-09, DD 03.JPG"
   },
   {
    "name": "Foz do Douro and Felgueiras Lighthouse",
@@ -475,7 +484,8 @@
    "hours": "Daily; about 9:15-17:45 Oct-Mar and to about 20:35 in summer",
    "price": "€6 adult, €3.50 ages 4-12, per trip (2026 price for line 22; check line 1)",
    "booking": "Not needed",
-   "url": "https://stcp.pt/en/frequently-asked-questions"
+   "url": "https://stcp.pt/en/frequently-asked-questions",
+   "image": "File:Porto tram 218, Rua das Sobreiras.jpg"
   },
   {
    "name": "Misericórdia Museum and Church (MMIPO)",
@@ -731,7 +741,8 @@
    "hours": "Tue-Sun 10:00-18:00; most listings say closed Mondays",
    "price": "€8 adult, €4 ages 7-25",
    "booking": "Not needed",
-   "url": "https://www.museudocarroelectrico.pt/en/visitar/"
+   "url": "https://www.museudocarroelectrico.pt/en/visitar/",
+   "image": "File:Tram8 atPortoTramMuseum.jpg"
   },
   {
    "name": "Castelo do Queijo",
@@ -747,7 +758,8 @@
    "hours": "Tue-Sun 9:00-17:30; listings disagree (unconfirmed; check before you go)",
    "price": "About €3 (check the site)",
    "booking": "Not needed",
-   "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe4816"
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe4816",
+   "image": "File:Aerial photograph of Castelo do Queijo (4).jpg"
   },
   {
    "name": "Batalha Square",
@@ -792,7 +804,8 @@
    "address": "Canal Central, Rua João Mendonça, Aveiro",
    "hours": "Town always open; boats daily, times vary by operator (unconfirmed; check before you go)",
    "price": "Boat trip about €14 (check the site); town free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:AveiroCanal2.jpg"
   },
   {
    "name": "516 Arouca Bridge",

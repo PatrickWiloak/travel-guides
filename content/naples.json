@@ -45,7 +45,8 @@
    "price": "€26 adult from 1 January 2027, valid 30 days for all the park's sites",
    "booking": "Recommended",
    "book_how": "Tickets are issued in the visitor's name, with a limit of 20,000 admissions a day. A new ticketing system starts on 1 January 2027, so buy through the link on the official site; the site also has ticket offices.",
-   "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/"
+   "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+   "image": "File:Ancient Roman Pompeii - Pompeji - Campania - Italy - July 10th 2013 - 31.jpg"
   },
   {
    "name": "National Archaeological Museum",
@@ -61,7 +62,8 @@
    "hours": "Mon and Wed-Sun 9:00-19:30, last entry 18:30; closed Tuesdays (1 January 10:00-18:00)",
    "price": "€22 adult from 1 January 2027, €2 for ages 18-25 from the EU; free on the first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://www.museoarcheologiconapoli.it/en/timetables-and-fares/"
+   "url": "https://www.museoarcheologiconapoli.it/en/timetables-and-fares/",
+   "image": "File:Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg"
   },
   {
    "name": "Cappella Sansevero",
@@ -141,7 +143,8 @@
    "hours": "Cloister Mon-Sat 9:30-17:00, Sun 10:00-14:00, last entry 30 min before closing; closed 1 January, Easter and 25 December",
    "price": "€7 adult for the cloister and museum, €4 ages 7-17, free under 7; church free",
    "booking": "Not needed",
-   "url": "https://www.monasterodisantachiara.it/en/orari/"
+   "url": "https://www.monasterodisantachiara.it/en/orari/",
+   "image": "File:Naples - Santa Chiara - Cloitre - Vue générale.jpg"
   },
   {
    "name": "Mount Vesuvius",
@@ -190,7 +193,8 @@
    "hours": "Mon and Wed-Sun 8:30-18:30, last entry 17:30; closed Tuesdays",
    "price": "€6 adult, €2 ages 18-25, free under 18 (2026 price); free on the first Sunday of the month",
    "booking": "Not needed",
-   "url": "https://cultura.gov.it/luogo/certosa-e-museo-di-san-martino"
+   "url": "https://cultura.gov.it/luogo/certosa-e-museo-di-san-martino",
+   "image": "File:VedutaCertosa.jpg"
   },
   {
    "name": "Napoli Sotterranea",
@@ -286,7 +290,8 @@
    "price": "From €14.80 each way by ferry, €21.50 by fast ferry, plus a €5 landing fee (check for changes)",
    "booking": "Recommended",
    "book_how": "Buy ferry tickets online a few days ahead in summer and book the return at the same time. Since 2026 organized groups are capped at 40 people; independent visitors are not affected.",
-   "url": "https://shop.caremar.it/en/rates/"
+   "url": "https://shop.caremar.it/en/rates/",
+   "image": "File:Habour of Capri.JPG"
   },
   {
    "name": "Royal Palace of Naples",
@@ -334,7 +339,8 @@
    "address": "Via Toledo at Piazza Carità, Naples",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:QuartieriSpagnoliNaples.jpg"
   },
   {
    "name": "Castel Nuovo",
@@ -365,7 +371,8 @@
    "address": "Via San Gregorio Armeno, Naples",
    "hours": "Always open; workshops keep shop hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:La via dei pastori - particolare di un banco- Napoli.jpg"
   },
   {
    "name": "Gesù Nuovo",
@@ -427,7 +434,8 @@
    "hours": "Boats daily; times change with the season and the weather, so check the operators",
    "price": "From €12.70 each way by ferry, €17.40 by hydrofoil, plus a €3.50 landing fee (check for changes)",
    "booking": "Not needed",
-   "url": "https://shop.caremar.it/en/rates/"
+   "url": "https://shop.caremar.it/en/rates/",
+   "image": "File:Procida2.jpg"
   },
   {
    "name": "San Lorenzo Maggiore",
@@ -458,7 +466,8 @@
    "address": "Via San Carlo, opposite the Teatro di San Carlo, Naples",
    "hours": "Open passage; shops and cafes keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Interior of Galleria Umberto I. Naples, Campania, Italy, South Europe.jpg"
   },
   {
    "name": "Castel dell'Ovo",
@@ -506,7 +515,8 @@
    "hours": "Buses daily; timetables change with the season, so check before you go (unconfirmed; check before you go)",
    "price": "About €12 for a 24-hour bus pass, plus about €4.60 each way for the train to Sorrento (check the sites)",
    "booking": "Not needed",
-   "url": "https://www.positano.com/en/bus-schedule"
+   "url": "https://www.positano.com/en/bus-schedule",
+   "image": "File:Amalfi Coast, Italy from a tour boat.jpg"
   },
   {
    "name": "Toledo Metro Station",
@@ -555,7 +565,8 @@
    "price": "From €6 with audio guide, from €8 with a guided tour in Italian",
    "booking": "Required",
    "book_how": "Booking is always compulsory, through the cemetery's own site. If your day is full, the Catacombs of San Gennaro are in the same part of town.",
-   "url": "https://cimiterodellefontanelle.it/en/plan-your-visit/"
+   "url": "https://cimiterodellefontanelle.it/en/plan-your-visit/",
+   "image": "File:Cimitero delle Fontanelle - DM - 013.jpg"
   },
   {
    "name": "Rione Sanità",
@@ -586,7 +597,8 @@
    "hours": "Wed-Mon; hours change every month, so check the calendar (in December the park is open 8:30-15:30); closed Tuesdays",
    "price": "€25 adult for the apartments, park and English Garden, €12 park and garden only (from 1 January 2027)",
    "booking": "Not needed",
-   "url": "https://reggiadicaserta.cultura.gov.it/en/tickets/"
+   "url": "https://reggiadicaserta.cultura.gov.it/en/tickets/",
+   "image": "File:Campania Caserta2 tango7174.jpg"
   },
   {
    "name": "Gallerie d'Italia",
@@ -650,7 +662,8 @@
    "address": "Via dei Tribunali, Naples",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Piazza San Gaetano.jpg"
   },
   {
    "name": "Sant'Anna dei Lombardi",
@@ -665,7 +678,8 @@
    "address": "Piazza Monteoliveto 4, 80134 Naples",
    "hours": "About Mon-Sat 9:30-18:30, Sun 12:30-17:30 (check before you go) (unconfirmed; check before you go)",
    "price": "About €6 adult (2025 price, check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Main altar - Sant'Anna dei Lombardi - Naples - Italy 2015.JPG"
   },
   {
    "name": "Flavian Amphitheater, Pozzuoli",
@@ -681,7 +695,8 @@
    "hours": "Thu-Tue from 9:00, closing time varies with the season; closed Wednesdays",
    "price": "€10 adult, €5 reduced",
    "booking": "Not needed",
-   "url": "https://cultura.gov.it/luogo/parco-archeologico-dei-campi-flegrei-anfiteatro-flavio-puteoli"
+   "url": "https://cultura.gov.it/luogo/parco-archeologico-dei-campi-flegrei-anfiteatro-flavio-puteoli",
+   "image": "File:Amfiteatr Flawiuszy w Pozzuoli.jpg"
   },
   {
    "name": "Posillipo",
@@ -757,7 +772,8 @@
    "address": "Piazza Dante, Naples",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Via Toledo in Napoli.jpg"
   },
   {
    "name": "Piazza Bellini",

@@ -1,1 +1,352 @@
-{}
+{
+ "Milan Cathedral and Rooftop": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jiuguang Wang"
+ },
+ "The Last Supper": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%22The_Last_Supper%22_by_Leonardo_da_Vinci_-_Joy_of_Museums.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joyofmuseums"
+ },
+ "Galleria Vittorio Emanuele II": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galleria_Milano_(179532365).jpeg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marco Pagani"
+ },
+ "Pinacoteca di Brera": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan_-_Pinacoth%C3%A8que_de_Brera_-_Cour_int%C3%A9rieure.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jean-Christophe BENOIST"
+ },
+ "Sforza Castle": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20110725_Castello_Sforzesco_Milan_5557.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jakub Hałun"
+ },
+ "La Scala and its Museum": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_Teatro_Alla_Scala_high_quality_01.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "John Picken"
+ },
+ "Bellagio and Varenna": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Vezio_e_Varenna.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maurizio Moro5153"
+ },
+ "Navigli Canals": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Naviglio_Grande,_Milano.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Flavmi"
+ },
+ "Brera District": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bar_Brera_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Gianluca Cogoli"
+ },
+ "Basilica of Sant'Ambrogio": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sant%27Ambrogio_(Milan)_-_Atrium.jpg",
+  "license": "CC BY 3.0 pl",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+  "artist": "Radosław Botev"
+ },
+ "Pinacoteca Ambrosiana": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan_Biblioteca_Ambrosiana_016_4839.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ludvig14"
+ },
+ "Monumental Cemetery": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cimitero_Monumentale_di_Milano_nella_sua_vista_esterna_frontale.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Paolobon140"
+ },
+ "San Maurizio al Monastero Maggiore": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:At_Milan_2026_212.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Fondazione Prada": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fondazione_Prada,_Milan.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jay Dixit"
+ },
+ "Museo del Novecento": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arengario_Milano_Museo_900.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fred Romero"
+ },
+ "Santa Maria delle Grazie": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_Milan_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Marcin Białek"
+ },
+ "Parco Sempione and the Arch of Peace": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arch_of_Peace,_Milan,_Italy_(9471537145).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "l0da_ralta"
+ },
+ "Bergamo Upper Town": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ввласенко"
+ },
+ "Villa Necchi Campiglio": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_Necchi_Campiglio_20220818-174847.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Kowalski"
+ },
+ "Quadrilatero della Moda": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan-elegant_shops_in_Via_Pietro_Verri-Via_Monte_Napoleone_during_the_Christmas_period.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "FlavMi"
+ },
+ "Certosa di Pavia": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-01-01-Pavia_Certosa.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Blackcat"
+ },
+ "Museo Poldi Pezzoli": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piero_Pollaiuolo_001.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Piero del Pollaiuolo"
+ },
+ "Santa Maria presso San Satiro": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan_Santa_Maria_presso_San_Satiro_016_4771.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ludvig14"
+ },
+ "San Lorenzo and its Roman Columns": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg",
+  "license": "CC BY-SA 3.0 it",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+  "artist": "Blackcat"
+ },
+ "Negroni Sbagliato at Bar Basso": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Negroni_sbagliato.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Wine Dharma"
+ },
+ "Bosco Verticale and Piazza Gae Aulenti": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_Gae_Aulenti_(166557455).jpeg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Pierre Selim Huard"
+ },
+ "Leonardo da Vinci Science Museum": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chiostri_del_Museo_Nazionale_Scienza_e_Tecnologia_Leonardo_da_Vinci.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Paolo Soave"
+ },
+ "Sant'Eustorgio and the Portinari Chapel": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_Sant%27Eustorgio_(8910639799).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Filip Maljković from Pancevo, Serbia"
+ },
+ "San Siro Stadium": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Prelvini"
+ },
+ "Triennale Milano": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parco_Sempione_(Milan),_Wikimania_2016,_MP_003.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Panzerotti at Luini": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panzerotti_chez_PanzerotTiamo_(Lyon)_-_2.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Benoît Prieur"
+ },
+ "Ossobuco at Trattoria Milanese": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ossobuco_-_stu_spivack.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "stu_spivack"
+ },
+ "Piazza Mercanti": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Piazza_mercanti_Milano.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefano Stabile"
+ },
+ "San Bernardino alle Ossa": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Bernardino_ossuary_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Einaz80"
+ },
+ "Gallerie d'Italia": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Banca_commerciale_italiana_spa_-_BCI_(numero_REA_46033_Mi),_Milano_(MI).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jwslubbock"
+ },
+ "Panettone at Cova": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "N i c o l a from Fiumicino (Rome), Italy"
+ },
+ "Archaeological Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_archeologico_milano_1.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefano Stabile"
+ },
+ "Galleria d'Arte Moderna": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milano_-_Villa_Reale_-_facciata_sud_-_08.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Arbalete"
+ },
+ "Pirelli HangarBicocca": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HangarBicocca,_vue_du_haut_du_Hangar.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "The42grabber"
+ },
+ "Como": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Como_and_its_lake.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Pxhere"
+ },
+ "Memoriale della Shoah": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Memoriale_della_Shoah_di_Milano.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Fcarbonara"
+ },
+ "Isola Bella": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Borromeo-P3P-20170530-010_(36234155645).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "CucombreLibre from New York, NY, USA"
+ },
+ "Giardini Pubblici Indro Montanelli": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milano,_Palazzo_Dugnani,_2016-06_CN-01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Steffen Schmitz"
+ },
+ "Palazzo Reale": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Veduta_di_tre_quarti_del_Palazzo_Reale_di_Milano.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Paolobon140"
+ },
+ "Museo Bagatti Valsecchi": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20161101_Palazzo_Bagatti_Valsecchi,_Facciata_via_Santo_Spirito.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Melancholia~itwiki"
+ },
+ "Chinatown and Via Paolo Sarpi": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Milano_Piazza_Gramsci.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maxinmilan"
+ },
+ "Chiaravalle Abbey": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AbbaziaChiaravalle.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "The original uploader was Yoruno at Italian Wikipedia."
+ },
+ "ADI Design Museum": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ADI_Design_Museum.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DeLo 99"
+ },
+ "Milano Centrale Station": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milan_CentralStation_016_4294.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ludvig14"
+ },
+ "Ride a Vintage Tram": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Milano_tram_piazza_Cavour.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Giorgio Stagni"
+ }
+}

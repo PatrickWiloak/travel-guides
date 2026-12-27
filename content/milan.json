@@ -144,7 +144,8 @@
    "hours": "Villages always open; boats run all year, with fewer from November to mid-March (unconfirmed; check before you go)",
    "price": "Bellagio to Varenna about €4.60 one way, or about €15.20 for a day pass on the central lake (2026 prices, check the site)",
    "booking": "Not needed",
-   "url": "https://www.navigazionelaghi.it/en/tickets-and-timetables-lake-como/"
+   "url": "https://www.navigazionelaghi.it/en/tickets-and-timetables-lake-como/",
+   "image": "File:Castello di Vezio e Varenna.jpg"
   },
   {
    "name": "Navigli Canals",
@@ -175,7 +176,8 @@
    "address": "Via Brera, 20121 Milan",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Bar Brera - panoramio.jpg"
   },
   {
    "name": "Basilica of Sant'Ambrogio",
@@ -240,7 +242,8 @@
    "hours": "Tue-Sun 10:00-17:30, last entry 17:00; closed Mondays, 1 Jan, 1 May and 25 Dec",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.museoarcheologicomilano.it/en/oltre-il-museo/la-chiesa-s.-maurizio-al-monastero-maggiore"
+   "url": "https://www.museoarcheologicomilano.it/en/oltre-il-museo/la-chiesa-s.-maurizio-al-monastero-maggiore",
+   "image": "File:At Milan 2026 212.jpg"
   },
   {
    "name": "Fondazione Prada",
@@ -303,7 +306,8 @@
    "address": "Piazza Sempione, Milan",
    "hours": "Daily 6:00-24:00 April to September, 6:00-22:00 October to March",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Arch of Peace, Milan, Italy (9471537145).jpg"
   },
   {
    "name": "Bergamo Upper Town",
@@ -351,7 +355,8 @@
    "address": "Via Montenapoleone, 20121 Milan",
    "hours": "Always open; shops keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Milan-elegant shops in Via Pietro Verri-Via Monte Napoleone during the Christmas period.jpg"
   },
   {
    "name": "Certosa di Pavia",
@@ -447,7 +452,8 @@
    "address": "Piazza Gae Aulenti, Milan",
    "hours": "Always open; no public access to the towers",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Piazza Gae Aulenti (166557455).jpeg"
   },
   {
    "name": "Leonardo da Vinci Science Museum",
@@ -480,7 +486,8 @@
    "hours": "Museum and chapel Tue-Sun 10:00-18:00; closed Mondays",
    "price": "Museum and chapel €6 adult, €4 reduced (check the site); church free",
    "booking": "Not needed",
-   "url": "https://chiostrisanteustorgio.it/luogo/cappella-portinari/"
+   "url": "https://chiostrisanteustorgio.it/luogo/cappella-portinari/",
+   "image": "File:Basilica of Sant'Eustorgio (8910639799).jpg"
   },
   {
    "name": "San Siro Stadium",
@@ -543,7 +550,8 @@
    "hours": "About Mon-Sat 12:00-14:30 and 19:00-22:30; closed Sundays (unconfirmed, call ahead)",
    "price": "About €35-60 per person (older guide price, check the menu)",
    "booking": "Recommended",
-   "book_how": "Phone 02 86451991 to reserve a table. If it is full, ask for a lunch table instead of dinner."
+   "book_how": "Phone 02 86451991 to reserve a table. If it is full, ask for a lunch table instead of dinner.",
+   "image": "File:Ossobuco - stu spivack.jpg"
   },
   {
    "name": "Piazza Mercanti",
@@ -767,7 +775,8 @@
    "address": "Via Paolo Sarpi, 20154 Milan",
    "hours": "Always open; shops and restaurants keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Chinatown Milano Piazza Gramsci.JPG"
   },
   {
    "name": "Chiaravalle Abbey",
@@ -925,6 +934,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }
