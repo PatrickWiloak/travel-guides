@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "Songshan Cultural and Creative Park",
+  "address": "No. 133, Guangfu South Road, Xinyi District, Taipei",
+  "hours": "Daily 8:00-22:00; shops and shows keep their own hours",
+  "price": "Free; exhibitions set their own prices",
+  "booking": "Not needed",
+  "url": "https://www.songshanculturalpark.org/cms/en/index.aspx",
+  "source": "https://www.travel.taipei/en/attraction/details/586 ; https://www.songshanculturalpark.org/cms/en/index.aspx",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Presidential Office Building",
+  "address": "No. 122, Section 1, Chongqing South Road, Zhongzheng District, Taipei",
+  "hours": "Open on set days only, 9:00-16:00: listed for 2027 are 1 January, 27 February, 13 March, 10 April, 8 May and 5 June. Weekday visits (Mon-Fri 9:00-12:00) are marked as suspended",
+  "price": "No entry fee is listed; check the site",
+  "booking": "Recommended",
+  "book_how": "Visits are reserved on the official online form, and everyone needs photo ID and passes a security check. Weekday slots were marked as suspended when we checked, so look at the open house schedule first. If no day fits, see the building from outside.",
+  "url": "https://english.president.gov.tw/Page/124",
+  "source": "https://english.president.gov.tw/Page/124 ; https://www.president.gov.tw/EN/Page/126?gp=F ; https://en.wikipedia.org/wiki/Presidential_Office_Building,_Taipei",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Gold Museum",
+  "address": "No. 8, Jinguang Road, Ruifang District, New Taipei City",
+  "hours": "Mon-Fri 9:30-17:00, Sat-Sun 9:30-18:00, tickets until 30 minutes before; closed the first Monday of the month and Lunar New Year's Eve and Day",
+  "price": "TWD 80; mining tunnel TWD 50 more (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0N245407682332344267",
+  "source": "https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0N245407682332344267 ; https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0G274606722488077919 ; https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0N245408646529018371",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Bubble Tea at Chun Shui Tang",
+  "address": "National Concert Hall, Gate 2, 21-1 Zhongshan South Road, Zhongzheng District, Taipei",
+  "hours": "Daily 11:30-20:50",
+  "price": "Pearl milk tea about TWD 200 for a medium cup (check the menu)",
+  "booking": "Not needed",
+  "url": "https://www.chunshuitang.com.tw/en/location-detail/cks_memorial_hall_store/",
+  "source": "https://www.chunshuitang.com.tw/en/location-detail/cks_memorial_hall_store/ ; https://money.udn.com/money/story/122328/9850355 ; https://www.peoplenews.tw/articles/lifestyle/64811",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Lin Family Mansion and Garden",
+  "address": "No. 9, Ximen Street, Banqiao District, New Taipei City",
+  "hours": "Daily 9:00-17:00; closed the first Monday of the month",
+  "price": "TWD 80 (price since June 2026)",
+  "booking": "Not needed",
+  "url": "https://en.linfamily.ntpc.gov.tw/xmdoc/cont?xsmsid=0G251619398254580513",
+  "source": "https://en.linfamily.ntpc.gov.tw/xmdoc/cont?xsmsid=0G251619398254580513 ; https://en.linfamily.ntpc.gov.tw/ ; https://newtaipei.travel/en/attractions/detail/111800",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Taipei Zoo",
+  "address": "No. 30, Section 2, Xinguang Road, Wenshan District, Taipei",
+  "hours": "Daily 9:00-17:00, last entry 16:00; closed Lunar New Year's Eve and, in 2026, from 22 June to 1 July",
+  "price": "TWD 100 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://english.zoo.gov.taipei/cp.aspx?n=8ED5B9F3BA1D301D",
+  "source": "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51 ; https://english.zoo.gov.taipei/cp.aspx?n=8ED5B9F3BA1D301D ; https://www.travel.taipei/en/attraction/details/537",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Taipei Fine Arts Museum",
+  "address": "No. 181, Section 3, Zhongshan North Road, Zhongshan District, Taipei",
+  "hours": "Tue-Sun 9:30-17:30, Sat to 20:30; closed Mondays",
+  "price": "TWD 30 adult; free on Saturdays after 17:00 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.tfam.museum/Common/editor.aspx?id=230&ddlLang=en-us",
+  "source": "https://www.tfam.museum/Common/editor.aspx?id=230&ddlLang=en-us ; https://www.travel.taipei/en/attraction/details/451",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Treasure Hill",
+  "address": "No. 2, Alley 14, Lane 230, Section 3, Tingzhou Road, Zhongzheng District, Taipei",
+  "hours": "Tue-Sun 11:00-22:00, indoor shows to 18:00; closed Mondays",
+  "price": "Free; some special shows may charge",
+  "booking": "Not needed",
+  "url": "https://www.travel.taipei/en/attraction/details/613",
+  "source": "https://www.travel.taipei/en/attraction/details/613 ; https://uptogo.com.tw/旅遊/寶藏巖有什麼好玩？/",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Wulai",
+  "address": "Wulai Old Street, Wulai District, New Taipei City",
+  "hours": "Streets always open; log cart about 9:00-17:00, closed the first Tuesday of the month; cable car from 9:00",
+  "price": "Free to walk around; log cart, cable car and hot spring prices unconfirmed, check the site",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Wulai_District ; https://funpass.travel.taipei/tour/zx66 ; https://www.klook.com/activity/40652-wulai-scenic-train-ticket/",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "228 Peace Memorial Park",
+  "address": "No. 3, Ketagalan Boulevard, Zhongzheng District, Taipei",
+  "hours": "Park always open; memorial museum Tue-Sun 10:00-17:00, closed Mondays and Lunar New Year",
+  "price": "Park free; museum fee unconfirmed, check the site",
+  "booking": "Not needed",
+  "url": "https://english.culture.gov.taipei/News_Content.aspx?n=1720A1EC75EF55C2&s=B9F94F30A84DEFA7",
+  "source": "https://en.wikipedia.org/wiki/228_Peace_Memorial_Park ; https://english.culture.gov.taipei/News_Content.aspx?n=1720A1EC75EF55C2&s=B9F94F30A84DEFA7",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Bopiliao Historic Block",
+  "address": "No. 173, Kangding Road, Wanhua District, Taipei",
+  "hours": "Tue-Sun 9:00-21:00, indoor exhibitions to 18:00; closed Mondays except national holidays",
+  "price": "Free; some exhibitions may charge",
+  "booking": "Not needed",
+  "url": "https://www.bopiliao.taipei/EN/Information",
+  "source": "https://www.bopiliao.taipei/EN/Information",
+  "confidence": "high"
+ },
+ {
+  "n": 37,
+  "name": "Yingge Ceramics Museum",
+  "address": "No. 200, Wenhua Road, Yingge District, New Taipei City",
+  "hours": "Mon-Fri 9:30-17:00, Sat-Sun 9:30-18:00; closed the first Monday of the month and Lunar New Year's Eve and Day",
+  "price": "TWD 80 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://en.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0G300021256745679608",
+  "source": "https://en.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0G300021256745679608 ; https://newtaipei.travel/en/attractions/detail/111459",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Houtong Cat Village",
+  "address": "Houtong Station, Ruifang District, New Taipei City",
+  "hours": "Always open; shops and cafes keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Houtong_Cat_Village",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Sanxia Old Street",
+  "address": "Minquan Street, Sanxia District, New Taipei City",
+  "hours": "Always open; shops keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sanxia_Old_Street",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Keelung Miaokou Night Market",
+  "address": "Aisi Road, Ren'ai District, Keelung",
+  "hours": "Daily until about midnight; stalls keep their own hours and some open at noon",
+  "price": "Free to enter; stall prices unconfirmed (Taipei's night markets charge about TWD 80-150 for fried chicken)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Keelung_Miaokou_Night_Market ; https://trip101.com/article/a-guide-to-keelung-night-market ; https://www.taipeitourism.org/?p=522",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Shilin Official Residence",
+  "address": "No. 60, Fulin Road, Shilin District, Taipei",
+  "hours": "House Tue-Sun 9:30-12:00 and 13:30-17:00; closed Mondays and Lunar New Year. Garden daily 8:00-18:00",
+  "price": "House about TWD 100 (2018 price; check the site)",
+  "booking": "Not needed",
+  "url": "https://www.travel.taipei/en/attraction/details/450",
+  "source": "https://www.travel.taipei/en/attraction/details/450 ; https://www.travel.taipei/en/attraction/details/594 ; https://funpass.travel.taipei/store/info/5DKM ; https://funpass.travel.taipei/news/info/bRx",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Xingtian Temple",
+  "address": "No. 109, Section 2, Minquan East Road, Zhongshan District, Taipei",
+  "hours": "Daily 4:00-22:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.travel.taipei/en/attraction/details/484",
+  "source": "https://www.travel.taipei/en/attraction/details/484 ; https://en.wikipedia.org/wiki/Xingtian_Temple",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Lin An Tai Historical House",
+  "address": "No. 5, Binjiang Street, Zhongshan District, Taipei",
+  "hours": "Tue-Sun 9:00-17:00, last entry 16:45; to 18:00 in July and August; closed Mondays and folk holidays such as Lunar New Year",
+  "price": "No entry fee is listed; check the site",
+  "booking": "Not needed",
+  "url": "https://english.linantai.taipei/cp.aspx?n=A8C3CFA20D61C7AF",
+  "source": "https://english.linantai.taipei/cp.aspx?n=A8C3CFA20D61C7AF ; https://www.travel.taipei/en/attraction/details/508",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Shung Ye Museum of Formosan Aborigines",
+  "address": "No. 282, Section 2, Zhishan Road, Shilin District, Taipei",
+  "hours": "Tue-Sun 9:00-17:00; closed Mondays and the Lunar New Year holiday. One listing also gives a closure from 20 January to 20 February, so check first",
+  "price": "TWD 150 adult on the city's ticket site",
+  "booking": "Not needed",
+  "url": "https://www.travel.taipei/en/attraction/details/464",
+  "source": "https://funpass.travel.taipei/tour/mngk ; https://www.travel.taipei/en/attraction/details/464",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Taipei Botanical Garden",
+  "address": "No. 53, Nanhai Road, Zhongzheng District, Taipei",
+  "hours": "Daily 6:00-20:00",
+  "price": "No entry fee is listed; check the site",
+  "booking": "Not needed",
+  "url": "https://tpbg.tfri.gov.tw/en/Opening.php",
+  "source": "https://tpbg.tfri.gov.tw/en/Opening.php ; https://www.travel.taipei/en/attraction/details/617",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "National Museum of History",
+  "address": "No. 49, Nanhai Road, Zhongzheng District, Taipei",
+  "hours": "Tue-Sun 10:00-18:00, last entry 17:30; closed Mondays and Lunar New Year's Eve and Day",
+  "price": "TWD 80 adult, TWD 40 reduced; free on 4 April, 18 May, 10 and 17 October (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.nmh.gov.tw/en/cp.aspx?n=7162",
+  "source": "https://www.nmh.gov.tw/en/cp.aspx?n=7162 ; https://www.nmh.gov.tw/en/cp.aspx?n=7163 ; https://www.nmh.gov.tw/en/cp.aspx?n=7175 ; https://www.travel.taipei/en/attraction/details/442",
+  "confidence": "high"
+ },
+ {
+  "n": 47,
+  "name": "Daan Forest Park",
+  "address": "Xinyi Road and Jianguo South Road, Da'an District, Taipei",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Daan_Forest_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Jing-Mei White Terror Memorial Park",
+  "address": "No. 131, Fuxing Road, Xindian District, New Taipei City",
+  "hours": "Tue-Sun 9:00-17:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.nhrm.gov.tw/w/nhrmEN/Jing_Mei_Explore",
+  "source": "https://www.nhrm.gov.tw/w/nhrmEN/Jing_Mei_Explore ; https://newtaipei.travel/en/attractions/detail/403773",
+  "confidence": "high"
+ },
+ {
+  "n": 49,
+  "name": "Lanyang Museum, Yilan",
+  "address": "No. 750, Section 3, Qingyun Road, Toucheng Township, Yilan County",
+  "hours": "Thu-Tue 9:00-17:00, tickets until 16:30; closed Wednesdays except national holidays, and around Lunar New Year's Eve",
+  "price": "About TWD 100 adult (older listing; check the site)",
+  "booking": "Not needed",
+  "url": "https://www.lym.gov.tw/en/audience-service/",
+  "source": "https://www.lym.gov.tw/en/audience-service/ ; https://travel.yilan.tw/en/attraction/details/465",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Miramar Ferris Wheel",
+  "address": "No. 20, Jingye 3rd Road, Zhongshan District, Taipei",
+  "hours": "Daily 13:00-22:00, tickets until 21:50; other listings open at 11:00",
+  "price": "TWD 150 on weekdays, TWD 200 on weekends",
+  "booking": "Not needed",
+  "url": "https://www.miramar.com.tw/miramar-wheel",
+  "source": "https://www.miramar.com.tw/miramar-wheel ; https://funpass.travel.taipei/tour/paM3 ; https://funpass.travel.taipei/tour/7BL",
+  "confidence": "medium"
+ }
+]

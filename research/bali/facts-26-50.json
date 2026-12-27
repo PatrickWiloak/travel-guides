@@ -1,0 +1,257 @@
+[
+ {
+  "n": 26,
+  "name": "Sanur Beach",
+  "address": "Sanur, Denpasar",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sanur,_Bali",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Saraswati Temple",
+  "address": "Jalan Kajeng, Ubud",
+  "hours": "Daily about 7:00-17:00",
+  "price": "Reports differ: free, or about IDR 60,000 (check at the gate); evening dance extra",
+  "booking": "Not needed",
+  "source": "https://travel.kompas.com/read/2024/10/24/071800027/wisata-religi-di-pura-taman-saraswati-ubud-bali ; https://thebackpackingfamily.com/saraswati-temple-ubud-visitors-guide/ ; https://www.baliholidaysecrets.com/ubud-water-palace/",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "Neka Art Museum",
+  "address": "Jalan Raya Sanggingan, Campuhan, Kedewatan, Ubud",
+  "hours": "Daily 9:00-17:00, last entry 16:30; closed on Nyepi",
+  "price": "About IDR 150,000 adult, IDR 75,000 ages 6-12 (check the site)",
+  "booking": "Not needed",
+  "url": "https://nekaartmuseum.com/plan-your-visits/",
+  "source": "https://nekaartmuseum.com/plan-your-visits/ ; https://www.balitouristic.com/neka-art-museum-in-ubud-village/ ; https://www.nowbali.co.id/7-best-museums-bali/",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Padang Padang Beach",
+  "address": "Pecatu, South Kuta, Badung Regency",
+  "hours": "Daily about 7:00-19:00",
+  "price": "About IDR 15,000 foreign adult, IDR 10,000 child (check on site)",
+  "booking": "Not needed",
+  "source": "https://www.baliholidaysecrets.com/padang-padang-beach/ ; https://baliuntold.com/things-to-do/beaches/padang-padang/ ; https://www.water-sports-bali.com/padang-padang-beach-entrance-fee",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Gitgit Waterfall",
+  "address": "Gitgit village, Sukasada, Buleleng Regency",
+  "hours": "Daily about 8:00-16:00, later by some reports",
+  "price": "IDR 20,000, parking IDR 5,000 (check on site)",
+  "booking": "Not needed",
+  "url": "https://disbudpar.bulelengkab.go.id/informasi/detail/artikel/100_air-terjun-gitgit-ketenangan-dan-keindahan-alam-bali-utara",
+  "source": "https://disbudpar.bulelengkab.go.id/informasi/detail/artikel/100_air-terjun-gitgit-ketenangan-dan-keindahan-alam-bali-utara ; https://regional.kompas.com/read/2024/11/22/183907678/air-terjun-gitgit-di-bali-daya-tarik-jam-buka-dan-rute?page=all ; https://www.detik.com/bali/wisata/d-7448944/air-terjun-gitgit-daya-tarik-harga-tiket-rute",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Taman Ujung Water Palace",
+  "address": "Ujung, about 5 km from Amlapura, Karangasem Regency",
+  "hours": "Daily about 7:00-18:00",
+  "price": "IDR 100,000 foreign adult, about IDR 50,000 child (price since 2024)",
+  "booking": "Not needed",
+  "source": "https://www.detik.com/bali/wisata/d-7125837/harga-tiket-taman-tirta-gangga-dan-taman-soekasada-ujung-naik ; https://travel.detik.com/domestic-destination/d-7039691/7-pesona-destinasi-wisata-di-karangasem-bali ; https://www.baliholidaysecrets.com/bali-entrance-fees/",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Mount Agung",
+  "address": "Pura Pasar Agung or Pura Besakih trailheads, Karangasem Regency",
+  "hours": "Night climbs when open; closed 28 March to 24 April in 2026 for ceremonies, 2027 dates unconfirmed",
+  "price": "About IDR 100,000 entry, plus about IDR 600,000-750,000 for a guide (check with the guide)",
+  "booking": "Required",
+  "book_how": "Climbers must register at the post at Pasar Agung or Besakih and go with a local guide, so arrange one days ahead. Ask first whether the mountain is open. If it is closed, climb Mount Batur (number 7) instead.",
+  "source": "https://globalsummitguide.com/mountains-mount-agung-indonesia/ ; https://bali.antaranews.com/berita/357623/pendakian-gunung-agung-ditutup-sementara-karena-upacara-agama ; https://www.thetraveler.org/mount-agung-closes-to-trekkers-for-2026-sacred-ceremonies/ ; https://www.smartraveller.gov.au/destinations/asia/indonesia",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Garuda Wisnu Kencana Cultural Park",
+  "address": "Ungasan, South Kuta, Badung Regency",
+  "hours": "Daily from 9:00, to 21:00 or later; check the site",
+  "price": "IDR 150,000 regular ticket; IDR 400,000 with statue access (2026 price)",
+  "booking": "Not needed",
+  "url": "https://ticket.gwkbali.com/get-regular-ticket",
+  "source": "https://ticket.gwkbali.com/get-regular-ticket ; https://www.gwkbali.com/monthly-release/the-highest-statue-in-bali",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Tenganan Village",
+  "address": "Tenganan Pegringsingan, Karangasem Regency",
+  "hours": "Daily about 7:00-18:00",
+  "price": "Donation, any amount",
+  "booking": "Not needed",
+  "source": "https://travel.detik.com/domestic-destination/d-7039691/7-pesona-destinasi-wisata-di-karangasem-bali ; https://en.wikipedia.org/wiki/Tenganan",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Canggu Beaches",
+  "address": "Jalan Batu Bolong, Canggu, Badung Regency",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Canggu",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Bali Botanic Garden",
+  "address": "Bedugul, Tabanan Regency",
+  "hours": "Mon-Fri 8:00-16:00; weekend hours unconfirmed, check the site",
+  "price": "About IDR 15,500 on weekdays, IDR 25,500 on weekends and holidays; no separate foreign price found (2026 price)",
+  "booking": "Not needed",
+  "source": "https://bali.antaranews.com/berita/401934/kebun-raya-bali-catat-jumlah-wisatawan-libur-lebaran-2026-melonjak ; https://www.detik.com/bali/wisata/d-8813074/daftar-harga-tiket-masuk-tempat-wisata-di-bali-terbaru ; https://www.baliholidaysecrets.com/bali-botanical-garden/",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Goa Lawah Bat Cave Temple",
+  "address": "Jalan Raya Goa Lawah, Pesinggahan, Klungkung Regency",
+  "hours": "Daily about 8:00-18:00",
+  "price": "About IDR 25,000 foreign adult, IDR 15,000 child, plus IDR 5,000 for a sarong (check on site)",
+  "booking": "Not needed",
+  "source": "https://www.baliholidaysecrets.com/goa-lawah-temple/ ; https://www.baliholidaysecrets.com/bali-entrance-fees/",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "Bajra Sandhi Monument",
+  "address": "Renon, in front of the Governor's Office, Denpasar",
+  "hours": "Daily about 8:30-17:00, later start at weekends by some reports; closed on public holidays",
+  "price": "About IDR 100,000 foreign adult, IDR 50,000 child; a cut to half was planned, so check",
+  "booking": "Not needed",
+  "source": "https://www.detik.com/bali/wisata/d-8610996/histori-perjuangan-rakyat-bali-di-monumen-bajra-sandhi ; https://www.nusabali.com/berita/212910/masuk-bajra-sandhi-mahasiswa-pelajar-akan-digratiskan ; https://travel.detik.com/domestic-destination/d-7221951/cek-harga-tiket-dan-informasi-lain-monumen-bajra-sandhi",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Bali Museum",
+  "address": "Taman Puputan, Denpasar",
+  "hours": "Mon-Thu 8:00-16:00, Fri 8:30-12:30, Sat-Sun 8:00-16:00; closed on public holidays",
+  "price": "Up to about IDR 100,000 for foreign adults (check on site)",
+  "booking": "Not needed",
+  "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/museum-bali",
+  "source": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/museum-bali ; https://www.nowbali.co.id/7-best-museums-bali/",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Kintamani Rim and Lake Batur",
+  "address": "Kintamani, Bangli Regency",
+  "hours": "Always open",
+  "price": "IDR 50,000 foreign adult, IDR 30,000 child, for the Kintamani area (check on site)",
+  "booking": "Not needed",
+  "source": "https://www.detik.com/bali/wisata/d-6047388/per-1-mei-tarif-retribusi-wisatawan-di-kintamani-bakal-turun ; https://en.wikipedia.org/wiki/Lake_Batur",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Kuta Beach",
+  "address": "Kuta Beach, Badung Regency",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Kuta,_Bali",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Pura Kehen",
+  "address": "Cempaga, Bangli, Bangli Regency",
+  "hours": "Daily about 9:00-17:00",
+  "price": "About IDR 50,000 adult, IDR 30,000 child, sarong included (check on site)",
+  "booking": "Not needed",
+  "source": "https://www.baliholidaysecrets.com/pura-kehen/ ; https://theworldtravelguy.com/pura-kehen-temple-hindu-fire-temple-in-bangli-bali/",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "Ayam Betutu in Gilimanuk",
+  "address": "Men Tempeh, Jalan Rajawali, Gilimanuk, Jembrana Regency",
+  "hours": "Daily about 8:00-21:30",
+  "price": "About IDR 38,000 for a quarter chicken, IDR 66,000 for a half, IDR 121,000 whole (check the menu)",
+  "booking": "Not needed",
+  "source": "https://www.indonesia.travel/us-en/travel-ideas/gastronomy/ayam-betutuu ; https://www.indonesia.travel/id/id/travel-ideas/gastronomy/ayam-betutuu/",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Pura Meduwe Karang",
+  "address": "Kubutambahan, about 12 km east of Singaraja, Buleleng Regency",
+  "hours": "Daily about 8:00-18:00",
+  "price": "Free; donation welcome",
+  "booking": "Not needed",
+  "source": "https://pickyourtrail.com/attractions/bali/pura-maduwe-karang ; https://en.wikipedia.org/wiki/Pura_Meduwe_Karang",
+  "confidence": "low"
+ },
+ {
+  "n": 45,
+  "name": "Pura Beji Sangsit",
+  "address": "Sangsit, Buleleng Regency",
+  "hours": "Daily about 8:00-17:00",
+  "price": "Free; donation welcome, and a small charge if you rent a sash",
+  "booking": "Not needed",
+  "source": "https://www.hotels.com/go/indonesia/pura-beji-temple ; https://airial.travel/attractions/indonesia/pura-beji-sangsit-51Ql-2rr ; https://en.wikipedia.org/wiki/Pura_Beji_Sangsit",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Lovina Beach",
+  "address": "Kalibukbuk, Lovina, Buleleng Regency",
+  "hours": "Always open; dolphin boats go at dawn",
+  "price": "Free beach; boat trips cost extra, so agree on the price first",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lovina_Beach",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Lake Tamblingan",
+  "address": "Munduk, Banjar, Buleleng Regency",
+  "hours": "Lake always open; the lake temple about 7:00-17:00",
+  "price": "About IDR 10,000-20,000; guides and canoes cost extra (check on site)",
+  "booking": "Not needed",
+  "source": "https://www.detik.com/bali/wisata/d-7485128/danau-tamblingan-bali-utara-sejarah-harga-tiket-fasilitas-tips-berkunjung ; https://denpasar.kompas.com/read/2023/01/20/172652378/danau-tamblingan-daya-tarik-harga-tiket-jam-buka-dan-rute?page=all ; https://theworldtravelguy.com/pura-ulun-danu-tamblingan-lake-temple-in-munduk-bali/",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Seminyak",
+  "address": "Jalan Raya Seminyak, Badung Regency",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Seminyak",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Sate Lilit at Merta Sari, Pesinggahan",
+  "address": "Jalan Kresna, Pesinggahan, Klungkung Regency",
+  "hours": "Daily about 8:00-18:00",
+  "price": "About IDR 40,000 for the set meal, without drinks (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.detik.com/bali/kuliner/d-8491074/lesehan-merta-sari-kuliner-khas-pesisir-klungkung-sejak-1980 ; https://kumparan.com/seputar-bali/5-kedai-sate-lilit-di-bali-yang-recommended-21moF2LSO3N",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Nasi Campur at Nasi Ayam Kedewatan Ibu Mangku",
+  "address": "Jalan Raya Kedewatan No. 18, Kedewatan, Ubud",
+  "hours": "Daily about 8:00-18:00",
+  "price": "About IDR 35,000 a plate (check the menu)",
+  "booking": "Not needed",
+  "source": "https://kumparan.com/kumparanfood/nasi-ayam-kedewatan-ibu-mangku-pedasnya-menggelitik-lidah-1rAR0TbGaLq ; https://www.chope.co/bali-restaurants/restaurant/nasi-ayam-kedewatan-ibu-mangku?lang=en_US",
+  "confidence": "low"
+ }
+]

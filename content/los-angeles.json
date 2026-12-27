@@ -60,7 +60,8 @@
    "hours": "Always open to walk; rides, shops and the aquarium keep their own hours, check the site",
    "price": "Free to walk; rides extra",
    "booking": "Not needed",
-   "url": "https://www.santamonicapier.org"
+   "url": "https://www.santamonicapier.org",
+   "image": "File:Pacific Park - Santa Monica Pier.jpg"
   },
   {
    "name": "Universal Studios Hollywood",
@@ -155,7 +156,7 @@
    "tip": "Go before 15 March 2027: the center then closes for renovation and is due to reopen in spring 2028. The Getty Villa (number 9) stays open and will show some of its paintings.",
    "wiki": "Getty Center",
    "closed_mon": true,
-   "image": "File:2024 Getty Center 08.jpg",
+   "image": "File:Getty 01.jpg",
    "address": "1200 Getty Center Drive, Los Angeles, CA",
    "hours": "Until 14 Mar 2027: Tue-Fri and Sun 10:00-18:30, Sat 10:00-21:00; closed Mondays. Closed from 15 Mar 2027 until spring 2028",
    "price": "Free; parking $25, $15 after 15:00, $10 after 18:00 (2026 price)",
@@ -211,7 +212,8 @@
    "price": "$25 adult, $19 seniors 62+; free ages 17 and under (2026 price)",
    "booking": "Recommended",
    "book_how": "The museum advises buying online ahead of time, though walk-ins are generally accepted until 45 minutes before closing.",
-   "url": "https://www.academymuseum.org/visit"
+   "url": "https://www.academymuseum.org/visit",
+   "image": "File:The Sphere Academy Museum 2021.jpg"
   },
   {
    "name": "Disneyland Park",
@@ -245,7 +247,8 @@
    "price": "Free; online shuttle reservations carry a $4 fee (2026 price)",
    "booking": "Recommended",
    "book_how": "Reserve a time for Endeavour online or on 213-744-2019. If it is full, same-day tickets handed out in person carry no fee but depend on space.",
-   "url": "http://www.californiasciencecenter.org/"
+   "url": "http://www.californiasciencecenter.org/",
+   "image": "File:California Science Center January 2013 001.jpg"
   },
   {
    "name": "Lucas Museum of Narrative Art",
@@ -262,7 +265,8 @@
    "price": "$25 adult, $21 seniors 65+; free ages 17 and under (2026 price)",
    "booking": "Required",
    "book_how": "Book timed tickets on lucasmuseum.org, up to 9 per order. The first sale covered visits to 28 February 2027, so check the site for later dates.",
-   "url": "https://lucasmuseum.org/plan-your-visit"
+   "url": "https://lucasmuseum.org/plan-your-visit",
+   "image": "File:Lucas Museum of Narrative Art - Los Angeles aug 2022.jpg"
   },
   {
    "name": "Warner Bros. Studio Tour",
@@ -274,7 +278,7 @@
    "tip": "About one hour is with a guide and the rest is self-guided. What you see depends on what is filming that day.",
    "wiki": "Warner Bros. Studio Tour Hollywood",
    "closed_mon": false,
-   "image": "File:Studia Warner Bros..JPG",
+   "image": "File:WB Water Tower.jpg",
    "address": "Warner Bros. Studios, Burbank, CA",
    "hours": "Tours 8:30-15:30; check the site for your day (unconfirmed; check before you go)",
    "price": "About $70 adult (check the site)",
@@ -292,7 +296,7 @@
    "tip": "The library exhibition halls are closed for building work until about spring 2029, but the gardens and art galleries are open. Start with the Desert Garden while it is cool.",
    "wiki": "Huntington Library",
    "closed_mon": false,
-   "image": "File:Cactus in Huntington Library Botanical Garden, California.jpg",
+   "image": "File:Desert garden.JPG",
    "address": "The Huntington Library, Art Museum, and Botanical Gardens, San Marino, CA",
    "hours": "Wed-Mon 10:00-17:00; closed Tuesdays, 24 and 25 Dec and 1 Jan",
    "price": "$29 adult Mon-Thu, $34 Fri-Sun, holidays and peak seasons (2026 price)",
@@ -396,7 +400,8 @@
    "hours": "Open daily; exact hours unconfirmed, check the site",
    "price": "Free; the zoo and museums charge",
    "booking": "Not needed",
-   "url": "https://www.laparks.org/griffithpark/"
+   "url": "https://www.laparks.org/griffithpark/",
+   "image": "File:Downtown LA from GP Obs.jpg"
   },
   {
    "name": "Petersen Automotive Museum",
@@ -440,7 +445,7 @@
    "tip": "Boats from Long Beach take about an hour, and from San Pedro about an hour and a quarter. Take the first one out and check the last one back.",
    "wiki": "Santa Catalina Island (California)",
    "closed_mon": false,
-   "image": "File:Santa Catalina Island California Panorama.jpg",
+   "image": "File:Avalon Catalina Island California by Don Ramey Logan.jpg",
    "address": "Catalina Express, 320 Golden Shore, Long Beach, CA",
    "hours": "Boats daily, timetable changes by season",
    "price": "About $99 to $106 adult round trip, by season, including port fees (2026 price)",
@@ -510,7 +515,8 @@
    "hours": "Usually Mon-Fri 9:00-17:00; weekend hours unconfirmed",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://thebradburybuilding.com/"
+   "url": "https://thebradburybuilding.com/",
+   "image": "File:Bradbury Atrium.jpg"
   },
   {
    "name": "Angels Flight",
@@ -542,7 +548,8 @@
    "hours": "Open 7 days a week; exact hours unconfirmed, check the site",
    "price": "Free to enter; food prices vary by stall",
    "booking": "Not needed",
-   "url": "http://www.farmersmarketla.com/"
+   "url": "http://www.farmersmarketla.com/",
+   "image": "File:Farmers Market Los Angeles P1000553.jpg"
   },
   {
    "name": "La Brea Tar Pits",
@@ -575,7 +582,8 @@
    "hours": "Always open; shops, temples and museums keep their own hours",
    "price": "Free; museums charge",
    "booking": "Not needed",
-   "url": "http://www.littletokyola.org/"
+   "url": "http://www.littletokyola.org/",
+   "image": "File:JapaneseVillagePlaza.jpg"
   },
   {
    "name": "Union Station",
@@ -607,7 +615,8 @@
    "hours": "Open daily; exact hours unconfirmed, check the site",
    "price": "Free",
    "booking": "Not needed",
-   "url": "http://www.laparks.org/dos/parks/facility/runyonCanyonPk.htm"
+   "url": "http://www.laparks.org/dos/parks/facility/runyonCanyonPk.htm",
+   "image": "File:Paved Section of Runyon Canyon Road In Runyon Canyon Park.jpg"
   },
   {
    "name": "Philippe the Original",
@@ -756,7 +765,8 @@
    "price": "About $45 adult, self-guided (check the site)",
    "booking": "Recommended",
    "book_how": "Choose your date online, since closing time changes from day to day. Guided tours cost extra.",
-   "url": "https://www.queenmary.com/"
+   "url": "https://www.queenmary.com/",
+   "image": "File:Hotel Queen Mary, Long Beach 01.jpg"
   },
   {
    "name": "Koreatown",
@@ -802,7 +812,8 @@
    "address": "Rodeo Drive and Wilshire Boulevard, Beverly Hills, CA",
    "hours": "Always open; shops keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Via Rodeo, Beverly Hills.jpg"
   },
   {
    "name": "Hollywood Forever Cemetery",

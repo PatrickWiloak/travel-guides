@@ -1,0 +1,260 @@
+[
+ {
+  "n": 26,
+  "name": "Ho Chi Minh City Hall",
+  "address": "86 Le Thanh Ton Street, Saigon Ward, Ho Chi Minh City",
+  "hours": "Outside: always open. Inside: tours suspended in January 2025, no reopening date found",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City_Hall ; https://en.vietnamplus.vn/hcm-city-suspends-popular-seat-of-government-tour-for-maintenance-work-post307906.vnp ; https://vovworld.vn/news/ho-chi-minh-city-suspends-tours-of-city-hall-2188610.vov5",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Com Tam Ba Ghien",
+  "address": "84 Dang Van Ngu Street, Phu Nhuan, Ho Chi Minh City",
+  "hours": "Daily, about 8:00-21:30 (guides differ by half an hour or more)",
+  "price": "About VND 75,000-145,000 a plate (2025 price)",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+  "source": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien ; https://www.timeout.com/vietnam/restaurants/com-tam-ba-ghien ; https://vietnamnews.vn/sunday/restaurant-review/1716037/some-broken-things-don-t-need-fixing-a-com-tam-revelation.html ; https://en.wikipedia.org/wiki/C%C6%A1m_t%E1%BA%A5m",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Giac Lam Pagoda",
+  "address": "565 Lac Long Quan Street, Bay Hien Ward, Ho Chi Minh City",
+  "hours": "No official hours published; guides say early morning to about 21:00, with the main hall shut around midday",
+  "price": "No entry fee listed in the sources we checked",
+  "booking": "Not needed",
+  "source": "https://www.vietnamdiscovery.com/ho-chi-minh-city/attractions/giac-lam-pagoda/ ; https://en.wikipedia.org/wiki/Gi%C3%A1c_L%C3%A2m_Pagoda",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "Metro Line 1",
+  "address": "Ben Thanh Station, Ben Thanh Ward, Ho Chi Minh City",
+  "hours": "Daily about 5:00-22:00",
+  "price": "VND 7,000-20,000 a ride; day pass VND 40,000; 3-day pass VND 90,000",
+  "booking": "Not needed",
+  "url": "https://hochiminhcitymetro.com/tickets",
+  "source": "https://hochiminhcitymetro.com/tickets ; https://sg.trip.com/guide/transport/ho-chi-minh-city-metro.html ; https://en.wikipedia.org/wiki/Line_1_(Ho_Chi_Minh_City_Metro)",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Bui Vien Street",
+  "address": "Bui Vien Street, Ben Thanh Ward, Ho Chi Minh City",
+  "hours": "Always open; no traffic Sat-Sun 19:00-2:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/B%C3%B9i_Vi%E1%BB%87n_Street",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Saigon Waterbus",
+  "address": "Bach Dang Pier, Ton Duc Thang Street, Ho Chi Minh City",
+  "hours": "Mon-Fri 7:00-21:00, Sat-Sun and holidays 7:00-23:00",
+  "price": "VND 15,000 a ride",
+  "booking": "Not needed",
+  "url": "https://saigonwaterbus.com",
+  "source": "https://junglebosstours.com/explorer/tourism-blog/saigon-waterbus-boat-tour ; https://vinpearl.com/en/saigon-water-bus ; https://en.wikipedia.org/wiki/Saigon_River",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Saigon Zoo and Botanical Gardens",
+  "address": "2B Nguyen Binh Khiem Street, Saigon Ward, Ho Chi Minh City",
+  "hours": "Daily 7:00-18:30",
+  "price": "VND 50,000 adult (2026 price); less for children under 1.3 m, free under 1 m",
+  "booking": "Not needed",
+  "url": "https://saigonzoo.net/",
+  "source": "https://www.vietnamtourism.com/en/saigon-zoo-and-botanical-gardens-tickets-opening-hours ; https://en.wikipedia.org/wiki/Saigon_Zoo_and_Botanical_Gardens",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Banh Xeo 46A",
+  "address": "46A Dinh Cong Trang Street, Tan Dinh, Ho Chi Minh City",
+  "hours": "Daily 10:00-14:00 and 16:00-21:00",
+  "price": "About VND 100,000 a pancake",
+  "booking": "Not needed",
+  "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+  "source": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a ; https://www.foody.vn/ho-chi-minh/banh-xeo-46a ; https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Can Gio Mangrove Forest",
+  "address": "Can Gio Monkey Island, Can Gio, Ho Chi Minh City",
+  "hours": "Monkey island daily 7:00-17:00",
+  "price": "About VND 70,000 for foreign visitors (sources differ; check on site)",
+  "booking": "Not needed",
+  "source": "https://www.gtrip.vn/vietnam-tours/attractions/can-gio-monkey-island ; https://www.bestpricetravel.com/travel-guide/monkey-island-can-gio.html ; https://en.wikipedia.org/wiki/C%E1%BA%A7n_Gi%E1%BB%9D_Mangrove_Forest",
+  "confidence": "low"
+ },
+ {
+  "n": 35,
+  "name": "22 Gia Long Street Rooftop",
+  "address": "22 Ly Tu Trong Street, Saigon Ward, Ho Chi Minh City",
+  "hours": "Hours unconfirmed; go in the daytime and ask at the door",
+  "price": "VND 100,000 (June 2026 price)",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/22_Gia_Long_Street ; https://www.lonelyplanet.com/points-of-interest/22-ly-tu-trong/1432495",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Thich Quang Duc Monument",
+  "address": "Corner of Nguyen Dinh Chieu and Cach Mang Thang Tam streets, Ho Chi Minh City",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Ba Den Mountain",
+  "address": "Sun World Ba Den Mountain, Tay Ninh",
+  "hours": "Cable car Mon-Fri about 6:00-20:00, longer hours at weekends; can stop in bad weather",
+  "price": "VND 450,000 adult for the return cable car to Van Son peak (late 2026 price)",
+  "booking": "Not needed",
+  "source": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/tuyen-cap-treo-van-son-gia-ve-lo-trinh-va-kinh-nghiem-di-39230 ; https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/cap-nhat-gia-ve-nui-ba-den-2026-moi-nhat-de-du-khach-nam-bat-23464 ; https://www.headout.com/sun-world-ba-den-mountain-cable-car/sun-world-ba-den-mountain-cable-car-tickets-to-van-son-peak-e-23180/ ; https://en.wikipedia.org/wiki/Black_Virgin_Mountain",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Vung Tau",
+  "address": "Front Beach, Vung Tau Ward, Ho Chi Minh City",
+  "hours": "Beaches always open; Christ statue daily about 7:00-17:00",
+  "price": "Statue free; fast boat about USD 13-17 each way (check the site)",
+  "booking": "Recommended",
+  "book_how": "Greenlines boats are sold online through 12Go and Klook. With a Klook voucher, collect your ticket at the pier window before boarding.",
+  "source": "https://localvietnam.com/ba-ria-vung-tau/jesus-christ-statue-vung-tau/ ; https://vietnamnet.vn/en/climb-800-steps-to-touch-vietnam-s-tallest-christ-statue-2429329.html ; https://north-vietnam.com/ho-chi-minh-to-vung-tau-ferry-schedule-tickets/ ; https://www.klook.com/en-NZ/activity/94581-highspeed-ferry-ho-chi-minh-vung-tau/ ; https://en.wikipedia.org/wiki/V%C5%A9ng_T%C3%A0u",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Mariamman Hindu Temple",
+  "address": "45 Truong Dinh Street, Ben Thanh Ward, Ho Chi Minh City",
+  "hours": "Daily, about 9:00-19:00 (guides differ)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/mariamman-hindu-temple ; https://www.idctravel.com/attraction/mariamman-hindu-temple.html ; https://en.wikipedia.org/wiki/Mariamman_Temple,_Ho_Chi_Minh_City",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Hotel Continental Saigon",
+  "address": "132-134 Dong Khoi Street, Saigon Ward, Ho Chi Minh City",
+  "hours": "Outside: always open; cafe hours unconfirmed",
+  "price": "Free to see; drinks are extra",
+  "booking": "Not needed",
+  "url": "https://continentalsaigon.com",
+  "source": "https://en.wikipedia.org/wiki/Hotel_Continental_Saigon",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Xa Loi Pagoda",
+  "address": "Xa Loi Pagoda, District 3, Ho Chi Minh City",
+  "hours": "Hours unconfirmed; go in the morning",
+  "price": "No entry fee listed in the sources we checked",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/X%C3%A1_L%E1%BB%A3i_Pagoda",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Vinh Nghiem Pagoda",
+  "address": "339 Nam Ky Khoi Nghia Street, District 3, Ho Chi Minh City",
+  "hours": "Mon-Sat 6:00-19:00, Sun 6:00-23:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://vinpearl.com/vi/chiem-bai-chua-vinh-nghiem-sai-gon-ngam-thap-da-dep-va-cao-nhat-viet-nam ; https://en.wikipedia.org/wiki/V%C4%A9nh_Nghi%C3%AAm_Pagoda",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Cha Tam Church",
+  "address": "25 Hoc Lac Street, Cholon, Ho Chi Minh City",
+  "hours": "Daily 7:00-12:00 and 14:00-18:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://localvietnam.com/blog/cha-tam-church/ ; https://vinpearl.com/en/st-francis-xavier-church-a-must-see-destination-in-ho-chi-minh-city ; https://gtrip.vn/travel-blogs/st-francis-xavier-church ; https://en.wikipedia.org/wiki/Arrest_and_assassination_of_Ngo_Dinh_Diem",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Turtle Lake",
+  "address": "International Square, Pham Ngoc Thach Street, Xuan Hoa Ward, Ho Chi Minh City",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Turtle_Lake_(Ho_Chi_Minh_City)",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Ba Son Bridge",
+  "address": "Ton Duc Thang Street, Saigon Ward, Ho Chi Minh City",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ba_Son_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Thao Dien",
+  "address": "Thao Dien, An Khanh Ward, Ho Chi Minh City",
+  "hours": "Always open (cafes and shops keep their own hours)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Th%E1%BA%A3o_%C4%90i%E1%BB%81n",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Tao Dan Park",
+  "address": "55C Nguyen Thi Minh Khai Street, Ben Thanh Ward, Ho Chi Minh City",
+  "hours": "Open daily, best early morning; gate hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Tao_%C4%90%C3%A0n_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Rex Hotel Rooftop",
+  "address": "141 Nguyen Hue Boulevard, Saigon Ward, Ho Chi Minh City",
+  "hours": "Evenings with live music; exact hours unconfirmed, ask the hotel",
+  "price": "Entry usually free; you pay for drinks",
+  "booking": "Not needed",
+  "url": "https://www.rexhotelsaigon.com/",
+  "source": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/rooftop-garden-at-rex-hotel ; https://airial.travel/attractions/vietnam/rex-hotel-rooftop-garden-bar-qvUrtDJt ; https://en.wikipedia.org/wiki/Rex_Hotel,_Ho_Chi_Minh_City",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Suoi Tien Theme Park",
+  "address": "120 Vo Nguyen Giap Street, Tang Nhon Phu Ward, Ho Chi Minh City",
+  "hours": "Weekdays 8:30-17:30; check for weekends and holidays",
+  "price": "About VND 199,500 adult, VND 104,500 child for the basic combo (November 2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.vietnamtourism.com/vi/cong-vien-suoi-tien-ve-tro-choi-ho-ca-sau-va-chuyen-metro-tu ; https://www.vietnamtourism.com/en/suoi-tien-theme-park-tickets-rides-the-crocodile-lake ; https://en.wikipedia.org/wiki/Su%E1%BB%91i_Ti%C3%AAn_Amusement_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Tomb of Le Van Duyet",
+  "address": "1 Vu Tung Street, Gia Dinh Ward, Ho Chi Minh City",
+  "hours": "Hours unconfirmed; go in the morning. Some areas are for worship only",
+  "price": "No entry fee listed in the sources we checked",
+  "booking": "Not needed",
+  "source": "https://mia.vn/cam-nang-du-lich/lang-ong-ba-chieu-va-tram-nam-dau-an-cua-sai-gon-xua-12416 ; https://vietnamdiscovery.com/vi/ho-chi-minh-city/attractions/le-van-duyet-temple/ ; https://en.wikipedia.org/wiki/Tomb_of_L%C3%AA_V%C4%83n_Duy%E1%BB%87t",
+  "confidence": "low"
+ }
+]

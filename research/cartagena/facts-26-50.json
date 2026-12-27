@@ -1,0 +1,267 @@
+[
+ {
+  "n": 26,
+  "name": "García Márquez at the La Merced Cloister",
+  "address": "Claustro de La Merced, Universidad de Cartagena, Centro, Cartagena",
+  "hours": "University building; ask at the door, public hours are not published",
+  "price": "No entry charge is mentioned; ask at the door",
+  "booking": "Not needed",
+  "source": "https://www.eltiempo.com/cultura/musica-y-libros/cenizas-de-la-gaba-reposan-junto-a-las-del-nobel-gabriel-garcia-marquez-660908 ; https://www.eluniversal.com.co/cultural/2022/01/12/cenizas-de-mercedes-barcha-en-el-claustro-de-la-merced/ ; https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Bazurto Market",
+  "address": "Mercado de Bazurto, Cartagena",
+  "hours": "Open daily; no official hours are published, so go in the morning",
+  "price": "Free to enter",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/cartagena/2026/04/23/mercado-de-bazurto-las-razones-detras-de-15-anos-sin-traslado/ ; https://www.cartagena.gov.co/noticias/nuevo-bazurto-alcaldia-cartagena-socializa-como-sera-el-nuevo-distrito-cultural-turistico-gastronomico-el-lugar-actual-central-abastos",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Teatro Adolfo Mejía",
+  "address": "Plazuela de La Merced 5, Centro, Cartagena",
+  "hours": "Open for events; tours not confirmed after the restoration that began in 2025",
+  "price": "By event; most Hay Festival talks cost COP 40,000 (2027 price)",
+  "booking": "Not needed",
+  "url": "https://colombia.travel/en/cartagena-de-indias/adolfo-mejia-theatre",
+  "source": "https://www.eluniversal.com.co/farandula/2025/02/17/galeria-del-teatro-adolfo-mejia-si-estara-abierta-conoce-el-horario/ ; https://www.hayfestival.com/cartagena/tickets ; https://colombia.travel/en/cartagena-de-indias/adolfo-mejia-theatre ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Mangrove Canoe Trip at La Boquilla",
+  "address": "La Boquilla, Cartagena",
+  "hours": "By arrangement with guides; rides last about an hour",
+  "price": "About US$25-38 per adult (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a day ahead so that a guide is expecting you, and ask if transport from the center is included. If a tour is full, try another community guide in La Boquilla.",
+  "source": "https://www.expedia.com/things-to-do/cartagena-colombia-sail-in-the-mangrove-in-a-typical-canoe.a48037845.activity-details ; https://expedia.ca/things-to-do/navigate-the-mangroves-of-cartagena-in-a-canoe.a49292530.activity-details",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Tierra Bomba Island",
+  "address": "Muelle La Bodeguita, Cartagena",
+  "hours": "Island always open; boats run by day, so check the last return",
+  "price": "Boat COP 10,000 each way plus COP 5,000 sea tax to Bocachica (2025 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/cartagena/2025/04/16/fuerte-de-san-fernando-una-ruta-para-redescubrir-cartagena-en-semana-santa/ ; https://en.wikipedia.org/wiki/Tierra_Bomba_Island",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Rafael Núñez House",
+  "address": "Carrera 2 #41-89, El Cabrero, Cartagena",
+  "hours": "Tue-Fri 9:00-17:00, Sat-Sun 10:00-16:00; closed Mondays",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "source": "https://www.cartagenaexplorer.com/rafael-nunez-museum-guide/ ; https://www.museonacional.gov.co/noticias/Paginas/PFM_Museo_R.aspx ; https://en.wikipedia.org/wiki/Rafael_N%C3%BA%C3%B1ez",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Camellón de los Mártires",
+  "address": "Camellón de los Mártires, between Centro and Getsemaní, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Totumo Mud Volcano",
+  "address": "Volcán del Totumo, Santa Catalina, Bolívar",
+  "hours": "Tours mostly in the morning; official hours unconfirmed",
+  "price": "Tours about US$35-70; freshwater rinse about COP 5,000 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a morning tour a day or two ahead, more in the December to March high season. Check what is included, since rinsing and massages are often extra.",
+  "source": "https://www.machupicchu.org/totumo-mud-volcano-from-cartagena-2026-day-trip-guide.htm ; https://www.civitatis.com/es/cartagena-de-indias/excursion-volcan-totumo/ ; https://en.wikipedia.org/wiki/El_Totumo",
+  "confidence": "low"
+ },
+ {
+  "n": 34,
+  "name": "Parque Centenario",
+  "address": "Parque del Centenario, Getsemaní, Cartagena",
+  "hours": "Tue-Sun 10:00-22:00; closed Mondays, or Tuesday when Monday is a holiday",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.cartagena.gov.co/noticias/el-renovado-parque-centenario-el-parque-espiritu-manglar-el-mejor-plan-gratuito-para-disfrutar-familia-tenga-cuenta-horarios",
+  "source": "https://www.cartagena.gov.co/noticias/el-renovado-parque-centenario-el-parque-espiritu-manglar-el-mejor-plan-gratuito-para-disfrutar-familia-tenga-cuenta-horarios ; https://www.eluniversal.com.co/cartagena/2026/04/02/lugares-iconicos-de-cartagena-recorrido-imperdible-en-semana-santa/",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Museum of Modern Art",
+  "address": "Plaza de San Pedro Claver, Centro, Cartagena",
+  "hours": "Tue-Sun 9:00-16:00; closed Mondays",
+  "price": "COP 15,000 (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2026/04/14/ruta-de-los-museos-de-cartagena-y-bolivar-todo-lo-que-debes-visitar-en-2026/ ; https://www.eluniversal.com.co/opinion/columna/2026/07/02/el-renacer-del-mam-cartagena/ ; https://en.wikipedia.org/wiki/Enrique_Grau",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Celele",
+  "address": "Carrera 10C #29-200, Calle del Espíritu Santo, Getsemaní, Cartagena",
+  "hours": "Seating times unconfirmed, check when you book",
+  "price": "About US$60-80 per person (check the site)",
+  "booking": "Required",
+  "book_how": "Reserve well in advance, as guides call a booking essential and the door stays locked between seatings. If it is full, ask for the à la carte menu or a weekday table.",
+  "source": "https://www.theworlds50best.com/the-list/41-50/celele.html ; https://www.enprimeurclub.com/restaurants/celele ; https://restaurantsforkings.com/city/cartagena/celele",
+  "confidence": "low"
+ },
+ {
+  "n": 37,
+  "name": "Bocagrande",
+  "address": "Avenida San Martín, Bocagrande, Cartagena",
+  "hours": "Always open",
+  "price": "Free; chairs and shade extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bocagrande ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "India Catalina Monument",
+  "address": "Monumento a la India Catalina, La Matuna, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/India_Catalina ; https://en.wikipedia.org/wiki/Timeline_of_Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Barranquilla",
+  "address": "Gran Malecón del Río, Barranquilla",
+  "hours": "Riverfront open daily; holiday hours differ",
+  "price": "Riverfront free to walk; transport and museums extra",
+  "booking": "Not needed",
+  "source": "https://www.elheraldo.co/atlantico/barranquilla/2026/12/23/gran-malecon-y-ecoparque-mallorquin-establecen-horarios-especiales-durante-navidad-y-ano-nuevo/ ; https://en.wikipedia.org/wiki/Barranquilla",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Barranquilla Carnival",
+  "address": "Vía 40, Barranquilla",
+  "hours": "6 to 9 Feb 2027: Battle of the Flowers Sat 6, Great Parades Sun 7 and Mon 8",
+  "price": "COP 195,000 for a seat at all three parades, stands C001-C080, fees included (2027 price)",
+  "booking": "Recommended",
+  "book_how": "Numbered seats went on sale on 18 December 2026, only through TuBoleta. Ignore offers to join a parade group: the organizers warn that many are not authorized.",
+  "url": "https://web.tuboleta.com/images/Eventos/Carnaval-Barranquilla-2027/index.html",
+  "source": "https://web.tuboleta.com/images/Eventos/Carnaval-Barranquilla-2027/index.html ; https://www.elheraldo.co/sociedad/2026/12/18/desde-este-viernes-estaran-a-la-venta-las-entradas-para-los-eventos-del-carnaval-2027/",
+  "confidence": "high"
+ },
+ {
+  "n": 41,
+  "name": "Cartagena Botanical Garden",
+  "address": "Sector Matute, Turbaco, Bolívar",
+  "hours": "Tue-Sun 8:30-16:00; closed Mondays, except holiday Mondays, when it closes on Tuesday",
+  "price": "From COP 27,400 adult (2025 price)",
+  "booking": "Not needed",
+  "url": "https://www.jbgp.org.co/",
+  "source": "https://www.jbgp.org.co/ ; https://www.comfenalco.com/jardin-b%C3%B3tanico ; https://www.eluniversal.com.co/cartagena/2025/06/19/jardin-botanico-de-cartagena-una-experiencia-para-disfrutar-en-vacaciones/ ; https://en.wikipedia.org/wiki/Cartagena_Botanical_Garden",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Coffee Tasting at Café San Alberto",
+  "address": "Calle de los Santos de Piedra, Centro, Cartagena",
+  "hours": "Listed as daily 9:00-21:00, check the site",
+  "price": "Tasting about US$30, coffee about US$2-7 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve the coffee baptism in advance, as Fodor's advises. If it is full, order a filter coffee at the bar instead.",
+  "source": "https://www.tripadvisor.com/Restaurant_Review-g297476-d7618474-Reviews-Cafe_San_Alberto-Cartagena_Cartagena_District_Bolivar_Department.html ; https://www.fodors.com/world/south-america/colombia/the-caribbean-coast/things-to-do/shopping/reviews/cafe-san-alberto-612787 ; https://www.cartagenaexplorer.com/cafe-san-alberto-cartagena-review/",
+  "confidence": "low"
+ },
+ {
+  "n": 43,
+  "name": "Independence Festival in November",
+  "address": "Avenida Santander, Cartagena",
+  "hours": "Each year around 11 November; the 2026 main parade was on 12 November, 10:00-12:00",
+  "price": "Street parade free to watch; concerts may need tickets, so check the program",
+  "booking": "Not needed",
+  "url": "https://ipcc.gov.co/alcaldia-de-cartagena-presento-la-programacion-oficial-de-las-fiestas-de-independencia-del-11-de-noviembre-2026/",
+  "source": "https://ipcc.gov.co/alcaldia-de-cartagena-presento-la-programacion-oficial-de-las-fiestas-de-independencia-del-11-de-noviembre-2026/ ; https://www.eluniversal.com.co/farandula/2026/10/22/concurso-nacional-de-belleza-2026-detalles-del-certamen-que-se-realiza-en-cartagena/ ; https://co.usembassy.gov/security-alert-cartagena-independence-day-november-11-16-2026/ ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Hay Festival Cartagena",
+  "address": "Centro de Convenciones, Cartagena",
+  "hours": "28 to 31 Jan 2027; box office at the Centro de Convenciones from 25 January",
+  "price": "Most talks COP 40,000, some COP 55,000-70,000 (2027 price)",
+  "booking": "Recommended",
+  "book_how": "Tickets went on sale on 18 November 2026, and some talks are already down to the last seats. If yours is sold out, try the box office from 25 January.",
+  "url": "https://www.hayfestival.com/cartagena/tickets",
+  "source": "https://www.hayfestival.com/cartagena/tickets ; https://www.hayfestival.com/cartagena/inicio",
+  "confidence": "high"
+ },
+ {
+  "n": 45,
+  "name": "Cartagena Film Festival",
+  "address": "Cartagena (venues are announced in March 2027)",
+  "hours": "6 to 11 Apr 2027",
+  "price": "Free screenings; the opening and closing nights may need an invitation",
+  "booking": "Not needed",
+  "url": "https://ficcifestival.com/sites/default/files/2026-08/FICCI66%20_%20Terms_and_Conditions_ENG.pdf",
+  "source": "https://ficcifestival.com/sites/default/files/2026-08/FICCI66%20_%20Terms_and_Conditions_ENG.pdf ; https://ficcifestival.com/sites/default/files/2026-04/Digital-PM65_vf.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Electric Carriage Ride",
+  "address": "Plaza de los Coches, Centro, Cartagena",
+  "hours": "Daily 9:00-23:00",
+  "price": "30 minutes COP 170,000 in low season, COP 200,000 in high season; 1 hour COP 300,000 or 350,000 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.cartagena.gov.co/carrozas-electricas",
+  "source": "https://www.cartagena.gov.co/carrozas-electricas ; https://www.eltiempo.com/colombia/otras-ciudades/coches-electricos-comienzan-operacion-comercial-en-cartagena-y-fijan-tarifas-asi-quedaron-los-horarios-y-costos-por-recorrido-3563989",
+  "confidence": "high"
+ },
+ {
+  "n": 47,
+  "name": "Santa Cruz del Islote",
+  "address": "Santa Cruz del Islote, Archipiélago de San Bernardo",
+  "hours": "Full-day boat tours of about 10 to 12 hours; some start at 5:30",
+  "price": "Tours about US$100-146, plus port tax and a small island fee (check the site)",
+  "booking": "Required",
+  "book_how": "You need a place on a boat, so book several days ahead and ask what happens if the sea is rough. If tours are full, the Rosario Islands are closer and have far more boats.",
+  "source": "https://www.expedia.com/things-to-do/spending-in-tintipan-islands-and-santa-cruz-del-islote-and-mucura.a49891605.activity-details ; https://www.expedia.com.sg/things-to-do/pass-mucura-tintipan-island-and-santa-cruz-island-from-cartagena.a49803669.activity-details ; https://en.wikipedia.org/wiki/Santa_Cruz_del_Islote",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "San Jacinto",
+  "address": "San Jacinto, Bolívar",
+  "hours": "Town always open; workshops keep their own hours",
+  "price": "Free to visit; hammocks and transport extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/San_Jacinto,_Bol%C3%ADvar",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Usiacurí",
+  "address": "Usiacurí, Atlántico",
+  "hours": "Town always open; house museum hours are not published",
+  "price": "Free to visit; crafts and transport extra",
+  "booking": "Not needed",
+  "source": "https://www.elespectador.com/turismo/el-legado-de-usiacuri-544715/ ; https://www.elheraldo.co/atlantico/tras-acuerdo-museo-julio-florez-no-cerrara-sus-puertas-501006 ; https://en.wikipedia.org/wiki/Usiacur%C3%AD",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Baseball at Estadio Once de Noviembre",
+  "address": "Estadio Once de Noviembre, Cartagena",
+  "hours": "On game nights in season, about late November to January; check the calendar",
+  "price": "Free with a ticket in the 2025-26 season; later seasons not announced",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/deportes/2025/10/09/conozca-la-razon-por-la-que-la-entrada-a-los-partidos-de-tigres-sera-gratis/ ; https://www.eluniversal.com.co/deportes/2026/01/08/beisbol-tigres-definira-su-paso-a-la-final-en-cartagena/ ; https://en.wikipedia.org/wiki/Estadio_Once_de_Noviembre",
+  "confidence": "medium"
+ }
+]

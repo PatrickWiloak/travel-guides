@@ -1,0 +1,257 @@
+[
+ {
+  "n": 1,
+  "name": "The Walled City",
+  "address": "Plaza de los Coches, Centro, Cartagena",
+  "hours": "Always open",
+  "price": "Free to walk; churches and museums set their own prices",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Castillo San Felipe de Barajas",
+  "address": "Cerro San Lázaro, Pie de la Popa, Cartagena",
+  "hours": "Daily 7:00-18:00",
+  "price": "COP 38,000 full rate, COP 33,000 for Colombians (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/cartagena/2026/02/23/entrada-gratis-al-castillo-de-san-felipe-en-2026-fechas-y-requisitos/ ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Walk the City Walls",
+  "address": "Baluarte de Santo Domingo, Centro, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bastion_of_Santo_Domingo,_Cartagena ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Getsemaní",
+  "address": "Plaza de la Trinidad, Getsemaní, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Rosario Islands",
+  "address": "Muelle La Bodeguita, Cartagena",
+  "hours": "Day trips by boat; the operator sets the times, which change with the sea",
+  "price": "La Bodeguita pier fee COP 18,000 plus park entry COP 13,500 (July 2026); day tours extra, one listing about US$60 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Book a day trip a few days ahead for holiday weekends, when thousands of passengers use the pier. If one island club is full, others sell similar day passes.",
+  "url": "https://www.dimar.mil.co/muelle-la-bodeguita-lugar-autorizado-para-el-transporte-publico-de-pasajeros-hacia-las-islas-del",
+  "source": "https://www.eluniversal.com.co/cartagena/2026/07/05/zarpes-no-autorizados-afectan-recaudo-en-parque-corales-del-rosario/ ; https://www.dimar.mil.co/muelle-la-bodeguita-lugar-autorizado-para-el-transporte-publico-de-pasajeros-hacia-las-islas-del ; https://www.civitatis.com/es/cartagena-de-indias/excursion-islas-rosario/?aid=2026",
+  "confidence": "low"
+ },
+ {
+  "n": 6,
+  "name": "San Pedro Claver Church and Cloister",
+  "address": "Plaza de San Pedro Claver, Centro, Cartagena",
+  "hours": "Daily 8:00-17:00",
+  "price": "Listed as free in April 2026; an older guide gives COP 13,000 for the museum, so ask at the door",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2026/04/14/ruta-de-los-museos-de-cartagena-y-bolivar-todo-lo-que-debes-visitar-en-2026/ ; https://airial.travel/attractions/colombia/cartagena-de-indias/san-pedro-claver-church-museum-nYEdmxLf ; https://en.wikipedia.org/wiki/Iglesia_de_San_Pedro_Claver,_Cartagena",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Palace of the Inquisition",
+  "address": "Carrera 3 #33-46, Plaza de Bolívar, Centro, Cartagena",
+  "hours": "Mon-Sat 9:00-18:00, Sun 10:00-16:00",
+  "price": "COP 24,000 adult, COP 5,000 child (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2026/04/14/ruta-de-los-museos-de-cartagena-y-bolivar-todo-lo-que-debes-visitar-en-2026/ ; https://en.wikipedia.org/wiki/Palace_of_the_Inquisition_(Cartagena,_Colombia)",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Convento de la Popa",
+  "address": "Cerro de la Popa, Cartagena",
+  "hours": "Daily 8:00-17:15",
+  "price": "COP 14,000 adult, COP 12,000 child (2025 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2025/01/10/que-lugares-visitar-en-cartagena-de-indias-horarios-y-tarifas-2025/ ; https://www.eluniversal.com.co/turismo/2025/01/23/cerro-de-la-popa-un-lugar-de-fe-y-devocion/ ; https://en.wikipedia.org/wiki/Convento_de_la_Popa",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Clock Tower and Plaza de los Coches",
+  "address": "Plaza de los Coches, Centro, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Puerta_del_Reloj ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "San Basilio de Palenque",
+  "address": "Plaza principal, San Basilio de Palenque, Mahates, Bolívar",
+  "hours": "Village always open; day tours leave Cartagena in the morning",
+  "price": "Free to enter the village; day tours about US$55-120 (check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve a tour with a Palenque guide at least a day ahead; pickup is usually around 9:00. If tours are full, a taxi for the day works, about an hour each way.",
+  "source": "https://www.civitatis.com/en/cartagena-de-indias/san-basilio-palenque-day-trip/ ; https://www.aaa.com/tripcanvas/thing-to-do/popular-tour-san-basilio-de-palenque-63222P14 ; https://www.radionacional.co/noticias-colombia/festivales-en-octubre-ferias-y-eventos-culturales-en-colombia ; https://en.wikipedia.org/wiki/San_Basilio_de_Palenque",
+  "confidence": "low"
+ },
+ {
+  "n": 11,
+  "name": "Zenú Gold Museum",
+  "address": "Carrera 4 #33-26, Plaza de Bolívar, Centro, Cartagena",
+  "hours": "Tue-Fri 9:00-17:00; official pages disagree on Sat afternoon, Sun and Mon, so check first",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.banrepcultural.org/cartagena/museo-del-oro-zenu",
+  "source": "https://www.banrepcultural.org/cartagena/museo-del-oro-zenu ; https://www.banrepcultural.org/about-banco-de-la-republicas-cultural-labor/gold-museum/plan-your-visit-in-cartagena",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Playa Blanca, Barú",
+  "address": "Playa Blanca, Barú, Cartagena",
+  "hours": "Beach use daily 7:00-17:00, no overnight stays (2025 city notice); check for holiday limits",
+  "price": "Beach free; transport, chairs and food extra. Boats from La Bodeguita add a COP 18,000 pier fee (2026 price)",
+  "booking": "Not needed",
+  "source": "https://www.cartagena.gov.co/noticias/semana-santa-visitantes-nativos-playa-blanca-cuentan-garantias-responsabilidades-distrito-estudia-medidas-destino-tradicion-gastronomica ; https://www.eluniversal.com.co/cartagena/2026/12/14/datt-reitera-llamado-a-cumplir-pico-y-placa-24-horas-durante-las-fiestas-de-fin-de-ano/ ; https://www.eluniversal.com.co/cartagena/2026/07/05/zarpes-no-autorizados-afectan-recaudo-en-parque-corales-del-rosario/ ; https://en.wikipedia.org/wiki/Isla_Bar%C3%BA",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Plaza de Bolívar",
+  "address": "Plaza de Bolívar, Centro, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Plaza Santo Domingo",
+  "address": "Plaza Santo Domingo, Centro, Cartagena",
+  "hours": "Square always open; the church keeps its own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Convento_de_Santo_Domingo,_Cartagena ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Cartagena Cathedral",
+  "address": "Calle de los Santos de Piedra, by Plaza de Bolívar, Centro, Cartagena",
+  "hours": "Visiting hours unconfirmed, ask at the door",
+  "price": "Free to see from the street; entry charge unconfirmed, ask at the door",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena_Cathedral,_Colombia",
+  "confidence": "low"
+ },
+ {
+  "n": 16,
+  "name": "Champeta at Bazurto Social Club",
+  "address": "Bazurto Social Club, near Parque Centenario, Getsemaní, Cartagena",
+  "hours": "Reported as Thu-Sat nights until about 3:30; unconfirmed, check before you go",
+  "price": "Cover about COP 10,000-20,000 in older reviews (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.tripadvisor.com/Restaurant_Review-g297476-d2203430-Reviews-Bazurto_Social_Club-Cartagena_Cartagena_District_Bolivar_Department.html ; https://www.arrivalguides.com/en/Travelguide/CARTAGENA/barsandnightlife/bazurto-social-club-129407 ; https://en.wikipedia.org/wiki/Champeta",
+  "confidence": "low"
+ },
+ {
+  "n": 17,
+  "name": "Fort San Fernando de Bocachica",
+  "address": "Fuerte de San Fernando, Bocachica, Tierra Bomba, Cartagena",
+  "hours": "Daily 8:00-17:00",
+  "price": "Fort free; boat COP 10,000 each way plus COP 5,000 sea tax (2025 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2026/04/14/ruta-de-los-museos-de-cartagena-y-bolivar-todo-lo-que-debes-visitar-en-2026/ ; https://www.eluniversal.com.co/cartagena/2025/04/16/fuerte-de-san-fernando-una-ruta-para-redescubrir-cartagena-en-semana-santa/ ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Las Bóvedas",
+  "address": "Las Bóvedas, San Diego, Cartagena",
+  "hours": "Arcade always open; shops keep their own daytime hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Las_B%C3%B3vedas ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "La Cevichería",
+  "address": "Calle 39 #7-14, Calle Stuart, San Diego, Cartagena",
+  "hours": "Daily from about 12:00 or 13:00 to 22:30 or 23:00; guides differ, so check",
+  "price": "Ceviche about COP 67,000 (2026 guide, check the site)",
+  "booking": "Not needed",
+  "source": "https://restaurantsforkings.com/rankings/cartagena/solo-dining/2026/ ; https://mapstr.com/place/SiZe28tJZIg ; https://wanderlog.com/place/details/423135/la-cevichera",
+  "confidence": "low"
+ },
+ {
+  "n": 20,
+  "name": "Café Havana",
+  "address": "Calle de la Media Luna and Calle del Guerrero, Getsemaní, Cartagena",
+  "hours": "Listed as Tue-Sun 20:00-3:00; one guide says Wed-Sun, so check first",
+  "price": "Cover about COP 20,000-60,000 depending on the source (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.salsavida.com/event/colombia/cartagena-colombia/live-salsa-nights-at-cafe-havana-cartagena/ ; https://mapstr.com/place/bmnFQF6a8mg ; https://wanderlog.com/place/details/42457/café-havana",
+  "confidence": "low"
+ },
+ {
+  "n": 21,
+  "name": "Caribbean Naval Museum",
+  "address": "Museo Naval del Caribe, Centro, Cartagena",
+  "hours": "Daily 10:00-18:00; an older listing differs, so check",
+  "price": "COP 25,000 adult, COP 15,000 child or student (2025 price)",
+  "booking": "Not needed",
+  "source": "https://www.eluniversal.com.co/turismo/2025/01/10/que-lugares-visitar-en-cartagena-de-indias-horarios-y-tarifas-2025/ ; https://en.wikipedia.org/wiki/Blas_de_Lezo",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Portal de los Dulces",
+  "address": "Portal de los Dulces, Plaza de los Coches, Centro, Cartagena",
+  "hours": "Daily, about 10:00-18:00",
+  "price": "Small sweets from about COP 1,000-2,000, larger ones from COP 10,000",
+  "booking": "Not needed",
+  "source": "https://www.colombia.com/gastronomia/noticias/portal-de-los-dulces-en-cartagena-que-dulces-tipicos-probar-y-precios-592830 ; https://en.wikipedia.org/wiki/Cocada",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "National Aviary of Colombia",
+  "address": "Km 14.5 Vía Barú, Cartagena",
+  "hours": "Daily 9:00-17:00, last entry 16:00",
+  "price": "COP 90,000 foreign adult, COP 65,000 foreign child or student; Colombians COP 50,000 (from September 2026)",
+  "booking": "Not needed",
+  "url": "https://aviarionacional.co/preguntas-frecuentes/",
+  "source": "https://aviarionacional.co/preguntas-frecuentes/ ; https://www.eluniversal.com.co/cartagena/2026/02/20/entrada-gratis-al-aviario-nacional-este-domingo-en-cartagena-requisitos/",
+  "confidence": "high"
+ },
+ {
+  "n": 24,
+  "name": "San Diego and Plaza Fernández de Madrid",
+  "address": "Plaza Fernández de Madrid, San Diego, Cartagena",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cartagena,_Colombia ; https://en.wikipedia.org/wiki/Jos%C3%A9_Fern%C3%A1ndez_Madrid",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Arepa de Huevo at Plaza de la Trinidad",
+  "address": "Plaza de la Trinidad, Getsemaní, Cartagena",
+  "hours": "Square always open; food stalls keep their own hours (unconfirmed)",
+  "price": "Square free; street food extra, prices unconfirmed",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Arepa ; https://en.wikipedia.org/wiki/Cartagena,_Colombia",
+  "confidence": "low"
+ }
+]

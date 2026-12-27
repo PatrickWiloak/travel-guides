@@ -102,7 +102,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:HydeParkBarracks.JPG",
   "license": "CC BY-SA 3.0",
   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "artist": "The original uploader was J Bar at English Wikipedia."
+  "artist": "J Bar"
  },
  "Watsons Bay and South Head": {
   "file": "16.jpg",
@@ -183,10 +183,10 @@
  },
  "State Library of New South Wales": {
   "file": "28.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:SLNSW_logo.jpg",
-  "license": "Public domain",
-  "license_url": "",
-  "artist": "State Library of New South Wales"
+  "source": "https://commons.wikimedia.org/wiki/File:Public_Library_of_New_South_Wales-Shakespeare_Place_view.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shkuru Afshar"
  },
  "Australian National Maritime Museum": {
   "file": "29.jpg",
@@ -279,13 +279,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Chris Olszewski"
  },
- "Carriageworks Farmers Market": {
-  "file": "42.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Toby_Burrows.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Carriageworks"
- },
  "Chau Chak Wing Museum": {
   "file": "43.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Chau_Chak_Wing_Museum_April_2021.jpg",
@@ -341,5 +334,19 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Seasider53"
+ },
+ "Sydney Observatory": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Observatory_-_Sydney,_NSW_(7889919654).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "sv1ambo"
+ },
+ "Carriageworks Farmers Market": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carriageworks-farmers-market-sydney_06.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jensbest"
  }
 }

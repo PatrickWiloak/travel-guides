@@ -327,5 +327,19 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "Actuall7"
+ },
+ "Chilli Crab at Jumbo Seafood": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singaporean_chili_crab_(made_with_mud_crab).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zheng Zhou"
+ },
+ "Joo Chiat and Katong": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Koon_Seng_Road_05.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zairon"
  }
 }

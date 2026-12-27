@@ -1,0 +1,261 @@
+[
+ {
+  "n": 26,
+  "name": "Real Felipe Fortress",
+  "address": "Real Felipe Fortress, Callao",
+  "hours": "Daily 9:00-16:00; some days it closes for maintenance",
+  "price": "PEN 15 for foreign visitors (undated)",
+  "booking": "Not needed",
+  "url": "https://www.peru.travel/es/inspirate/real-felipe-una-de-las-fortalezas-mas-importantes-de-america",
+  "source": "https://www.peru.travel/es/inspirate/real-felipe-una-de-las-fortalezas-mas-importantes-de-america ; https://en.wikipedia.org/wiki/Real_Felipe_Fortress",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Barrio Chino",
+  "address": "Calle Capón (Jirón Ucayali, between Andahuaylas and Paruro), Historic Center, Lima",
+  "hours": "Always open; restaurants keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Barrio_Chino_(Lima)",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "El Olivar and San Isidro",
+  "address": "El Olivar grove, San Isidro, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/San_Isidro_District,_Lima",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Huaca Huallamarca",
+  "address": "Av. Nicolás de Ribera 201, San Isidro, Lima",
+  "hours": "Tue-Sat 9:00-17:00, also Sundays by some listings; closed Mondays",
+  "price": "PEN 5 on the official listings; a 2023 report gave PEN 10",
+  "booking": "Not needed",
+  "url": "https://museos.cultura.pe/museos/museo-de-sitio-huallamarca",
+  "source": "https://museos.cultura.pe/museos/museo-de-sitio-huallamarca ; https://msi.gob.pe/portal/nuestro-distrito/turismo-distrital/huaca-huallamarca/ ; https://www.infobae.com/peru/2023/12/18/precio-de-entradas-a-los-principales-museos-del-peru-se-incrementan-desde-el-1-de-enero-de-2024-estas-son-las-nuevas-tarifas/",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Costa Verde Beaches",
+  "address": "Playa Makaha, Costa Verde, Miraflores, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Costa_Verde_(Peru) ; https://en.wikipedia.org/wiki/La_Punta_District",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Plaza San Martín",
+  "address": "Plaza San Martín, Historic Center, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_San_Martín,_Lima ; https://pe.usembassy.gov/demonstration-alert-demonstrations-at-various-locations-in-peru-u-s-embassy-lima-peru/",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Casa de la Literatura Peruana",
+  "address": "Jirón Áncash 207, Historic Center, Lima",
+  "hours": "Tue-Sun 10:00-19:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.casadelaliteratura.gob.pe/",
+  "source": "https://www.casadelaliteratura.gob.pe/agenda-caslit/ ; https://www.casadelaliteratura.gob.pe/salas-de-lectura/cafe-literario/",
+  "confidence": "high"
+ },
+ {
+  "n": 33,
+  "name": "Anticuchos at Grimanesa",
+  "address": "Calle Ignacio Merino 466, Miraflores, Lima",
+  "hours": "Mon-Sat 15:30-22:00; closed Sundays (check locally)",
+  "price": "About PEN 22 to 25 for a plate (check locally)",
+  "booking": "Not needed",
+  "source": "https://tablejourney.com/peru/lima/street-food/grimanesa-vargas-anticuchos/ ; https://elpopular.pe/actualidad/2022/07/14/dona-grimaesa-mistura-consagrarse-reina-anticuchos-40-anos-experiencia-139457",
+  "confidence": "low"
+ },
+ {
+  "n": 34,
+  "name": "Museo de Arte Contemporáneo (MAC)",
+  "address": "Av. Grau 1511, Barranco, Lima",
+  "hours": "Tue-Sun 10:00-19:00, last entry 18:30; closed Mondays. Gardens daily 10:00-18:00",
+  "price": "PEN 12 for Peruvians and residents; check the site for the price for foreign visitors",
+  "booking": "Not needed",
+  "url": "https://maclima.pe/compra-tu-entrada-2/",
+  "source": "https://maclima.pe/compra-tu-entrada-2/ ; https://maclima.pe/contacto/",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "National Museum of Archaeology, Anthropology and History",
+  "address": "Plaza Bolívar, Pueblo Libre, Lima",
+  "hours": "Tue-Sun 9:00-19:30, Mon 12:00-19:30; some rooms may be closed for restoration",
+  "price": "Free (ministry listing, undated)",
+  "booking": "Not needed",
+  "url": "https://mnaahp.cultura.pe/vis%C3%ADtanos/horarios",
+  "source": "https://mnaahp.cultura.pe/vis%C3%ADtanos/horarios ; https://museos.cultura.pe/museos/museo-nacional-de-arqueolog%C3%ADa-antropolog%C3%ADa-e-historia-del-per%C3%BA ; https://en.wikipedia.org/wiki/National_Museum_of_Archaeology,_Anthropology_and_History_of_Peru",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Jirón de la Unión",
+  "address": "Jirón de la Unión, Historic Center, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Jirón_de_la_Unión",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Archbishop's Palace",
+  "address": "Plaza Mayor, beside the cathedral, Lima",
+  "hours": "Mon-Fri 9:00-17:00, Sat 10:00-13:00 (older times, check first)",
+  "price": "About PEN 20 (older price, check at the door)",
+  "booking": "Not needed",
+  "source": "https://portal.andina.pe/edpespeciales/2021/museo-catedral-de-lima/index.html ; https://andina.pe/ingles/noticia-catedral-y-arzobispado-lima-un-conjunto-historico-y-artistico-debes-visitar-644611.aspx",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "Larcomar",
+  "address": "Malecón de la Reserva 610, Miraflores, Lima",
+  "hours": "Park always open; shops and restaurants keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.larcomar.com",
+  "source": "https://en.wikipedia.org/wiki/Larcomar",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Gold Museum of Peru",
+  "address": "Alonso de Molina 1100, Monterrico, Santiago de Surco, Lima",
+  "hours": "Daily 10:00-17:00; closed 1 January, 1 May and 25 December",
+  "price": "PEN 40, over 60s PEN 30, students and under 18s PEN 17 (museum directory, undated)",
+  "booking": "Not needed",
+  "url": "https://museoroperu.com.pe/",
+  "source": "https://museosdelima.com/museo-de-oro-del-peru-y-armas-del-mundo/ ; https://en.wikipedia.org/wiki/Gold_Museum_of_Peru_and_Arms_of_the_World",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Sanctuary of Las Nazarenas",
+  "address": "Las Nazarenas, Historic Center, Lima",
+  "hours": "Open for Mass; visiting hours unconfirmed, check locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Sanctuary_and_Monastery_of_Las_Nazarenas ; https://elperuano.pe/noticia/305166-senor-de-los-milagros-2026-revisa-aqui-las-fechas-y-rutas-de-los-cinco-recorridos-de-las-procesiones-en-lima",
+  "confidence": "low"
+ },
+ {
+  "n": 41,
+  "name": "Submarine Museum BAP Abtao",
+  "address": "Jorge Chávez 120-A, Callao",
+  "hours": "Wed-Sun 9:30-16:30; closed Mondays and Tuesdays (check first)",
+  "price": "About PEN 20, ages 5-11 PEN 15, cash (July 2025, check first)",
+  "booking": "Not needed",
+  "source": "https://audiala.com/es/peru/lima/bap-abtao ; https://whichmuseum.co.uk/museum/bap-abtao-callao-21804 ; https://en.wikipedia.org/wiki/BAP_Abtao",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "La Punta",
+  "address": "Plaza Matriz, La Punta, Callao",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/La_Punta_District",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Torre Tagle Palace",
+  "address": "Jirón Ucayali, Historic Center, Lima",
+  "hours": "Seen from the street at any time",
+  "price": "Free from the street",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Palacio_de_Torre_Tagle",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "Parque de la Muralla",
+  "address": "Parque de la Muralla, behind the Church of San Francisco, Historic Center, Lima",
+  "hours": "Hours unconfirmed; visit by day",
+  "price": "Free to walk in",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Walls_of_Lima ; https://en.wikipedia.org/wiki/Parque_de_la_Muralla",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Parque de las Leyendas",
+  "address": "Parque de las Leyendas, San Miguel, Lima",
+  "hours": "Daily 9:00-17:00, last tickets 16:30",
+  "price": "PEN 20, ages 3-12 PEN 10, over 60s PEN 4 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://sanmiguel.leyendas.gob.pe/",
+  "source": "https://compraonline.leyendas.gob.pe/sanmiguel/entrada-general ; https://larepublica.pe/sociedad/2026/01/27/planeas-visitar-el-parque-de-las-leyendas-conoce-las-tarifas-actualizadas-y-quienes-tienen-ingreso-gratuito-1024407 ; https://larepublica.pe/sociedad/2026/01/14/parque-de-las-leyendas-actualiza-tarifas-2026-cuanto-costara-ingresar-a-sus-sedes-san-miguel-y-huachipa-735588",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Pantanos de Villa",
+  "address": "Pantanos de Villa, Chorrillos, Lima",
+  "hours": "Daily, four entry slots: 8:30-10:30, 10:30-12:30, 13:00-15:00 and 15:00-17:00",
+  "price": "PEN 30 for foreign visitors; a guide may cost extra (older price, check first)",
+  "booking": "Not needed",
+  "source": "https://elcomercio.pe/vamos/consejos-de-viajes/dia-mundial-de-los-humedales-pantanos-de-villa-chorrillos-lima-guia-rapida-para-ir-a-visitarlos-noticia/ ; https://larepublica.pe/sociedad/2023/10/25/pantanos-de-villa-que-recorridos-se-pueden-hacer-en-las-lagunas-y-cuanto-estan-las-entradas-turismo-en-lima-chorrillos-681950",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Lunahuaná",
+  "address": "Lunahuaná, Cañete Province, Lima Region",
+  "hours": "Always open; rafting times depend on the operator",
+  "price": "Rafting from about PEN 40 (check with the operator)",
+  "booking": "Not needed",
+  "source": "https://www.americatv.com.pe/noticias/util-e-interesante/lunahuana-que-hacer-como-llegar-y-cuanto-cuesta-n377409 ; https://en.wikipedia.org/wiki/Lunahuaná_District",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Chorrillos",
+  "address": "Fishermen's Pier (Muelle de Pescadores), Chorrillos, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Chorrillos_District ; https://en.wikipedia.org/wiki/Costa_Verde_(Peru)",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Punta Hermosa",
+  "address": "Punta Hermosa, Pan-American Highway South, Lima Province",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Punta_Hermosa",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Lachay National Reserve",
+  "address": "Lachay National Reserve, near Huacho, Lima Region",
+  "hours": "Daily 8:00-17:00 (2021 times, check first)",
+  "price": "PEN 11, children PEN 5 (2021 price, check first)",
+  "booking": "Not needed",
+  "url": "https://www.gob.pe/institucion/sernanp/informes-publicaciones/1718927-reserva-nacional-de-lachay",
+  "source": "https://andina.pe/agencia/noticia-el-paraiso-esta-cerca-lima-visite-reserva-nacional-lachay-859624.aspx ; https://en.wikipedia.org/wiki/Lachay_National_Reserve",
+  "confidence": "medium"
+ }
+]

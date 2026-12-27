@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "name": "Larco Museum",
+  "address": "Av. Bolívar 1515, Pueblo Libre, Lima",
+  "hours": "Daily 9:00-19:00; 24, 25 and 31 December and 1 January 9:00-18:00",
+  "price": "PEN 50 at the door, PEN 45 online; over 60s PEN 35 or 30 online (tariff published late 2025)",
+  "booking": "Not needed",
+  "url": "https://www.museolarco.org/en/plan-your-visit/",
+  "source": "https://www.museolarco.org/tickets/ ; https://www.museolarco.org/en/plan-your-visit/ ; https://www.museolarco.org/wp-content/uploads/2025/10/Museo-Larco-entrance-fee.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 2,
+  "name": "Plaza Mayor",
+  "address": "Plaza Mayor, Historic Center, Lima",
+  "hours": "Always open; police may restrict access during protests",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_Mayor,_Lima ; https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Huaca Pucllana",
+  "address": "Huaca Pucllana, Miraflores, Lima",
+  "hours": "Wed-Mon 9:00-17:00; night visits Wed-Sun 18:45-21:00, except the first Sunday of the month; closed Tuesdays",
+  "price": "PEN 15 by day, PEN 17 at night (ministry listing, undated)",
+  "booking": "Not needed",
+  "url": "https://museos.cultura.pe/museos/museo-de-sitio-pucllana",
+  "source": "https://museos.cultura.pe/museos/museo-de-sitio-pucllana ; https://en.wikipedia.org/wiki/Huaca_Pucllana",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "San Francisco Convent and Catacombs",
+  "address": "Corner of Jirón Áncash and Jirón Lampa, Historic Center, Lima",
+  "hours": "Daily 9:00-18:00, holidays included",
+  "price": "PEN 20 with the guided tour, students PEN 10, children PEN 5 (museum directory, undated)",
+  "booking": "Not needed",
+  "url": "https://museoconventosanfranciscoycatacumbas.com.pe/",
+  "source": "https://museoconventosanfranciscoycatacumbas.com.pe/contacto/ ; https://museoconventosanfranciscoycatacumbas.com.pe/servicios/ ; https://museosdelima.com/convento-de-san-francisco-y-catacumbas/",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Miraflores Clifftop Parks",
+  "address": "Malecón de la Reserva, Miraflores, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Miraflores_District,_Lima ; https://en.wikipedia.org/wiki/Costa_Verde_(Peru) ; https://en.wikipedia.org/wiki/Larcomar",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Barranco",
+  "address": "Municipal Park, Barranco, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Barranco_District",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Ceviche at La Mar",
+  "address": "Av. Mariscal La Mar 770, Miraflores, Lima",
+  "hours": "Lunch only, about 12:00-17:00, a little later at weekends; guides disagree on Mondays, so check before you go",
+  "price": "Ceviche about PEN 60 to 90, most dishes PEN 58 to 168 (check the site)",
+  "booking": "Not needed",
+  "url": "https://theworlds50best.com/discovery/Establishments/Peru/Lima/La-Mar.html",
+  "source": "https://elcomercio.pe/provecho/la-mar-cuanto-cuesta-comer-en-este-templo-de-los-pescados-y-mariscos-miraflores-noticia/ ; https://theworlds50best.com/discovery/Establishments/Peru/Lima/La-Mar.html ; https://www.lonelyplanet.com/pois/416142",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Pachacamac",
+  "address": "Antigua Panamericana Sur km 31.5, Lurín, Lima",
+  "hours": "Tue-Sat 9:00-17:00, Sun 9:00-16:00; closed Mondays",
+  "price": "PEN 15, students PEN 5 (site's own list, undated)",
+  "booking": "Not needed",
+  "url": "https://pachacamac.cultura.pe/visita",
+  "source": "https://pachacamac.cultura.pe/visita ; https://museos.cultura.pe/museos/museo-de-sitio-pachacamac ; https://en.wikipedia.org/wiki/National_Museum_of_Peru",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Lima Cathedral",
+  "address": "Jirón Carabaya, Plaza Mayor, Lima",
+  "hours": "Mon-Fri 9:00-20:00, Sat 10:00-22:00, Sun 13:00-19:00",
+  "price": "PEN 30 for foreign visitors, ages 6-12 PEN 15, under 6 free",
+  "booking": "Not needed",
+  "url": "https://catedraldelima.org.pe/visitanos/",
+  "source": "https://catedraldelima.org.pe/visitanos/ ; https://museosdelima.com/catedral-de-lima-y-museo-de-arte-religioso/",
+  "confidence": "high"
+ },
+ {
+  "n": 10,
+  "name": "Magic Water Circuit",
+  "address": "Parque de la Reserva, between Paseo de la República and Avenida Arequipa, Lima",
+  "hours": "Daily 15:00-22:00; shows at 19:15, 20:15 and 21:10",
+  "price": "PEN 5; PEN 7 was reported for the Christmas season in December 2026",
+  "booking": "Not needed",
+  "url": "https://www.circuitomagicodelagua.com.pe/informacion.php",
+  "source": "https://www.circuitomagicodelagua.com.pe/informacion.php ; https://www.infobae.com/peru/2026/12/02/arbol-navideno-de-13-metros-se-encendera-hoy-2-de-noviembre-en-el-circuito-magico-del-agua-de-lima/",
+  "confidence": "high"
+ },
+ {
+  "n": 11,
+  "name": "Bridge of Sighs",
+  "address": "Puente de los Suspiros, Barranco, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Bridge_of_Sighs_(Lima) ; https://www.gob.pe/institucion/mincetur/noticias/1436226-mincetur-culmina-reforzamiento-del-historico-puente-de-los-suspiros-en-barranco ; https://canaln.pe/actualidad/puente-suspiros-reabrio-6-meses-restauracion-n494427",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Museo de Arte de Lima (MALI)",
+  "address": "Paseo Colón 125, Parque de la Exposición, Lima",
+  "hours": "Tue-Fri and Sun 10:00-18:00, Sat 10:00-17:00; closed Mondays",
+  "price": "PEN 30 to 40 for foreign visitors; sources differ, check the site",
+  "booking": "Not needed",
+  "url": "https://mali.pe/es/visitas/",
+  "source": "https://mali.pe/es/visitas/ ; https://mali.pe/visitanos/ ; https://www.peru.travel/lima2019/es/conoce-lima/lugares-turisticos-cerca-a-las-sedes.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Santo Domingo Convent",
+  "address": "Jirón Camaná 170, Historic Center, Lima",
+  "hours": "Tue-Sun 9:30-13:00 and 14:00-17:00; closed Mondays (sources differ, check first)",
+  "price": "PEN 15, students PEN 10, over 60s PEN 7 (undated)",
+  "booking": "Not needed",
+  "url": "https://conventosantodomingo.pe/museo-del-convento-de-santo-domingo-de-lima-precios-horarios-y-ubicacion/",
+  "source": "https://conventosantodomingo.pe/museo-del-convento-de-santo-domingo-de-lima-precios-horarios-y-ubicacion/ ; https://visitalima.pe/en/where-to-go/cercado/santo-domingo-chuch-and-convent/",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Central",
+  "address": "Pedro de Osma 301, Barranco, Lima",
+  "hours": "Mon-Sat, seatings 12:45-13:30 and 19:00-20:30 (2025 times, check the site)",
+  "price": "Tasting menu well over PEN 500; guides give figures up to about PEN 1,200 (check the site)",
+  "booking": "Required",
+  "book_how": "Tables are released on set dates through the restaurant's own website. If it is full, try Maido, number 19.",
+  "url": "https://centralrestaurante.com.pe/en/reservations",
+  "source": "https://centralrestaurante.com.pe/en/reservations ; https://www.frommers.com/destinations/lima/restaurants/central/ ; https://joinpearl.co/blogs/planning-a-visit-to-central-in-2026",
+  "confidence": "low"
+ },
+ {
+  "n": 15,
+  "name": "Paracas and the Ballestas Islands",
+  "address": "El Chaco pier, Paracas, Ica Region",
+  "hours": "Boats leave in the morning, usually about 8:00 and 10:00",
+  "price": "Boat about PEN 40 to 70, plus about PEN 16 in port and reserve fees, often paid in cash at the pier (check with the operator)",
+  "booking": "Recommended",
+  "book_how": "Agencies in Paracas set their own prices and many leave out the port and reserve fees, so ask what is included. If the 8:00 boat is full, ask about the 10:00 one.",
+  "source": "https://www.theonlyperuguide.com/peru-guide/paracas/ballestas-islands-guide/ ; https://tramitesperu.com/sernanp/islas-ballestas/",
+  "confidence": "low"
+ },
+ {
+  "n": 16,
+  "name": "Caral",
+  "address": "Caral, Supe District, Barranca, Lima Region",
+  "hours": "Daily 9:00-17:00, last entry 16:00; check that the Supe River has not cut the road",
+  "price": "PEN 11, cash at the ticket office (2026 listing)",
+  "booking": "Not needed",
+  "url": "https://www.gob.pe/9853-visitar-el-sitio-arqueologico-ciudad-sagrada-de-caral",
+  "source": "https://www.gob.pe/9853-visitar-el-sitio-arqueologico-ciudad-sagrada-de-caral ; https://www.gob.pe/institucion/caral/noticias/1484643-despidamos-el-2026-conociendo-la-historia-de-caral",
+  "confidence": "high"
+ },
+ {
+  "n": 17,
+  "name": "Museo Pedro de Osma",
+  "address": "Av. Pedro de Osma 421, Barranco, Lima",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays, several public holidays and 24, 25 and 31 December",
+  "price": "PEN 30, residents PEN 20 (undated)",
+  "booking": "Not needed",
+  "url": "https://museopedrodeosma.org/en/visit/",
+  "source": "https://museopedrodeosma.org/en/visit/ ; https://www.peru.travel/es/inspirate/visita-los-museos-de-barranco-el-distrito-bohemio-de-lima ; https://elcomercio.pe/somos/historias/museo-pedro-de-osma-la-joya-de-barranco-con-un-tesoro-virreinal-que-busca-capturar-nuevos-publicos-noticia/ ; https://en.wikipedia.org/wiki/Barranco_District",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Casa de Aliaga",
+  "address": "Jirón de la Unión 224, Historic Center, Lima",
+  "hours": "By reservation, about 9:30-17:00 (sources differ, check when you book)",
+  "price": "About PEN 30 (check when you book)",
+  "booking": "Required",
+  "book_how": "Visits need a reservation, up to three days ahead by one account. If you cannot get one, guided tours that include the house are sold online.",
+  "source": "https://www.civitatis.com/es/lima/visita-guiada-casa-aliaga/ ; https://audiala.com/pt/peru/lima/casa-aliaga-lima",
+  "confidence": "low"
+ },
+ {
+  "n": 19,
+  "name": "Maido",
+  "address": "San Martín 399, Miraflores, Lima",
+  "hours": "Mon-Sat 12:30-16:00 and 19:00-22:45 (check the site)",
+  "price": "Tasting menu about PEN 1,295 without drinks (August 2026 guide, check the site)",
+  "booking": "Required",
+  "book_how": "Guides say to book online one to three months ahead, because tables go within hours of release. If it is full, try Central, number 14.",
+  "url": "https://www.maido.pe/?lang=en",
+  "source": "https://joinpearl.co/blogs/a-realistic-guide-to-visiting-maido-in-2026 ; https://en.wikipedia.org/wiki/Maido_(restaurant)",
+  "confidence": "low"
+ },
+ {
+  "n": 20,
+  "name": "Government Palace and Changing of the Guard",
+  "address": "Plaza Mayor, Historic Center, Lima",
+  "hours": "Seen from outside at any time; the time of the guard ceremony is unconfirmed, ask locally",
+  "price": "Free from outside",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Government_Palace,_Peru ; https://andina.pe/agencia/noticia-peru-president-fujimori-leads-changing-of-guard-at-government-palace-1094538.aspx ; https://www.expreso.com.pe/politica/keiko-fujimori-lidera-cambio-de-guardia-en-palacio-de-gobierno-quienes-la-acompanaron-pcm-luis-galarreta-miguel-torres-noticia/1319978/",
+  "confidence": "medium"
+ },
+ {
+  "n": 21,
+  "name": "Lugar de la Memoria (LUM)",
+  "address": "Bajada San Martín 151, Miraflores, Lima",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://lum.cultura.pe/",
+  "source": "https://lum.cultura.pe/actividades/visita-el-lum-presencialmente ; https://lum.cultura.pe/noticias/museos-abiertos-2026-inici%C3%B3-con-actividades-culturales-gratuitas-para-todos",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "Palomino Islands",
+  "address": "Plaza Grau pier, Callao",
+  "hours": "Tours usually leave between about 9:30 and 10:30 and return around 13:00",
+  "price": "About USD 75 to 100 per adult through resellers (roughly PEN 260 or more; check with the operator)",
+  "booking": "Recommended",
+  "book_how": "Boats take a limited number of people, so reserve a place before you go to Callao. Compare what is included, since some tours charge an extra fee on the day.",
+  "source": "https://www.expedia.com/things-to-do/palomino-islands-sea-lion-swimming-tour-from-lima.a2573167.activity-details ; https://sg.trip.com/things-to-do/detail/98222913",
+  "confidence": "low"
+ },
+ {
+  "n": 23,
+  "name": "Huacachina",
+  "address": "Huacachina, near Ica, Ica Region",
+  "hours": "Always open; buggy times depend on the operator",
+  "price": "About USD 20 to 27 for a buggy and sandboarding trip (roughly PEN 70 to 95), plus a small village fee of about PEN 4 (check with the operator)",
+  "booking": "Not needed",
+  "source": "https://www.travelocity.com/things-to-do/adrenaline-buggy-in-the-desert.a47089085.activity-details ; https://www.condorxtreme.com/en/promotions/tubulars-huacachina/comment-page-159 ; https://en.wikipedia.org/wiki/Huacachina",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Parque Kennedy",
+  "address": "Parque Kennedy, between Avenida Larco and Avenida Diagonal, Miraflores, Lima",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Miraflores_Central_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Pisco Sour at the Gran Hotel Bolívar",
+  "address": "Jirón de la Unión 958, Plaza San Martín, Lima",
+  "hours": "Evenings; hours unconfirmed, check with the hotel",
+  "price": "About PEN 33 to 35 for a pisco sour (older price, check with the hotel)",
+  "booking": "Not needed",
+  "url": "https://granhotelbolivar.pe/en/?p=157",
+  "source": "https://granhotelbolivar.pe/en/?p=157 ; https://larepublica.pe/datos-lr/respuestas/2022/06/27/pisco-sour-por-que-se-llama-pisco-sour-catedral-y-que-representa-la-bebida-insignia-del-hotel-bolivar-peru-evat ; https://elcomercio.pe/suplementos/comercial/maridajes/8-lugares-que-podras-degustar-buen-pisco-1003263/m ; https://en.wikipedia.org/wiki/Gran_Hotel_Bolívar",
+  "confidence": "low"
+ }
+]
