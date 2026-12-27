@@ -43,7 +43,7 @@ def item(n, **over):
 
 
 def guide(slug="testville", n=3, **over):
-    g = {"slug": slug, "city": "Testville", "country": "Testland", "title": f"Top {n} in Testville",
+    g = {"slug": slug, "city": "Testville", "country": "Italy", "title": f"Top {n} in Testville",
          "description": "A test guide", "checked": "2026-12-06", "intro": "Intro text", "count": n,
          "items": [item(i) for i in range(1, n + 1)]}
     g.update(over)

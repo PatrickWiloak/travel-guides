@@ -37,6 +37,11 @@ MONDAY_HINT = re.compile(r"closed (on )?mon|\b(tue|wed|thu|fri|sat|sun)[a-z]*-(s
 FULL_DATE = re.compile(r"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}\b")
 SOON_DAYS = 14
 
+# Home page headings, in this order; a new country needs a line here (the build fails without it).
+REGIONS = {"Europe": ("Austria", "France", "Germany", "Greece", "Ireland", "Italy", "Netherlands", "Portugal", "Spain", "United Kingdom"),
+           "United States": ("United States",),
+           "Asia": ("Japan",)}
+
 e = html.escape
 
 
@@ -60,6 +65,8 @@ def load_guides():
                 fail(f"{path.name}: missing '{k}'")
         if g["slug"] != path.stem:
             fail(f"{path.name}: slug '{g['slug']}' must match the file name")
+        if not any(g["country"] in countries for countries in REGIONS.values()):
+            fail(f"{path.name}: country '{g['country']}' is in no region; add it to REGIONS in build.py")
         want = g.get("count", 50)
         if len(g["items"]) != want:
             fail(f"{path.name}: {len(g['items'])} items, expected {want}")
@@ -131,7 +138,7 @@ header.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .brand b{color:var(--accent);font-weight:700}
 nav.main{display:flex;gap:20px;margin-left:auto;font-size:15px}
 nav.main details{position:relative}nav.main summary{cursor:pointer;padding:8px 4px;list-style:none}nav.main summary::-webkit-details-marker{display:none}nav.main summary::after{content:" ▾";color:var(--accent-text)}
-nav.main .menu{position:absolute;right:0;top:44px;min-width:180px;display:grid;background:var(--bg);border:1px solid var(--border-h);border-radius:12px;padding:6px}
+nav.main .menu{position:absolute;right:0;top:44px;width:min(330px,88vw);max-height:calc(100vh - 80px);overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border:1px solid var(--border-h);border-radius:12px;padding:6px}
 nav.main .menu a{padding:9px 14px;border-radius:8px}nav.main .menu a:hover{background:var(--surface)}
 nav.main a{color:var(--fg)}nav.main a:hover,nav.main a.on{color:var(--accent-text)}
 .mode{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;padding:0;background:var(--tint);color:var(--accent-text);border:1px solid var(--tint2);cursor:pointer}
@@ -210,12 +217,13 @@ dl.info dd{margin:0;color:var(--fg)}
 .walkin{columns:2 240px;padding-left:20px;color:var(--fg2)}.walkin a:hover{color:var(--accent-text)}
 dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2px}
 /* home */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:30px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:14px 0 10px}
+.region{margin:34px 0 0;font-size:24px;font-weight:700}
 .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .2s}
 .card:hover{border-color:var(--accent);box-shadow:0 0 28px var(--tint2)}
-.card .img{aspect-ratio:16/9;background:var(--surface) 50% 15%/cover}
+.card .img{aspect-ratio:16/9;background:var(--surface)}.card .img img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block}
 .card .t{padding:16px 18px}
-.card h2{margin:0 0 2px;font-size:22px;font-weight:700}
+.card h3{margin:0 0 2px;font-size:22px;font-weight:700}
 .card p{margin:0;color:var(--fg3);font-size:14px}
 /* footer */
 footer{border-top:1px solid var(--border);margin-top:64px;padding:36px 0 48px;font-size:14px;color:var(--fg3)}
@@ -523,17 +531,24 @@ def guide_page(g, guides):
 
 
 def home_page(guides):
-    cards = []
-    for g in guides:
+    def card(g):
         first = g["_images"].get(g["items"][0]["name"])
-        style = f' style="background-image:url(/img/{g["slug"]}/{first["file"]})"' if first else ""
-        cards.append(f'<a class="card" href="/{g["slug"]}/"><div class="img"{style}></div><div class="t"><h2>{e(g["city"])}</h2>'
-                     f'<p>{e(g["country"])} · Top {len(g["items"])} things to do, ranked</p></div></a>')
+        src = f'/img/{g["slug"]}/'
+        img = (f'<img src="{src}{first["file"]}" srcset="{src}t/{first["file"]} 320w, {src}{first["file"]} 900w" sizes="(max-width:560px) 92vw, 340px"'
+               ' alt="" loading="lazy" decoding="async">') if first else ""
+        return (f'<a class="card" href="/{g["slug"]}/"><div class="img">{img}</div><div class="t"><h3>{e(g["city"])}</h3>'
+                f'<p>{e(g["country"])} · Top {len(g["items"])} things to do, ranked</p></div></a>')
+
+    sections = []
+    for region, countries in REGIONS.items():
+        here = [card(g) for g in guides if g["country"] in countries]
+        if here:
+            sections.append(f'<h2 class="region">{region}</h2><div class="cards">{"".join(here)}</div>')
     body = f"""<section class="hero"><div class="crumbs">Free travel guides</div>
 <h1>Going somewhere? <span class="g">Start here.</span></h1>
 <p class="sub">{e(SITE['tagline'])}</p><p class="lede">{e(SITE['home_intro'])}</p>
 <ul class="checks"><li>Ranked lists</li><li>Hours and prices</li><li>Google Maps links</li><li>Free, no sign-up</li></ul></section>
-<div class="cards">{''.join(cards)}</div>"""
+{''.join(sections)}"""
     return page(f"{SITE['brand']}: {SITE['tagline']}", SITE["home_intro"], "/", body, guides)
 
 

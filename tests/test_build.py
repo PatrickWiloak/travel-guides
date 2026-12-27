@@ -195,9 +195,21 @@ def test_home_page_cards_with_and_without_photo():
     g1 = {**guide(), "_images": {"Place 1": {"file": "1.jpg"}}}
     g2 = {**guide(slug="paris"), "city": "Paris", "_images": {}}
     doc = build.home_page([g1, g2])
-    assert 'style="background-image:url(/img/testville/1.jpg)"' in doc
+    assert '<img src="/img/testville/1.jpg" srcset="/img/testville/t/1.jpg 320w, /img/testville/1.jpg 900w"' in doc
     assert '<a class="card" href="/paris/"><div class="img"></div>' in doc
     assert "<title>Nobler Travel: Free city guides, ranked</title>" in doc
+
+
+def test_home_page_groups_cities_by_region_and_skips_empty_ones():
+    here = {**guide(), "_images": {}}
+    doc = build.home_page([{**here, "country": "Japan"}, {**here, "country": "Italy"}])
+    assert re.findall(r'<h2 class="region">([^<]+)', doc) == ["Europe", "Asia"]
+
+
+def test_country_without_a_region_fails(b, fake_root):
+    put(fake_root, guide(country="Atlantis"))
+    with pytest.raises(SystemExit, match="Atlantis.*no region"):
+        b.load_guides()
 
 
 def test_filter_data_comes_from_the_item_fields():
