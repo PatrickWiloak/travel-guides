@@ -91,7 +91,8 @@
    "hours": "Tue-Sun 9:00-17:00; closed Mondays",
    "price": "MXN 210 for foreign visitors (2026 price). INAH raises its fees in January 2027; the first sites to announce went from MXN 210 to 215",
    "booking": "Not needed",
-   "url": "https://lugares.inah.gob.mx/en/node/4236"
+   "url": "https://lugares.inah.gob.mx/en/node/4236",
+   "image": "File:EagleBuildingBldgATemploMayor.JPG"
   },
   {
    "name": "Frida Kahlo Museum (Casa Azul)",
@@ -139,7 +140,8 @@
    "hours": "Tue-Sun 9:00-17:00; closed Mondays",
    "price": "MXN 210 for foreign visitors, Sundays included (2026 price). INAH raises its fees in January 2027; the first sites to announce went from MXN 210 to 215",
    "booking": "Not needed",
-   "url": "https://lugares.inah.gob.mx/en/node/4961"
+   "url": "https://lugares.inah.gob.mx/en/node/4961",
+   "image": "File:Castillo de Chapultepec (Museo Nacional de Historia).JPG"
   },
   {
    "name": "Xochimilco Canals",
@@ -249,7 +251,8 @@
    "price": "Self-guided MXN 400; other visits up to MXN 600 (2026 price)",
    "booking": "Required",
    "book_how": "Tickets are sold only online: guided tours about 6 weeks ahead, self-guided visits about 2 months ahead. Places are strictly limited, so book as soon as your date opens.",
-   "url": "https://visit.casaluisbarragan.org/en"
+   "url": "https://visit.casaluisbarragan.org/en",
+   "image": "File:Luis Barragan - Casa Luis Barragan 張基義老師拍攝 010.jpg"
   },
   {
    "name": "Taquería El Califa de León",
@@ -314,7 +317,8 @@
    "address": "Parque México, Avenida México, Hipódromo Condesa, Mexico City",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:PondFountainParqueMexico2.JPG"
   },
   {
    "name": "Churrería El Moro",
@@ -326,7 +330,7 @@
    "tip": "The Spanish chocolate is thick and sweet, the Mexican one light and frothy with cinnamon. Go to the Eje Central shop for the history, or a branch in Roma or Condesa for a shorter trip.",
    "wiki": "Churrería El Moro",
    "closed_mon": false,
-   "image": "File:Churrería El Moro entrance, Centro, Eje Central, December 2025.jpg",
+   "image": "File:Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1).jpg",
    "address": "Eje Central Lázaro Cárdenas 42, Centro Histórico, Mexico City",
    "hours": "Always open (24 hours)",
    "price": "About MXN 195 for hot chocolate and four churros (2026 price)",
@@ -363,7 +367,8 @@
    "hours": "First section Tue-Sun 5:00-18:00; closed Mondays",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://mexicocity.cdmx.gob.mx/venues/bosque-de-chapultepec/"
+   "url": "https://mexicocity.cdmx.gob.mx/venues/bosque-de-chapultepec/",
+   "image": "File:A tribute to the children heroes.jpg"
   },
   {
    "name": "Palacio Postal",
@@ -379,7 +384,8 @@
    "hours": "Museum Tue-Sun 10:00-17:00; closed Mondays (unconfirmed; check before you go)",
    "price": "Free according to the post office; one guide reports MXN 50 for visitors without Mexican ID",
    "booking": "Not needed",
-   "url": "https://mexicocity.cdmx.gob.mx/venues/postal-palace/?lang=en"
+   "url": "https://mexicocity.cdmx.gob.mx/venues/postal-palace/?lang=en",
+   "image": "File:Palacio Postal, México D.F., México, 2013-10-16, DD 54.JPG"
   },
   {
    "name": "Casa de los Azulejos",
@@ -474,7 +480,8 @@
    "hours": "Daily 9:00-22:00",
    "price": "MXN 220 adult, MXN 170 ages 4-11 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.miradorlatino.com/en/service-page/boletos-mirador-adulto"
+   "url": "https://www.miradorlatino.com/en/service-page/boletos-mirador-adulto",
+   "image": "File:Avenida Francisco I. Madero, Centro Histórico, Ciudad de México - Torre Latinoamericana.jpg"
   },
   {
    "name": "Museo Mural Diego Rivera",
@@ -490,7 +497,8 @@
    "hours": "Tue-Sun 10:00-18:00; closed Mondays",
    "price": "MXN 45, cash only; free on Sundays (2026 price)",
    "booking": "Not needed",
-   "url": "https://museomuraldiegorivera.inba.gob.mx/index.php/informacion-al-visitante"
+   "url": "https://museomuraldiegorivera.inba.gob.mx/index.php/informacion-al-visitante",
+   "image": "File:Sueño de una tarde dominical en la Alameda Central (Dream of a Sunday Afternoon in the Alameda Central).jpg"
   },
   {
    "name": "Museo Nacional de Arte",
@@ -523,7 +531,8 @@
    "price": "Tasting menus about MXN 2,300 to 3,000 without drinks (older prices; check the site)",
    "booking": "Required",
    "book_how": "Reservations are required, and the restaurant advises booking five to seven weeks ahead. If tables are gone, ask about the taco bar.",
-   "url": "https://www.pujol.com.mx/en"
+   "url": "https://www.pujol.com.mx/en",
+   "image": "File:Pujol 13.jpg"
   },
   {
    "name": "Museo Tamayo",
@@ -555,7 +564,8 @@
    "hours": "Tue-Sun 11:00-18:00, ticket office closes 17:30; closed Mondays",
    "price": "MXN 50, free on Sundays (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.sanildefonso.org.mx/visitante/"
+   "url": "https://www.sanildefonso.org.mx/visitante/",
+   "image": "File:Colegio de San Ildefonso Lateral.jpg"
   },
   {
    "name": "Museo Dolores Olmedo",
@@ -605,7 +615,8 @@
    "price": "About MXN 600 to 1,200 a head (check the site)",
    "booking": "Recommended",
    "book_how": "Contact the restaurant directly to book, as it handles its own reservations. If it is full, the bakery on the same street is the easy alternative.",
-   "url": "https://rosetta.com.mx/en/"
+   "url": "https://rosetta.com.mx/en/",
+   "image": "File:Guava roll (Rosetta).jpg"
   },
   {
    "name": "Museo Jumex",
@@ -715,7 +726,8 @@
    "hours": "Daily 8:30-19:30 (unconfirmed; check before you go)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://bibliotecavasconcelos.gob.mx/"
+   "url": "https://bibliotecavasconcelos.gob.mx/",
+   "image": "File:Biblioteca Vasconcelos, Ciudad de México, México, 2015-07-20, DD 04-06 HDR.JPG"
   },
   {
    "name": "Alameda Central",
@@ -730,7 +742,8 @@
    "address": "Avenida Juárez, Centro, Mexico City",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Fuente central de Parque Alameda - panoramio.jpg"
   },
   {
    "name": "Plaza de las Tres Culturas",
@@ -777,7 +790,8 @@
    "hours": "Tue-Sat 9:00-18:00 on the INAH site; other guides add Sundays, so check first; closed Mondays",
    "price": "MXN 210 for foreign visitors (2026 price). INAH raises its fees in January 2027; the first sites to announce went from MXN 210 to 215",
    "booking": "Not needed",
-   "url": "https://lugares.inah.gob.mx/en/node/4983"
+   "url": "https://lugares.inah.gob.mx/en/node/4983",
+   "image": "File:FacadeSPATep.JPG"
   },
   {
    "name": "Tepoztlán",

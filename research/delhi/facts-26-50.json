@@ -1,0 +1,270 @@
+[
+ {
+  "n": 26,
+  "name": "Purana Qila",
+  "address": "Mathura Road, New Delhi",
+  "hours": "Daily 7:00-21:00 until 21 March 2027; later hours are to be checked",
+  "price": "Biennale day pass INR 100 until 21 March 2027 (reports name no separate foreign price); after that INR 300 foreign visitors",
+  "booking": "Recommended",
+  "book_how": "Until 21 March 2027 buy the Biennale pass (1 day INR 100, 3 days INR 200, 7 days INR 400) on its official site, District or BookMyShow. One pass covers all seven monuments in the scheme.",
+  "url": "https://indiabiennale.culture.gov.in/venues/3d532a3d-dec4-4b44-b796-2c7dfbaa9c5f",
+  "source": "https://indiabiennale.culture.gov.in/venues/3d532a3d-dec4-4b44-b796-2c7dfbaa9c5f ; https://www.timeout.com/delhi/news/entry-to-red-fort-qutub-minar-and-more-now-requires-an-india-biennale-pass-120726 ; https://delhitourism.gov.in/tourist_place/purana_quila.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Jantar Mantar",
+  "address": "Near Connaught Place, New Delhi",
+  "hours": "Daily 9:00-21:00 until 21 March 2027; at other times sunrise to sunset",
+  "price": "Biennale day pass INR 100 until 21 March 2027 (reports name no separate foreign price); after that INR 300 foreign visitors",
+  "booking": "Recommended",
+  "book_how": "Until 21 March 2027 buy the Biennale pass (1 day INR 100, 3 days INR 200, 7 days INR 400) on its official site, District or BookMyShow. One pass covers all seven monuments in the scheme.",
+  "url": "https://indiabiennale.culture.gov.in/venues/dd5a40a0-e668-420d-944f-6dbb0e552cff",
+  "source": "https://indiabiennale.culture.gov.in/venues/dd5a40a0-e668-420d-944f-6dbb0e552cff ; https://www.timeout.com/delhi/news/entry-to-red-fort-qutub-minar-and-more-now-requires-an-india-biennale-pass-120726 ; https://delhitourism.gov.in/tourist_place/jantar_mantar.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Dilli Haat INA",
+  "address": "Opposite INA Market, South Delhi",
+  "hours": "Daily 11:00-20:00",
+  "price": "INR 100 foreign visitors; INR 30 Indian adult, INR 20 child",
+  "booking": "Not needed",
+  "url": "https://delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+  "source": "https://delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+  "confidence": "high"
+ },
+ {
+  "n": 29,
+  "name": "Connaught Place",
+  "address": "Connaught Place, New Delhi",
+  "hours": "Always open; shops keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Connaught_Place,_New_Delhi",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "National Rail Museum",
+  "address": "Chanakyapuri, New Delhi",
+  "hours": "Tue-Sun 10:00-17:00, last entry 16:30; closed Mondays and public holidays",
+  "price": "INR 200 foreign visitors on weekdays, INR 400 on weekends and holidays; Indian adults INR 50 and INR 100",
+  "booking": "Not needed",
+  "url": "https://www.nrmindia.org/whereWhen",
+  "source": "https://www.nrmindia.org/whereWhen",
+  "confidence": "high"
+ },
+ {
+  "n": 31,
+  "name": "Gurdwara Sis Ganj Sahib",
+  "address": "Chandni Chowk, Old Delhi",
+  "hours": "Open daily; exact hours unconfirmed",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Gurdwara_Sis_Ganj_Sahib",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Lodhi Art District",
+  "address": "Khanna Market, Lodhi Colony, New Delhi",
+  "hours": "Always open; go in daylight",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lodhi_Colony",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Pradhanmantri Sangrahalaya",
+  "address": "Teen Murti Marg, New Delhi",
+  "hours": "Tue-Sun 10:00-18:00, ticket sales end 17:00; closed Mondays and gazetted holidays",
+  "price": "INR 100 general entry; the price for foreign visitors is higher in older reports, so check the site",
+  "booking": "Not needed",
+  "url": "https://www.pmsangrahalaya.gov.in/book-now",
+  "source": "https://www.pmsangrahalaya.gov.in/book-now ; https://www.incredibleindia.gov.in/en/delhi/delhi/pradhanmantri-sangrahalaya ; https://en.wikipedia.org/wiki/Teen_Murti_Bhavan",
+  "confidence": "low"
+ },
+ {
+  "n": 34,
+  "name": "National Gallery of Modern Art",
+  "address": "Jaipur House, India Gate, New Delhi 110003",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays and national holidays",
+  "price": "INR 100 adult during the Biennale, to March 2027 (reports name no separate foreign price); the usual price is about INR 500 foreign visitors, INR 20 Indian visitors",
+  "booking": "Not needed",
+  "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/national-gallery-of-modern-art",
+  "source": "https://www.timeout.com/delhi/news/a-real-van-gogh-is-in-delhis-ngma-and-you-have-until-april-2027-to-see-it-122426 ; https://www.outlooktraveller.com/News/national-museum-revises-ticket-prices-for-india-biennale-2026 ; https://www.holidify.com/places/delhi/national-gallery-of-modern-art-delhi-sightseeing-120671.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Tughlaqabad Fort",
+  "address": "Mehrauli-Badarpur Road, Tughlaqabad, South Delhi",
+  "hours": "Daily, about 7:00-17:00 (check at the gate)",
+  "price": "About INR 100 to 150 foreign visitors in older listings (check at the gate); the Biennale pass is not valid here",
+  "booking": "Not needed",
+  "source": "https://yometro.com/travel-guide/attraction-tughlaqabad-fort-delhi ; https://www.trawell.in/delhi/delhi-city/tughlaqabad-fort ; https://theprint.in/feature/india-biennale-delhi-monument-lovers-steeper-ticket-prices/3123140/ ; https://en.wikipedia.org/wiki/Tughlaqabad_Fort",
+  "confidence": "low"
+ },
+ {
+  "n": 36,
+  "name": "National War Memorial",
+  "address": "C Hexagon, India Gate Circle, New Delhi",
+  "hours": "Daily 9:00-19:30 from November to March, 9:00-20:30 from April to October; last entry 30 minutes before",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/national-war-memorial",
+  "source": "https://rajkot.kvs.ac.in/sites/default/files/National_War_Memorial_Brief_in_English_24_Jan_2020.pdf ; https://www.incredibleindia.gov.in/en/delhi/delhi/national-war-memorial",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Mathura and Vrindavan",
+  "address": "Banke Bihari Temple, Vrindavan, Uttar Pradesh",
+  "hours": "Daily; Banke Bihari Temple about 8:45-13:00 and 16:30-20:30 in winter, Prem Mandir about 8:30-12:00 and 16:30-20:30",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://blog.yatradham.org/banke-bihari-temple-timings/ ; https://blog.yatradham.org/prem-mandir-timings/ ; https://en.wikipedia.org/wiki/Vrindavan",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Butter Chicken at Moti Mahal",
+  "address": "Moti Mahal, Netaji Subhash Marg, Daryaganj, Delhi",
+  "hours": "Daily, about 12:00-0:00",
+  "price": "About INR 1,000 to 1,500 for two (check the restaurant)",
+  "booking": "Not needed",
+  "source": "https://www.eazydiner.com/delhi-ncr/moti-mahal-daryaganj-110373 ; https://www.district.in/dining/ncr/moti-mahal-restaurant-daryaganj-new-delhi ; https://restaurantsforkings.com/city/new-delhi/moti-mahal-daryaganj ; https://www.swiggy.com/restaurants/delhi/daryaganj/moti-mahal-restaurant-1339947/dineout",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Majnu ka Tilla",
+  "address": "New Aruna Nagar, Majnu ka Tilla, North Delhi",
+  "hours": "Always open; shops and restaurants keep their own hours",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Majnu-ka-tilla",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Indira Gandhi Memorial",
+  "address": "1 Safdarjung Road, New Delhi 110011",
+  "hours": "Tue-Sun 9:30-17:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://delhitourism.gov.in/entertainment/indira_gandhi_memorial.html",
+  "source": "https://delhitourism.gov.in/entertainment/indira_gandhi_memorial.html ; https://www.yometro.com/travel-guide/attraction-indira-gandhi-memorial-museum-delhi",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Old Famous Jalebi Wala",
+  "address": "1795 Dariba Corner, Dariba Kalan, Chandni Chowk, Old Delhi",
+  "hours": "Daily, about 8:00-21:30",
+  "price": "About INR 100 a portion (check the shop)",
+  "booking": "Not needed",
+  "url": "https://delhitourism.gov.in/dt/food_tour/old_famous_jalebi_wala.html",
+  "source": "https://www.timeout.com/delhi/things-to-do/chandni-chowk ; https://business.google.com/website/jalebiwala/",
+  "confidence": "low"
+ },
+ {
+  "n": 42,
+  "name": "Khan Market",
+  "address": "Khan Market, New Delhi",
+  "hours": "Shops about 10:30-22:00; sources differ on whether they close on Sundays",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://www.magicpin.in/blog/india/delhi/Travel/which-market-closed-which-day-delhi-ncr ; https://en.wikipedia.org/wiki/Khan_Market",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Kiran Nadar Museum of Art",
+  "address": "145 DLF South Court Mall, Saket, South Delhi",
+  "hours": "Tue-Sun 10:30-18:30; closed Mondays",
+  "price": "Free; register at reception",
+  "booking": "Not needed",
+  "url": "https://www.knma.org/visit/saket/",
+  "source": "https://www.knma.org/visit/saket/ ; https://www.knma.org/visit/ ; https://www.nativeplanet.com/entry-details/kiran-nadar-museum-of-art-entry-fee-timings-35.html",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Birla Mandir",
+  "address": "Laxminarayan Temple, west of Connaught Place, New Delhi",
+  "hours": "Daily 4:30-13:30 and 14:30-21:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://delhitourism.gov.in/tourist_place/birla_mandir.html",
+  "source": "https://delhitourism.gov.in/tourist_place/birla_mandir.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Sulabh International Museum of Toilets",
+  "address": "RZ-83, Sulabh Bhawan, Palam Dabri Road, Mahavir Enclave, New Delhi 110045",
+  "hours": "Mon-Sat 10:30-18:00, Sun and holidays 10:00-17:00; closed national holidays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.sulabhtoiletmuseum.org/schedule-a-visit",
+  "source": "https://www.sulabhtoiletmuseum.org/schedule-a-visit",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "Sarojini Nagar Market",
+  "address": "Sarojini Nagar, New Delhi",
+  "hours": "Tue-Sun, about 10:00-21:00; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.timeout.com/delhi/shopping/sarojini-nagar-market",
+  "source": "https://www.timeout.com/delhi/shopping/sarojini-nagar-market ; https://www.zingbus.com/blog/?p=272 ; https://en.wikipedia.org/wiki/Sarojini_Nagar",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Sultanpur National Park",
+  "address": "Sultanpur, Farrukhnagar, Gurugram district, Haryana",
+  "hours": "Wed-Mon, about 7:00-16:30; closed Tuesdays and in the monsoon",
+  "price": "About INR 300 foreign visitors (February 2026, check at the gate); older listings say INR 40",
+  "booking": "Not needed",
+  "source": "https://www.arukikata.co.jp/tokuhain/398281/ ; https://traveltriangle.com/blog/sultanpur-bird-sanctuary/ ; https://curlytales.com/sultanpur-national-park-to-reopen-on-oct-after-month-closure-entry-free-for-days/",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Feroz Shah Kotla",
+  "address": "Feroz Shah Kotla, Central Delhi",
+  "hours": "Daily, about 8:30-19:00 (check at the gate)",
+  "price": "About INR 100 to 500 foreign visitors: listings disagree (check at the gate); the Biennale pass is not valid here",
+  "booking": "Not needed",
+  "source": "https://www.holidify.com/places/delhi/feroz-shah-kotla-fort-sightseeing-1263571.html ; https://yometro.com/travel-guide/attraction-feroz-shah-kotla-fort-delhi ; https://theprint.in/feature/india-biennale-delhi-monument-lovers-steeper-ticket-prices/3123140/",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Gurugram: Cyber Hub",
+  "address": "DLF Cyber City, Gurugram, Haryana",
+  "hours": "Open daily; restaurants keep their own hours. Museo Camera Tue-Sun 11:00-19:00",
+  "price": "Free; Museo Camera about INR 300 for foreign visitors (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.museocamera.org/visits",
+  "source": "https://en.wikipedia.org/wiki/DLF_Cyber_City ; https://www.incredibleindia.gov.in/en/haryana/gurugram/museo-camera ; https://yometro.com/travel-guide/attraction-museo-camera-centre-for-the-photographic-arts-delhi",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Neemrana Fort Palace",
+  "address": "Neemrana Fort Palace, Neemrana, Rajasthan",
+  "hours": "Day visits with lunch only, Mon-Fri; lunch from 10:00 or 12:30 depending on the page, so ask when you call",
+  "price": "Lunch for day visitors INR 2,250 on weekdays, INR 2,750 on weekends",
+  "booking": "Required",
+  "book_how": "Without a lunch booking you are not let in. Day bookings cannot be made in advance: call the hotel that morning. If it is full, only overnight guests get in.",
+  "url": "https://www.neemranahotels.com/fort-palace-neemrana/rooms/rooms.html",
+  "source": "https://www.neemranahotels.com/fort-palace-neemrana/rooms/rooms.html ; https://www.neemranahotels.com/fort-palace-neemrana/terms-conditions/rules-and-regulations.html",
+  "confidence": "medium"
+ }
+]
