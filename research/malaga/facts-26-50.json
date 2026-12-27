@@ -1,0 +1,267 @@
+[
+ {
+  "n": 26,
+  "name": "Churros at Casa Aranda",
+  "address": "Calle Herrería del Rey, Málaga",
+  "hours": "Daily from about 8:00, with an afternoon break, to about 20:15; listings differ",
+  "price": "About €0.80 a churro (check on arrival)",
+  "booking": "Not needed",
+  "source": "https://wanderlog.com/place/details/552829/casa-aranda ; https://www.inyourpocket.com/malaga/casa-aranda_163387v ; https://www.arrivalguides.com/en/Travelguide/MALAGA/cafes/casa-aranda-12662",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "August Fair",
+  "address": "Recinto Ferial, Cortijo de Torres, Málaga",
+  "hours": "About 8 days in mid-August, day and night; 2027 dates unconfirmed, check the city's site",
+  "price": "Free to join in; food, drinks and rides are extra",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Feria_de_Agosto ; https://www.idealista.com/en/news/lifestyle-in-spain/2026/08/07/909447-malaga-fair-2026-dates-program-concerts-and-everything-you-need-to-know",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Frigiliana",
+  "address": "Frigiliana, Málaga province",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Frigiliana ; https://en.wikipedia.org/wiki/Nerja",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Nerja and the Balcón de Europa",
+  "address": "Balcón de Europa, Nerja",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Nerja",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "English Cemetery",
+  "address": "Avenida de Pries, Málaga",
+  "hours": "Tue-Sun 9:00-14:00, last tickets 13:30; closed Mondays except holidays",
+  "price": "€5 adult, €4 reduced, free under 12 (price from an older page, check the site)",
+  "booking": "Not needed",
+  "url": "https://cementerioinglesmalaga.org/en/visitas/",
+  "source": "https://cementerioinglesmalaga.org/en/visitas/ ; https://en.wikipedia.org/wiki/Timeline_of_M%C3%A1laga",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "La Malagueta Bullring",
+  "address": "Paseo Reding 8, Málaga; tours enter at Gate 8, Calle Maestranza",
+  "hours": "Daily 10:00-18:00, to 19:00 from May to September, last entry about an hour before; closed 1 Jan and 25 Dec",
+  "price": "Tour €16 adult, €13 reduced, €7 ages 5-12 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://plazadetoroslamalagueta.com/en/bullring-tour/",
+  "source": "https://plazadetoroslamalagueta.com/en/bullring-tour/ ; https://visita.malaga.eu/en/what-to-see-and-do/culture/museums/list-of-museums/la-malagueta-tour-centro-de-experiencias-inmersivas-de-la-tauromaquia-p108700",
+  "confidence": "high"
+ },
+ {
+  "n": 32,
+  "name": "Plaza de la Constitución",
+  "address": "Plaza de la Constitución, Málaga",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Plaza_de_la_Constituci%C3%B3n_(M%C3%A1laga)",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Ronda Bullring",
+  "address": "Calle Virgen de la Paz 15, 29400 Ronda",
+  "hours": "Daily 10:00-18:00 from November to February, to 19:00 in March and October, to 20:00 from April to September",
+  "price": "€10 adult, €12 with audio guide (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.rmcr.org/en/visit-bullring-and-museum/",
+  "source": "https://www.rmcr.org/en/visit-bullring-and-museum/ ; https://www.rmcr.org/visita-plaza-museo/",
+  "confidence": "high"
+ },
+ {
+  "n": 34,
+  "name": "Paseo del Parque and City Hall",
+  "address": "Paseo del Parque, Málaga",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_City_Hall ; https://en.wikipedia.org/wiki/M%C3%A1laga",
+  "confidence": "medium"
+ },
+ {
+  "n": 35,
+  "name": "Soho Street Art",
+  "address": "Calle Comandante Benítez 14, Málaga",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://visita.malaga.eu/en/what-to-see-and-do/blog/graffiti-route-a-stroll-through-soho-malaga-barrio-de-las-artes-p1640",
+  "source": "https://visita.malaga.eu/en/what-to-see-and-do/blog/graffiti-route-a-stroll-through-soho-malaga-barrio-de-las-artes-p1640 ; https://visita.malaga.eu/en/what-to-see-and-do/culture/historic-monuments/squares-fountains-and-streets/soho-barrio-de-las-artes-p104206",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Automobile and Fashion Museum",
+  "address": "Museo Automovilístico y de la Moda, Málaga",
+  "hours": "Daily 10:00-19:00; the tourist board lists a break from 14:30 to 16:00; closed 1 Jan and 25 Dec",
+  "price": "€8.50 adult, €6 reduced (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.museoautomovilmalaga.com/en/tickets/?lang=en",
+  "source": "https://www.museoautomovilmalaga.com/en/tickets/?lang=en ; https://visita.malaga.eu/en/what-to-see-and-do/culture/museums/list-of-museums/museum-of-automobiles-and-fashion-p103369",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Setenil de las Bodegas",
+  "address": "Setenil de las Bodegas, Cádiz province",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Setenil_de_las_Bodegas",
+  "confidence": "medium"
+ },
+ {
+  "n": 38,
+  "name": "Mijas Pueblo",
+  "address": "Mijas Pueblo, Mijas",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mijas",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Marbella Old Town",
+  "address": "Plaza de los Naranjos, Marbella",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Marbella",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Gibraltar",
+  "address": "Upper Rock Nature Reserve, Gibraltar",
+  "hours": "Reserve daily 9:00-18:15 from October to April, last entry 17:45; 9:30-19:15 from May to September, last entry 18:45. Cable car closed, due to reopen in 2027",
+  "price": "Nature reserve £30 adult, £22 ages 5-11, free under 5 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://naturereserve.gi/tickets/",
+  "source": "https://naturereserve.gi/tickets/ ; https://naturereserve.gi/faq/ ; https://naturereserve.gi/experiences/cable-car/ ; https://www.gibraltar.gov.gi/press-releases/another-historic-day-for-gibraltar-as-checks-removed-from-frontier-5612026-12204",
+  "confidence": "high"
+ },
+ {
+  "n": 41,
+  "name": "Benalmádena Stupa",
+  "address": "El Retamar, 29639 Benalmádena",
+  "hours": "Tue-Sun 10:00-14:00 and 16:00-18:30, may close earlier on Sundays; closed Mondays; times change with the season",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.stupabenalmadena.org/en/visit/opening_hours/",
+  "source": "https://www.stupabenalmadena.org/en/visit/opening_hours/ ; https://www.andalucia.com/benalmadena/benalmadena-pueblo/buddhist-temple",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Colomares Castle",
+  "address": "Castillo Monumento Colomares, Benalmádena",
+  "hours": "Tue-Sun 10:00-18:00 in winter, 10:00-14:00 and 17:00-20:00 in summer; closed Mondays, 1 Jan and 25 Dec",
+  "price": "About €3.50 adult, €2.50 children and pensioners (pages differ, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.castillomonumentocolomares.com/",
+  "source": "https://www.castillomonumentocolomares.com/ ; https://www.castillomonumentocolomares.com/prueba/",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Ice Cream at Casa Mira",
+  "address": "Calle Marqués de Larios 5, 29015 Málaga",
+  "hours": "Daily from about 10:30 until late evening; listings differ",
+  "price": "About €3-5 (check on arrival)",
+  "booking": "Not needed",
+  "source": "https://www.tripadvisor.com/Restaurant_Review-g187438-d3372033-Reviews-Casa_Mira-Malaga_Costa_del_Sol_Province_of_Malaga_Andalucia.html ; https://www.arrivalguides.com/en/Travelguide/MALAGA/cafes/casa-mira-12661 ; https://www.malagacf.com/en/news/casa-mira-malaguena-referente-y-local",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Montes de Málaga Natural Park",
+  "address": "Parque Natural Montes de Málaga, Málaga",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Montes_de_M%C3%A1laga_Natural_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Flamenco at Tablao Alegría",
+  "address": "Calle Vélez Málaga 6, Málaga",
+  "hours": "Shows daily at about 18:00, 20:00 and 22:30; check the site for the day",
+  "price": "From €26 adult, €17 youth, free under 7 (winter 2026-27 price)",
+  "booking": "Recommended",
+  "book_how": "Reserve on the venue's site or on +34 951 47 44 93. If one show is full, try another of the night's sessions, since there are usually three.",
+  "url": "https://flamencomalaga.com/en/",
+  "source": "https://flamencomalaga.com/en/ ; https://feverup.com/m/141812/en ; https://visita.malaga.eu/en/meet-malaga/folklore/flamenco",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Alhambra Day Trip",
+  "address": "Alhambra, Granada",
+  "hours": "Daily 8:30-20:00 from 1 April to 14 October, 8:30-18:00 the rest of the year",
+  "price": "€22.27 adult; Nasrid Palaces night visit €12.62 (2026 price)",
+  "booking": "Required",
+  "book_how": "Your ticket carries a fixed time for the Nasrid Palaces, so book on the official site before you arrange transport. If the day visit is full, look at the separate night visit to the palaces.",
+  "url": "https://tickets.alhambra-patronato.es/en/producto/alhambra-general/",
+  "source": "https://tickets.alhambra-patronato.es/en/producto/alhambra-general/ ; https://www.alhambra-patronato.es/en/visita/alhambra-y-generalife-visita-diurna-general ; https://www.alhambra-patronato.es/en/visit/organize-your-visit/time-of-the-visit",
+  "confidence": "high"
+ },
+ {
+  "n": 47,
+  "name": "Antequera Old Town",
+  "address": "Arco de los Gigantes, Antequera",
+  "hours": "Streets always open; fortress and church hours unconfirmed, check the tourist office site",
+  "price": "Free to walk; fortress with the collegiate church was €6 in 2022, check the site",
+  "booking": "Not needed",
+  "url": "https://turismo.antequera.es/en/practical-information/before-you-travel/schedules/",
+  "source": "https://en.wikipedia.org/wiki/Antequera ; https://turismo.antequera.es/wp-content/uploads/2022/02/Horarios-Monumentos-Espanol-Febrero-2022-1.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 48,
+  "name": "Torremolinos Seafront",
+  "address": "Playamar, Torremolinos",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Torremolinos",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Reding Fountain",
+  "address": "Fuente de Reding, Avenida de Pries, Málaga",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Reding_Fountain",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Hammam Al Ándalus",
+  "address": "Plaza de los Mártires 5, Málaga",
+  "hours": "Daily in fixed sessions from 10:00 to midnight; exact times unconfirmed, check the site",
+  "price": "About €60 for a 90-minute bath, about €40 on some late sessions (check the site)",
+  "booking": "Recommended",
+  "book_how": "Reserve online or on 952 215 018. You can change or cancel up to 48 hours before, and quieter weekday slots are at 10:00, 14:00 and 22:00.",
+  "url": "https://malaga.hammamalandalus.com/promociones/",
+  "source": "https://malaga.hammamalandalus.com/promo/renuevate-en-el-hammam-2/ ; https://malagareservas.hammamalandalus.com/datos-tarjeta-regalo.php?tt=0 ; https://hammamalandalus.com/turnos-valle/",
+  "confidence": "low"
+ }
+]

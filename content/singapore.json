@@ -388,7 +388,8 @@
    "price": "Set menus with chilli crab SGD 358-438 for four (2026 prices); crab alone is at the market price",
    "booking": "Recommended",
    "book_how": "Reserve directly with the restaurant, above all for a weekend dinner. If it is full, ask for one of the other branches.",
-   "url": "https://www.jumboseafood.com.sg/en/riverside-point"
+   "url": "https://www.jumboseafood.com.sg/en/riverside-point",
+   "image": "File:Singaporean chili crab (made with mud crab).jpg"
   },
   {
    "name": "ArtScience Museum",
@@ -487,7 +488,8 @@
    "address": "Joo Chiat Road, Singapore",
    "hours": "Always open; shops and cafes keep their own hours",
    "price": "Free to walk",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Singapore Koon Seng Road 05.jpg"
   },
   {
    "name": "328 Katong Laksa",

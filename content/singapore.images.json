@@ -1,1 +1,331 @@
-{}
+{
+ "Gardens by the Bay": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Shiny Things."
+ },
+ "Singapore Botanic Gardens": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bandstand,_Singapore_Botanic_Gardens_-_20060805.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Calvin Teo."
+ },
+ "Maxwell Food Centre": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Aaaatu"
+ },
+ "Little India": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_India_(4048444495).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "KimonBerlin"
+ },
+ "Marina Bay Sands SkyPark": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and"
+ },
+ "National Gallery Singapore": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin"
+ },
+ "Chinatown": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_of_Singapore%27s_Chinatown.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bob Tan"
+ },
+ "Night Safari": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Night_Safari,_Singapore,_2012.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Allie Caulfield"
+ },
+ "Kampong Glam and Haji Lane": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kampong_Glam_Bussorah_Pedestrian_Mall_(Night).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ScribblingGeek"
+ },
+ "Merlion Park": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bjørn Christian Tørrissen"
+ },
+ "Buddha Tooth Relic Temple": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Chainwit."
+ },
+ "Asian Civilisations Museum": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Empress_Place_Building_2023-03-22.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexey Komarov"
+ },
+ "Singapore Zoo": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Zoo_entrance-15Feb2010.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Drew"
+ },
+ "Jewel Changi Airport": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:JewelSingaporeVortex1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Matteo Morando"
+ },
+ "Lau Pa Sat and Satay Street": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Sultan Mosque": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Masjid_Sultan_-_20250628_-_RSKY.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Robert Sim"
+ },
+ "Pulau Ubin": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pulau_Ubin_cycle_hire.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Johnragla."
+ },
+ "Singapore River and Clarke Quay": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CQ_@_Clarke_Quay_April_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ScribblingGeek"
+ },
+ "Southern Ridges and Henderson Waves": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Southern_Ridges_Henderson_Waves_15.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zairon"
+ },
+ "Raffles Hotel and the Long Bar": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Anthere"
+ },
+ "Thian Hock Keng Temple": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zairon"
+ },
+ "ArtScience Museum": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin"
+ },
+ "National Museum of Singapore": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Museum_Planning_Area,_Narodowe_Muzeum_Singapuru_(02).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marcin Konsek"
+ },
+ "Sri Veeramakaliamman Temple": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sri_Veeramakaliamman_Temple.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ScribblingGeek"
+ },
+ "Fort Canning Park": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Escalators_leading_to_Fort_Canning_Hill,_Singapore_-_20100327.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Joshua Eckert."
+ },
+ "Peranakan Museum": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peranakan_Museum_(Old_Tao_Nan_School),_August_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "GoAheadFan95"
+ },
+ "328 Katong Laksa": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nyonya_Laksa.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Giddy98"
+ },
+ "MacRitchie TreeTop Walk": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HSBC_TreeTop_Walk_2012_1012.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Elisa.rolle"
+ },
+ "Bird Paradise": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1_bird_paradise_2025_black-capped_lory.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chensiyuan"
+ },
+ "Ya Kun Kaya Toast": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaya_toast_on_a_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pinklily08"
+ },
+ "Universal Studios Singapore": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Battlestar_Galactica_Human_vs_Cylon_-_nested_tracks.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rojypala"
+ },
+ "Sri Mariamman Temple": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gopuram_-_Sri_Mariamman_Temple_Singapore_(2023)_-_img_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chainwit."
+ },
+ "Changi Chapel and Museum": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:POW_chapel_at_Changi_Prison.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Whoosises."
+ },
+ "River Wonders": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Giant_panda_Jia_Jia_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Actuall7"
+ },
+ "Singapore Oceanarium": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Open_Ocean,_S.E.A._Aquarium,_Marine_Life_Park,_Resorts_World_Sentosa,_Singapore_-_20130105-08.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Smuconlaw"
+ },
+ "Fort Siloso": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Siloso_entrance.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Apetrov09703"
+ },
+ "Singapore Flyer": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_Viewed_From_Gardens_by_the_Bay.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ScribblingGeek"
+ },
+ "St John's and Lazarus Islands": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lazarus_Island_Beach_(2023).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Deoma12"
+ },
+ "Pinnacle@Duxton Skybridge": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Pinnacle@Duxton.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Johan Jönsson (Julle)"
+ },
+ "Hell's Museum at Haw Par Villa": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Chainwit."
+ },
+ "Sungei Buloh Wetland Reserve": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "FN-082"
+ },
+ "Orchard Road": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Presenting..._the_real_ION_(8200217734).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Erwin Soo from Singapore, Singapore"
+ },
+ "Kranji War Memorial": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kranji_War_Memorial_Singapore_Panorama.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Banej"
+ },
+ "Bukit Timah Nature Reserve": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Chainwit."
+ },
+ "East Coast Park": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_East_Coast_Park_Zone_B_2026-01-25.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "S5A-0043"
+ },
+ "Lee Kong Chian Natural History Museum": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lee_Kong_Chian_Natural_History_Museum,_NUS,_Singapore.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "KennethTan1971."
+ },
+ "Kampong Lorong Buangkok": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kampong_Lorong_Buangkok,_2026_15.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Actuall7"
+ }
+}

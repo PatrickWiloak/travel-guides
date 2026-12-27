@@ -123,7 +123,8 @@
    "hours": "Daily from 7:00; closes 20:00 Nov-Feb, 18:30 Mar, 18:00 Apr and Sep, 17:30 May and Aug, 17:00 Jun-Jul, 19:30 Oct",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.botanicgardens.org.au/royal-botanic-garden-sydney/plan-your-visit"
+   "url": "https://www.botanicgardens.org.au/royal-botanic-garden-sydney/plan-your-visit",
+   "image": "File:A view of Royal Botanic Garden taken from Sydney Tower.jpeg"
   },
   {
    "name": "The Rocks",
@@ -154,7 +155,8 @@
    "hours": "Lookout always open. Scenic World Mon-Fri 10:00-16:00, weekends, school and public holidays 9:00-17:00",
    "price": "Lookout free. Opal daily cap for the train AUD 19.30 Mon-Thu, AUD 9.65 Fri-Sun and public holidays. Scenic World day pass from AUD 64 adult (check the site)",
    "booking": "Not needed",
-   "url": "https://www.scenicworld.com.au/"
+   "url": "https://www.scenicworld.com.au/",
+   "image": "File:Blue mountains - three sisters.jpg"
   },
   {
    "name": "Taronga Zoo",
@@ -170,7 +172,8 @@
    "hours": "Daily 9:30-17:00 Sep-Apr, 9:30-16:30 May-Aug",
    "price": "AUD 57 adult at the gate, from AUD 51.30 online; AUD 33 ages 4-15, free under 4 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.taronga.org.au/sydney-zoo/plan/visitor-information"
+   "url": "https://www.taronga.org.au/sydney-zoo/plan/visitor-information",
+   "image": "File:2022-06-25 Giraffes in Taronga Zoo.jpg"
   },
   {
    "name": "Art Gallery of New South Wales",
@@ -218,7 +221,8 @@
    "address": "South Steyne, Manly NSW",
    "hours": "Always open; lifeguards all year at South Steyne",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Manly Beach 001.jpg"
   },
   {
    "name": "Mrs Macquarie's Chair",
@@ -280,7 +284,8 @@
    "address": "Marine Parade, Watsons Bay NSW",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:WatsonsBay0131.JPG"
   },
   {
    "name": "Sydney Fish Market",
@@ -296,7 +301,8 @@
    "hours": "Daily 7:00-22:00; single shops may close earlier",
    "price": "Free entry; you pay for what you eat",
    "booking": "Not needed",
-   "url": "https://www.sydneyfishmarket.com.au/plan-your-visit/"
+   "url": "https://www.sydneyfishmarket.com.au/plan-your-visit/",
+   "image": "File:SydneyFishMarket2026.jpg"
   },
   {
    "name": "Australian Museum",
@@ -312,7 +318,8 @@
    "hours": "Daily 10:00-17:00; closed 25 Dec",
    "price": "Free; special exhibitions are ticketed",
    "booking": "Not needed",
-   "url": "https://australian.museum/visit/"
+   "url": "https://australian.museum/visit/",
+   "image": "File:AustralianMuseum.jpg"
   },
   {
    "name": "Cockatoo Island",
@@ -344,7 +351,8 @@
    "hours": "Mon-Sat 9:00-18:00, Thu to 21:00 (31 Dec 2026 to 18:00), Sun 11:00-17:00; upper levels from 10:00 Mon-Sat; closed 25 Dec",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.qvb.com.au/opening-hours"
+   "url": "https://www.qvb.com.au/opening-hours",
+   "image": "File:Interior of Queen Victoria Building with Great Australian Clock 08.jpg"
   },
   {
    "name": "Museum of Contemporary Art",
@@ -360,7 +368,8 @@
    "hours": "Mon, Wed and Fri-Sun 10:00-17:00, Thu 10:00-21:00; closed Tuesdays (open on public holidays) and 25 Dec (unconfirmed; check before you go)",
    "price": "About AUD 20 adult for general entry, about AUD 35 with a major exhibition (check the site); free under 18",
    "booking": "Not needed",
-   "url": "https://www.mca.com.au/visitor-information/"
+   "url": "https://www.mca.com.au/visitor-information/",
+   "image": "File:(1)Museum of Contemporary Art-1.jpg"
   },
   {
    "name": "Spit to Manly Walk",
@@ -390,7 +399,8 @@
    "address": "Barangaroo Reserve, Hickson Road, Sydney NSW",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:AU-SYdv-hafeneinf-6 (2).jpg"
   },
   {
    "name": "Palm Beach and Barrenjoey Lighthouse",
@@ -457,7 +467,8 @@
    "price": "House tour AUD 20 adult, AUD 10 child (2026 price); short introduction free",
    "booking": "Recommended",
    "book_how": "Tours last an hour and take only 8 people, so reserve a place online. If they are full, turn up for a free 20-minute introduction, which takes no bookings.",
-   "url": "https://mhnsw.au/visit-us/susannah-place/plan-your-visit/"
+   "url": "https://mhnsw.au/visit-us/susannah-place/plan-your-visit/",
+   "image": "File:Susannah Place.jpg"
   },
   {
    "name": "State Library of New South Wales",
@@ -537,7 +548,8 @@
    "hours": "Daily 10:00-17:00, Fri to 21:00; closed 25 Dec",
    "price": "General entry free; Task Eternal exhibition AUD 30 adult, free ages 16 and under",
    "booking": "Not needed",
-   "url": "https://powerhouse.com.au/visit/parramatta"
+   "url": "https://powerhouse.com.au/visit/parramatta",
+   "image": "File:Powerhouse Parramatta - North Forecourt.jpg"
   },
   {
    "name": "Newtown",
@@ -568,7 +580,8 @@
    "hours": "Scenic Drive gate 5:00-20:30 until 4 Apr 2027; about 6:00-18:00 in winter. Quarantine Station tours on set days, check the site",
    "price": "Free on foot, park fee for cars; Quarantine Station history tour about AUD 48 adult, ghost tour AUD 65 (check the site)",
    "booking": "Not needed",
-   "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/north-head"
+   "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/north-head",
+   "image": "File:(1)Quarantine Station005.jpg"
   },
   {
    "name": "White Rabbit Gallery",
@@ -791,7 +804,8 @@
    "hours": "Always open; visit in daylight, as there is no lighting. May close over New Year",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.wendyssecretgarden.org.au/frequently-asked-questions/"
+   "url": "https://www.wendyssecretgarden.org.au/frequently-asked-questions/",
+   "image": "File:Gardens in Sydney - 3 - 2023 December.jpg"
   },
   {
    "name": "Featherdale Wildlife Park",
