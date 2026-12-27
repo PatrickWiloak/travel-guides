@@ -43,7 +43,8 @@
    "address": "Promenade des Anglais, 06000 Nice",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Promenade des Anglais in Nice.jpg"
   },
   {
    "name": "Vieux Nice",
@@ -59,7 +60,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.nice.fr/"
+   "url": "https://www.nice.fr/",
+   "image": "File:Avenue Jean Medecin Nice.jpg"
   },
   {
    "name": "Castle Hill",
@@ -169,7 +171,8 @@
    "address": "Villefranche-sur-Mer, 06230",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Villefranche-s-Mer-VueSurLeVillage-20071102.jpg"
   },
   {
    "name": "Villa Ephrussi de Rothschild",
@@ -217,7 +220,8 @@
    "hours": "Wed-Sun 11:30-14:30 and 17:30-22:00, also Tuesdays from 1 July to 15 September; closed Mondays",
    "price": "Dishes €3.50-7.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.chezpipo.fr/carte?id=4"
+   "url": "https://www.chezpipo.fr/carte?id=4",
+   "image": "File:Socca a Nice.jpg"
   },
   {
    "name": "Place Masséna",
@@ -295,7 +299,8 @@
    "hours": "Wed-Mon 10:00-17:00, to 18:00 from May to October; closed Tuesdays, 1 Jan, Easter, 1 May and 25 Dec",
    "price": "€5 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.nice.fr/lieux/musee-darcheologie-de-nice-cimiez/"
+   "url": "https://www.nice.fr/lieux/musee-darcheologie-de-nice-cimiez/",
+   "image": "File:Cimiez-new.jpg"
   },
   {
    "name": "Cimiez Monastery",
@@ -326,7 +331,8 @@
    "address": "Menton, 06500",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Menton 03092010.jpg"
   },
   {
    "name": "Saint-Paul-de-Vence",
@@ -421,7 +427,8 @@
    "hours": "Open path, but the stretch between the lighthouse and Passable beach is closed for safety works until further notice",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.saintjeancapferrat-tourisme.fr/balades/"
+   "url": "https://www.saintjeancapferrat-tourisme.fr/balades/",
+   "image": "File:CapFerrat.JPG"
   },
   {
    "name": "Nice Carnival",
@@ -438,7 +445,8 @@
    "price": "Standing areas free with a reservation; seats in the stands paid, 2027 prices not yet published (from €30 in 2026)",
    "booking": "Recommended",
    "book_how": "Booking for the public is due to open in early January 2027, for both the free standing areas and the paid stands. Tickets are sent only as e-tickets.",
-   "url": "https://www.nicecarnaval.com/en/2027-edition/official-programme/"
+   "url": "https://www.nicecarnaval.com/en/2027-edition/official-programme/",
+   "image": "File:Floats at the 2010 Nice carnaval.JPG"
   },
   {
    "name": "Villa Kérylos",
@@ -486,7 +494,8 @@
    "hours": "Hilltop always open; visits inside the fort are suspended",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.explorenicecotedazur.com/en/culture/le-fort-du-mont-alban/"
+   "url": "https://www.explorenicecotedazur.com/en/culture/le-fort-du-mont-alban/",
+   "image": "File:Mt-Alban-Face-Est-sunrise.JPG"
   },
   {
    "name": "Monte Carlo Casino",
@@ -566,7 +575,8 @@
    "price": "About €34-45 à la carte (2026 price)",
    "booking": "Recommended",
    "book_how": "The restaurant takes its own bookings and is not on the usual booking sites, so contact it or drop in to reserve a table. It seats only 24, so if dinner is full, ask about lunch.",
-   "url": "https://www.explorenicecotedazur.com/en/restaurant/restaurant-la-merenda/"
+   "url": "https://www.explorenicecotedazur.com/en/restaurant/restaurant-la-merenda/",
+   "image": "File:Confit byaldi 2.jpg"
   },
   {
    "name": "Prince's Palace of Monaco",
@@ -613,7 +623,8 @@
    "hours": "Island always open; boats run all year, last boat back about 17:00 in winter and 18:30 in summer, check the timetable",
    "price": "Ferry €18.50 adult return (2026 price); the fort museum costs extra",
    "booking": "Not needed",
-   "url": "https://www.trans-cote-azur.co.uk/base/uploads/2026/01/SteMarguerite_TCA_GB_2026_BD.pdf"
+   "url": "https://www.trans-cote-azur.co.uk/base/uploads/2026/01/SteMarguerite_TCA_GB_2026_BD.pdf",
+   "image": "File:Fort royal de ile ste marguerite.JPG"
   },
   {
    "name": "Pan Bagnat at Lou Pilha Leva",
@@ -741,7 +752,8 @@
    "hours": "Runs daily except 1 Jan, 1 May and 25 Dec; check the timetable. Buses replace trains between Saint-André-les-Alpes and Digne until works end in 2027",
    "price": "About €23.50 one way for the full line (2026 price); shorter trips cost less",
    "booking": "Not needed",
-   "url": "https://www.cpzou.fr/nos-gares/gare-de-nice/"
+   "url": "https://www.cpzou.fr/nos-gares/gare-de-nice/",
+   "image": "File:Gare de Nice CP (2023).jpg"
   },
   {
    "name": "Nice Observatory",
@@ -758,7 +770,8 @@
    "price": "€12 adult",
    "booking": "Required",
    "book_how": "Register and pay online before you go, as each visit takes at most 36 people. If your date is full, look for another day in the calendar.",
-   "url": "https://www.oca.eu/fr/visites-individuels/visitez-le-site-historique-du-mont-gros"
+   "url": "https://www.oca.eu/fr/visites-individuels/visitez-le-site-historique-du-mont-gros",
+   "image": "File:Observatoire de Nice.jpg"
   },
   {
    "name": "Museum of Naive Art",

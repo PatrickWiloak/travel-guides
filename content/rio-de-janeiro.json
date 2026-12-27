@@ -725,7 +725,7 @@
    "hours": "About Tue-Thu 10:00-18:00, Fri-Sat 10:00-4:00, Sun 10:00-20:00; closed Mondays (check the site) (unconfirmed; check before you go)",
    "price": "About R$5-10 from Friday evening to Sunday, free at other times (check the site)",
    "booking": "Not needed",
-   "image": "File:Church tower in Rio de Janeiro, Brazil.jpg"
+   "image": "File:Bell 206L-4 LongRanger IV over Botafogo Bay, Rio de Janeiro 2.jpg"
   },
   {
    "name": "Outeiro da Glória Church",
@@ -741,7 +741,8 @@
    "hours": "Sunday mass 9:00 and 11:00; other visiting hours unconfirmed, check the site",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://outeirodagloria.org.br/"
+   "url": "https://outeirodagloria.org.br/",
+   "image": "File:Igreja de Nossa Senhora da Glória do Outeiro - Rio de Janeiro - 20220924183631.jpg"
   },
   {
    "name": "Candelária Church",
@@ -914,6 +915,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

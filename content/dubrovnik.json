@@ -60,7 +60,8 @@
    "address": "Stradun (Placa), 20000 Dubrovnik",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Casco viejo de Dubrovnik, Croacia, 2014-04-13, DD 12.JPG"
   },
   {
    "name": "Fort Lovrijenac",
@@ -92,7 +93,8 @@
    "hours": "Boats from 9:00, every half hour from late March; last boat back 18:00 in spring and fall (2026 timetable). In February and March 2026 boats ran at weekends only",
    "price": "€30 adult including the return boat (2026 price); reduced for children and students",
    "booking": "Not needed",
-   "url": "https://www.lokrum.hr/en"
+   "url": "https://www.lokrum.hr/en",
+   "image": "File:Dubrovnik 2016-05-26 DSC06253 view from the wall twd Lokrum.jpg"
   },
   {
    "name": "Mount Srđ and the Cable Car",
@@ -108,7 +110,8 @@
    "hours": "April to November daily from 9:00; closes 21:00 in April, 24:00 June to August, 17:00 in November; last ride up 30 min before closing. Closed December to March",
    "price": "€30 return, €17 one way (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.dubrovnikcablecar.com/timetable-and-prices/"
+   "url": "https://www.dubrovnikcablecar.com/timetable-and-prices/",
+   "image": "File:The walls of the fortress and View of the old city. panorama.jpg"
   },
   {
    "name": "Rector's Palace",
@@ -124,7 +127,8 @@
    "hours": "April to October daily 9:00-18:00; November to March 9:00-16:00, closed Mondays. Closed 25 Dec, 1 Jan and 3 Feb",
    "price": "€15 adult, €8 students; €20 ticket for ten museums, valid 7 days (2026 price). Cards only",
    "booking": "Not needed",
-   "url": "https://www.dumus.hr/en/cultural-history-museum/"
+   "url": "https://www.dumus.hr/en/cultural-history-museum/",
+   "image": "File:Dubrovnik (84).JPG"
   },
   {
    "name": "Franciscan Monastery and Old Pharmacy",
@@ -139,7 +143,8 @@
    "address": "Franciscan Monastery, Stradun, 20000 Dubrovnik",
    "hours": "About 9:00-18:00 from late March to late October, 9:00-14:00 in winter (unconfirmed; check before you go)",
    "price": "About €10 (check at the door)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dubrovnik, Franziskanerkloster, Kreuzgang IMG 8183.jpg"
   },
   {
    "name": "Jesuit Stairs and St Ignatius Church",
@@ -154,7 +159,8 @@
    "address": "Poljana Ruđera Boškovića, 20000 Dubrovnik",
    "hours": "Stairs always open; church hours vary with services (check locally)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dubrovnik, collegio dei gesuiti, 01.JPG"
   },
   {
    "name": "Old Port",
@@ -169,7 +175,8 @@
    "address": "Old Port, 20000 Dubrovnik",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:2011 Dubrownik, Stary port, mury miejskie i kościół Dominikanów (02).jpg"
   },
   {
    "name": "Dubrovnik Cathedral",
@@ -230,7 +237,8 @@
    "address": "Dominican Monastery, near Ploče Gate, 20000 Dubrovnik",
    "hours": "May to October 9:00-18:00; winter 9:00-17:00 (unconfirmed; check before you go)",
    "price": "About €5-7 (check at the door)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dubrovnik ábrázolása Bozidarevic festményén.jpg"
   },
   {
    "name": "Homeland War Museum at Fort Imperial",
@@ -260,7 +268,8 @@
    "address": "Luža Square, 20000 Dubrovnik",
    "hours": "Daily except during Mass",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Saint Blaise's Church, Dubrovnik - September 2017.jpg"
   },
   {
    "name": "Sea Kayaking under the Walls",
@@ -339,7 +348,8 @@
    "hours": "Open every day; boats to the islet depend on the season",
    "price": "€25 adult in summer, €15 the rest of the year, with one return boat to St Mary's islet (2026 price)",
    "booking": "Not needed",
-   "url": "https://np-mljet.hr/price-list/?lang=en"
+   "url": "https://np-mljet.hr/price-list/?lang=en",
+   "image": "File:Mlet convent.JPG"
   },
   {
    "name": "Walls of Ston",
@@ -355,7 +365,8 @@
    "hours": "Daily except 25 Dec; about 8:00-19:00 in summer, 9:00-15:00 from November to March (check the site) (unconfirmed; check before you go)",
    "price": "About €10 adult, March to October (check the site)",
    "booking": "Not needed",
-   "url": "https://citywallsdubrovnik.hr/walls-of-ston/"
+   "url": "https://citywallsdubrovnik.hr/walls-of-ston/",
+   "image": "File:20230, Ston, Croatia - panoramio.jpg"
   },
   {
    "name": "Korčula Town",
@@ -400,7 +411,8 @@
    "address": "Sponza Palace, Luža Square, 20000 Dubrovnik",
    "hours": "About 9:00-21:00 in summer and 10:00-15:00 in winter; may close for events (check at the door) (unconfirmed; check before you go)",
    "price": "About €5 (check at the door); the memorial room is free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:2011 Dubrownik, Pałac Sponza (01).jpg"
   },
   {
    "name": "Trsteno Arboretum",
@@ -445,7 +457,8 @@
    "address": "Banje Beach, 20000 Dubrovnik",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Altstadt und Alter Hafen von Dubrovnik, Kroatien (48612651143).jpg"
   },
   {
    "name": "War Photo Limited",
@@ -506,7 +519,8 @@
    "address": "Lazareti, Ploče, 20000 Dubrovnik",
    "hours": "Always open (outside)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Lazzarettos of Dubrovnik in Croatia (48613209237).jpg"
   },
   {
    "name": "Maritime Museum",
@@ -584,7 +598,8 @@
    "address": "Gruž harbor, 20000 Dubrovnik",
    "hours": "Harbor always open; market hours unconfirmed, so come in the morning",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:View Dubrovnik-2.jpg"
   },
   {
    "name": "Lapad and Copacabana Beach",
@@ -645,7 +660,8 @@
    "address": "Žudioska 5, 20000 Dubrovnik",
    "hours": "Sources differ: about 9:00 or 10:00 to 20:00 from May to September or October, shorter in winter; may close at weekends (check before you go) (unconfirmed; check before you go)",
    "price": "About €10, cash only (check at the door)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dubrovnik synagogue interior.jpg"
   },
   {
    "name": "Museum of Modern Art",
@@ -677,7 +693,8 @@
    "hours": "Each winery keeps its own hours; many need notice (unconfirmed; check before you go)",
    "price": "Group tours from Dubrovnik about €75-130 (check the operator)",
    "booking": "Recommended",
-   "book_how": "Book a tour or call a winery ahead, as small family cellars may have nobody free to pour. If a tour is full, ask a winery for a direct tasting."
+   "book_how": "Book a tour or call a winery ahead, as small family cellars may have nobody free to pour. If a tour is full, ask a winery for a direct tasting.",
+   "image": "File:J36 059 Pelješac.jpg"
   },
   {
    "name": "D'vino Wine Bar",
@@ -709,7 +726,8 @@
    "address": "Sokol grad, Dunave, Konavle",
    "hours": "Daily except 25 Dec; about 10:00-18:00 or 19:00 from April to October, 10:00-16:00 in November and to 15:00 in winter (check the site) (unconfirmed; check before you go)",
    "price": "About €5-10 (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Sokol Grad.jpg"
   },
   {
    "name": "Rupe Ethnographic Museum",
@@ -786,7 +804,8 @@
    "address": "Stradun, by Pile Gate, 20000 Dubrovnik",
    "hours": "Outside always in view; opening times inside unconfirmed, so check locally",
    "price": "Free from the street",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:2011 Dubrownik, Kościół św. Zbawiciela.jpg"
   },
   {
    "name": "Feast of St Blaise",

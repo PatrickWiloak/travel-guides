@@ -300,20 +300,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "TayanaN"
  },
- "São Cristóvão Fair": {
-  "file": "44.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Quinta_da_Boa_Vista_03.jpg",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "artist": "Halley Pacheco de Oliveira"
- },
- "Outeiro da Glória Church": {
-  "file": "45.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Marina_da_Gl%C3%B3ria_1.jpg",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Rodrigo Soldon from Rio de Janeiro, Brazil"
- },
  "Candelária Church": {
   "file": "46.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:AGP_6845.jpg",
@@ -348,5 +334,19 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Donatas Dabravolskas"
+ },
+ "Outeiro da Glória Church": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Igreja_de_Nossa_Senhora_da_Gl%C3%B3ria_do_Outeiro_-_Rio_de_Janeiro_-_20220924183631.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Donatas Dabravolskas"
+ },
+ "São Cristóvão Fair": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bell_206L-4_LongRanger_IV_over_Botafogo_Bay,_Rio_de_Janeiro_2.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)"
  }
 }

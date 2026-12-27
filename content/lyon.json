@@ -108,7 +108,8 @@
    "price": "Evening menu about €36 at Café des Fédérations; seasonal menu €41 and lunch menu €21 at Daniel et Denise (2026 price)",
    "booking": "Recommended",
    "book_how": "Reserve by phone: Café des Fédérations 04 78 28 26 00, Daniel et Denise 04 78 60 66 53. If both are full, look for another certified bouchon.",
-   "url": "https://www.visiterlyon.com/se-regaler/restaurants-et-gastronomie/cuisine-lyonnaise/cafe-des-federations"
+   "url": "https://www.visiterlyon.com/se-regaler/restaurants-et-gastronomie/cuisine-lyonnaise/cafe-des-federations",
+   "image": "File:Lyon bouchon Stepharo.jpg"
   },
   {
    "name": "Lugdunum Museum",
@@ -172,7 +173,8 @@
    "hours": "Always open; Metro C out of service until at least 31 Mar 2027, replacement bus from Hôtel de Ville",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.lyon.fr/node/34182"
+   "url": "https://www.lyon.fr/node/34182",
+   "image": "File:Colline-de-la-croix-rousse-.jpg"
   },
   {
    "name": "Lyon Cathedral",
@@ -188,7 +190,8 @@
    "hours": "Mon-Fri 8:15-19:45, Sat 8:15-19:00, Sun 8:00-19:00, shorter at holidays; clock at 12:00, 14:00, 15:00 and 16:00",
    "price": "Free; guided clock tour €5, guided cathedral tour €7 (2026 price)",
    "booking": "Not needed",
-   "url": "https://primatiale.fr/visites/"
+   "url": "https://primatiale.fr/visites/",
+   "image": "File:Three sights Lyon.JPG"
   },
   {
    "name": "Musée des Confluences",
@@ -204,7 +207,8 @@
    "hours": "Tue-Sun 10:30-18:30, until 22:00 on the first Thursday of the month; closed Mondays except in local school holidays (not summer), and 25 Dec and 1 Jan",
    "price": "€12 adult, €7 reduced (2026 price)",
    "booking": "Not needed",
-   "url": "https://museedesconfluences.fr/en/plan-my-visit/prices-and-tickets"
+   "url": "https://museedesconfluences.fr/en/plan-my-visit/prices-and-tickets",
+   "image": "File:The Musée des Confluences from the Rhône, 2025.jpg"
   },
   {
    "name": "Parc de la Tête d'Or",
@@ -268,7 +272,8 @@
    "price": "Free",
    "booking": "Recommended",
    "book_how": "The shows are free and need no ticket. Book your hotel months ahead, and choose one you can cancel until the city confirms the 2027 dates.",
-   "url": "https://www.lyon.fr/node/952681"
+   "url": "https://www.lyon.fr/node/952681",
+   "image": "File:Cath. St Jean (3).JPG"
   },
   {
    "name": "Resistance and Deportation History Center",
@@ -364,7 +369,8 @@
    "address": "Montée de la Grande Côte, 69001 Lyon",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Lyon gde côte bas1.JPG"
   },
   {
    "name": "Annecy",
@@ -380,7 +386,8 @@
    "hours": "Always open",
    "price": "Free to walk around",
    "booking": "Not needed",
-   "url": "https://www.annecy.fr"
+   "url": "https://www.annecy.fr",
+   "image": "File:Annecy 2.jpg"
   },
   {
    "name": "Pérouges",
@@ -587,7 +594,8 @@
    "address": "Place des Jacobins, 69002 Lyon",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Lyon - Place des Jacobins.jpg"
   },
   {
    "name": "Cluny Abbey",
@@ -619,7 +627,8 @@
    "hours": "Daily about 6:00-22:00, every 5-10 minutes. F1 closed 4 Jan to 21 Mar 2027; one press report says F2 will close 12 Apr to 14 Jun 2027 (not confirmed by the operator)",
    "price": "€3.70 same-day round trip (2026 price); any zone 1 ticket is also valid",
    "booking": "Not needed",
-   "url": "https://www.tcl.fr/en/tickets-fares/all-titles-and-subscriptions/funicular-round-trip"
+   "url": "https://www.tcl.fr/en/tickets-fares/all-titles-and-subscriptions/funicular-round-trip",
+   "image": "File:Funiculaire de Fourvière (Lyon, 2026).jpg"
   },
   {
    "name": "Rue Mercière",
@@ -665,7 +674,8 @@
    "address": "Île Barbe, 69009 Lyon",
    "hours": "Always open (public part)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ile barbe à Lyon.jpg"
   },
   {
    "name": "Convent of La Tourette",
@@ -763,7 +773,8 @@
    "address": "Rue Édouard-Herriot, 69002 Lyon",
    "hours": "Unconfirmed, check on the day; best during shop hours (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Passage de l’Argue (Lyon, 2025).jpg"
   },
   {
    "name": "Théâtre des Célestins",

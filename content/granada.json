@@ -92,7 +92,8 @@
    "address": "Plaza de San Nicolás, 18010 Granada",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Granada S Street Spain (120233455).jpeg"
   },
   {
    "name": "Royal Chapel",
@@ -156,7 +157,8 @@
    "address": "Bodegas Castañeda, Calle Almireceros 1, 18010 Granada",
    "hours": "Bars keep their own hours; check before you go (unconfirmed; check before you go)",
    "price": "About €2.50 to €3.50 for a small beer with a free tapa (check on the day)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Granada Spain Bar.jpg"
   },
   {
    "name": "Sacromonte and the Cave Museum",
@@ -305,7 +307,8 @@
    "address": "Pampaneira, province of Granada",
    "hours": "Always open",
    "price": "Free to walk around; bus or car extra",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Capileira Vistas.jpg"
   },
   {
    "name": "Basilica of San Juan de Dios",
@@ -451,7 +454,8 @@
    "hours": "15 Oct-31 Mar Mon-Fri 10:00-14:00 and 16:00-18:00, Sat-Sun 10:00-18:00; 1 Apr-14 Oct Mon-Fri 10:00-14:00 and 18:00-20:00, Sat-Sun 10:00-20:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.granada.org/inet/wagenda.nsf/wwcetod/Carmen%20de%20los%20M%C3%A1rtires"
+   "url": "https://www.granada.org/inet/wagenda.nsf/wwcetod/Carmen%20de%20los%20M%C3%A1rtires",
+   "image": "File:CarmendelosmartiresgranadaGM (8).JPG"
   },
   {
    "name": "Huerta de San Vicente",
@@ -549,7 +553,8 @@
    "hours": "To 28 Mar 2027 daily 10:00-14:00 and 15:00-18:00; summer 2026 was daily 10:00-14:00 and 15:30-19:00; ticket sales stop an hour before closing",
    "price": "€7 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://abadiasacromonte.org/organiza-tu-visita"
+   "url": "https://abadiasacromonte.org/organiza-tu-visita",
+   "image": "File:Abadía del Sacromonte III.JPG"
   },
   {
    "name": "Plaza Bib-Rambla",
@@ -564,7 +569,8 @@
    "address": "Plaza de Bib-Rambla, 18001 Granada",
    "hours": "Square always open; Gran Café Bib-Rambla was last listed as open daily 8:00-23:00",
    "price": "Free to walk around; cafés extra",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Aa plaza bab rambla in granada in spain.jpg"
   },
   {
    "name": "Guadix and its cave houses",
@@ -691,7 +697,8 @@
    "hours": "Always open; check for path closures after heavy rain",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://turismo.granada.org/es/cahorros-monachil"
+   "url": "https://turismo.granada.org/es/cahorros-monachil",
+   "image": "File:Cahorros de Monachil (14897432260).jpg"
   },
   {
    "name": "Sierra Nevada National Park",
@@ -737,7 +744,8 @@
    "address": "Granada Cathedral area, Granada",
    "hours": "21-28 Mar 2027, mostly afternoons and evenings",
    "price": "Free to watch from the street",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Dolores gr.jpg"
   },
   {
    "name": "Almuñécar",
@@ -769,7 +777,8 @@
    "hours": "Tue-Sat and holidays 10:30-14:00 and 16:30-21:00, Sun 10:30-14:00; closed Mondays, 24, 25 and 31 Dec and 1 Jan",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://centroguerrero.es/en/visits/"
+   "url": "https://centroguerrero.es/en/visits/",
+   "image": "File:Centro José Guerrero - IMG 20250918 200008.jpg"
   },
   {
    "name": "Alcázar Genil",

@@ -1,1 +1,352 @@
-{}
+{
+ "City of Arts and Sciences": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ciudad_de_las_Artes_y_las_Ciencias_-_panoramio_(10).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jorge Franganillo"
+ },
+ "Central Market": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercat_fa%C3%A7ana5.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "Silk Exchange (La Lonja)": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Llonja.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "Valencia Cathedral": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fernando Pascullo"
+ },
+ "Albufera lagoon boat ride": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Albufera005.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Agustín J Peña Irala"
+ },
+ "Las Fallas": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:10_Falla_Pediatra_J_Com%C3%ADn-Nou_Campanar_2012_(3).JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Falconaumanni"
+ },
+ "Oceanogràfic": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2002_wurde_das_Ozeaneum_in_Valencia_er%C3%B6ffnet._14.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Holger Uwe Schmitt"
+ },
+ "Turia Garden": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia,_riuet.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joanbanjo"
+ },
+ "Church of San Nicolás": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_San_Nicol%C3%A1s_church_in_Valencia,_Spain.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tim Adams"
+ },
+ "Paella at Casa Carmela": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Paella_hirviendo.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jan Harenburg"
+ },
+ "Climb the Miguelete": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Miguelete.jpg",
+  "license": "CC BY-SA 3.0 es",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "artist": "Rafa Esteve"
+ },
+ "Torres de Serranos": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Puerta_de_los_Serranos,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_86.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Barrio del Carmen": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Valencia-_Barrio_del_Carmen_(25095338261).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jorge Franganillo from Barcelona, Spain"
+ },
+ "Plaza de la Virgen": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Virgen_-_Valencia_Cathedral_-_Basilica_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LiteraryTech"
+ },
+ "Museum of Fine Arts": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museu_belles_arts_val%C3%A8ncia2.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "National Ceramics Museum": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Valencia,_palazzo_de_marchese_di_Dos_Aig%C3%BCes,_esterno_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Francesco Bini"
+ },
+ "Malvarrosa Beach": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Valencia_trip9.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tibor Kovacs"
+ },
+ "El Cabanyal": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carrer_del_Rosari,_Cabanyal.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joanbanjo"
+ },
+ "Hortensia Herrero Art Center": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Centro_de_arte_hortenisa_herrero.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Paul McCarron"
+ },
+ "Bioparc Valencia": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bioparc_-_Jirafa_de_fondo_Valencia.JPG",
+  "license": "CC BY-SA 1.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+  "artist": "Googledance"
+ },
+ "Science Museum": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Pr%C3%ADncipe_Felipe,_Ciudad_de_las_Artes_y_las_Ciencias,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_56.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Mercado de Colón": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_Col%C3%B3n,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_09.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Horchata at Horchatería Santa Catalina": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Horchata_de_chufa_2.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Photocapy"
+ },
+ "Estació del Nord": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_del_Norte,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_122.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Water Tribunal": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Tribunal_de_las_Aguas_of_Valencia.jpg",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "artist": "José Jordan"
+ },
+ "Torres de Quart": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Torres_de_Cuart,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_89.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Russafa": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercado_Ruzafa.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Javisoar"
+ },
+ "IVAM modern art museum": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fachada_del_IVAM_febrero_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Juan García"
+ },
+ "Sagunto Castle and Roman theater": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castell_de_Sagunt_Porta_Almenara_i_Porta_de_Sant_Ferran_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mike1979 Russia"
+ },
+ "Palau de les Arts": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Palau_de_les_Arts_Reina_Sof%C3%ADa,_Valencia_-_Jan_2007.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "L'Umbracle": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "Basilica of Our Lady of the Forsaken": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mare_de_D%C3%A9u_dels_Desemparats_P1130833.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Pere López"
+ },
+ "Patriarca Museum": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Patriarca_fa%C3%A7ana.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "Plaza del Ayuntamiento": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plaza_del_Ayuntamiento_de_Valencia.JPG",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Demiannnn"
+ },
+ "Xàtiva Castle": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_X%C3%A0tiva.JPG",
+  "license": "CC BY-SA 3.0 es",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "artist": "Ahmed Mehrem"
+ },
+ "Agua de Valencia at Café de las Horas": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jarra_de_agua_de_Valencia.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Frodlekis"
+ },
+ "CaixaForum Valencia": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%81gora,_Ciudad_de_las_Artes_y_las_Ciencias,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_44.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Church of Santos Juanes": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Valencia,_chiesa_dei_Santos_Juanes,_facciata_e_portale_del_xvii_secolo,_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Francesco Bini"
+ },
+ "Rice lunch in El Palmar": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canal_in_El_Palmar.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jimfbleak"
+ },
+ "Mestalla Stadium": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Byxelized"
+ },
+ "La Marina and Veles e Vents": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Veles_e_Vents_Valencia.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Choinowski"
+ },
+ "Santa Catalina church and tower": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa_caterina_vista.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "Museum of Ethnology": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sala_de_sec%C3%A0_i_muntanya_del_Museu_Valenci%C3%A0_d%27Etnologia.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joanbanjo"
+ },
+ "Prehistory Museum": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Centre_cultural_la_Benefic%C3%A8ncia_de_Val%C3%A8ncia.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joanbanjo"
+ },
+ "Palace of the Generalitat": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palau_generalitat9.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Felivet"
+ },
+ "Bullring and Bullfighting Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_toros,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_126.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso"
+ },
+ "Peñíscola": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peniscola_from_the_beach._Year_1985.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Grodin.tierce"
+ },
+ "Valencia History Museum": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_de_Valencia_-_Mislata_Water_Tanks_-_Valencia_Spain.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "MCAE Consulting"
+ },
+ "Viveros gardens and El Paleontològic": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Al%C2%B7losaure_(Allosaurus_fragilis),_Museu_de_Ci%C3%A8ncies_Naturals_de_Val%C3%A8ncia.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joanbanjo"
+ },
+ "La Tomatina in Buñol": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomatina_2006.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Graham McLellan from London, UK"
+ }
+}

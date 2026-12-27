@@ -243,7 +243,8 @@
    "address": "Plaza del Carmen, 46003 Valencia",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Valencia- Barrio del Carmen (25095338261).jpg"
   },
   {
    "name": "Plaza de la Virgen",
@@ -305,7 +306,8 @@
    "address": "Paseo Marítimo de la Malvarrosa, 46011 Valencia",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Valencia trip9.jpg"
   },
   {
    "name": "El Cabanyal",
@@ -338,7 +340,8 @@
    "price": "€12 adult, €8 reduced, free up to age 12; free on Wednesday afternoons with a booking (2026 price)",
    "booking": "Recommended",
    "book_how": "Free Wednesday afternoon places must be reserved on the center's ticket site. A €32 ticket also covers San Nicolás and Santos Juanes.",
-   "url": "https://www.cahh.es/en/visit/"
+   "url": "https://www.cahh.es/en/visit/",
+   "image": "File:Centro de arte hortenisa herrero.jpg"
   },
   {
    "name": "Bioparc Valencia",
@@ -465,7 +468,8 @@
    "address": "Mercado de Ruzafa, 46006 Valencia",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Mercado Ruzafa.jpg"
   },
   {
    "name": "IVAM modern art museum",
@@ -609,7 +613,8 @@
    "hours": "Daily from 10:00 until about 2:00 (unconfirmed; check before you go)",
    "price": "Agua de Valencia €14 for a 0.5-liter jug for 2, €25 for 1 liter for 4 (menu may have changed; check the site)",
    "booking": "Not needed",
-   "url": "https://cafedelashoras.com/"
+   "url": "https://cafedelashoras.com/",
+   "image": "File:Jarra de agua de Valencia.jpg"
   },
   {
    "name": "CaixaForum Valencia",
@@ -803,7 +808,8 @@
    "hours": "Tue-Sat 10:00-19:00, Sun and public holidays 10:00-14:00; closed Mondays, 1 and 6 Jan, 1 May and 25 Dec",
    "price": "€2 adult, €1 reduced; free on Sundays and public holidays (2026 price)",
    "booking": "Not needed",
-   "url": "https://mhv.valencia.es/en/opening-hours"
+   "url": "https://mhv.valencia.es/en/opening-hours",
+   "image": "File:Museo de Historia de Valencia - Mislata Water Tanks - Valencia Spain.jpg"
   },
   {
    "name": "Viveros gardens and El Paleontològic",
@@ -931,6 +937,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }
