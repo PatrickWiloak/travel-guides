@@ -114,7 +114,8 @@
    "price": "EUR 25 adult, EUR 22.50 student, EUR 17.50 ages 10-14, free under 10 for the evening sightseeing cruise (2026 price)",
    "booking": "Recommended",
    "book_how": "Pick a sailing on the operator's own site. Several companies run from different docks, so check which one is on your ticket.",
-   "url": "https://legenda.hu/en/danube-legend"
+   "url": "https://legenda.hu/en/danube-legend",
+   "image": "File:Danubian structure.jpg"
   },
   {
    "name": "Buda Castle",
@@ -353,7 +354,8 @@
    "price": "EUR 30 adult, EUR 22 student and senior, EUR 15 child for the English tour, paid in forints at the daily rate",
    "booking": "Recommended",
    "book_how": "The museum has limited space and recommends booking online. Online sales for each tour end 30 minutes before it starts.",
-   "url": "https://www.sziklakorhaz.eu/en/information"
+   "url": "https://www.sziklakorhaz.eu/en/information",
+   "image": "File:III. sz. kórterem.jpg"
   },
   {
    "name": "Museum of Fine Arts",
@@ -529,7 +531,8 @@
    "hours": "Runs all year, with different weekday and weekend timetables; check the timetable for your date, Mondays above all",
    "price": "HUF 1,000 adult and HUF 500 ages 6-18 one way, HUF 5,000 family day ticket (2026 price); cash only",
    "booking": "Not needed",
-   "url": "https://gyermekvasut.hu/en/prices/"
+   "url": "https://gyermekvasut.hu/en/prices/",
+   "image": "File:Children's railway, Budapest at winter 01.jpg"
   },
   {
    "name": "Danube Promenade",

@@ -1,1 +1,317 @@
-{}
+{
+ "Hungarian Parliament": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kilyann Le Hen"
+ },
+ "Széchenyi Thermal Bath": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)"
+ },
+ "Fisherman's Bastion": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fisherman%27s_Bastion,_Hungary_-_Budapest_(28388298082).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Visions of Domino"
+ },
+ "Dohány Street Synagogue": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dohany.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jgrec4"
+ },
+ "Buda Castle": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Varius"
+ },
+ "St. Stephen's Basilica": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_Szent_Istvan_Bazilika_R01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)"
+ },
+ "Széchenyi Chain Bridge": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)"
+ },
+ "Shoes on the Danube Bank": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shoes_Danube_Promenade_IMGP1297.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nikodem Nijaki"
+ },
+ "Matthias Church": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MatyasTemplomFotoThalerTamas20162.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thaler Tamas"
+ },
+ "Szimpla Kert": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Szimpla_Kert_Trabant.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "JoshuaCrawford"
+ },
+ "Hungarian State Opera House": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Opera_blue.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Snóbli Iván"
+ },
+ "Rudas Baths": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rudas_gyogyfurdo_P7290076-1000.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "misibacsi"
+ },
+ "Central Market Hall": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_great_market_hall.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Dd-ang2s"
+ },
+ "Citadella and Gellért Hill": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Citadella_-_Budapest.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Civertan Grafikai Stúdió"
+ },
+ "House of Terror": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_Haus_des_Terrors.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tbachner"
+ },
+ "Heroes' Square": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2022-03_Budapest_-_Millennium_Monument_(10).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marek Mróz"
+ },
+ "Margaret Island": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:19-10-03-Margarethenbr%C3%BCcke_und_Margaretheninsel-RalfR.jpg",
+  "license": "CC BY-SA 1.0 fi",
+  "license_url": "https://creativecommons.org/licenses/by-sa/1.0/fi/deed.en",
+  "artist": "Ralf Roletschek"
+ },
+ "New York Café": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20130612_Budapest_190.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mark Ahsmann"
+ },
+ "Museum of Fine Arts": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_Fine_Arts_Museum_R01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)"
+ },
+ "Memento Park": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Memento_Park.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ferran Cornellà"
+ },
+ "Hungarian National Gallery": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Buda--Castles01.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Civertan (talk · contribs)"
+ },
+ "Szentendre": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blagovesztenszka-templom_(7351._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_4.jpg",
+  "license": "CC BY-SA 2.5 hu",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+  "artist": "Sedit86"
+ },
+ "Liberty Bridge": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Szabads%C3%A1g_h%C3%ADd_Budapest_September_2013.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Felix König"
+ },
+ "Hungarian National Museum": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Magyar_Nemzeti_M%C3%BAzeum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "József Rozsnyai"
+ },
+ "Goulash at Gettó Gulyás": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gulyas080.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Lily15"
+ },
+ "Vajdahunyad Castle": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Felix König"
+ },
+ "Museum of Ethnography": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:N%C3%A9prajzi_M%C3%BAzeum_(40).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Elekes Andor"
+ },
+ "Danube Promenade": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiskiralylany.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Violeta"
+ },
+ "Millennium Underground (M1)": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest,_M1_metr%C3%B3,_H%C5%91s%C3%B6k_tere,_18.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Random photos 1989"
+ },
+ "Liszt Academy": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thaler"
+ },
+ "Esztergom Basilica": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilica_in_Esztergom,_Hungary_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pudelek"
+ },
+ "Liberty Square": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Intereuropabank_Budapest_2005_097.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Norbert Aepli, Switzerland (User:Noebu)"
+ },
+ "Café Gerbeaud": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Gerbeaud_Budapest.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Yelkrokoyade"
+ },
+ "Lángos at Retró Lángos": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "sikeri"
+ },
+ "Visegrád": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fellegv%C3%A1r_(7612._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_3.jpg",
+  "license": "CC BY-SA 2.5 hu",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+  "artist": "Kontiki"
+ },
+ "Gellért Hill Cave Church": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:IMG_0291_-_Hungary,_Buda_-_Gell%C3%A9rt_Hill_Cave_(Szent_Gell%C3%A9rt_t%C3%A9r).JPG",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Andrew Bossi"
+ },
+ "Lukács Baths": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Luk%C3%A1cs_f%C3%BCrd%C5%91,_22-24_%E2%84%83_fokos_medence,_10.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christo"
+ },
+ "Royal Palace of Gödöllő": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grassalkovich-kast%C3%A9ly_(7051._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_6.jpg",
+  "license": "CC BY-SA 2.5 hu",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+  "artist": "oPPÁRÉ"
+ },
+ "Ride tram 2": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2-es_villamos_(1340).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LaSza"
+ },
+ "Aquincum": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aquincum_3_-_KKriszti.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "KKriszti"
+ },
+ "Tomb of Gül Baba": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCl-Baba_t%C3%BCrb%C3%A9je.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "EtelkaCsilla"
+ },
+ "Chimney cake at Molnár's": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest-Baumkuchen_6363.jpg",
+  "license": "CC BY-SA 3.0 at",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "artist": "Karl Gruber"
+ },
+ "Fiume Road Graveyard": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fiumei_%C3%9Ati_S%C3%ADrkert_De%C3%A1k_Ferenc.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Salome mi"
+ },
+ "Budapest Zoo": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elephant_House,_Budapest_Zoo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "József Rozsnyai"
+ },
+ "Castle Hill Funicular": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budapest_Funicular_R01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)"
+ }
+}

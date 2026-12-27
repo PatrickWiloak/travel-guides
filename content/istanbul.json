@@ -60,7 +60,8 @@
    "price": "TRY 2,750 with the Harem and Hagia Irene, free ages 0-6 (2026 price, check the site)",
    "booking": "Recommended",
    "book_how": "The National Palaces office sells e-tickets online, and visits from 1 January 2027 were reported on sale in late 2026. If you have no ticket, use the box office soon after opening.",
-   "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi"
+   "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi",
+   "image": "File:20131204 Istanbul 085.jpg"
   },
   {
    "name": "Basilica Cistern",
@@ -75,7 +76,8 @@
    "address": "Yerebatan Caddesi, Sultanahmet, Fatih, Istanbul",
    "hours": "Daily 9:00-18:00 in winter (since 15 November 2026); evening sessions unconfirmed, check at the ticket office",
    "price": "About TRY 1,950 by day and TRY 3,000 in the evening (2026 prices; some guides list TRY 2,250 by day, check at the ticket office)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Cisterna Basílica, Estambul, Turquía, 2024-09-28, DD 52-54 HDR.jpg"
   },
   {
    "name": "Blue Mosque",
@@ -103,7 +105,7 @@
    "tip": "The municipal Şehir Hatları long tour leaves Eminönü at 10:35 and takes about 6 hours with a stop. Short on time? Take a shorter tour, or simply ride a commuter ferry to the Asian side.",
    "wiki": "Ferries in Istanbul",
    "closed_mon": false,
-   "image": "File:Istanbul Ausflugsschiff Yeni Marmara (02).jpg",
+   "image": "File:20131205 Istanbul 172.jpg",
    "address": "Eminönü ferry piers, Fatih, Istanbul",
    "hours": "Long tour daily at 10:35; short tour listed at 14:40, possibly summer only (unconfirmed; check before you go)",
    "price": "Long tour about TRY 640 return, short tour about TRY 340 (2026 prices, check the site)",
@@ -137,7 +139,8 @@
    "address": "Grand Bazaar, by the Beyazıt-Kapalıçarşı tram stop, Fatih, Istanbul",
    "hours": "Mon-Sat about 8:30-19:00; closed Sundays and at the start of religious holidays",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Bazaar Kapalıçarşı in Istanbul, 15.jpg"
   },
   {
    "name": "Istanbul Archaeology Museums",
@@ -213,7 +216,7 @@
    "tip": "Come hungry: Çiya Sofrası, open since 1998, is on Güneşlibahçe Sokak in the market streets behind the pier. Ferries run from Eminönü, Karaköy, Beşiktaş and Kabataş.",
    "wiki": "Kadıköy",
    "closed_mon": false,
-   "image": "File:Istanbul asv2021-11 img51 Nostalgic tram T3.jpg",
+   "image": "File:Istanbul, Turkey (November 2023) - 246.jpg",
    "address": "Kadıköy ferry pier, Kadıköy, Istanbul",
    "hours": "Always open; shops keep their own hours",
    "price": "Free; the ferry is paid with an Istanbulkart",
@@ -262,7 +265,8 @@
    "address": "Hasırcılar Çarşısı, Tahtakale, Fatih, Istanbul",
    "hours": "Daily about 9:00-18:00, closed to visitors at prayer times (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:077 Istanbul Rustem Pasha mosque-june 2004.jpg"
   },
   {
    "name": "Museum of Turkish and Islamic Arts",
@@ -309,7 +313,8 @@
    "hours": "Daily 6:00-24:00 (unconfirmed; check before you go)",
    "price": "About €55 self-service, about €68 with scrub and foam wash (2026 prices, sources differ, check the site)",
    "booking": "Recommended",
-   "book_how": "Reserve online if you want a set time, and check the hours for men and women when you do. If it is full, ask for an early or late slot."
+   "book_how": "Reserve online if you want a set time, and check the hours for men and women when you do. If it is full, ask for an early or late slot.",
+   "image": "File:2013-01-02 Çemberlitaş Hamamı Istanbul.jpg"
   },
   {
    "name": "İstiklal Avenue",
@@ -386,7 +391,8 @@
    "hours": "Daily about 8:00-24:00 (unconfirmed; check before you go)",
    "price": "Sold by portion or weight; 1 kg of pistachio baklava is about USD 48 on the shop's website (check in the shop)",
    "booking": "Not needed",
-   "url": "https://www.karakoygulluoglu.com/en/pistachio-baklavas"
+   "url": "https://www.karakoygulluoglu.com/en/pistachio-baklavas",
+   "image": "File:2025-03-16 Regio-Messe LÖ 010.jpg"
   },
   {
    "name": "Whirling Dervishes at Galata Mevlevi House",
@@ -403,7 +409,8 @@
    "price": "Museum about €7; ceremony price unconfirmed (check the site)",
    "booking": "Recommended",
    "book_how": "Tickets for the ceremony are sold apart from museum entry and seats are unnumbered. Ask at the museum how early they go on sale; if it is full, commercial sema shows run in the city.",
-   "url": "https://muze.gov.tr/muze-detay?sectionId=GLT01&distId=MRK"
+   "url": "https://muze.gov.tr/muze-detay?sectionId=GLT01&distId=MRK",
+   "image": "File:Whirling Dervishes at Hodjapasha.jpg"
   },
   {
    "name": "Maiden's Tower",
@@ -529,7 +536,8 @@
    "address": "Eyüp Sultan Mosque, Eyüp, Istanbul",
    "hours": "Daily about 9:00-18:00, closed to visitors at prayer times; Fridays from about 14:30 (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Eyup Mosque 7211.jpg"
   },
   {
    "name": "Hagia Irene",
@@ -591,7 +599,8 @@
    "hours": "Tue-Fri 9:30-17:30, Sat-Sun 9:30-18:00; closed Mondays, 31 December, 1 January and the start of religious holidays",
    "price": "TRY 1,000 adult, TRY 500 students (check the site)",
    "booking": "Not needed",
-   "url": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices"
+   "url": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices",
+   "image": "File:Istanbul Rahmi M. Koç Museum Bentley 2015 0526.jpg"
   },
   {
    "name": "Museum of Innocence",
@@ -653,7 +662,8 @@
    "address": "Kuzguncuk waterfront, Üsküdar, Istanbul",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Houses in Kuzguncuk.JPG"
   },
   {
    "name": "Çiçek Pasajı",
@@ -681,7 +691,7 @@
    "tip": "Boza is a cold-weather drink, usually topped with chickpeas; buy roasted ones at the shop across the street. It fits a walk between Süleymaniye and the aqueduct.",
    "wiki": "Vefa",
    "closed_mon": false,
-   "image": "File:Istanbul Vefa Bozaci 4888.jpg",
+   "image": "File:Istanbul Vefa Bozaci 4881.jpg",
    "address": "Vefa Caddesi, Vefa, Fatih, Istanbul",
    "hours": "Daily to about midnight (unconfirmed; check before you go)",
    "price": "A glass costs a fraction of the 1 liter bottle, listed at about TRY 790 by a price-comparison site (check in the shop)",
@@ -716,7 +726,8 @@
    "address": "Emirgan Park, Emirgan, Sarıyer, Istanbul",
    "hours": "Open daily; gate hours unconfirmed",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Tulip Festival Emirgan 2018.jpg"
   },
   {
    "name": "Moda",
@@ -788,7 +799,7 @@
    "tip": "The BUDO ferry to Mudanya takes about 1 hour 50 minutes, and you still need a ride into the city. Sources disagree on whether it leaves from Kabataş or Eminönü, so check your ticket.",
    "wiki": "Bursa",
    "closed_mon": false,
-   "image": "File:Yeşil camii bursa - panoramio (14).jpg",
+   "image": "File:Bursa, Turkey (4505709750).jpg",
    "address": "Grand Mosque (Ulu Cami), Bursa",
    "hours": "Always open; mosques pause visits at prayer times",
    "price": "Ferry about TRY 720 each way (2026 price, check the site)",

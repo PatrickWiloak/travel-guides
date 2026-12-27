@@ -1,0 +1,268 @@
+[
+ {
+  "n": 26,
+  "name": "Leme and Its Fort",
+  "address": "Praça Almirante Júlio de Noronha, Leme, Rio de Janeiro",
+  "hours": "Fort Tue-Sun 9:30-16:00; closed Mondays. The beach is always open",
+  "price": "Fort about R$10, R$5 half price, free on Tuesdays (check on arrival)",
+  "booking": "Not needed",
+  "source": "https://www.fuiserviajante.com/rio-de-janeiro/forte-do-leme-rj/ ; https://catracalivre.com.br/agenda/forte-do-leme-rio/ ; https://en.wikipedia.org/wiki/Copacabana,_Rio_de_Janeiro",
+  "confidence": "low"
+ },
+ {
+  "n": 27,
+  "name": "Leblon",
+  "address": "Praia do Leblon, Leblon, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Leblon",
+  "confidence": "medium"
+ },
+ {
+  "n": 28,
+  "name": "Casa da Feijoada",
+  "address": "Rua Prudente de Morais 10B, Ipanema, Rio de Janeiro",
+  "hours": "Daily from 12:00, to about 22:00 (check the restaurant)",
+  "price": "About R$78 for the full meal in an undated guide; expect more now (check the restaurant)",
+  "booking": "Not needed",
+  "source": "https://www.riotur.rio/en/restaurants/casa ; https://www.guiadasemana.com.br/rio-de-janeiro/restaurantes/estabelecimento/casa-da-feijoada-ipanema ; https://pixidia.com/restauration/casa-da-feijoada/",
+  "confidence": "low"
+ },
+ {
+  "n": 29,
+  "name": "São Bento Monastery",
+  "address": "Rua Dom Gerardo 40, Centro, Rio de Janeiro",
+  "hours": "Church open daily from about 7:00 or 8:00, but sources disagree on closing times; Sunday mass 10:00 (check the site)",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "url": "https://mosteirodesaobentorio.org.br/",
+  "source": "https://riotur.rio/que_fazer/mosteiro-de-sao-bento/ ; https://catracalivre.com.br/gira/mosteiro-de-sao-bento-rio/ ; https://audiala.com/pt/brasil/rio-de-janeiro/mosteiro-de-sao-bento",
+  "confidence": "low"
+ },
+ {
+  "n": 30,
+  "name": "Parque Lage",
+  "address": "Rua Jardim Botânico 414, Jardim Botânico, Rio de Janeiro",
+  "hours": "Grounds daily, about 9:00-17:00; mansion and café closed for restoration, due to reopen in April 2027",
+  "price": "Free (grounds)",
+  "booking": "Not needed",
+  "source": "https://www.diariodorio.com/palacete-do-parque-lage-deve-reabrir-em-abril-de-2027-mas-visitacao-ainda-nao-esta-definida/ ; https://www.fuiserviajante.com/rio-de-janeiro/parque-lage/ ; https://www.timeout.com/pt/rio-de-janeiro/atraccoes/parque-lage",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Ilha Grande",
+  "address": "Ferry dock, Vila do Abraão, Ilha Grande, Angra dos Reis",
+  "hours": "Always open; boats run from Angra dos Reis, and hourly 8:00-18:00 from Conceição de Jacareí",
+  "price": "About R$98 for the bus from Rio to Angra plus about R$20.50 for the ferry, each way (check the sites)",
+  "booking": "Not needed",
+  "source": "https://guia.melhoresdestinos.com.br/como-chegar-a-ilha-grande-191-2300-p.html ; https://www.omio.com.br/autocarros/angra-dos-reis/rio-de-janeiro-cveco ; https://en.wikipedia.org/wiki/Ilha_Grande",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Paraty",
+  "address": "Historic center, Paraty",
+  "hours": "Always open",
+  "price": "Free to visit; bus from Rio about R$125 each way (check the site)",
+  "booking": "Not needed",
+  "url": "https://paraty.rj.gov.br",
+  "source": "https://deonibus.com/passagens-de-onibus/rio-de-janeiro-rj-todos-para-paraty-rj-todos ; https://www.buson.com.br/passagem-de-onibus/paraty-rj/rio-de-janeiro-todos-rj ; https://en.wikipedia.org/wiki/Paraty",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Búzios",
+  "address": "Rua das Pedras, Armação dos Búzios",
+  "hours": "Always open",
+  "price": "Free to visit; bus from Rio about R$115-158 each way (check the site)",
+  "booking": "Not needed",
+  "url": "https://buzios.rj.gov.br",
+  "source": "https://deonibus.com/viacao-1001/passagens-de-onibus/rio-de-janeiro-rj-rodoviaria-novo-rio-para-armacao-dos-buzios-rj-buzios ; https://www.buson.com.br/passagem-de-onibus/rio-de-janeiro-rj/buzios-rj ; https://www.omio.com.br/viagens/rio-de-janeiro/armacao-dos-buzios-f2cc5",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Centro Cultural Banco do Brasil",
+  "address": "Rua Primeiro de Março 66, Centro, Rio de Janeiro",
+  "hours": "Wed-Mon 9:00-20:00; closed Tuesdays",
+  "price": "Free exhibitions",
+  "booking": "Not needed",
+  "url": "https://ccbb.com.br/rio-de-janeiro/sobre-o-ccbb/",
+  "source": "https://ccbb.com.br/rio-de-janeiro/sobre-o-ccbb/ ; https://ccbb.com.br/rio-de-janeiro/servicos/ ; https://ccbb.com.br/rio-de-janeiro/normas-de-visitacao/",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Museum of the Republic",
+  "address": "Rua do Catete 153, Catete, Rio de Janeiro",
+  "hours": "Palace Wed-Sun 11:00-17:00, last entry 16:30; closed Mondays and Tuesdays. Garden daily 8:00-18:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://museudarepublica.museus.gov.br/visite/",
+  "source": "https://museudarepublica.museus.gov.br/visite/ ; https://museudarepublica.museus.gov.br/informacoes-uteis/ ; https://visite.museus.gov.br/instituicoes/museu-da-republica/",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "Flamengo Park",
+  "address": "Avenida Infante Dom Henrique, Flamengo, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Flamengo_Park",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Museum of Modern Art (MAM)",
+  "address": "Museu de Arte Moderna, Flamengo Park, Rio de Janeiro",
+  "hours": "Wed-Sat 10:00-18:00, Sun 11:00-18:00, last entry 17:30; closed Mondays and Tuesdays",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://mam.rio/visite/ingressos/",
+  "source": "https://mam.rio/visite/ingressos/ ; https://mam.rio/wp-content/uploads/2026/12/2026-12-02_Programacao-MAM_dezembro-2026.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Sítio Roberto Burle Marx",
+  "address": "Estrada Roberto Burle Marx 2019, Barra de Guaratiba, Rio de Janeiro",
+  "hours": "Guided visits at 9:30 and 13:30; days listed as Tue-Sat or Wed-Sun, so check when you book; closed Mondays and holidays",
+  "price": "R$10, R$5 half price, cash only on the day (2026 price)",
+  "booking": "Required",
+  "book_how": "Visits are guided, last about 1.5 hours and must be booked, online or by email to visitas.srbm@iphan.gov.br. Some dates have a tour in English.",
+  "url": "https://sitio-roberto-burle-marx.reservio.com/",
+  "source": "https://sitio-roberto-burle-marx.reservio.com/ ; http://portal.iphan.gov.br/pagina/detalhes/399/ ; https://www.timeout.com/pt/rio-de-janeiro/noticias/aberto6-no-sitio-burle-marx-saiba-tudo-sobre-a-exposicao-mais-falada-da-temporada-120226",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Grumari Beach",
+  "address": "Praia de Grumari, Grumari, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Grumari",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "AquaRio",
+  "address": "Praça Muhammad Ali, Gamboa, Rio de Janeiro",
+  "hours": "Mon-Fri 9:00-17:00, last entry 16:00; Sat, Sun and holidays 9:00-18:00, last entry 17:00",
+  "price": "R$120 adult online, R$150 on the day (2023 price; check the site for today's)",
+  "booking": "Not needed",
+  "url": "https://www.aquariomarinhodorio.com.br/",
+  "source": "https://diariodorio.com/agenda/2026/10/14/aquario-oferece-entrada-gratuita-para-professores-ate-20-de-outubro.html ; https://blog.aquariomarinhodorio.com.br/2023/12/27/como-visitar-o-aquario-marinho-do-rio/ ; https://www.aquariomarinhodorio.com.br/duvidas/",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Quinta da Boa Vista",
+  "address": "Quinta da Boa Vista, São Cristóvão, Rio de Janeiro",
+  "hours": "Park open by day (gate hours unconfirmed); National Museum closed between shows, full reopening planned for the end of 2027",
+  "price": "Free (park)",
+  "booking": "Not needed",
+  "source": "https://diariodorio.com/agenda/2026/10/22/museu-nacional-encerra-exposicoes-de-sucesso-e-ganha-obra-de-vik-muniz-feita-com-cinzas-do-incendio.html ; https://en.wikipedia.org/wiki/National_Museum_of_Brazil ; https://en.wikipedia.org/wiki/Quinta_da_Boa_Vista",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Ilha Fiscal",
+  "address": "Navy Cultural Center (Espaço Cultural da Marinha), Orla Conde, near Praça XV, Rio de Janeiro",
+  "hours": "Tours at 12:45, 14:15 and 15:30, usually Thu-Sun; closed Mondays. Check the dates on the site",
+  "price": "R$60 adult, R$30 half price (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Tickets are sold on the Ingresso com Desconto site, in the Marinha Cultural app and, if any are left, at the center. A missed tour is not refunded.",
+  "url": "https://www.marinha.mil.br/dphdm/ilha-fiscal",
+  "source": "https://www.marinha.mil.br/dphdm/ilha-fiscal ; https://www.marinha.mil.br/dphdm/passeio-maritimo-informacoes ; https://www.timeout.com/pt/rio-de-janeiro/coisas-para-fazer/ilha-fiscal",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Paquetá Island",
+  "address": "Ferry terminal, Praça XV, Centro, Rio de Janeiro",
+  "hours": "Always open; ferries run daily, about 5:30-23:10 back from the island on weekdays",
+  "price": "R$5 each way by ferry (2026 price)",
+  "booking": "Not needed",
+  "source": "https://diariodorio.com/passagem-das-barcas-sobe-para-r-5-nas-linhas-da-praca-quinze-para-niteroi-cocota-e-paqueta/index.html ; https://www.tupi.fm/?p=2262411 ; https://en.wikipedia.org/wiki/Paquetá_Island",
+  "confidence": "medium"
+ },
+ {
+  "n": 44,
+  "name": "São Cristóvão Fair",
+  "address": "Feira de São Cristóvão, São Cristóvão, Rio de Janeiro",
+  "hours": "About Tue-Thu 10:00-18:00, Fri-Sat 10:00-4:00, Sun 10:00-20:00; closed Mondays (check the site)",
+  "price": "About R$5-10 from Friday evening to Sunday, free at other times (check the site)",
+  "booking": "Not needed",
+  "source": "https://guia.melhoresdestinos.com.br/feira-de-sao-cristovao-4-6408-l.html ; https://www.timeout.com/pt/rio-de-janeiro/coisas-para-fazer/feira-de-sao-cristovao ; https://catracalivre.com.br/agenda/feira-de-sao-cristovao-rio/",
+  "confidence": "low"
+ },
+ {
+  "n": 45,
+  "name": "Outeiro da Glória Church",
+  "address": "Praça Nossa Senhora da Glória 26, Glória, Rio de Janeiro",
+  "hours": "Sunday mass 9:00 and 11:00; other visiting hours unconfirmed, check the site",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://outeirodagloria.org.br/",
+  "source": "https://outeirodagloria.org.br/servicos/horario-das-missas/ ; https://en.wikipedia.org/wiki/Glória,_Rio_de_Janeiro",
+  "confidence": "low"
+ },
+ {
+  "n": 46,
+  "name": "Candelária Church",
+  "address": "Praça Pio X, Centro, Rio de Janeiro",
+  "hours": "Mon-Fri 7:30-16:00, Sun from 9:00 for mass; closed Saturdays",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "url": "https://www.riotur.rio/en/things-to-do/igreja-de-nossa-senhora-da-candelaria",
+  "source": "https://www.timeout.com/pt/rio-de-janeiro/atraccoes/igreja-de-nossa-senhora-da-candelaria ; https://audiala.com/pt/brasil/rio-de-janeiro/igreja-de-nossa-senhora-da-candelaria ; https://www.riotur.rio/en/things-to-do/igreja-de-nossa-senhora-da-candelaria",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "National Library",
+  "address": "Avenida Rio Branco 219, Centro, Rio de Janeiro",
+  "hours": "Mon-Fri 10:00-17:00; guided visits Mon-Fri 11:00, 12:00, 14:00, 15:00 and 16:00",
+  "price": "Free",
+  "booking": "Required",
+  "book_how": "Guided visits are free but must be booked on the gov.br portal. Visitors from abroad without a CPF number can ask for a place by email at visiguia@bn.gov.br.",
+  "url": "https://www.gov.br/bn/pt-br/acesso-a-informacao-2/acoes-e-programas/visita-orientada",
+  "source": "https://www.gov.br/pt-br/servicos/agendamento-de-visitas-orientadas-padronizadas-ou-tecnicas-conforme-especificidades-do-solicitante-e-condicoes-de-atendimento ; https://www.gov.br/bn/pt-br/atuacao/cooperacao-e-difusao/projeto-educativo-fbn",
+  "confidence": "high"
+ },
+ {
+  "n": 48,
+  "name": "Academia da Cachaça",
+  "address": "Rua Conde de Bernadotte 26, Leblon, Rio de Janeiro",
+  "hours": "About Mon-Thu 11:30-24:00, Fri-Sat 11:30-1:00, Sun 11:30-22:00 (2025 hours; check the bar)",
+  "price": "Caipirinhas about R$22-29 (check the bar)",
+  "booking": "Not needed",
+  "source": "https://sopacultural.com/academia-da-cachaca-comemora-40-anos-de-historia-gastronomica-e-reverencia-a-cachaca-no-melhor-estilo-carnavalesco/ ; https://riotur.rio/en/onde_comer/academia-da-cachaca-2/ ; https://wanderlog.com/place/details/374332/academia-da-cachaça",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Churrascaria Palace",
+  "address": "Rua Rodolfo Dantas 16, Copacabana, Rio de Janeiro",
+  "hours": "Daily 12:00-24:00",
+  "price": "About R$230-350 a person (check the restaurant)",
+  "booking": "Not needed",
+  "url": "https://riotur.rio/onde_comer/churrascaria-palace/",
+  "source": "https://riotur.rio/onde_comer/churrascaria-palace/ ; https://www.timeout.com/pt/rio-de-janeiro/restaurantes/churrascaria-palace ; https://diariodorio.com/churrascaria-palace-alguns-restaurantes-servem-comida-a-palace-serve-lembrancas/",
+  "confidence": "low"
+ },
+ {
+  "n": 50,
+  "name": "Paço Imperial",
+  "address": "Praça XV de Novembro 48, Centro, Rio de Janeiro",
+  "hours": "Tue-Sun and holidays 12:00-18:00 during exhibitions; closed Mondays",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-03/palacio-sede-do-imperio-recebe-exposicao-de-mais-de-100-artistas/ ; https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/paco_nov2023_livretohistoria-_af.pdf",
+  "confidence": "medium"
+ }
+]

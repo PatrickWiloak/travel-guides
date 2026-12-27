@@ -1,0 +1,265 @@
+[
+ {
+  "n": 1,
+  "name": "Christ the Redeemer",
+  "address": "Corcovado Train station, Rua Cosme Velho 513, Cosme Velho, Rio de Janeiro",
+  "hours": "Daily 8:00-18:00, trains every 20 minutes; may change with the weather",
+  "price": "R$139 adult by train with entry, R$112 ages 7-11 (2026 price); official vans from Paineiras about R$87 (check the site)",
+  "booking": "Recommended",
+  "book_how": "You choose a date and time on the official site. Check in at least 40 minutes before your train or you lose the slot. If trains are full, official vans also go up from Copacabana, Largo do Machado and Paineiras.",
+  "url": "https://www.tremdocorcovado.rio/en/",
+  "source": "https://www.tremdocorcovado.rio/en/institucional/informacoes-uteis ; https://www.viajenaviagem.com/ingresso-para-trem-do-corcovado ; https://www.tremdocorcovado.rio/reformas",
+  "confidence": "high"
+ },
+ {
+  "n": 2,
+  "name": "Sugarloaf Mountain",
+  "address": "Avenida Pasteur 520, Urca, Rio de Janeiro",
+  "hours": "Daily 8:30-21:00, last boarding 19:30 (17:00 on 24 and 31 Dec)",
+  "price": "About R$205 adult, from R$210 for the full-day ticket; varies by season (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Prices change with the season, and a dearer Fast Pass skips the line. Buy on the official site and check that day's hours.",
+  "url": "https://bondinho.com.br/en/ingresso-bondinho",
+  "source": "https://bondinho.com.br/en/ingresso-bondinho ; https://www.bondinho.com.br/en/todos-os-ingressos ; https://www.melhoresdestinos.com.br/ingresso-pao-de-acucar.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 3,
+  "name": "Copacabana Beach",
+  "address": "Avenida Atlântica, Copacabana, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Copacabana,_Rio_de_Janeiro",
+  "confidence": "medium"
+ },
+ {
+  "n": 4,
+  "name": "Ipanema Beach",
+  "address": "Posto 9, Praia de Ipanema, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ipanema",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "Escadaria Selarón",
+  "address": "Rua Manuel Carneiro, off Rua Joaquim Silva, Lapa, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Escadaria_Selarón",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Maracanã Stadium",
+  "address": "Tour entrance, Gate A, Avenida Presidente Castelo Branco, Maracanã, Rio de Janeiro",
+  "hours": "Tour daily from 9:00, last entry between 16:00 and 16:30; closes 5 to 6 hours before the gates open on match days",
+  "price": "R$115 guided tour, R$57.50 half price (2026 price); about R$94 reported for the basic visit",
+  "booking": "Not needed",
+  "url": "https://www.tourmaracana.com.br/ingressos",
+  "source": "https://www.tourmaracana.com.br/ingressos ; https://www.tourmaracana.com.br/perguntas ; https://www.correiobraziliense.com.br/aqui/2026/05/24/maracana-tour-quanto-custa-e-como-e-a-visita-ao-templo-do-futebol/",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Botanical Garden",
+  "address": "Rua Jardim Botânico 1008, Jardim Botânico, Rio de Janeiro",
+  "hours": "Thu-Tue 8:00-17:00, Wed 11:00-17:00; closed 25 Dec and 1 Jan",
+  "price": "R$80 for visitors from abroad, R$40 for residents of Brazil (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+  "source": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos ; https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+  "confidence": "high"
+ },
+ {
+  "n": 8,
+  "name": "Tijuca National Park",
+  "address": "Forest sector gate, Praça Afonso Viseu, Alto da Boa Vista, Rio de Janeiro",
+  "hours": "Daily 8:00-17:00",
+  "price": "Free; Christ the Redeemer, inside the park, has its own ticket",
+  "booking": "Not needed",
+  "source": "https://parquenacionaldatijuca.rio/wp-content/uploads/2026/02/SEI_022942397_Protocolo_Operacional_da_Visitacao_atualizado-23.02.26.pdf ; https://www.timeout.com/pt/rio-de-janeiro/atraccoes/parque-nacional-da-tijuca",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Sambadrome and Carnival",
+  "address": "Rua Marquês de Sapucaí, Cidade Nova, Rio de Janeiro",
+  "hours": "Open for events only: Special Group parades 7, 8 and 9 Feb 2027, champions 13 Feb 2027",
+  "price": "From R$250 a night for special stands and single seats, R$125 half price (2027 price)",
+  "booking": "Required",
+  "book_how": "The general sale for 2027, on Ticketmaster, sold out. The league planned more rounds, including boxes and the cheaper stands in sectors 12 and 13, so watch for dates.",
+  "source": "https://www.band.com.br/entretenimento/carnaval-do-rio-2027-veja-como-comprar-ingressos-para-a-sapucai ; https://diariodorio.com/carnaval/2026/12/02/ingressos-para-o-carnaval-2027-voltam-a-ser-vendidos-nesta-quinta-feira.html ; https://www.tupi.fm/?p=2444253",
+  "confidence": "medium"
+ },
+ {
+  "n": 10,
+  "name": "Arpoador",
+  "address": "Pedra do Arpoador, between Ipanema and Copacabana, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Arpoador",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Santa Teresa Tram",
+  "address": "Carioca tram station, Centro, Rio de Janeiro",
+  "hours": "Mon-Fri 8:00-18:30, Sat, Sun and holidays 9:00-17:00; Silvestre trips weekdays only at 10:00, 11:00, 14:00 and 15:00",
+  "price": "R$20 round trip (2026 price)",
+  "booking": "Not needed",
+  "source": "https://diariodorio.com/bondes-de-santa-teresa-ganham-horarios-fixos-no-ramal-silvestre-veja-a-grade-de-viagens/ ; https://www.riotimesonline.com/rios-santa-teresa-bonde-operates-with-r20-tourist-tariff/ ; https://diariodorio.com/bonde-de-santa-teresa-tera-operacao-suspensa-em-quase-todo-o-carnaval/index.html",
+  "confidence": "medium"
+ },
+ {
+  "n": 12,
+  "name": "Museum of Tomorrow",
+  "address": "Praça Mauá, Centro, Rio de Janeiro",
+  "hours": "Thu-Tue 10:00-18:00, last entry 17:00; closed Wednesdays",
+  "price": "R$40 adult, R$20 half price; R$10 on the 10th of each month (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museudoamanha.org.br/en/welcome/hours-and-tickets",
+  "source": "https://museudoamanha.org.br/en/welcome/hours-and-tickets ; https://www.museudoamanha.org.br/pt-br/ingressos-e-gratuidades",
+  "confidence": "high"
+ },
+ {
+  "n": 13,
+  "name": "Royal Portuguese Reading Room",
+  "address": "Rua Luís de Camões 30, Centro, Rio de Janeiro",
+  "hours": "Mon-Fri 10:00-17:00; closed Saturdays, Sundays and holidays",
+  "price": "Free; guided tours about R$10",
+  "booking": "Not needed",
+  "source": "https://audiala.com/pt/brasil/rio-de-janeiro/real-gabinete-portugues-de-leitura ; https://www.timeout.com/pt/rio-de-janeiro/atraccoes/real-gabinete-portugues-de-leitura ; https://en.wikipedia.org/wiki/Royal_Portuguese_Cabinet_of_Reading",
+  "confidence": "medium"
+ },
+ {
+  "n": 14,
+  "name": "Lapa Arches",
+  "address": "Arcos da Lapa, Lapa, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Carioca_Aqueduct",
+  "confidence": "medium"
+ },
+ {
+  "n": 15,
+  "name": "Rodrigo de Freitas Lagoon",
+  "address": "Lagoa Rodrigo de Freitas, Lagoa, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Rodrigo_de_Freitas_Lagoon",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Confeitaria Colombo",
+  "address": "Rua Gonçalves Dias 32, Centro, Rio de Janeiro",
+  "hours": "Unconfirmed, sources disagree: check the site",
+  "price": "Pastries about R$13-16 in a 2022 report, so expect more now (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.confeitariacolombo.com.br",
+  "source": "https://riotur.rio/onde_comer/confeitaria-colombo/ ; https://www.essemundoenosso.com.br/?p=64319",
+  "confidence": "low"
+ },
+ {
+  "n": 17,
+  "name": "Theatro Municipal",
+  "address": "Box office, Boulevard, Avenida 13 de Maio, Centro, Rio de Janeiro",
+  "hours": "Public tours Wed 16:00, Thu and Fri 11:00, 14:00 and 16:00, Sat 11:00 and 12:15; in English Fri 16:15; closed Mondays. The timetable can change",
+  "price": "Tour R$20, R$10 half price (2026 price)",
+  "booking": "Not needed",
+  "url": "http://theatromunicipal.rj.gov.br/setor-educativo/",
+  "source": "http://theatromunicipal.rj.gov.br/setor-educativo/",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Niterói Contemporary Art Museum",
+  "address": "Museu de Arte Contemporânea, Boa Viagem, Niterói",
+  "hours": "Tue-Sun 10:00-18:00, last entry 17:30; courtyard daily 9:00-18:00; closed Mondays",
+  "price": "R$20 adult, R$10 half price; free on Wednesdays (2026 price)",
+  "booking": "Not needed",
+  "source": "https://folhadoleste.com.br/mac-niteroi-30-anos-exposicoes/ ; https://www.quintoandar.com.br/guias/?p=484602",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Petrópolis",
+  "address": "Museu Imperial, Rua da Imperatriz 220, Centro, Petrópolis",
+  "hours": "Imperial Museum Tue-Sun 10:00-18:00, last entry 17:15; closed Mondays, 1 May, 25 Dec and 1 Jan. Town always open",
+  "price": "Imperial Museum R$10, R$5 half price; free on Sundays (2026 price); bus from Rio extra",
+  "booking": "Not needed",
+  "url": "https://museuimperial.museus.gov.br/funcionamento/",
+  "source": "https://museuimperial.museus.gov.br/funcionamento/ ; https://www.gov.br/museus/pt-br/assuntos/noticias/museu-imperial-passa-a-conceder-entrada-gratuita-aos-domingos-para-visitacao-ao-palacio",
+  "confidence": "high"
+ },
+ {
+  "n": 20,
+  "name": "Pedra do Sal",
+  "address": "Largo João da Baiana, Saúde, Rio de Janeiro",
+  "hours": "Always open; samba on Mondays, about 19:00-24:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://catracalivre.com.br/agenda/samba-da-pedra-do-sal-rio/ ; https://www.riotimesonline.com/rio-de-janeiro-nightlife-tonight-september-28-2026/",
+  "confidence": "medium"
+ },
+ {
+  "n": 21,
+  "name": "Rio Art Museum (MAR)",
+  "address": "Praça Mauá 5, Centro, Rio de Janeiro",
+  "hours": "Thu-Tue 11:00-18:00, last entry 17:00; closed Wednesdays",
+  "price": "R$20 adult, R$10 half price; free on Tuesdays (2026 price)",
+  "booking": "Not needed",
+  "url": "https://museudeartedorio.org.br/visite/horarios-e-ingresso/",
+  "source": "https://museudeartedorio.org.br/visite/horarios-e-ingresso/ ; https://museudeartedorio.org.br/fala-conosco/duvidas-frequentes/",
+  "confidence": "high"
+ },
+ {
+  "n": 22,
+  "name": "Valongo Wharf",
+  "address": "Cais do Valongo, by Rua Sacadura Cabral, Port Area, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://whc.unesco.org/en/list/1548",
+  "source": "https://en.wikipedia.org/wiki/Valongo_Wharf",
+  "confidence": "medium"
+ },
+ {
+  "n": 23,
+  "name": "Fort Copacabana",
+  "address": "Forte de Copacabana, southern end of Avenida Atlântica (Posto 6), Copacabana, Rio de Janeiro",
+  "hours": "Tue-Sun 10:00-19:00, museum to 18:00; closed Mondays",
+  "price": "R$10 adult, R$5 half price, cash or Pix; free on Tuesdays (2026 price)",
+  "booking": "Not needed",
+  "source": "https://diariodorio.com/agenda/2026/09/14/forte-de-copacabana-recebe-exposicao-de-ikebana-com-oficinas-de-arranjos-japoneses.html ; https://catracalivre.com.br/gira/forte-de-copacabana-rio/",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Metropolitan Cathedral",
+  "address": "Avenida Chile 245, Centro, Rio de Janeiro",
+  "hours": "Daily 7:00-17:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://riotur.rio/?p=45001 ; https://www.timeout.com/pt/rio-de-janeiro/atraccoes/catedral-metropolitana-de-sao-sebastiao",
+  "confidence": "medium"
+ },
+ {
+  "n": 25,
+  "name": "Urca",
+  "address": "Praia Vermelha, Urca, Rio de Janeiro",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Urca",
+  "confidence": "medium"
+ }
+]
