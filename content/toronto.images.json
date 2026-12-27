@@ -1,10 +1,10 @@
 {
  "CN Tower": {
   "file": "1.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz,_Toronto,_Ontario,_2025-08-25_01.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Toronto_in_September_2018_(Early_Sunday_Morning,_view_from_a_kayak).jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Chris Woodrich"
+  "artist": "Maksim Sokolov (maxergon.com)"
  },
  "Royal Ontario Museum": {
   "file": "2.jpg",
@@ -341,5 +341,12 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Mhsheikholeslami"
+ },
+ "Blue Jays game at Rogers Centre": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_World_Series_Game_7_2025-11-01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "JK Liu"
  }
 }

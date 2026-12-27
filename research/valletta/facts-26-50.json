@@ -1,0 +1,271 @@
+[
+ {
+  "n": 26,
+  "name": "Manoel Theatre",
+  "address": "115 Old Theatre Street, Valletta",
+  "hours": "Visits Mon-Fri 11:00 and 15:00 (10:30 and 12:00 from 20 June to 31 August), Sat 10:30, 11:30 and 12:30; closed Sundays. Rehearsals can cancel visits",
+  "price": "€10 for a standard visit; longer tours €15 to €20 (2026 price)",
+  "booking": "Recommended",
+  "book_how": "Pick a slot on the theater's booking page, as rehearsals can close the main hall. If tours are off, a show ticket gets you inside.",
+  "url": "https://teatrumanoel.mt/visit/",
+  "source": "https://teatrumanoel.mt/visit/ ; https://teatrumanoel.mt/event/1732-a-tour-of-teatru-manoel/ ; https://teatrumanoel.mt/event/the-grand-tour-of-teatru-manoel/",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Caffe Cordina",
+  "address": "244 Republic Street, Valletta",
+  "hours": "Mon-Sat 7:30-23:00, Sun 7:30-17:00",
+  "price": "About €4 for a pastry and €18 for a pasta dish (check the menu)",
+  "booking": "Not needed",
+  "url": "https://caffecordina.com/contact-us/",
+  "source": "https://caffecordina.com/contact-us/ ; https://caffecordina.com/1837-2/ ; https://www.tripadvisor.com/--d743935.html",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "Tarxien Temples",
+  "address": "Ħal Tarxien Prehistoric Complex, Tarxien",
+  "hours": "Daily 9:00-17:00; closed 24, 25 and 31 Dec, 1 Jan and Good Friday",
+  "price": "€6 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://heritagemalta.mt/explore/tarxien-temples/",
+  "source": "https://heritagemalta.mt/explore/tarxien-temples/ ; https://heritagemalta.mt/app/uploads/2023/11/Access-statement-Tarxien-2023-KS-PDF.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "St. Paul's Cathedral, Mdina",
+  "address": "St. Paul's Square, Mdina",
+  "hours": "Mon-Sat 9:30-16:30, last entry 16:15 (another official page says 16:45); closed Sundays and public holidays",
+  "price": "€15 adult, €10 over 60 and students, under 12 free; includes the museum (2026 price)",
+  "booking": "Not needed",
+  "url": "https://metropolitanchapter.com/mdina-metropolitan-cathedral/tourist-information/opening-times/",
+  "source": "https://metropolitanchapter.com/mdina-metropolitan-cathedral/tourist-information/opening-times/ ; https://museum.metropolitanchapter.com/opening-hours-tickets/visitor-information/",
+  "confidence": "high"
+ },
+ {
+  "n": 30,
+  "name": "Lower Barrakka Gardens",
+  "address": "Lower Barrakka Gardens, Valletta",
+  "hours": "Public garden; closing time unconfirmed, check locally",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Lower_Barrakka_Gardens",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Għajn Tuffieħa and Golden Bay",
+  "address": "Golden Bay, near Mġarr, Malta",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Għajn_Tuffieħa ; https://en.wikipedia.org/wiki/Golden_Bay_(Malta)",
+  "confidence": "medium"
+ },
+ {
+  "n": 32,
+  "name": "Ftira at Nenu the Artisan Baker",
+  "address": "143 St. Dominic Street, Valletta",
+  "hours": "Daily 12:00-14:30 and 18:00-22:30 (last orders)",
+  "price": "About €10 to €12 for a starter (check the menu)",
+  "booking": "Recommended",
+  "book_how": "Book a few days ahead for dinner or the weekend, as guides call it very popular. Without a table, come right at opening.",
+  "url": "https://nenuthebaker.com",
+  "source": "https://nenuthebaker.com ; https://wolt.com/en/mlt/malta/restaurant/nenu-the-artisan-baker ; https://pixidia.com/restauration/nenu-the-artisan-baker/",
+  "confidence": "low"
+ },
+ {
+  "n": 33,
+  "name": "Inquisitor's Palace",
+  "address": "Inquisitor's Palace, Birgu",
+  "hours": "Tue-Sun 9:00-17:00, last entry 16:30 (listed in October 2025); closed Mondays; check the site for winter; closed 24, 25 and 31 Dec, 1 Jan and Good Friday",
+  "price": "€3 to €6 depending on age (2026 price)",
+  "booking": "Not needed",
+  "url": "https://heritagemalta.mt/store/s5/",
+  "source": "https://heritagemalta.mt/store/s5/ ; https://heritagemalta.mt/news/hats-off-new-exhibition-and-extended-hours-for-birgufest/ ; https://heritagemalta.mt/app/uploads/2026/02/HM-Leaflet-Museums-and-Sites-Web-Ready-FEB-2026.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "MICAS",
+  "address": "Ospizio complex, Floriana",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays",
+  "price": "€10 adult, €7 seniors and students, €4 ages 6-11; Sundays free, says MICAS (2026 price)",
+  "booking": "Not needed",
+  "url": "https://micas.art/visit-us/",
+  "source": "https://micas.art/visit-us/ ; https://micas.art/events/guided-exhibition-tour/ ; https://www.guidememalta.com/en/attraction/micas-malta-international-contemporary-art-space",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Ramla Bay",
+  "address": "Ramla Bay, Xagħra, Gozo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Ramla_Bay",
+  "confidence": "medium"
+ },
+ {
+  "n": 36,
+  "name": "Senglea and the Gardjola",
+  "address": "The Gardjola, Senglea",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "http://www.islalocalcouncil.com/",
+  "source": "https://en.wikipedia.org/wiki/Senglea",
+  "confidence": "medium"
+ },
+ {
+  "n": 37,
+  "name": "Rabbit Stew at Il-Barri",
+  "address": "Triq il-Kbira, Mġarr, Malta",
+  "hours": "Listed as lunch and dinner Tue-Sat, Sun 10:00-15:00 and 18:00-22:30; closed Mondays. Listings differ, so call first",
+  "price": "About €13 for a portion of rabbit (check the menu)",
+  "booking": "Not needed",
+  "source": "https://wolt.com/en/mlt/malta/restaurant/il-barri ; https://www.tripadvisor.in/Restaurant_Review-g1437311-d1237240-Reviews-Il_Barri_Restaurant-Mgarr_Island_of_Malta.html ; https://eatapp.co/il-barri-restaurant-triq-il-kbira-mgarr-island-of-malta-malta",
+  "confidence": "low"
+ },
+ {
+  "n": 38,
+  "name": "St. Paul's Shipwreck Church",
+  "address": "St. Paul Street, Valletta",
+  "hours": "Often morning and late afternoon with a midday break; hours unconfirmed, check locally",
+  "price": "Free; donations welcome",
+  "booking": "Not needed",
+  "source": "https://travel.sygic.com/cs/poi/st-paul-s-shipwreck-poi:4146 ; https://www.aaa.com/tripcanvas/attraction/church-of-st-pauls-shipwreck-VA9868 ; https://www.lonelyplanet.fr/poi/eglise-saint-paul-le-naufrage",
+  "confidence": "low"
+ },
+ {
+  "n": 39,
+  "name": "Dingli Cliffs",
+  "address": "Triq Panoramika, Dingli",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "http://www.dingli.gov.mt/",
+  "source": "https://en.wikipedia.org/wiki/Dingli",
+  "confidence": "medium"
+ },
+ {
+  "n": 40,
+  "name": "Mellieħa Bay",
+  "address": "Mellieħa Bay (Għadira), Mellieħa",
+  "hours": "Always open; lifeguards in summer",
+  "price": "Free; sunbeds and umbrellas are rented out",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mellieħa_Bay",
+  "confidence": "medium"
+ },
+ {
+  "n": 41,
+  "name": "Domvs Romana",
+  "address": "Domvs Romana, Rabat",
+  "hours": "Mar-Dec Tue-Sun 9:00-17:00; Jan-Feb Tue and Thu-Sun 9:00-17:00; closed Mondays; closed 24, 25 and 31 Dec, 1 Jan and Good Friday",
+  "price": "€6 adult, €3 ages 6-11 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://heritagemalta.mt/explore/domvs-romana/",
+  "source": "https://heritagemalta.mt/explore/domvs-romana/ ; https://heritagemalta.mt/app/uploads/2024/05/Access-statement-Domvs-Romana.pdf",
+  "confidence": "medium"
+ },
+ {
+  "n": 42,
+  "name": "Parliament House and City Gate",
+  "address": "Republic Street, Valletta",
+  "hours": "Always open (outside view)",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Parliament_House_(Malta) ; https://en.wikipedia.org/wiki/City_Gate_(Valletta)",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "Ta' Pinu",
+  "address": "Ta' Pinu Basilica, Għarb, Gozo",
+  "hours": "Open daily, but listings differ on hours; check the site",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.tapinu.org/",
+  "source": "https://www.beyondthebay.co/malta/ta-pinu-shrine-guide-gozo-malta ; https://www.cestee.com/destination/malta/gozo/ta-pinu-basilica ; https://en.wikipedia.org/wiki/Ta'_Pinu",
+  "confidence": "low"
+ },
+ {
+  "n": 44,
+  "name": "Salt Pans near Marsalforn",
+  "address": "Qbajjar Bay, Marsalforn, Gozo",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Qbajjar",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Malta at War Museum",
+  "address": "Couvre Porte, Birgu",
+  "hours": "Mon-Sat 9:30-17:30, last entry 17:00; closed Sundays, 24, 25 and 31 Dec, 1 Jan, Good Friday and Easter",
+  "price": "€14 adult, €12 over 60, €7 under 16, €28 family (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.maltaatwarmuseum.com/visit",
+  "source": "https://www.maltaatwarmuseum.com/visit ; https://www.maltaatwarmuseum.com/tickets-and-prices",
+  "confidence": "high"
+ },
+ {
+  "n": 46,
+  "name": "San Anton Gardens",
+  "address": "San Anton Gardens, Attard",
+  "hours": "Oct-May daily 7:00-17:00; Jun-Sep daily 7:00-18:00",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.guidememalta.com/en/attraction/san-anton-gardens",
+  "source": "https://www.guidememalta.com/en/attraction/san-anton-gardens ; https://en.wikipedia.org/wiki/San_Anton_Palace",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "Popeye Village",
+  "address": "Anchor Bay, Mellieħa",
+  "hours": "Daily from 9:30; to 17:00 from 6 Nov to 30 Apr, 17:30 in May and from 1 Oct to 5 Nov, 18:00 from June to September",
+  "price": "2027 adult: €16 from 4 Jan, €20 in May and from 1 Oct, €27 from June to September; ages 3-12 €13 to €17",
+  "booking": "Not needed",
+  "url": "https://www.popeyemalta.com/",
+  "source": "https://www.popeyemalta.com/packages/low-season-2026/07-6-nov-30-april ; https://www.popeyemalta.com/packages/mid-season-2027 ; https://www.popeyemalta.com/packages/high-season-2027",
+  "confidence": "high"
+ },
+ {
+  "n": 48,
+  "name": "Għar Dalam",
+  "address": "Għar Dalam Cave and Museum, Birżebbuġa",
+  "hours": "Listed for schools as Tue, Wed and Fri-Sun 9:00-16:30; closed Mondays and Thursdays; unconfirmed, check the site",
+  "price": "€6.50 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://heritagemalta.mt/explore/ghar-dalam/",
+  "source": "https://heritagemalta.mt/explore/ghar-dalam/ ; https://schoolbooking.heritagemalta.mt/ghar-dalam/",
+  "confidence": "low"
+ },
+ {
+  "n": 49,
+  "name": "Sliema and St. Julian's Promenade",
+  "address": "The Strand, Sliema",
+  "hours": "Always open",
+  "price": "Free; ferry from Valletta €3 one way by day",
+  "booking": "Not needed",
+  "url": "https://www.visitmalta.com/en/a/sliema/",
+  "source": "https://en.wikipedia.org/wiki/Sliema ; https://en.wikipedia.org/wiki/St._Julian's,_Malta ; https://www.vallettaferryservices.com/schedule/",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Farsons Brewery",
+  "address": "The Brewhouse, Triq l-Imdina, Birkirkara",
+  "hours": "Daily 10:00-18:00, last entry about 17:00; closed 25 Dec",
+  "price": "€15 adult, €10 seniors and students, €5 ages 12-16, under 12 free (2026 price)",
+  "booking": "Not needed",
+  "url": "https://farsonsexperience.com/the-experience/",
+  "source": "https://farsonsexperience.com/how-to-book-a-tour-at-the-farsons-brewery-experience-a-simple-guide/ ; https://farsonsexperience.com/faqs/ ; https://www.byfood.com/experiences/the-farsons-brewery-and-gastro-experience-in-birkirkara-20570",
+  "confidence": "high"
+ }
+]

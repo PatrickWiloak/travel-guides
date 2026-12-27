@@ -1,0 +1,269 @@
+[
+ {
+  "n": 1,
+  "name": "Diocletian's Palace",
+  "address": "Peristyle, Diocletian's Palace, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Diocletian's_Palace",
+  "confidence": "medium"
+ },
+ {
+  "n": 2,
+  "name": "Cathedral of St Domnius and Bell Tower",
+  "address": "Peristyle, Diocletian's Palace, Split",
+  "hours": "Open daily, with shorter hours in winter and limited visits on Sundays; published times disagree (check at the ticket office)",
+  "price": "Combined ticket about €15 with cathedral, crypt, baptistery, treasury and bell tower; bell tower alone about €7-8 (check at the ticket office)",
+  "booking": "Not needed",
+  "url": "https://visitsplit.com/en/527/cathedral-of-saint-domnius",
+  "source": "https://www.tripadvisor.com/Attraction_Review-g295370-d27135903-Reviews-Bell_Tower_of_St_Domnius_Cathedral-Split_Split_Dalmatia_County_Dalmatia.html ; https://www.tripadvisor.com/Attraction_Review-g295370-d523517-Reviews-Cathedral_of_Saint_Domnius-Split_Split_Dalmatia_County_Dalmatia.html ; https://tourismattractions.net/croatia/saint-domnius-cathedral-tickets",
+  "confidence": "low"
+ },
+ {
+  "n": 3,
+  "name": "Diocletian's Cellars",
+  "address": "Bronze Gate, Diocletian's Palace, Split",
+  "hours": "Daily 9:00-17:00 from 1 Nov 2026 to 28 Mar 2027, last tickets 16:30; longer in summer. Closed 1 and 6 Jan and 28 Mar 2027, 25 and 26 Dec",
+  "price": "€10 adult, €8 students and pensioners, €18 family (winter 2026/27 price)",
+  "booking": "Not needed",
+  "url": "https://mgs.hr/en/visit-us/museum-locations/the-substructures-of-diocletians-palace/",
+  "source": "https://mgs.hr/en/visit-us/price-lists-and-working-hours/",
+  "confidence": "high"
+ },
+ {
+  "n": 4,
+  "name": "Peristyle and Vestibule",
+  "address": "Peristyle, Diocletian's Palace, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Vestibule,_Split ; https://en.wikipedia.org/wiki/Diocletian's_Palace",
+  "confidence": "medium"
+ },
+ {
+  "n": 5,
+  "name": "The Riva",
+  "address": "Riva, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Split,_Croatia",
+  "confidence": "medium"
+ },
+ {
+  "n": 6,
+  "name": "Marjan Hill",
+  "address": "Marjan Park-Forest, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Marjan,_Split",
+  "confidence": "medium"
+ },
+ {
+  "n": 7,
+  "name": "Hvar Town",
+  "address": "Pjaca, Hvar, island of Hvar",
+  "hours": "Town always open. Several catamarans a day from Split in season; from October to May the regular boat left Split at 14:00 in 2026",
+  "price": "Town free. Catamaran one way about €25 with the seasonal operators, less on the year-round commuter boat (2026, check the site)",
+  "booking": "Recommended",
+  "book_how": "Jadrolinija has already opened sales for its fast summer 2027 lines from Split to Hvar. Buy both ways together for July and August. If they are full, take the car ferry to Stari Grad and go on by road.",
+  "url": "https://www.jadrolinija.hr/en/travel/split-hvar",
+  "source": "https://www.visit-croatia.co.uk/travelling-around-croatia/ferries-croatia/ferry-and-catamaran-prices-in-croatia/ ; https://www.absolute-croatia.com/split/ferries/split-hvar-korcula-catamaran ; https://www.jadrolinija.hr/en/travel/split-hvar ; https://en.wikipedia.org/wiki/Hvar_(town)",
+  "confidence": "medium"
+ },
+ {
+  "n": 8,
+  "name": "Trogir Old Town",
+  "address": "Old town, Trogir",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Trogir ; https://en.wikipedia.org/wiki/Split,_Croatia",
+  "confidence": "medium"
+ },
+ {
+  "n": 9,
+  "name": "Klis Fortress",
+  "address": "Klis Fortress, Klis",
+  "hours": "Daily 9:00-17:00; one page of the official site gives 19:00 closing, likely for the longer days",
+  "price": "€12 adult, €4 up to age 15, with the interpretation center, the Stella Croatica park and the olive museum (page updated November 2026)",
+  "booking": "Not needed",
+  "url": "https://www.tvrdavaklis.com/kako-do-nas/",
+  "source": "https://www.tvrdavaklis.com/kako-do-nas/ ; https://www.tvrdavaklis.com/posjetite-nas/",
+  "confidence": "high"
+ },
+ {
+  "n": 10,
+  "name": "Ancient Salona",
+  "address": "Archaeological site of Salona, Solin",
+  "hours": "1 Oct-31 May daily 9:00-18:00, last entry 17:00; check the site for summer hours",
+  "price": "€8 adult, €4 reduced; €10 combined with the Archaeological Museum in Split, valid 7 days",
+  "booking": "Not needed",
+  "url": "https://www.armus.hr/en/visit-salona",
+  "source": "https://www.armus.hr/en/museum/museum-history/visit-us ; https://www.armus.hr/en/museum/visit/price-list",
+  "confidence": "medium"
+ },
+ {
+  "n": 11,
+  "name": "Krka National Park",
+  "address": "Krka National Park, Skradin entrance, Skradin",
+  "hours": "Skradinski Buk 9:00-16:00 from November to February, 9:00-17:00 in March, longer in summer; 9:00-12:00 on 24 and 31 Dec, closed 25 and 26 Dec",
+  "price": "€40 adult June-September (€30 after 15:00), €20 April, May and October, €7 November-March (2026 price). The park has posted a 2027 list, so check it",
+  "booking": "Recommended",
+  "book_how": "Buy online before you go in summer. The ticket includes the boat from Skradin to Skradinski Buk, which runs from about April to October; boats to Visovac and Roški Slap cost extra. If you are late, entry after 15:00 is cheaper.",
+  "url": "https://npkrka.hr/en_us/homepage/",
+  "source": "https://www.npkrka.hr/wp-content/uploads/CJENIK-2026-ENG.pdf ; https://npkrka.hr/en_us/posjeti/radno-vrijeme/ ; https://npkrka.hr/en_us/posjeti/sadrzaji/skradinski-buk/ ; https://npkrka.hr/wp-content/uploads/cjenik-2027-eng.pdf",
+  "confidence": "high"
+ },
+ {
+  "n": 12,
+  "name": "Zlatni Rat Beach",
+  "address": "Zlatni Rat, Bol, island of Brač",
+  "hours": "Always open. The Split-Supetar ferry runs to the same timetable all year; fast boats to Bol are seasonal",
+  "price": "Beach free. Split-Supetar ferry about €6.50 one way (2026, check the site)",
+  "booking": "Not needed",
+  "url": "https://www.jadrolinija.hr/en/travel/split_-_supetar_brac",
+  "source": "https://en.wikipedia.org/wiki/Zlatni_Rat ; https://www.visit-croatia.co.uk/travelling-around-croatia/ferries-croatia/ferry-and-catamaran-prices-in-croatia/ ; https://www.croatiaweek.com/new-jadrolinija-2026-ferry-timetables-reflect-rising-island-life-and-travel-demand/",
+  "confidence": "medium"
+ },
+ {
+  "n": 13,
+  "name": "Meštrović Gallery",
+  "address": "Šetalište Ivana Meštrovića 46, 21000 Split",
+  "hours": "Tue-Sun 9:00-17:00, last entry 16:30; closed Mondays and public holidays",
+  "price": "€12 adult, with the Kaštelet chapel included",
+  "booking": "Not needed",
+  "url": "https://mestrovic.hr/en/home-en/",
+  "source": "https://mestrovic.hr/en/home-en/ ; https://mestrovic.hr/en/price-list/",
+  "confidence": "high"
+ },
+ {
+  "n": 14,
+  "name": "Temple of Jupiter",
+  "address": "Next to the Peristyle, Diocletian's Palace, Split",
+  "hours": "Open to visitors daily in season; winter hours unconfirmed (check at the cathedral ticket office)",
+  "price": "About €4 alone, or part of the combined cathedral ticket (check at the ticket office)",
+  "booking": "Not needed",
+  "url": "https://visitsplit.com/en/526/temple-of-jupiter",
+  "source": "https://visitsplit.com/en/526/temple-of-jupiter ; https://bookiscout.com/hr/guides/split-prices",
+  "confidence": "low"
+ },
+ {
+  "n": 15,
+  "name": "Bačvice Beach and Picigin",
+  "address": "Bačvice Beach, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Picigin",
+  "confidence": "medium"
+ },
+ {
+  "n": 16,
+  "name": "Blue Cave, Biševo",
+  "address": "Modra špilja, island of Biševo, near Komiža",
+  "hours": "About early April to early November, only when the sea is calm (check the site)",
+  "price": "€24 adult in high season, €18 the rest of the season, for the cave and its small boat (2025 price list). The trip to Biševo is extra",
+  "booking": "Recommended",
+  "book_how": "Most people come on a boat tour from Komiža, Hvar or Split; ask if the cave ticket is included. On Biševo everyone changes to the cave's own small boats, even with a private boat.",
+  "url": "https://www.tz-komiza.hr/what-to-do/blue-cave-island-bisevo",
+  "source": "http://www.komiza.hr/wp-content/uploads/2025/04/Cjenik-usluga-Modra-%C5%A1pilja-2025.pdf ; https://www.checkyeti.com/en/d/4116/29563 ; https://loudavymkrokem.cz/en/vis-island-croatia/ ; https://www.tz-komiza.hr/what-to-do/blue-cave-island-bisevo",
+  "confidence": "medium"
+ },
+ {
+  "n": 17,
+  "name": "Vis Island",
+  "address": "Vis Town harbor, island of Vis",
+  "hours": "Always open. At least 1 car ferry a day from Split all year, up to 3 from mid-June to mid-September",
+  "price": "Island free; ferry fare unconfirmed, check the Jadrolinija site",
+  "booking": "Not needed",
+  "url": "https://www.jadrolinija.hr/en/travel/split_%25E2%2580%2593_vis",
+  "source": "https://www.ferryhopper.com/en/ferry-routes/direct/vis-split ; https://en.wikipedia.org/wiki/Vis_(island)",
+  "confidence": "medium"
+ },
+ {
+  "n": 18,
+  "name": "Golden Gate and St Martin's Church",
+  "address": "Golden Gate, Diocletian's Palace, Split",
+  "hours": "Gate always open; the church is open to visitors, hours unconfirmed",
+  "price": "Gate free; any fee for the church is unconfirmed",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Golden_Gate_(Diocletian's_Palace)",
+  "confidence": "medium"
+ },
+ {
+  "n": 19,
+  "name": "Gregory of Nin Statue",
+  "address": "Outside the Golden Gate, Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Gregory_of_Nin",
+  "confidence": "medium"
+ },
+ {
+  "n": 20,
+  "name": "Archaeological Museum",
+  "address": "Zrinsko-Frankopanska 25, Split",
+  "hours": "1 Oct-31 May: Mon-Fri 9:00-14:00 and 15:00-20:00, Sat 9:00-14:00. 1 Jun-30 Sep: Mon-Sat 9:00-14:00 and 15:00-20:00. Closed Sundays and public holidays",
+  "price": "€8 adult, €4 reduced; €10 combined with Salona, valid 7 days",
+  "booking": "Not needed",
+  "url": "https://www.armus.hr/en/visit-museum",
+  "source": "https://www.armus.hr/en/museum/museum-history/visit-us ; https://www.armus.hr/en/museum/visit/working-hours-and-contact ; https://www.armus.hr/en/museum/visit/price-list",
+  "confidence": "high"
+ },
+ {
+  "n": 21,
+  "name": "Iron Gate and People's Square",
+  "address": "Narodni trg (Pjaca), Split",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Iron_Gate_(Diocletian's_Palace) ; https://en.wikipedia.org/wiki/Split,_Croatia",
+  "confidence": "medium"
+ },
+ {
+  "n": 22,
+  "name": "Šibenik Cathedral",
+  "address": "Cathedral of St James, Šibenik",
+  "hours": "Daily, about 9:00-17:00 in winter and later in summer; not during Mass (check the site)",
+  "price": "About €2-5 with the Civitas Sacra center in a 2025 listing; other guides say €8-10 (check the site)",
+  "booking": "Not needed",
+  "source": "https://www.inyourpocket.com/72344v ; https://tourismattractions.net/croatia/šibenik-attractions-opening-times",
+  "confidence": "low"
+ },
+ {
+  "n": 23,
+  "name": "Silver Gate and Green Market",
+  "address": "Beside the Silver Gate, east side of Diocletian's Palace, Split",
+  "hours": "Gate always open; market mornings, about 6:30-14:00",
+  "price": "Free to look around",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Silver_Gate_(Diocletian's_Palace) ; https://viatravelers.com/budget/split.md",
+  "confidence": "medium"
+ },
+ {
+  "n": 24,
+  "name": "Split City Museum",
+  "address": "Papalićeva 1, Split",
+  "hours": "Tue-Sun 10:00-18:00 from 1 Nov 2026 to 28 Mar 2027, last entry 17:30; longer in summer. Closed Mondays and public holidays",
+  "price": "€10 adult, €8 students and pensioners, €18 family (winter 2026/27 price)",
+  "booking": "Not needed",
+  "url": "https://mgs.hr/en/visit-us/museum-locations/museum-of-the-city-of-split/",
+  "source": "https://mgs.hr/en/visit-us/price-lists-and-working-hours/",
+  "confidence": "high"
+ },
+ {
+  "n": 25,
+  "name": "Trogir Cathedral",
+  "address": "Cathedral of St Lawrence, Trogir",
+  "hours": "Weekdays 8:00-15:00 in the March 2025 timetable, longer in summer; Sunday hours unconfirmed (check the site)",
+  "price": "€6 adult; bell tower €5, baptistery €2 (2025 price)",
+  "booking": "Not needed",
+  "url": "https://www.visittrogir.hr/en/tourist/blogs/st-lawrence-cathedral-throughout-history",
+  "source": "https://api.visittrogir.hr/wp-content/uploads/2025/03/katedrala-eng-10.3.2025.pdf",
+  "confidence": "medium"
+ }
+]

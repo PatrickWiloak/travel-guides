@@ -16,7 +16,7 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [x] ✅ 2026-12-10 LICENSE: all rights reserved for text, data and code (Pat); photos keep their own licenses
 - [x] 2026-12-26 Florence, Paris and London Top 50, each with itinerary and book-ahead pages; same pages for Rome. Facts from official pages via search summaries, not page reads
 - [x] 2026-12-26 Barcelona, Lisbon, New York, Tokyo
-- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 32 finished and 97 written. A guide with `"draft": true` still needs its photos. Order of work:
+- [ ] **Goal: 100 destinations** 50 checked places each: on 2026-12-27, 32 finished and all 100 written. A guide with `"draft": true` still needs its photos. Order of work:
   - Dubai: written, kept a draft: the US rates the UAE "Reconsider travel" (29 Aug 2026). Patrick decides when to publish.
   - 1: Prague, Budapest, Istanbul, Copenhagen, Bangkok, Singapore, Sydney, Toronto, Mexico City, Dubai
   - 2: Milan, Naples, Porto, Brussels, Stockholm, Krakow, Las Vegas, Seattle, Miami, Seoul
@@ -91,3 +91,5 @@ Every row with `"confidence": "low"` in `research/<slug>/` belongs on this list 
 - [ ] Honolulu: Missouri price, Pali Lookout parking, Kaena Point access. Auckland: Waiheke fare (inferred) and Tiritiri fares and sailing days, Fish Market, Depot, Stardome, Galbraith's prices
 - [ ] Queenstown: gondola-only fare, 2027 ski dates, Routeburn and Kepler hut fees, Milford Sound access charge. Quebec City: MNBAQ, funicular, Ursulines and Aquarium prices (official pages disagree), Observatoire hours, Wendake and Relais des Pins prices
 - [ ] Riga: St. Peter's tower price, War Museum reopening (January 2027), Central Market halls, restaurant prices
+- [ ] Split: cathedral ticket prices, 2027 Krka prices and Biokovo season, 11 low rows. Ljubljana: Plecnik House price, National Museum Mondays, 2027 Open Kitchen dates, Vintgar reopening
+- [ ] Valletta: Gozo ferry fare and Comino charge from January 2027, Carnival and Notte Bianca dates, Multisite Pass price, hours of 6, 14, 21, 33, 48

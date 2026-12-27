@@ -1,0 +1,273 @@
+[
+ {
+  "n": 26,
+  "name": "Soča Valley and Kobarid",
+  "address": "Kobarid Museum, Kobarid",
+  "hours": "Museum daily: 10:00-17:00 Jan-Mar and Oct-Dec, 9:00-18:00 Apr-Jun and Sep, 9:00-19:00 Jul-Aug; valley always open",
+  "price": "Valley free; museum about €8 adult (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.kobariski-muzej.si/en/news/autumn-in-the-kobarid-museum-2026100121263938325/",
+  "source": "https://www.kobariski-muzej.si/en/news/autumn-in-the-kobarid-museum-2026100121263938325/ ; https://www.soca-valley.com/en/attractions/first-world-war/kobarid-museum/ ; https://en.wikipedia.org/wiki/Kobarid",
+  "confidence": "medium"
+ },
+ {
+  "n": 27,
+  "name": "Štruklji at Moji Štruklji Slovenije",
+  "address": "Adamič-Lundrovo nabrežje 1, Ljubljana (Plečnik's market arcade)",
+  "hours": "Daily; about Mon-Sat 7:30-20:00, shorter on Sun; sources differ, check before you go",
+  "price": "About €4 per piece (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.visitljubljana.com/en/poi/moji-struklji-slovenije/",
+  "source": "https://www.visitljubljana.com/en/poi/moji-struklji-slovenije/ ; https://www.inyourpocket.com/slovenia/ljubljana/venues/moji-struklji ; https://spinach.guide/venues/moji-struklji-slovenije-115582/ ; https://happycow.net/reviews/moji-struklji-ljubljana-206702?page=2",
+  "confidence": "low"
+ },
+ {
+  "n": 28,
+  "name": "National Museum of Slovenia",
+  "address": "Muzejska ulica 1, Ljubljana",
+  "hours": "Daily 10:00-18:00, Thu until 20:00; closed 1 Jan, 1 May, 1 Nov and 25 Dec; confirm Mondays on the site",
+  "price": "€8 adult, €10 with the Metelkova branch; free on the first Sunday of the month (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.nms.si/en/plan-your-visit",
+  "source": "https://www.nms.si/en/plan-your-visit/admission ; https://www.nms.si/si/nacrtujte-obisk/delovni-cas ; https://www.visitljubljana.com/en/poi/national-museum-of-slovenia ; https://www.visitljubljana.com/en/poi/national-museum-of-slovenia-metelkova-ulica-street",
+  "confidence": "medium"
+ },
+ {
+  "n": 29,
+  "name": "Cobblers' Bridge",
+  "address": "Cobblers' Bridge (Čevljarski most), Ljubljana",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Cobblers'_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 30,
+  "name": "Velika Planina",
+  "address": "Velika Planina cable car, Kamniška Bistrica",
+  "hours": "Cable car daily from 8:00, last ride 16:00-18:00 by day in early Oct 2026; shut for maintenance 15 Oct to 15 Nov in 2026; check the timetable",
+  "price": "Cable car €26 regular adult fare (2026 price); winter offers from €15",
+  "booking": "Not needed",
+  "url": "https://www.velikaplanina.si/en/news/",
+  "source": "https://www.velikaplanina.si/en/2026/09/30/timetable-from-1-october-to-14-october/ ; https://www.velikaplanina.si/2026/01/20/zima-po-tvoje-brez-smuci-a-z-razgledi-nihalka-na-veliko-planino-ze-od-1000-e/ ; https://www.velikaplanina.si/en/2026/01/08/winter-your-way-no-skis-just-views-cable-car-to-velika-planina-from-only-e10/ ; https://en.wikipedia.org/wiki/Velika_Planina",
+  "confidence": "medium"
+ },
+ {
+  "n": 31,
+  "name": "Kranjska Klobasa at Klobasarna",
+  "address": "Ciril-Metodov trg 15, 1000 Ljubljana",
+  "hours": "Mon-Sat 10:00-23:00, Sun 10:00-15:00; other listings show earlier closing",
+  "price": "About €7 (check the site)",
+  "booking": "Not needed",
+  "url": "https://www.visitljubljana.com/en/poi/klobasarna",
+  "source": "https://www.visitljubljana.com/en/poi/klobasarna ; https://www.enprimeurclub.com/restaurants/klobasarna-ljubljana-restaurant ; https://joinpearl.co/restaurants/ljubljana/klobasarna",
+  "confidence": "low"
+ },
+ {
+  "n": 32,
+  "name": "Butchers' Bridge",
+  "address": "Between the Central Market and Petkovšek Embankment, Ljubljana",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Butchers'_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 33,
+  "name": "Trnovo Bridge and Krakovo",
+  "address": "Trnovo Bridge, in front of Trnovo Church, Ljubljana",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Trnovo_Bridge",
+  "confidence": "medium"
+ },
+ {
+  "n": 34,
+  "name": "Moderna galerija",
+  "address": "Cankarjeva ulica 15, Ljubljana",
+  "hours": "Tue-Sun 10:00-18:00, Thu until 20:00 in Jul and Aug, last entry 30 minutes before closing; closed Mondays, 1 Jan, 1 May, 1 Nov and 25 Dec",
+  "price": "€7 adult, €10.50 with the Metelkova branch; free on the first Sunday of the month (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.mg-lj.si/en/visit/778/info_mg/",
+  "source": "https://www.mg-lj.si/en/visit/778/info_mg/ ; https://www.visitljubljana.com/en/poi/museum-of-modern-art",
+  "confidence": "high"
+ },
+ {
+  "n": 35,
+  "name": "Škofja Loka",
+  "address": "Town Square, Škofja Loka",
+  "hours": "Town always open; Loka Museum Tue-Sun 10:00-18:00 May-Oct (also Mondays Jun-Sep), Tue-Sun 10:00-17:00 Nov-Apr",
+  "price": "Town free; Loka Museum €9 adult (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.loski-muzej.si/en/",
+  "source": "https://www.loski-muzej.si/en/opening-hours_2_1/ ; https://www.loski-muzej.si/en/entrance-fee_2/ ; https://en.wikipedia.org/wiki/Škofja_Loka",
+  "confidence": "high"
+ },
+ {
+  "n": 36,
+  "name": "Slovene Ethnographic Museum",
+  "address": "Metelkova ulica, Ljubljana, beside the Metelkova complex",
+  "hours": "Tue-Sun 10:00-18:00, Thu until 20:00; closed Mondays and some holidays",
+  "price": "€8 adult, €16 family; free on the first Sunday of the month (price since July 2024)",
+  "booking": "Not needed",
+  "url": "https://www.etno-muzej.si/en/info",
+  "source": "https://www.etno-muzej.si/en/info ; https://www.etno-muzej.si/",
+  "confidence": "high"
+ },
+ {
+  "n": 37,
+  "name": "Cukrarna",
+  "address": "Poljanski nasip 40, Ljubljana",
+  "hours": "Tue-Sun 10:00-19:00; closed Mondays, 1 Jan, 1 Nov and 25 Dec; 24 and 31 Dec 10:00-14:00",
+  "price": "€10 adult, €22 family (2026 price)",
+  "booking": "Not needed",
+  "url": "https://cukrarna.art/en/visit-us/",
+  "source": "https://cukrarna.art/en/visit-us/ ; https://cukrarna.art/en/about-us/ ; https://www.visitljubljana.com/en/meetings/why-ljubljana/almost-forgotten/cukrarna-from-an-industrial-facility-to-a-gallery-and-a-special-venue",
+  "confidence": "high"
+ },
+ {
+  "n": 38,
+  "name": "Vršič Pass",
+  "address": "Vršič Pass, between Kranjska Gora and the Trenta Valley",
+  "hours": "Open when free of snow; closed for part of the winter, check road conditions",
+  "price": "Road free; parking at the top free to the end of 2026, a charge is planned (check the site)",
+  "booking": "Not needed",
+  "url": "https://kranjska-gora.si/en/attractions/vrsic-pass-and-the-russian-road",
+  "source": "https://kranjska-gora.si/en/attractions/vrsic-pass-and-the-russian-road ; https://www.soca-valley.com/en/soca-valley/news/2026080708120288/parking-at-the-top-of-the-vrsic-pass-will-be-available-from-1-september-2026/ ; https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/37849-julian-alps-introduce-new-tourism-measures-paid-access-at-vrsic-free-savica-waterfall-and-stricter-camping-rules ; https://en.wikipedia.org/wiki/Vršič_Pass",
+  "confidence": "medium"
+ },
+ {
+  "n": 39,
+  "name": "Bled Castle",
+  "address": "Bled Castle, Bled",
+  "hours": "Daily 8:00-20:00 Apr-Oct, 8:00-18:00 Nov-Mar, last entry 30 minutes before closing",
+  "price": "€19 adult, €11.50 student, €7 child (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.blejski-grad.si/en/plan-your-visit/price-list/",
+  "source": "https://www.blejski-grad.si/en/plan-your-visit/price-list/ ; https://www.blejski-grad.si/media/bimdmsbe/1pricelist-castle-2026-en_noparking.pdf ; https://www.bled.si/en/what-to-see-do/attractions/15/1/",
+  "confidence": "high"
+ },
+ {
+  "n": 40,
+  "name": "Ljubljana Botanical Garden",
+  "address": "Ižanska cesta 15, Ljubljana",
+  "hours": "Daily 7:30-19:00 Apr-Oct (until 20:00 Jul and Aug), 7:30-17:00 Nov-Mar; the tropical greenhouse opens later",
+  "price": "Free; the greenhouse may charge a small fee",
+  "booking": "Not needed",
+  "url": "http://www.botanicni-vrt.si/en/info/working-time-entrance-fee",
+  "source": "http://www.botanicni-vrt.si/en/info/working-time-entrance-fee ; http://www.botanicni-vrt.si/en/info",
+  "confidence": "high"
+ },
+ {
+  "n": 41,
+  "name": "Žale Cemetery",
+  "address": "Žale Cemetery, Bežigrad, Ljubljana",
+  "hours": "Daily 7:00-21:00 Apr-Sep, 7:00-19:00 Oct-Mar",
+  "price": "Free",
+  "booking": "Not needed",
+  "url": "https://www.zale.si/en/visitors/",
+  "source": "https://www.zale.si/en/zale-company/contact-details-and-working-hours/ ; https://www.zale.si/en/visitors/ ; https://www.visitljubljana.com/en/visitors/sights-and-activities/tours-and-trips/zale-cemetery-tour/ ; https://en.wikipedia.org/wiki/Žale",
+  "confidence": "high"
+ },
+ {
+  "n": 42,
+  "name": "Tivoli Castle and the MGLC",
+  "address": "Tivoli Castle, Tivoli Park, Ljubljana",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays, public holidays, 25 and 31 Dec; 24 Dec 10:00-14:00",
+  "price": "€6 adult, €12 family (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.visitljubljana.com/en/poi/tivoli-mansion-international-centre-of-graphic-arts",
+  "source": "https://www.visitljubljana.com/sl/poi/mednarodni-graficni-likovni-center ; https://www.visitljubljana.com/en/poi/tivoli-mansion-international-centre-of-graphic-arts",
+  "confidence": "medium"
+ },
+ {
+  "n": 43,
+  "name": "National Museum of Contemporary History",
+  "address": "Celovška cesta 23, Ljubljana",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays, 1 Jan, 1 and 2 May, 1 Nov and 25 Dec; until 15:00 on 24 and 31 Dec",
+  "price": "€6 adult, €12 family; free on the first Sunday of the month (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.muzej-nz.si/en/visit/",
+  "source": "https://www.muzej-nz.si/en/visit/ ; https://www.visitljubljana.com/en/poi/cekin-mansion-national-museum-of-contemporary-history",
+  "confidence": "high"
+ },
+ {
+  "n": 44,
+  "name": "Lipica Stud Farm",
+  "address": "Lipica Stud Farm, Lipica, near Sežana",
+  "hours": "Daily, opening hours by season; guided tours four times a day Apr-Oct, weekends only Nov-Mar; riders train at 11:00 on set weekdays",
+  "price": "€16 adult in winter, to 25 Mar 2027; €20-23 in summer (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.lipica.org/en/products/visit-to-the-lipica-stud-farm/",
+  "source": "https://www.lipica.org/en/products/visit-to-the-lipica-stud-farm/ ; https://www.lipica.org/en/timetables/guided-tour/ ; https://www.lipica.org/en/products/a-show-by-the-lipica-riding-school/",
+  "confidence": "medium"
+ },
+ {
+  "n": 45,
+  "name": "Kamnik",
+  "address": "Main Square, Kamnik",
+  "hours": "Town always open; Kamnik museum Tue-Sat 10:00-18:00; Little Castle chapel hours unconfirmed",
+  "price": "Free to walk around",
+  "booking": "Not needed",
+  "url": "https://www.muzej-kamnik-on.net/en/info-mmk/opening-hours-for-visitors/",
+  "source": "https://www.muzej-kamnik-on.net/en/info-mmk/opening-hours-for-visitors/ ; https://en.wikipedia.org/wiki/Kamnik",
+  "confidence": "medium"
+ },
+ {
+  "n": 46,
+  "name": "Šmarna Gora",
+  "address": "Šmarna Gora, Ljubljana",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Mount_Saint_Mary",
+  "confidence": "medium"
+ },
+ {
+  "n": 47,
+  "name": "St. Michael's Church on the Marsh",
+  "address": "Črna Vas, Ljubljana",
+  "hours": "Sat-Sun 8:00-12:00 by arrangement, not during Mass; outside always visible",
+  "price": "Free to see from outside; any charge for a visit inside is unconfirmed, check the site",
+  "booking": "Required",
+  "book_how": "Weekend morning visits must be arranged with the parish first. Any other time has to be requested at least twenty days ahead. If you can't get a visit, the church is still worth seeing from outside.",
+  "url": "http://zupnijabarje.si/uradne-ure.html",
+  "source": "http://zupnijabarje.si/uradne-ure.html ; https://www.visitljubljana.com/en/poi/church-of-st-michael",
+  "confidence": "low"
+ },
+ {
+  "n": 48,
+  "name": "Republic Square",
+  "address": "Republic Square (Trg republike), Ljubljana",
+  "hours": "Always open",
+  "price": "Free",
+  "booking": "Not needed",
+  "source": "https://en.wikipedia.org/wiki/Republic_Square_(Ljubljana)",
+  "confidence": "medium"
+ },
+ {
+  "n": 49,
+  "name": "Ljubljana Zoo",
+  "address": "Večna pot 70, 1000 Ljubljana",
+  "hours": "Daily 9:00-19:00 Apr-Sep; until about 16:00-18:00 the rest of the year, check the site",
+  "price": "€11.50 adult, €7.50 child under 15, free under 2 (2026 price)",
+  "booking": "Not needed",
+  "url": "https://www.zoo.si/odpiralni-cas",
+  "source": "https://cms.zoo.si/assets/dokumenti/zoo-ljubljana-cenik.pdf ; https://www.zoo.si/odpiralni-cas ; https://trgovina.zoo.si/artikel/dnevna-vstopnica/",
+  "confidence": "medium"
+ },
+ {
+  "n": 50,
+  "name": "Slovenian Railway Museum",
+  "address": "Parmova ulica 35, 1000 Ljubljana",
+  "hours": "Tue-Sun 10:00-18:00; closed Mondays; 24 and 31 Dec 10:00-14:00",
+  "price": "€8 adult, €4 reduced, €20 family (2026 price)",
+  "booking": "Not needed",
+  "url": "https://zelezniskimuzej.si/english/homepage/",
+  "source": "https://zelezniskimuzej.si/english/homepage/ ; https://www.visitljubljana.com/sl/poi/zelezniski-muzej-slovenskih-zeleznic",
+  "confidence": "high"
+ }
+]
