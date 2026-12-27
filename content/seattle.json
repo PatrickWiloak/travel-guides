@@ -700,7 +700,8 @@
    "hours": "Wed-Sun 10:00-17:00; closed Mondays and Tuesdays, Thanksgiving, 25 Dec and 1 Jan. Summer hours can be longer",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.nps.gov/klse/"
+   "url": "https://www.nps.gov/klse/",
+   "image": "File:December 2022 - Seattle 36.jpg"
   },
   {
    "name": "Center for Wooden Boats",
@@ -944,6 +945,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

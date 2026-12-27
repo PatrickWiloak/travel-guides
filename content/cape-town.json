@@ -126,7 +126,8 @@
    "hours": "Streets always open; museum Mon-Sat 9:00-17:00, closed Sundays",
    "price": "Free to walk; museum ZAR 100 adult from abroad (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.iziko.org.za/museums/bo-kaap-museum/"
+   "url": "https://www.iziko.org.za/museums/bo-kaap-museum/",
+   "image": "File:15-37 Pentz Street, Bo-Kaap (01).jpg"
   },
   {
    "name": "Chapman's Peak Drive",
@@ -191,7 +192,8 @@
    "price": "ZAR 65 self-guided, ZAR 80 guided",
    "booking": "Required",
    "book_how": "The museum says bookings are essential and sells tickets through Quicket. Guided tours start at 9:30, 10:30, 11:30 and 13:30.",
-   "url": "https://www.districtsix.co.za/museum-information/"
+   "url": "https://www.districtsix.co.za/museum-information/",
+   "image": "File:District Six Museum looking east jeh.jpg"
   },
   {
    "name": "Franschhoek Wine Tram",
@@ -208,7 +210,8 @@
    "price": "ZAR 370 adult, ZAR 90 ages 3-17; tastings extra (2026 price)",
    "booking": "Recommended",
    "book_how": "The operator advises booking online ahead, especially in busy periods. Departure times differ by line, and tours start from either the Franschhoek or the Groot Drakenstein terminal.",
-   "url": "https://winetram.co.za/hop-on-hop-off/"
+   "url": "https://winetram.co.za/hop-on-hop-off/",
+   "image": "File:Franschhoek Wine Tram, Western Cape, South Africa (19883490344).jpg"
   },
   {
    "name": "Zeitz MOCAA",
@@ -256,7 +259,8 @@
    "hours": "Streets always open; Village Museum Mon-Sat 9:00-17:00, shorter hours on Sundays",
    "price": "Free to walk; museum about ZAR 40 to 50 (check the site)",
    "booking": "Not needed",
-   "url": "https://stelmus.co.za/"
+   "url": "https://stelmus.co.za/",
+   "image": "File:Bletterman House (corner view).JPG"
   },
   {
    "name": "Camps Bay",
@@ -271,7 +275,8 @@
    "address": "Victoria Road, Camps Bay, Cape Town",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Cape Town coastal suburbs - CapeTowncoastal4192.jpg"
   },
   {
    "name": "Hike Platteklip Gorge",
@@ -287,7 +292,8 @@
    "hours": "Always open; walk in daylight only",
    "price": "Free to hike; one-way cable car down ZAR 300 online",
    "booking": "Not needed",
-   "url": "https://www.sanparks.org/news/sanparks-urges-hikers-on-table-mountain-national-park-to-follow-safety-tips"
+   "url": "https://www.sanparks.org/news/sanparks-urges-hikers-on-table-mountain-national-park-to-follow-safety-tips",
+   "image": "File:Wikimania by Rehman - 2018-07-23 - G002 - Table Mountain Tour.jpg"
   },
   {
    "name": "Signal Hill and the Noon Gun",
@@ -318,7 +324,8 @@
    "address": "Kalk Bay Harbour, Main Road, Kalk Bay, Cape Town",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Kalk Bay.jpg"
   },
   {
    "name": "Company's Garden",
@@ -380,7 +387,8 @@
    "address": "Surfer's Corner, Muizenberg, Cape Town",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Beach Huts at Muizenberg Beach (2).jpg"
   },
   {
    "name": "Clifton Beaches",
@@ -490,7 +498,8 @@
    "hours": "Wed-Sat 10:00-17:00, Sun and public holidays 10:00-16:00, last entry 30 min before closing; closed Mondays and Tuesdays outside the summer holidays",
    "price": "ZAR 330 adult from abroad (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.norvalfoundation.org/visitors-information/"
+   "url": "https://www.norvalfoundation.org/visitors-information/",
+   "image": "File:View of Norval Foundation from the Sculpture Garden.jpg"
   },
   {
    "name": "Iziko South African National Gallery",
@@ -538,7 +547,8 @@
    "hours": "Daily departures 9:00, 9:45, 10:30 and 15:00, more at weekends; weather dependent",
    "price": "ZAR 145 adult, ZAR 75 child with Circe Launches (2026 price)",
    "booking": "Not needed",
-   "url": "https://circelaunches.co.za/"
+   "url": "https://circelaunches.co.za/",
+   "image": "File:Duiker Island - DuikerIsland4335.jpg"
   },
   {
    "name": "Babylonstoren",
@@ -600,7 +610,8 @@
    "address": "Long Street, Cape Town",
    "hours": "Always open; shops and bars keep their own hours",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Long Street (Cape Town).jpg"
   },
   {
    "name": "Greenmarket Square",
@@ -661,7 +672,8 @@
    "hours": "Market Sat 9:00-18:00 (15:00 on some listings), Sun 10:00-16:00; closed Mondays to Fridays",
    "price": "Free entry",
    "booking": "Not needed",
-   "url": "https://www.neighbourgoodsmarket.co.za/visitor-info"
+   "url": "https://www.neighbourgoodsmarket.co.za/visitor-info",
+   "image": "File:The Neighbourgoods Market - beer & sandwick.jpg"
   },
   {
    "name": "Afternoon Tea at the Mount Nelson",
@@ -694,7 +706,8 @@
    "hours": "Sun-Thu 10:00-17:00, Fri 10:00-14:00; closed Saturdays and Jewish holidays",
    "price": "ZAR 300 adult, students ZAR 50",
    "booking": "Not needed",
-   "url": "https://www.sajewishmuseum.co.za/"
+   "url": "https://www.sajewishmuseum.co.za/",
+   "image": "File:Reconstruction of a shtetl in the South African Jewish Museum, Cape Town.jpg"
   },
   {
    "name": "West Coast National Park",
@@ -742,7 +755,8 @@
    "hours": "Daily 8:00-16:30, last permits 15:45",
    "price": "ZAR 45 adult, ZAR 30 child",
    "booking": "Not needed",
-   "url": "https://www.capenature.co.za/reserves/stony-point-nature-reserve"
+   "url": "https://www.capenature.co.za/reserves/stony-point-nature-reserve",
+   "image": "File:Stony Point Penguin Colony - panoramio (3).jpg"
   },
   {
    "name": "Gatsby at Super Fisheries",
@@ -821,7 +835,8 @@
    "hours": "2 January each year; start time announced shortly before",
    "price": "Free along the street; the later stadium contests sell tickets",
    "booking": "Not needed",
-   "url": "https://riotimesonline.com/cape-town-minstrel-carnival-tweede-nuwe-jaar-2027"
+   "url": "https://riotimesonline.com/cape-town-minstrel-carnival-tweede-nuwe-jaar-2027",
+   "image": "File:Kaapse Klopse marching through Cape Town (2017).jpg"
   }
  ],
  "plans": [
@@ -913,6 +928,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

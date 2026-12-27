@@ -1,0 +1,352 @@
+{
+ "Notre-Dame Basilica": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_22-24_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Old Montreal": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Place_Jacques-Cartier_131.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeangagnon"
+ },
+ "Mount Royal": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chalet_du_Mont-Royal_@_Mount_Royal_@_Ville-Marie_@_Montreal_(30414889885).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Guilhem Vellut from Paris, France"
+ },
+ "Jean-Talon Market": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean_Talon_-_petite_Italie_-_Montreal_-_Quebec_-_panoramio_(2).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "figa"
+ },
+ "Montreal Botanical Garden": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Botanical_Gardens_H.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "GarrettRock (talk) (Uploads)"
+ },
+ "Pointe-à-Callière": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pointe-a-Calliere_02.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jeangagnon"
+ },
+ "Montreal Museum of Fine Arts": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_main_entrance,_Montreal.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Schwartz's Deli": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schwartz_smoked_meat_montreal.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "chensiyuan"
+ },
+ "St-Viateur Bagel": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St-Viateur_Bagel,_Mount_Royal_Avenue,_Oct_31_2022.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "D. Benjamin Miller"
+ },
+ "Saint Joseph's Oratory": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Oratoire_Saint-Joseph_du_Mont-Royal_-_Montreal.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Paolo Costa Baldi"
+ },
+ "Plateau Mont-Royal": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:StLouissquarehomes.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Alexcaban at en.wikipedia"
+ },
+ "Old Port": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_Old_port.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Krestavilis at English Wikipedia"
+ },
+ "Montreal Biodome": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_Biodome_-_Gulf_of_St._Lawrence_-_above_shot.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wackistan"
+ },
+ "Mile End": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eglise_St_Michael.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Mourial"
+ },
+ "Montreal Biosphere": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Biosph%C3%A8re_Montr%C3%A9al.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Cédric Thévenet"
+ },
+ "Lachine Canal": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Biking_along_the_Lachine_Canal_(22919391075).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Larry from Charlottetown, PEI, Canada"
+ },
+ "Montreal International Jazz Festival": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack_de_Keyzer_au_Festival_de_Jazz_de_Montr%C3%A9al,_2024_03.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Pierre5018"
+ },
+ "Canadiens Game at the Bell Centre": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_du_Centre_Bell_Center_Inside.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Fleurdelisé"
+ },
+ "Saint-Laurent Boulevard": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal%27s_Boulevard_Saint-Laurent_at_sunset_on_summer_solstice_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CultureClub"
+ },
+ "Habitat 67": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dllu"
+ },
+ "Place d'Armes": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:J38002_ArtVille_20120407-134630_PlaceDArmes.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Emdx"
+ },
+ "Atwater Market": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AtwaterMarket.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Colin Rose from Montreal, Canada"
+ },
+ "Château Ramezay": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Ramezay_Museum_2026.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "McCord Stewart Museum": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Musee_McCord_02.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jeangagnon"
+ },
+ "Notre-Dame-de-Bon-Secours Chapel": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame-de-Bon-Secours_Chapel_in_Old_Montreal.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel Di Palma"
+ },
+ "La Banquise": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Banquise_Poutine.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Yuri Long from Arlington, VA, USA"
+ },
+ "Parc Jean-Drapeau": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ballon_solaire_-_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jeangagnon"
+ },
+ "Montreal Insectarium": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Insectarium_Montreal1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Creator: James David Rogers"
+ },
+ "Olympic Stadium": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stade_olympique_Montr%C3%A9al_2026.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Castor766"
+ },
+ "Quartier des Spectacles": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Place_des_Arts_08.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jeangagnon"
+ },
+ "Place Jacques-Cartier": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Place_Jacques-Cartier_162.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jeangagnon"
+ },
+ "Lachine Rapids by Jet Boat": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rapides_de_Lachine_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "TCY"
+ },
+ "Chinatown": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Chinatown_(South_Paifang)_2026.JPG",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "La Fontaine Park": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:EntranceParcLaFontaine.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dean Bere"
+ },
+ "Underground City": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_11_db.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Mary, Queen of the World Cathedral": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marie-Reine-du-Monde,_Montr%C3%A9al.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thomas Ledl"
+ },
+ "Redpath Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:DinosaurInRedpathMuseum_Montreal_March2003.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Captmondo"
+ },
+ "Crew Café in the Royal Bank Tower": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crew_Collective_%26_Cafe_in_Royal_Bank_Tower_2026.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Wilensky's Light Lunch": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wilensky.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Shawn in Montreal at English Wikipedia"
+ },
+ "Canadian Centre for Architecture": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canadian_Centre_for_Architecture_(aerial).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lëa-Kim Châteauneuf"
+ },
+ "Montreal Planetarium": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:PlanetariumRioTinto.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mtlfiredude"
+ },
+ "Bonsecours Market": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Bonsecours_in_Old_Montreal.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dpalma01"
+ },
+ "Montreal City Hall": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_City_Hall_2026.JPG",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Canmenwalker"
+ },
+ "Saint Patrick's Basilica": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilique_Saint-Patrick_Montreal_63.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jeangagnon"
+ },
+ "Maison Saint-Gabriel": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maison_Saint-Gabriel_02.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "abdallahh from Montréal, Canada"
+ },
+ "Old Quebec": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_tourisme_dans_le_vieux_Qu%C3%A9bec.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Xavier Fournier-Blais"
+ },
+ "Mont-Tremblant": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fall_Colors_of_Mont_Tremblant.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kuiyan Xu"
+ },
+ "Mount Royal Cemetery": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_Mont-Royal_-_Portail_d%27entr%C3%A9e_06.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Benoit Rochon"
+ },
+ "Exporail": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crm_trains1.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Fraccle"
+ },
+ "Gibeau Orange Julep": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gibeau_Orange_Julep01.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Khayman"
+ }
+}

@@ -45,7 +45,8 @@
    "price": "Adults CAD 16, age 65+ CAD 15, ages 6-16 CAD 10, plus tax. The AURA light show in the evening starts at CAD 37",
    "booking": "Recommended",
    "book_how": "Tickets for the day visit and for AURA are sold on the basilica's website. A combined ticket for both starts at CAD 43.50.",
-   "url": "https://www.basiliquenotredame.ca/en/hours-and-rates"
+   "url": "https://www.basiliquenotredame.ca/en/hours-and-rates",
+   "image": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 22-24 HDR.jpg"
   },
   {
    "name": "Old Montreal",
@@ -60,7 +61,8 @@
    "address": "Rue Saint-Paul and Place Jacques-Cartier, Old Montreal, Montreal",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Place Jacques-Cartier 131.jpg"
   },
   {
    "name": "Mount Royal",
@@ -76,7 +78,8 @@
    "hours": "Always open; check the hours of the chalet",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://montreal.ca/en/places/parc-du-mont-royal"
+   "url": "https://montreal.ca/en/places/parc-du-mont-royal",
+   "image": "File:Chalet du Mont-Royal @ Mount Royal @ Ville-Marie @ Montreal (30414889885).jpg"
   },
   {
    "name": "Jean-Talon Market",
@@ -92,7 +95,8 @@
    "hours": "Daily: Mon-Sat 8:00-18:00, Sun 8:00-17:00; the market also lists a 9:00 opening, so check",
    "price": "Free entry",
    "booking": "Not needed",
-   "url": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market"
+   "url": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+   "image": "File:Marché Jean Talon - petite Italie - Montreal - Quebec - panoramio (2).jpg"
   },
   {
    "name": "Montreal Botanical Garden",
@@ -156,7 +160,8 @@
    "hours": "Sun-Thu 10:00-23:00, Fri-Sat 10:00-24:00",
    "price": "Smoked meat CAD 17.25 on the deli's online menu, which may be out of date",
    "booking": "Not needed",
-   "url": "https://schwartzsdeli.com/pages/menu"
+   "url": "https://schwartzsdeli.com/pages/menu",
+   "image": "File:Schwartz smoked meat montreal.JPG"
   },
   {
    "name": "St-Viateur Bagel",
@@ -172,7 +177,8 @@
    "hours": "Daily 6:00-24:00 (unconfirmed; check before you go)",
    "price": "About CAD 1.25 to 1.40 per bagel in recent visitor reviews (check in the shop)",
    "booking": "Not needed",
-   "url": "https://stviateurbagel.com/pages/locations"
+   "url": "https://stviateurbagel.com/pages/locations",
+   "image": "File:St-Viateur Bagel, Mount Royal Avenue, Oct 31 2022.jpg"
   },
   {
    "name": "Saint Joseph's Oratory",
@@ -203,7 +209,8 @@
    "address": "Mont-Royal Avenue East, Montreal",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:StLouissquarehomes.jpg"
   },
   {
    "name": "Old Port",
@@ -234,7 +241,8 @@
    "hours": "Tue-Sun 9:00-17:00; normally closed Mondays, except some holiday weeks. Longer hours in the warm season; closed 24 and 25 December",
    "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://espacepourlavie.ca/en/biodome"
+   "url": "https://espacepourlavie.ca/en/biodome",
+   "image": "File:Montreal Biodome - Gulf of St. Lawrence - above shot.jpg"
   },
   {
    "name": "Mile End",
@@ -249,7 +257,8 @@
    "address": "Rue Saint-Viateur West, Montreal",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Eglise St Michael.JPG"
   },
   {
    "name": "Montreal Biosphere",
@@ -265,7 +274,8 @@
    "hours": "Tue-Sun 9:00-17:00; normally closed Mondays, except some holiday weeks. Longer hours in the warm season; closed 24 and 25 December",
    "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://espacepourlavie.ca/en/biosphere"
+   "url": "https://espacepourlavie.ca/en/biosphere",
+   "image": "File:Biosphère Montréal.jpg"
   },
   {
    "name": "Lachine Canal",
@@ -280,7 +290,8 @@
    "address": "Lachine Canal at Atwater Market, Montreal",
    "hours": "Path always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Biking along the Lachine Canal (22919391075).jpg"
   },
   {
    "name": "Montreal International Jazz Festival",
@@ -295,7 +306,8 @@
    "address": "Place des Festivals, Jeanne-Mance Street, Montreal",
    "hours": "25 June to 4 July 2027; outdoor shows from about noon to midnight",
    "price": "Outdoor concerts free; indoor concerts are ticketed",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Jack de Keyzer au Festival de Jazz de Montréal, 2024 03.jpg"
   },
   {
    "name": "Canadiens Game at the Bell Centre",
@@ -312,7 +324,8 @@
    "price": "Often CAD 100 to 300 a ticket, says Ticketmaster",
    "booking": "Required",
    "book_how": "Single-game tickets are sold on Ticketmaster, the team's official seller. On the 15th of each month new tickets come out for games in the following 45 days.",
-   "url": "https://www.nhl.com/canadiens/tickets/single-game-tickets"
+   "url": "https://www.nhl.com/canadiens/tickets/single-game-tickets",
+   "image": "File:Intérieur du Centre Bell Center Inside.JPG"
   },
   {
    "name": "Saint-Laurent Boulevard",
@@ -439,7 +452,8 @@
    "hours": "Daily, 24 hours",
    "price": "Classic poutine CAD 9.99 regular, CAD 17.25 large",
    "booking": "Not needed",
-   "url": "https://labanquise.com/en/poutine-menu.php"
+   "url": "https://labanquise.com/en/poutine-menu.php",
+   "image": "File:La Banquise Poutine.jpg"
   },
   {
    "name": "Parc Jean-Drapeau",
@@ -455,7 +469,8 @@
    "hours": "Daily from 6:00; Saint Helen's Island to 24:00, Notre Dame Island to 23:00",
    "price": "Free to walk around; the beach, La Ronde and events cost extra",
    "booking": "Not needed",
-   "url": "https://www.parcjeandrapeau.com/en/faq/"
+   "url": "https://www.parcjeandrapeau.com/en/faq/",
+   "image": "File:Ballon solaire - 01.jpg"
   },
   {
    "name": "Montreal Insectarium",
@@ -471,7 +486,8 @@
    "hours": "Tue-Sun 9:00-17:00; normally closed Mondays, except some holiday weeks. Longer hours in the warm season; closed 24 and 25 December",
    "price": "Adults CAD 25.50, age 65+ CAD 23, students CAD 19, ages 5-17 CAD 13.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://espacepourlavie.ca/en/insectarium"
+   "url": "https://espacepourlavie.ca/en/insectarium",
+   "image": "File:Insectarium Montreal1.jpg"
   },
   {
    "name": "Olympic Stadium",
@@ -502,7 +518,8 @@
    "address": "Place des Festivals, Jeanne-Mance Street, Montreal",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Place des Arts 08.JPG"
   },
   {
    "name": "Place Jacques-Cartier",
@@ -517,7 +534,8 @@
    "address": "Place Jacques-Cartier, Old Montreal, Montreal",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Place Jacques-Cartier 162.jpg"
   },
   {
    "name": "Lachine Rapids by Jet Boat",
@@ -612,7 +630,8 @@
    "hours": "Tue-Fri 9:00-16:30, Sat 10:00-16:00; closed Sundays and Mondays (to 24 June 2027). Closed for the holidays until 8 Jan 2027",
    "price": "Pay what you wish; CAD 12 suggested for adults, CAD 5 for children",
    "booking": "Not needed",
-   "url": "https://www.mcgill.ca/redpath/visit"
+   "url": "https://www.mcgill.ca/redpath/visit",
+   "image": "File:DinosaurInRedpathMuseum Montreal March2003.JPG"
   },
   {
    "name": "Crew Café in the Royal Bank Tower",
@@ -628,7 +647,8 @@
    "hours": "Daily; about 8:00-20:00 in a restaurant listing, unconfirmed, check the site",
    "price": "Hot drinks from about CAD 6 in visitor reviews (check the site)",
    "booking": "Not needed",
-   "url": "https://crewcollectivecafe.com/en/cafe/"
+   "url": "https://crewcollectivecafe.com/en/cafe/",
+   "image": "File:Crew Collective & Cafe in Royal Bank Tower 2026.jpg"
   },
   {
    "name": "Wilensky's Light Lunch",
@@ -914,6 +934,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

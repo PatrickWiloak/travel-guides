@@ -1,1 +1,352 @@
-{}
+{
+ "Pike Place Market": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Seattle.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel Schwen"
+ },
+ "Space Needle": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:*DSC_5592-Space_Needle-Kerry_Park_6-23-13.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Candace56"
+ },
+ "Chihuly Garden and Glass": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chihuly_Garden_and_Glass_2014_09.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jllm06"
+ },
+ "Bainbridge Island Ferry": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MV_Tacoma_at_Colman_Dock,_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SounderBruce"
+ },
+ "Waterfront Park and Overlook Walk": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:102_0716edited.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "X-Weinzar"
+ },
+ "Museum of Flight": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boeing_747,_Museum_of_Flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "HollywoodGuard"
+ },
+ "Museum of Pop Culture": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_EMPSFM.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "EMP|SFM"
+ },
+ "Mount Rainier National Park": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Samuel Kerr"
+ },
+ "Kerry Park": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kerry_Park_on_a_nice_evening,_2014-10-19.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Sage Ross"
+ },
+ "Pioneer Square": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pioneer_Square_from_Columbia_Center.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Toohool"
+ },
+ "Ballard Locks": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_Washington_ship_canal,_Hiram_M._Chittenden_Locks,_1995.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown Photographer / US Army Corps of Engineers"
+ },
+ "Bill Speidel's Underground Tour": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_Underground_-_Skylights_from_underneath_current_street_level.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mark Hursh"
+ },
+ "Seattle Art Museum": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SeattleArtMuseum07expand.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Minnaert"
+ },
+ "Olympic Sculpture Park": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympic_Sculpture_Park_from_Space_Needle_-_Seattle.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "M.O. Stevens"
+ },
+ "Seattle Central Library": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_Library_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ɱ"
+ },
+ "Discovery Park": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Point_Light,_May_2011.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Cody Logan"
+ },
+ "Seattle Aquarium": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dome_area_8843.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris Light"
+ },
+ "Gas Works Park": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gas_Works_Park.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Almdudler26"
+ },
+ "Museum of History & Industry": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MOHAI_Armory_building_at_Lake_Union_Park_west_side_high_quality.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dllu"
+ },
+ "Olympic National Park": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cedar_Creek_Abbey_Island_Ruby_Beach.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Adbar"
+ },
+ "Chinatown-International District": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_-_Chinatown_gate_04.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Snoqualmie Falls": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Snoqualmie_Falls,_Snoqualmie,_WA.jpeg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Meher Anand Kasam"
+ },
+ "T-Mobile Park": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SafecoFieldTop.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "MyName (Cacophony)"
+ },
+ "Pike Place Chowder": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle,_January_2024_-_131.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Another Believer"
+ },
+ "Capitol Hill": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Capitol_Hill_as_seen_from_9th_and_Pine_looking_east_towards_Bellevue,_WA.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dllu"
+ },
+ "Wing Luke Museum": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wing_Luke_Museum_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Fremont Troll": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Troll_Ave_Fremont_Seattle_USA.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "GeoTrinity"
+ },
+ "Burke Museum": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Burke_Museum_of_Natural_History_and_Culture_in_Seattle,_Washington.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Richard N Horne"
+ },
+ "Suzzallo Library and the UW Campus": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Suzzallo_Library_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ɱ"
+ },
+ "Dick's Drive-In": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_in_October_2022_-_183.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Another Believer"
+ },
+ "Seattle Center Monorail": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_monorail01_2008-02-25.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Klaus with K"
+ },
+ "Ballard": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ballard_-_Starlight.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Leavenworth": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_street_in_Leavenworth,_Washington_(2023-06-18)_(cropped).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Roc0ast3r"
+ },
+ "Volunteer Park Conservatory": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Volunteer_Park_Conservatory.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rootology"
+ },
+ "Seattle Asian Art Museum": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_Asian_Art_Museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rootology"
+ },
+ "Seattle Japanese Garden": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_Japanese_garden_2011_05.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "frted"
+ },
+ "The Walrus and the Carpenter": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Annual_Oyster_Roast_And_Sock_Burning_(25959034035).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Maryland GovPics"
+ },
+ "National Nordic Museum": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nordic_Museum_Seattle.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ECTran71"
+ },
+ "Alki Beach": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alki_-_beach_volleyball_01.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Joe Mabel"
+ },
+ "Smith Tower": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SmithTower_Seattle_WA_USA2.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Christopher S. Maloney (NorthLights)"
+ },
+ "Center for Wooden Boats": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_-_Center_for_Wooden_Boats_06.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Elliott Bay Book Company": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elliott_Bay_Books_(Capitol_Hill)_interior_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joe Mabel"
+ },
+ "Kubota Garden": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Heart_Bridge_in_Kubota_Garden.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "BWorks"
+ },
+ "Golden Gardens Park": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gardens_06.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Woodland Park Zoo": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brown_Bear_at_Woodland_Park_Zoo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ron Clausen"
+ },
+ "Boeing Future of Flight": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jetstar%27s_first_787_on_the_production_line_(9132370198).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Jetstar Airways from Melbourne, Australia"
+ },
+ "Canlis": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_Union_From_Space_Needle_(2).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Srikar Devaguptapu"
+ },
+ "Frye Art Museum": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frye_Museum_winter.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Joe Mabel"
+ },
+ "Seattle Great Wheel": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seattle_Great_Wheel_ferris_wheel_seen_from_Argosy_cruise.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ron Clausen"
+ },
+ "Klondike Gold Rush National Historical Park": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:December_2022_-_Seattle_36.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Another Believer"
+ }
+}

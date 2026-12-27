@@ -45,7 +45,8 @@
    "price": "R$139 adult by train with entry, R$112 ages 7-11 (2026 price); official vans from Paineiras about R$87 (check the site)",
    "booking": "Recommended",
    "book_how": "You choose a date and time on the official site. Check in at least 40 minutes before your train or you lose the slot. If trains are full, official vans also go up from Copacabana, Largo do Machado and Paineiras.",
-   "url": "https://www.tremdocorcovado.rio/en/"
+   "url": "https://www.tremdocorcovado.rio/en/",
+   "image": "File:Christ on Corcovado mountain.JPG"
   },
   {
    "name": "Sugarloaf Mountain",
@@ -77,7 +78,8 @@
    "address": "Avenida Atlântica, Copacabana, Rio de Janeiro",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Calçadão de Copacabana.JPG"
   },
   {
    "name": "Ipanema Beach",
@@ -92,7 +94,8 @@
    "address": "Posto 9, Praia de Ipanema, Rio de Janeiro",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:1 ipanema beach vidigal sunset.jpg"
   },
   {
    "name": "Escadaria Selarón",
@@ -324,7 +327,8 @@
    "hours": "Imperial Museum Tue-Sun 10:00-18:00, last entry 17:15; closed Mondays, 1 May, 25 Dec and 1 Jan. Town always open",
    "price": "Imperial Museum R$10, R$5 half price; free on Sundays (2026 price); bus from Rio extra",
    "booking": "Not needed",
-   "url": "https://museuimperial.museus.gov.br/funcionamento/"
+   "url": "https://museuimperial.museus.gov.br/funcionamento/",
+   "image": "File:0000 Casa 7 Erros.JPG"
   },
   {
    "name": "Pedra do Sal",
@@ -431,7 +435,8 @@
    "address": "Praça Almirante Júlio de Noronha, Leme, Rio de Janeiro",
    "hours": "Fort Tue-Sun 9:30-16:00; closed Mondays. The beach is always open (unconfirmed; check before you go)",
    "price": "Fort about R$10, R$5 half price, free on Tuesdays (check on arrival)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Pedra do Leme by Diego Baravelli.jpg"
   },
   {
    "name": "Leblon",
@@ -461,7 +466,8 @@
    "address": "Rua Prudente de Morais 10B, Ipanema, Rio de Janeiro",
    "hours": "Daily from 12:00, to about 22:00 (check the restaurant) (unconfirmed; check before you go)",
    "price": "About R$78 for the full meal in an undated guide; expect more now (check the restaurant)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Feijoada à brasileira -02.jpg"
   },
   {
    "name": "São Bento Monastery",
@@ -492,7 +498,8 @@
    "address": "Rua Jardim Botânico 414, Jardim Botânico, Rio de Janeiro",
    "hours": "Grounds daily, about 9:00-17:00; mansion and café closed for restoration, due to reopen in April 2027",
    "price": "Free (grounds)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Parque Lage, Rio de Janeiro Project 2345 01.jpg"
   },
   {
    "name": "Ilha Grande",
@@ -555,7 +562,8 @@
    "hours": "Wed-Mon 9:00-20:00; closed Tuesdays",
    "price": "Free exhibitions",
    "booking": "Not needed",
-   "url": "https://ccbb.com.br/rio-de-janeiro/sobre-o-ccbb/"
+   "url": "https://ccbb.com.br/rio-de-janeiro/sobre-o-ccbb/",
+   "image": "File:CCBB-RJ 06.jpg"
   },
   {
    "name": "Museum of the Republic",
@@ -619,7 +627,8 @@
    "price": "R$10, R$5 half price, cash only on the day (2026 price)",
    "booking": "Required",
    "book_how": "Visits are guided, last about 1.5 hours and must be booked, online or by email to visitas.srbm@iphan.gov.br. Some dates have a tour in English.",
-   "url": "https://sitio-roberto-burle-marx.reservio.com/"
+   "url": "https://sitio-roberto-burle-marx.reservio.com/",
+   "image": "File:Sítio Roberto Burle Marx 08.jpg"
   },
   {
    "name": "Grumari Beach",
@@ -634,7 +643,8 @@
    "address": "Praia de Grumari, Grumari, Rio de Janeiro",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Praia.do.Grumari.Zona.Oeste.RJ.01.jpg"
   },
   {
    "name": "AquaRio",
@@ -650,7 +660,8 @@
    "hours": "Mon-Fri 9:00-17:00, last entry 16:00; Sat, Sun and holidays 9:00-18:00, last entry 17:00",
    "price": "R$120 adult online, R$150 on the day (2023 price; check the site for today's)",
    "booking": "Not needed",
-   "url": "https://www.aquariomarinhodorio.com.br/"
+   "url": "https://www.aquariomarinhodorio.com.br/",
+   "image": "File:AquaRio 14.jpg"
   },
   {
    "name": "Quinta da Boa Vista",
@@ -665,7 +676,8 @@
    "address": "Quinta da Boa Vista, São Cristóvão, Rio de Janeiro",
    "hours": "Park open by day (gate hours unconfirmed); National Museum closed between shows, full reopening planned for the end of 2027",
    "price": "Free (park)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Quinta da Boa Vista Palácio de São Cristovão Museu Nacional RJ.jpg"
   },
   {
    "name": "Ilha Fiscal",
@@ -712,7 +724,8 @@
    "address": "Feira de São Cristóvão, São Cristóvão, Rio de Janeiro",
    "hours": "About Tue-Thu 10:00-18:00, Fri-Sat 10:00-4:00, Sun 10:00-20:00; closed Mondays (check the site) (unconfirmed; check before you go)",
    "price": "About R$5-10 from Friday evening to Sunday, free at other times (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Church tower in Rio de Janeiro, Brazil.jpg"
   },
   {
    "name": "Outeiro da Glória Church",
@@ -792,7 +805,8 @@
    "hours": "Daily 12:00-24:00 (unconfirmed; check before you go)",
    "price": "About R$230-350 a person (check the restaurant)",
    "booking": "Not needed",
-   "url": "https://riotur.rio/onde_comer/churrascaria-palace/"
+   "url": "https://riotur.rio/onde_comer/churrascaria-palace/",
+   "image": "File:Churrasco carioca.jpg"
   },
   {
    "name": "Paço Imperial",

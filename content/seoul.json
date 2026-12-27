@@ -209,7 +209,8 @@
    "address": "105 Namsangongwon-gil, Yongsan-gu, Seoul",
    "hours": "Closed January through March 2027 for renovation; otherwise Mon-Fri 10:00-22:30, Sat-Sun 10:00-23:00, last entry 30 min before closing",
    "price": "About KRW 29,000 adult for the observatory; cable car about KRW 15,000 round trip (2026 prices, check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Namsan and Han River 2022.jpg"
   },
   {
    "name": "Cheonggyecheon Stream",
@@ -274,7 +275,8 @@
    "hours": "Daily 10:00-20:00; closed 1 Jan, Lunar New Year and Chuseok; exhibitions keep their own hours",
    "price": "Free; some exhibitions charge",
    "booking": "Not needed",
-   "url": "https://ddp.or.kr/?menuno=346"
+   "url": "https://ddp.or.kr/?menuno=346",
+   "image": "File:Dongdaemun Design Plaza & Park.jpg"
   },
   {
    "name": "Bukhansan National Park",
@@ -614,7 +616,8 @@
    "address": "Good Morning City B3, 247 Jangchungdan-ro, Jung-gu, Seoul",
    "hours": "Open 24 hours; day rate 5:00-20:00, night rate 20:00-5:00 (unconfirmed; check before you go)",
    "price": "About KRW 15,000 by day, KRW 18,000 at night (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:20200222아쿠아랜드24시찜질방2.jpg"
   },
   {
    "name": "MMCA Seoul",
@@ -710,7 +713,8 @@
    "address": "Seoul Forest Station Exit 3, Seongdong-gu, Seoul",
    "hours": "Open all year",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Seoul Forest boardwalk with tables.jpg"
   },
   {
    "name": "Itaewon",
@@ -930,6 +934,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

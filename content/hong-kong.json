@@ -43,7 +43,8 @@
    "address": "Victoria Gap, junction of Peak Road and Lugard Road, The Peak, Hong Kong",
    "hours": "Always open",
    "price": "Free (Peak Tram and Sky Terrace 428 are ticketed)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Hong Kong Harbour Night 2019-06-11.jpg"
   },
   {
    "name": "Star Ferry",
@@ -59,7 +60,8 @@
    "hours": "Daily 6:30-23:30 (Central to Tsim Sha Tsui)",
    "price": "HKD 5 weekdays, HKD 6.5 weekends and public holidays (adult, upper deck); from 25 Jan 2027 HKD 6 and HKD 8.3",
    "booking": "Not needed",
-   "url": "https://www.starferry.com.hk/en/service"
+   "url": "https://www.starferry.com.hk/en/service",
+   "image": "File:CELESTIAL STAR.JPG"
   },
   {
    "name": "Tian Tan Buddha",
@@ -139,7 +141,8 @@
    "hours": "Daily from about 14:00, busiest after dusk; tourism board food stalls 14:00-23:00",
    "price": "Free to enter",
    "booking": "Not needed",
-   "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-temple-street-night-market.html"
+   "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-temple-street-night-market.html",
+   "image": "File:NightMarketTempleStreet.jpg"
   },
   {
    "name": "Man Mo Temple",
@@ -155,7 +158,8 @@
    "hours": "Daily 8:00-18:00 (from 7:00 on the 1st and 15th of each month)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.tungwah.org.hk/en/?p=1527"
+   "url": "https://www.tungwah.org.hk/en/?p=1527",
+   "image": "File:Man Mo Temple, 1847-62, Sheung Wan, Hong Kong (17) (32748033042).jpg"
   },
   {
    "name": "Wong Tai Sin Temple",
@@ -204,7 +208,8 @@
    "hours": "Always open",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://hiking.gov.hk/trail/info/id/UWgvZytZSlRrcnBJSU5DWVZUa2pyUT09"
+   "url": "https://hiking.gov.hk/trail/info/id/UWgvZytZSlRrcnBJSU5DWVZUa2pyUT09",
+   "image": "File:Dragons-Back-Northwards.jpg"
   },
   {
    "name": "Tai Kwun",
@@ -220,7 +225,8 @@
    "hours": "Site daily 8:00-23:00; visitor center 10:00-20:00; JC Contemporary Tue-Sun 11:00-19:00",
    "price": "Free entry to the site; some shows and events are ticketed",
    "booking": "Not needed",
-   "url": "https://www.taikwun.hk/en/visit/visiting-information"
+   "url": "https://www.taikwun.hk/en/visit/visiting-information",
+   "image": "File:JC Cube Laundry Steps 2018.jpg"
   },
   {
    "name": "Hong Kong Palace Museum",
@@ -286,7 +292,8 @@
    "hours": "Daily 7:00-21:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://lcsd.gov.hk/en/parks/nlg/faqs.html"
+   "url": "https://lcsd.gov.hk/en/parks/nlg/faqs.html",
+   "image": "File:Hong Kong - Chi Lin Nunnery pagoda.jpg"
   },
   {
    "name": "Yung Kee",
@@ -366,7 +373,8 @@
    "hours": "Island always open; ferries run daily (check the timetable)",
    "price": "Ferry HKD 24.9 one way Mon-Sat, HKD 34.7 Sundays and public holidays (adult, ordinary ferry, 2026 price)",
    "booking": "Not needed",
-   "url": "https://hkkf.com.hk/en/timetables/central-to-yung-shue-wan"
+   "url": "https://hkkf.com.hk/en/timetables/central-to-yung-shue-wan",
+   "image": "File:Aerial photo of Yung Shue Wan, Lamma Island.jpg"
   },
   {
    "name": "Historic Centre of Macau",
@@ -413,7 +421,8 @@
    "hours": "Park daily 6:30-23:00; exhibition about 9:00-18:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.lcsd.gov.hk/en/parks/kwcp/index.html"
+   "url": "https://www.lcsd.gov.hk/en/parks/kwcp/index.html",
+   "image": "File:Kowloon Walled City Park 九龍寨城 02.jpg"
   },
   {
    "name": "Cheung Chau",
@@ -444,7 +453,8 @@
    "hours": "Mon and Wed-Fri 10:00-18:00, Sat-Sun and public holidays 10:00-19:00; closed Tuesdays",
    "price": "Free; some special exhibitions charge",
    "booking": "Not needed",
-   "url": "https://hk.history.museum"
+   "url": "https://hk.history.museum",
+   "image": "File:Hong Kong tram number 50.jpg"
   },
   {
    "name": "Kau Kee",
@@ -522,7 +532,8 @@
    "address": "High Island Reservoir East Dam, Sai Kung, New Territories, Hong Kong",
    "hours": "Always open; minibus 9A on Saturdays, Sundays and public holidays only",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:High Island Reservoir East Dam 16.jpg"
   },
   {
    "name": "Ten Thousand Buddhas Monastery",
@@ -618,7 +629,8 @@
    "hours": "Usually daily 10:00-18:30 (check the park calendar)",
    "price": "HKD 538 adult, HKD 269 child 3-11 (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.oceanpark.com.hk/en/park-information"
+   "url": "https://www.oceanpark.com.hk/en/park-information",
+   "image": "File:Cable Car Ocean Park.jpg"
   },
   {
    "name": "Stanley",
@@ -633,7 +645,8 @@
    "address": "Stanley Market, Stanley New Street, Stanley, Hong Kong",
    "hours": "Always open (market stalls keep daytime hours)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:HK Stanley Buildings 201007.jpg"
   },
   {
    "name": "sky100",
@@ -759,7 +772,8 @@
    "address": "Sham Shui Po MTR Station, Kowloon, Hong Kong",
    "hours": "Always open (markets and shops keep their own hours)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Ap Liu Street in Shamshuipo.jpg"
   },
   {
    "name": "Lion Rock",
@@ -913,6 +927,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

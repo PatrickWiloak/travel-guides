@@ -263,7 +263,8 @@
    "price": "$18 adult, $14 seniors, students and ages 7-18, free 6 and under (2026 price)",
    "booking": "Recommended",
    "book_how": "The museum recommends advance tickets, but the front desk sells them too.",
-   "url": "https://www.rubellmuseum.org/miami/visit-miami"
+   "url": "https://www.rubellmuseum.org/miami/visit-miami",
+   "image": "File:Allapattah Former Business District 1925 (15591299520).jpg"
   },
   {
    "name": "Frost Museum of Science",
@@ -949,6 +950,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

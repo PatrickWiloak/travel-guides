@@ -126,7 +126,8 @@
    "hours": "Wed-Mon 10:00-17:00, last entry 16:00; one official page also lists Tuesdays, so check the site; closed 1 Jan",
    "price": "$21 adult online, $23 at the door (2026 price)",
    "booking": "Not needed",
-   "url": "https://easternstate.org/historic-site/hours-of-operation"
+   "url": "https://easternstate.org/historic-site/hours-of-operation",
+   "image": "File:Eastern State Penitentiary - Philadelphia - Pennsylvania - 09.jpg"
   },
   {
    "name": "Museum of the American Revolution",
@@ -158,7 +159,8 @@
    "address": "2600 Benjamin Franklin Parkway (east steps of the art museum), Philadelphia, PA 19130",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:956 Running the stairs of Philadelphia museum of fine art.jpg"
   },
   {
    "name": "City Hall and its Tower",
@@ -256,7 +258,8 @@
    "hours": "Street always open; shops keep their own hours and some close on Mondays; visitor center Tue-Sat 9:30-17:30, Sun 10:00-15:00",
    "price": "Free to walk; food extra",
    "booking": "Not needed",
-   "url": "https://italianmarketphilly.org/visitor-center/"
+   "url": "https://italianmarketphilly.org/visitor-center/",
+   "image": "File:Italian Market Philadelphia Produce 3264px.jpg"
   },
   {
    "name": "Mütter Museum",
@@ -416,7 +419,8 @@
    "hours": "Fri-Mon 10:00-17:00; closed Tuesdays to Thursdays",
    "price": "$15 adult, or included in the art museum ticket (2026 price)",
    "booking": "Not needed",
-   "url": "https://rodinmuseum.org/visit"
+   "url": "https://rodinmuseum.org/visit",
+   "image": "File:Philly Thinker.JPG"
   },
   {
    "name": "Christ Church",
@@ -527,7 +531,8 @@
    "hours": "Thu-Sun 11:00-16:00 (2026 opening season, check for 2027)",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.nps.gov/inde/planyourvisit/firstbank.htm"
+   "url": "https://www.nps.gov/inde/planyourvisit/firstbank.htm",
+   "image": "File:First Bank of the United States, Philadelphia, Pennsylvania LCCN2011633532 (edited).jpg"
   },
   {
    "name": "Mural Arts Philadelphia",
@@ -544,7 +549,8 @@
    "price": "About $27 for a Mural Mile tour in 2025, $35-40 for special tours in 2026 (check the site)",
    "booking": "Required",
    "book_how": "Every tour needs a ticket bought in advance. If none runs on your dates, look at the murals around Center City on your own.",
-   "url": "https://www.visitphilly.com/things-to-do/attractions/mural-arts-philadelphia/"
+   "url": "https://www.visitphilly.com/things-to-do/attractions/mural-arts-philadelphia/",
+   "image": "File:Atlas of Tomorrow by Candy Chang.jpg"
   },
   {
    "name": "Wissahickon Valley Park",
@@ -671,7 +677,8 @@
    "hours": "Thu-Tue 10:00-17:00, last entry 16:30; closed Wednesdays",
    "price": "$18 adult for the museum and Olympia; $28 with a Becuna tour (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.phillyseaport.org/cruiser-olympia/"
+   "url": "https://www.phillyseaport.org/cruiser-olympia/",
+   "image": "File:USS Olympia 2.jpg"
   },
   {
    "name": "Penn's Landing and Spruce Street Harbor Park",
@@ -687,7 +694,8 @@
    "hours": "Waterfront always open; harbor park usually May to September (22 May to 27 Sep in 2026); ice rink usually November to March",
    "price": "Free; skating and food extra",
    "booking": "Not needed",
-   "url": "https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park"
+   "url": "https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park",
+   "image": "File:Penn's Landing general view.jpg"
   },
   {
    "name": "McGillin's Olde Ale House",
@@ -800,7 +808,8 @@
    "hours": "Thu-Mon 10:00-17:00, last tickets 16:00; closed Tuesdays and Wednesdays, but daily to 3 Jan 2027; check the site for summer",
    "price": "$35 adult self-guided, $45 with a guide (2026 price)",
    "booking": "Not needed",
-   "url": "https://battleshipnewjersey.org/visit/"
+   "url": "https://battleshipnewjersey.org/visit/",
+   "image": "File:March 21, 2024 moving of the USS New Jersey 4 (cropped).jpg"
   },
   {
    "name": "Bartram's Garden",
@@ -929,6 +938,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

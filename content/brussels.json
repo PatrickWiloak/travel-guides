@@ -259,7 +259,8 @@
    "hours": "Square always open; antiques market Sat 9:00-17:00, Sun 9:00-15:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.visit.brussels/en/visitors/venue-details.Grand-Sablon-Market.270994"
+   "url": "https://www.visit.brussels/en/visitors/venue-details.Grand-Sablon-Market.270994",
+   "image": "File:Brüssel, Kirche Notre-Dame du Sablon.jpg"
   },
   {
    "name": "Place du Jeu de Balle flea market",
@@ -360,7 +361,7 @@
    "hours": "Open daily from about 11:30 until late (check the site) (unconfirmed; check before you go)",
    "price": "Small cone of fries about €4 (check the site)",
    "booking": "Not needed",
-   "image": "File:Belgian frites shop.jpg"
+   "image": "File:Maison Antoine.001 - Brussel.JPG"
   },
   {
    "name": "House of European History",
@@ -945,6 +946,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

@@ -107,7 +107,8 @@
    "hours": "Daily 9:00-17:00, tide pools to 16:30; closed Thanksgiving and 25 Dec",
    "price": "$20 per vehicle, $10 per person on foot or by bike (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.nps.gov/cabr/planyourvisit/hours.htm"
+   "url": "https://www.nps.gov/cabr/planyourvisit/hours.htm",
+   "image": "File:6208-PointLomaCabrilloMonument.jpg"
   },
   {
    "name": "Coronado Beach",
@@ -123,7 +124,8 @@
    "hours": "Always open",
    "price": "Free; ferry about $9 each way",
    "booking": "Not needed",
-   "url": "https://www.flagshipsd.com/cruises/flagship-ferry"
+   "url": "https://www.flagshipsd.com/cruises/flagship-ferry",
+   "image": "File:Coronadobeach2009.jpg"
   },
   {
    "name": "Old Town San Diego State Historic Park",
@@ -139,7 +141,8 @@
    "hours": "Museums daily 10:00-17:00; closed Thanksgiving and 25 Dec",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.parks.ca.gov/?page_id=663"
+   "url": "https://www.parks.ca.gov/?page_id=663",
+   "image": "File:2019 Cosmopolitan Hotel 3.jpg"
   },
   {
    "name": "Sunset Cliffs",
@@ -154,7 +157,8 @@
    "address": "Sunset Cliffs Natural Park, Sunset Cliffs Boulevard, San Diego, CA",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:SunsetCliffsSD.jpg"
   },
   {
    "name": "Torrey Pines State Natural Reserve",
@@ -186,7 +190,8 @@
    "hours": "Hotel open all day, every day",
    "price": "Free to see from outside; day parking $39 for the first 2 hours",
    "booking": "Not needed",
-   "url": "https://www.hoteldel.com/map-directions/"
+   "url": "https://www.hoteldel.com/map-directions/",
+   "image": "File:2019 Hotel del Coronado rotunda 2.jpg"
   },
   {
    "name": "Gaslamp Quarter",
@@ -233,7 +238,8 @@
    "hours": "Daily from 9:00; closes at 20:00 until 31 Dec 2026, then closing times change by season",
    "price": "$78 adult any-day pass, $73 on Value Days; parking $20 (2026 price)",
    "booking": "Not needed",
-   "url": "https://sdzsafaripark.org/plan-your-visit"
+   "url": "https://sdzsafaripark.org/plan-your-visit",
+   "image": "File:Elephant Overlook 1.JPG"
   },
   {
    "name": "Children's Pool Seals",
@@ -314,7 +320,8 @@
    "price": "From $64 per kayak or $89 for a single, depending on the company (2026 price)",
    "booking": "Recommended",
    "book_how": "Pick a time slot online with one of the companies on Avenida de la Playa. If one is full, try its neighbors: several run the same 90-minute to 2-hour route.",
-   "url": "https://www.bikeandkayaktours.com/kayak-tours/la-jolla-kayak-tour-caves/"
+   "url": "https://www.bikeandkayaktours.com/kayak-tours/la-jolla-kayak-tour-caves/",
+   "image": "File:Kayaking at a beach, San Diego.jpg"
   },
   {
    "name": "Chicano Park",
@@ -410,7 +417,8 @@
    "hours": "Always open; free concerts Sun 14:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.spreckelsorgan.org/sundays"
+   "url": "https://www.spreckelsorgan.org/sundays",
+   "image": "File:Spreckels Organ Pavillion October 17, 2024.jpg"
   },
   {
    "name": "Fish Tacos at Rubio's",
@@ -426,7 +434,8 @@
    "hours": "Open for lunch and dinner; exact hours unconfirmed, check the site",
    "price": "Tacos under $10, a three-taco plate about $9.50 on a third-party menu (check the site)",
    "booking": "Not needed",
-   "url": "https://rubios.com/restaurant-locations/california/san-diego/mission-bay/"
+   "url": "https://rubios.com/restaurant-locations/california/san-diego/mission-bay/",
+   "image": "File:Fish taco-1.jpg"
   },
   {
    "name": "Museum of Us",
@@ -458,7 +467,8 @@
    "hours": "Daily from 11:00, closing about 21:00 (unconfirmed; check before you go)",
    "price": "Cheeseburger $13, bacon cheeseburger $17.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://order.toasttab.com/online/hodads-ocean-beach-5010-newport-ave"
+   "url": "https://order.toasttab.com/online/hodads-ocean-beach-5010-newport-ave",
+   "image": "File:Hodad's - Flickr - GregTheBusker.jpg"
   },
   {
    "name": "San Diego Natural History Museum",
@@ -522,7 +532,8 @@
    "hours": "Daily 10:00-16:30; closed Thanksgiving and 25 Dec",
    "price": "$35 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://sandiegoairandspace.org/visit/visit-the-museum"
+   "url": "https://sandiegoairandspace.org/visit/visit-the-museum",
+   "image": "File:Apollo 9 Command Module.jpg"
   },
   {
    "name": "Japanese Friendship Garden",
@@ -553,7 +564,8 @@
    "address": "Crystal Pier, west end of Garnet Avenue, San Diego, CA 92109",
    "hours": "Beach always open; pier in daylight hours, closed in heavy surf",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Crystal Pier.jpg"
   },
   {
    "name": "Timken Museum of Art",
@@ -615,7 +627,8 @@
    "hours": "Park daily 6:00-22:30, except the lawn on concert days",
    "price": "Free without a concert; concert tickets vary",
    "booking": "Not needed",
-   "url": "https://www.theshell.org/plan-your-visit/rady-shell-faq/"
+   "url": "https://www.theshell.org/plan-your-visit/rady-shell-faq/",
+   "image": "File:Eric Lu performing at the Rady Shell, San Diego.jpg"
   },
   {
    "name": "Museum of Contemporary Art San Diego",
@@ -695,7 +708,8 @@
    "hours": "Grounds always open; Liberty Public Market daily 9:00-20:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://libertystation.com/go/liberty-public-market"
+   "url": "https://libertystation.com/go/liberty-public-market",
+   "image": "File:Dick Laub NTC Command Center.jpg"
   },
   {
    "name": "Whaley House",
@@ -728,7 +742,8 @@
    "hours": "Daily 7:00-21:00; closed Thanksgiving, 25 Dec and 1 Jan",
    "price": "Small $13.10, large $17.50 (2026 price)",
    "booking": "Not needed",
-   "url": "https://lolitasmexicanfood.com/menu/"
+   "url": "https://lolitasmexicanfood.com/menu/",
+   "image": "File:Lolita's Carne Asada Fries.jpg"
   },
   {
    "name": "Legoland California",
@@ -793,7 +808,8 @@
    "price": "$130.99 at the gate, online offers from $59.99; parking extra (2026 price)",
    "booking": "Recommended",
    "book_how": "Buy online, where a single-day ticket is often less than half the gate price. Check whether parking is in your ticket, as the cheapest ones leave it out.",
-   "url": "https://seaworld.com/san-diego/tickets/special-offers/"
+   "url": "https://seaworld.com/san-diego/tickets/special-offers/",
+   "image": "File:Emperor penguin in San Diego Sea World.jpg"
   },
   {
    "name": "Geisel Library",
@@ -809,7 +825,8 @@
    "hours": "Reopens 2 Jan 2027; in term Mon-Thu 7:30-24:00, Fri 7:30-18:00, Sat 10:00-18:00, Sun 10:00-24:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://library.ucsd.edu/hours/"
+   "url": "https://library.ucsd.edu/hours/",
+   "image": "File:Geisel-Library.jpg"
   },
   {
    "name": "Anza-Borrego Desert State Park",
@@ -912,6 +929,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

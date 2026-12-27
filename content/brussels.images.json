@@ -1,1 +1,352 @@
-{}
+{
+ "Grand-Place": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_12.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Atomium": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Trougnouf (Benoit Brummer)"
+ },
+ "Old Masters Museum": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9es_Royaux_des_Beaux-Arts_Belgique_1101.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Michel wal"
+ },
+ "Horta Museum": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Horta_Museum.JPG",
+  "license": "CC BY-SA 1.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+  "artist": "J. Miers - User: (WT-shared) Jtesla16 at wts wikivoyage"
+ },
+ "Galeries Royales Saint-Hubert": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galeries_Royales_Saint-Hubert_(Brussels)_-_Interior_view_of_the_Italianate_arcade_with_a_glass-paned_barrel-vaulted_roof_(3).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "iMahesh"
+ },
+ "Magritte Museum": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_H%C3%B4tel_du_Lotto_-_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "EmDee"
+ },
+ "Cantillon Brewery": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cantillon_Brewery_mash_tun.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Schwars1"
+ },
+ "Comics Art Museum": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anciens_magasins_Waucquez_-_07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "EmDee"
+ },
+ "Manneken Pis": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis_cropped.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bruxelles_Manneken_Pis.jpg: Myrabella derivative work: Myrabella (talk)"
+ },
+ "Musical Instruments Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MiM_29-01-2019_13-58-42.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Paul Hermans"
+ },
+ "Cathedral of St Michael and St Gudula": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Saints-Michel-et-Gudule_Luc_Viatour.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Luc Viatour"
+ },
+ "Kanal": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kanal_Centre_Pompidou_Brussels.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marc-AntoineV"
+ },
+ "Parc du Cinquantenaire": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arco_del_Cincuentenario,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_115-135_HDR_PAN.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso"
+ },
+ "Place du Grand Sablon": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCssel,_Kirche_Notre-Dame_du_Sablon.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rolf Kranz"
+ },
+ "Place du Jeu de Balle flea market": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeu_de_Balle_Bxl_01.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "User:Ben2"
+ },
+ "Brussels Town Hall": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2024-08-21_in_Brussels_25.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Szilas"
+ },
+ "Bruges": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bruges_Belgium_De-groote-Hollander-Huidenvettersplein-12-03.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "CEphoto, Uwe Aranas"
+ },
+ "Ghent": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gent,_de_Graslei_vanaf_de_Korenlei_met_oeg24758tm61%2B25159_IMG_0447_2021-08-13_18.37.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Michielverbeek"
+ },
+ "Mont des Arts": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mont_des_Arts,_Brussels,_Belgium.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Julian Lupyan"
+ },
+ "House of European History": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:House_of_European_History_-_former_Eastman_Institute_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Guy Delsaut"
+ },
+ "Toone Puppet Theater": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Royal_de_Toone_BRX2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Thaler Tamas"
+ },
+ "Comic Book Route": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Comic_Mural_Tintin,_Herg%C3%A9,_Brussels_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ferran Cornellà"
+ },
+ "AfricaMuseum": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tervuren_AfricaMuseum_17_Oktober_2026.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "CPallaske"
+ },
+ "Coudenberg Palace": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coudenberg-item-36_2013-12-13.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Reino Baptista"
+ },
+ "Brussels City Museum": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maison_du_Roi,_Brussels_(DSCF1978).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Trougnouf (Benoit Brummer)"
+ },
+ "Notre-Dame du Sablon": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Notre-Dame_du_Sablon_w_Brukseli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Voyager747"
+ },
+ "Maison Dandoy": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Nicholas_Speculaas_(6465422349).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Turku Gingerbread from Finland"
+ },
+ "Museum of Natural Sciences": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iguanodon3_28-12-2007_14-20-18.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Paul Hermans"
+ },
+ "Place Sainte-Catherine and Mer du Nord": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sint-Katelijnekerk.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Johan Bakker"
+ },
+ "Waterloo battlefield": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "FrDr"
+ },
+ "Royal Military Museum": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brussel_Legermuseum_R04.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)"
+ },
+ "Antwerp": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amberes;_vistas_MAS_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LBM1948"
+ },
+ "Royal Palace of Brussels": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brussel_Koninklijk_paleis.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sally V"
+ },
+ "Train World": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schaerbeek_station_(DSCF0592).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Trougnouf (Benoit Brummer)"
+ },
+ "Palace of Justice and Place Poelaert": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BEL_Brussels,_Palais_de_Justice_001.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "-wuppertaler"
+ },
+ "À la Mort Subite": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bruxelles_rue_Montagne-aux-Herbes-Potag%C3%A8res_7_901.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Michel wal"
+ },
+ "Van Buuren Museum": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_van_Buuren_Brussels_Belgium.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Alberto Fernandez Fernandez (talk). The original uploader was Afernand74 at English Wikipedia."
+ },
+ "Hôtel Solvay": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BE_Bruxelles_Horta_Solvay.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "François BERNARDIN"
+ },
+ "Villa Empain": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Villa_Empain.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lizuka"
+ },
+ "Basilica of Koekelberg": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Basilique_Nationale_du_Sacr%C3%A9-C%C5%93ur_%C3%A0_Koekelberg_(5).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fred Romero from Paris, France"
+ },
+ "Autoworld": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Boulevard_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Autoworld"
+ },
+ "Royal Greenhouses of Laeken": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Laeken_Se1cJPG.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Jean-Pol GRANDMONT"
+ },
+ "Mini-Europe": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Laeken_Mini_Europe_viewed_from_Atomium_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zairon"
+ },
+ "Parlamentarium": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parlamentarium_-_Parlement_europ%C3%A9en_-_Je_suis_Nice.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "LeJC"
+ },
+ "Art and History Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Antiquity_collection_-_Cinquantenaire_Museum_-_Brussels,_Belgium_-_DSC09067.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Daderot"
+ },
+ "Chez Léon": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Moules-frites_at_Chez_Leon_in_Brussels.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Edward"
+ },
+ "Ixelles Ponds": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ixelles_Ponds.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jopparn"
+ },
+ "Leuven": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tafelrond_Leuven_-_385956_-_onroerenderfgoed.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vandevorst, Kris"
+ },
+ "Bois de la Cambre": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brusel,_Bois_de_la_Cambre,_jezero.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gall"
+ },
+ "Maison Antoine": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maison_Antoine.001_-_Brussel.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fernando Losada Rodríguez"
+ }
+}

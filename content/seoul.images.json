@@ -1,1 +1,352 @@
-{}
+{
+ "Gyeongbokgung Palace": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin"
+ },
+ "Changdeokgung Palace and the Secret Garden": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Changdeokgung-Injeongjeon.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Jordan Wooley"
+ },
+ "DMZ Day Trip": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:070401_Panmunjeom3.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Driedprawns at en.wikipedia"
+ },
+ "National Museum of Korea": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea,_Seoul_(2)_(40236586235).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Richard Mortel from Riyadh, Saudi Arabia"
+ },
+ "Bukchon Hanok Village": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bgag"
+ },
+ "Gwangjang Market": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "War Memorial of Korea": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_War_Memorial_Of_Korea_240615_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "*Youngjin"
+ },
+ "Jongmyo Shrine": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korean_Royal_Ancestral_Ritual_Music-Jongmyo_Jeryeak-01.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "by joonghijung at Flickr"
+ },
+ "Myeongdong": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Myeongdong_2012-05-03.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ume-y"
+ },
+ "Insadong": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Insa-dong_%EC%9D%B8%EC%82%AC%EB%8F%99_October_1_2020_20.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "S h y numis"
+ },
+ "N Seoul Tower and Namsan": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Namsan_and_Han_River_2022.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ox1997cow"
+ },
+ "Cheonggyecheon Stream": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin"
+ },
+ "Seoul City Wall at Naksan": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1(%EC%84%9C%EC%9A%B8_%E6%BC%A2%E9%99%BD%E9%83%BD%E5%9F%8E,_Fortress_Wall_of_Seoul)_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_(Seoul_best_attractions)_%EC%82%AC%EB%B3%B8_-%EB%82%99%EC%82%B0%EC%95%BC%EA%B2%BD1-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "서울특별시 소방재난본부(Seoul Metropolitan Fire &amp; Disaster Headquarters)"
+ },
+ "Grilled Pork Belly at Geumdwaeji Sikdang": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korean_barbeque-Samgyeopsal-05.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Satomi Abe"
+ },
+ "Dongdaemun Design Plaza": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_%26_Park.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nestor Lacle"
+ },
+ "Bukhansan National Park": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bukhansan_landscape_and_azalia.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Olga Lipunova"
+ },
+ "Hwaseong Fortress, Suwon": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress,_Suwon,_Gyeonggi-do,_Republic_of_Korea_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lance Vanlewen"
+ },
+ "Deoksugung Palace": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Deoksugung_Palace_20240409_045.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Mobius6"
+ },
+ "Seodaemun Prison History Hall": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mountain_Inwang_and_Seodaemun_Independence_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MonasteryInwang"
+ },
+ "Ikseon-dong": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ikseon-dong_%EC%9D%B5%EC%84%A0%EB%8F%99_October_1_2020_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "S h y numis"
+ },
+ "Seoul Sky at Lotte World Tower": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_(22074455581).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "cloud.shepherd"
+ },
+ "Hongdae": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Street_hongdae_Seoul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "U0894629"
+ },
+ "Ginseng Chicken Soup at Tosokchon": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samgyetang_in_Korea.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Manju Shakya"
+ },
+ "Jogyesa Temple": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jogyesa_Temple_(1509839597).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Francisco Anzola"
+ },
+ "Gwanghwamun Square": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9D%B4%EC%88%9C%EC%8B%A0_%EB%8F%99%EC%83%81_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_(Seoul_best_attractions)_%EC%82%AC%EB%B3%B8_-1S6O5492.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "서울특별시 소방재난본부(Seoul Metropolitan Fire &amp; Disaster Headquarters)"
+ },
+ "Leeum Museum of Art": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leeum,_Samsung_Museum_of_Art.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "takato marui"
+ },
+ "Bongeunsa Temple": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Bongeunsa-04.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Gaël Chardon"
+ },
+ "Seongsu-dong": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul,_Seongdong_District,_Seongsu_(Yeonmujang-gil).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dr. Thomas Liptak"
+ },
+ "Banpo Bridge Rainbow Fountain": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_(Seoul_best_attractions)_%EB%8B%AC%EB%B9%9B%EB%AC%B4%EC%A7%80%EA%B0%9C%EB%B6%84%EC%88%981.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "서울특별시 소방재난본부(Seoul Metropolitan Fire &amp; Disaster Headquarters)"
+ },
+ "Nami Island": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nami_Island_South_Korea_Travel_Photography_(253436459).jpeg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Giuseppe Milo"
+ },
+ "National Folk Museum of Korea": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_National_Folk_Museum_of_Korea_in_April_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "DtSeoul"
+ },
+ "Starfield Library": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Starfield_Library.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Republic of Korea"
+ },
+ "Namdaemun Market": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Namdaemun_shopping_street.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sgroey"
+ },
+ "Changgyeonggung Palace": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Changgyeonggung,_salle_du_tr%C3%B4ne_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bzhqc"
+ },
+ "Noryangjin Fish Market": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Noryangjin_Fish_Market-03.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Gaël Chardon"
+ },
+ "Jjimjilbang at Sparex Dongdaemun": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20200222%EC%95%84%EC%BF%A0%EC%95%84%EB%9E%9C%EB%93%9C24%EC%8B%9C%EC%B0%9C%EC%A7%88%EB%B0%A92.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Choikwangmo9"
+ },
+ "MMCA Seoul": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Modern_and_Contemporary_Art,_Seoul.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bonnielou2013"
+ },
+ "Knife-Cut Noodles at Myeongdong Kyoja": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korean.noodles-Kalguksu-Jjolmeyon.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "by Bernat"
+ },
+ "Yeouido Hangang Park": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yeouido2025.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kimhs5400"
+ },
+ "Seonjeongneung Royal Tombs": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Royal_Tombs_0411-07_King_Seongjong.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Steve46814"
+ },
+ "Sungnyemun Gate": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sungnyemun_Gate,_front,_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "DoulosCore"
+ },
+ "Seoul Forest": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul_Forest_boardwalk_with_tables.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CartoonChess"
+ },
+ "Itaewon": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Itaewon_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna"
+ },
+ "Inwangsan": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Inwang.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MonasteryInwang"
+ },
+ "Cold Noodles at Woo Lae Oak": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cold_Noodles_at_Famous_Okryu_Restaurant_(10108835864).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Uri Tours"
+ },
+ "Namhansanseong Fortress": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%EB%82%A8%ED%95%9C%EC%82%B0%EC%84%B1_%EB%B6%81%EB%AC%B8_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jocelyndurrey This photo was taken with LG G3"
+ },
+ "Myeongdong Cathedral": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_01_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Asacyan"
+ },
+ "Seoul Museum of History": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul_Museum_of_History.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jjw"
+ },
+ "Lotte World": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Khitai7.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Khitai (a flickr user)"
+ },
+ "Olympic Park": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul_Olympic_Park_from_Lotte_World_Tower.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tristan Surtel"
+ }
+}

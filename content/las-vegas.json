@@ -410,7 +410,8 @@
    "price": "From $69 (2026 price)",
    "booking": "Recommended",
    "book_how": "Tickets for 2027 went on sale in September 2026. Prices vary by date and seat, so compare the early and late shows.",
-   "url": "https://www.cirquedusoleil.com/usa/las-vegas/ka/buy-tickets"
+   "url": "https://www.cirquedusoleil.com/usa/las-vegas/ka/buy-tickets",
+   "image": "File:Kà Theater - Elizabeth K. Joseph.jpg"
   },
   {
    "name": "Peppermill",
@@ -660,7 +661,8 @@
    "hours": "Casino open 24 hours",
    "price": "Free to walk in; exhibitions extra",
    "booking": "Not needed",
-   "url": "https://luxor.com"
+   "url": "https://luxor.com",
+   "image": "File:Las Vegas - Luxor Hotel.jpg"
   },
   {
    "name": "Springs Preserve",
@@ -757,7 +759,8 @@
    "hours": "Daily from about 11:00 to 23:00, later on weekends; listings differ, so check first",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://downtowncontainerpark.com/"
+   "url": "https://downtowncontainerpark.com/",
+   "image": "File:Container Park shops (2016).jpg"
   },
   {
    "name": "Nevada State Railroad Museum",
@@ -950,6 +953,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

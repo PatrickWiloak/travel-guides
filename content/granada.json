@@ -172,7 +172,8 @@
    "hours": "26 Oct-28 Mar daily 10:00-18:00; 29 Mar-25 Oct daily 10:00-20:00; last entry 20 minutes before closing; closed 25 Dec and 1 Jan",
    "price": "€6 adult; free under 10 (2026 price)",
    "booking": "Not needed",
-   "url": "https://sacromontegranada.com/en/entradas/"
+   "url": "https://sacromontegranada.com/en/entradas/",
+   "image": "File:Cuevas of Sacromonte GM.JPG"
   },
   {
    "name": "Flamenco in a Sacromonte cave",
@@ -189,7 +190,8 @@
    "price": "€26 adult, €20 ages 5-11, with one drink (2026 price)",
    "booking": "Recommended",
    "book_how": "Reserve on the cave's own site or by phone, and arrive 20 minutes early. If its 55 seats are gone, Cuevas Los Tarantos sells a show with drinks at the same price.",
-   "url": "https://www.marialacanastera.com/en/reservations/"
+   "url": "https://www.marialacanastera.com/en/reservations/",
+   "image": "File:Flamenco en el Palacio Andaluz, Sevilla, España, 2015-12-06, DD 07.JPG"
   },
   {
    "name": "Carrera del Darro",
@@ -238,7 +240,8 @@
    "price": "€22.08 general ticket, or €12.62 for the Alcazaba, gardens and Generalife only (2026 price)",
    "booking": "Recommended",
    "book_how": "Both the general and the gardens ticket cover it. Check the notice on the ticket site first, as the route can change for safety reasons.",
-   "url": "https://tickets.alhambra-patronato.es/en/"
+   "url": "https://tickets.alhambra-patronato.es/en/",
+   "image": "File:Alcazaba - panoramio (1).jpg"
   },
   {
    "name": "Monastery of San Jerónimo",
@@ -270,7 +273,8 @@
    "hours": "Sun-Fri 10:00-18:30, Sat 10:00-12:15 and 15:00-17:30; from 14:00 closed on 24 and 31 Dec",
    "price": "€7 adult, €5 reduced, free under 12 (2026 price)",
    "booking": "Not needed",
-   "url": "https://ticketsgranadacristiana.com/en/monumentos/carthusian-monastery-granada"
+   "url": "https://ticketsgranadacristiana.com/en/monumentos/carthusian-monastery-granada",
+   "image": "File:Картуха 1.JPG"
   },
   {
    "name": "Palace of Charles V and its museums",
@@ -333,7 +337,8 @@
    "hours": "15 Sep-30 Apr daily 10:00-17:00; 1 May-14 Sep daily 9:00-14:30 and 17:00-20:30",
    "price": "€2, or €8.48 for the ticket to all the Andalusian monuments; free on Sundays (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+   "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general",
+   "image": "File:El Bañuelo. Sala central.jpg"
   },
   {
    "name": "Hammam Al Ándalus",
@@ -365,7 +370,8 @@
    "hours": "Daily 9:00-20:00",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices"
+   "url": "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices",
+   "image": "File:Corral del Carbón-Granada (2).jpg"
   },
   {
    "name": "Alcaicería",
@@ -510,7 +516,8 @@
    "hours": "16 Sep-15 Jun Tue-Sat 9:00-21:00, Sun and holidays 9:00-15:00; 16 Jun-15 Sep Tue-Sun 9:00-15:00; closed Mondays, 1 and 6 Jan, 1 May, 24, 25 and 31 Dec",
    "price": "€1.50; free for EU citizens (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.museosdeandalucia.es/web/museoarqueologicodegranada/informacion-general"
+   "url": "https://www.museosdeandalucia.es/web/museoarqueologicodegranada/informacion-general",
+   "image": "File:Archäologisches Museum Granada 1.JPG"
   },
   {
    "name": "Sierra Nevada ski resort",
@@ -525,7 +532,8 @@
    "address": "Pradollano, Sierra Nevada, Monachil",
    "hours": "Ski season about late Nov or early Dec 2026 to late Apr or early May 2027; check the snow report (unconfirmed; check before you go)",
    "price": "About €52 to €69 for an adult day pass (check the site)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Sierra Nevada Borreguiles 7.jpg"
   },
   {
    "name": "Sacromonte Abbey",
@@ -586,7 +594,8 @@
    "address": "Calle Navas 28, 18009 Granada",
    "hours": "Unconfirmed, check before you go (unconfirmed; check before you go)",
    "price": "Unconfirmed; one guide puts it at about €17 to €20 a person",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Frito gaditano- 2009.jpg"
   },
   {
    "name": "Los Italianos",
@@ -601,7 +610,8 @@
    "address": "Gran Vía de Colón 4, 18001 Granada",
    "hours": "About mid-March to October, daily from late morning to midnight; closed in winter (unconfirmed; check before you go)",
    "price": "Unconfirmed; older reviews put a small cone at a few euros or less",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Delicious Gelato on display.jpg"
   },
   {
    "name": "Salobreña",
@@ -617,7 +627,8 @@
    "hours": "Town and beaches always open; check the castle hours",
    "price": "Free to walk around; check the castle ticket",
    "booking": "Not needed",
-   "url": "https://turismosalobrena.com/en/castle/"
+   "url": "https://turismosalobrena.com/en/castle/",
+   "image": "File:Playa y castillo de Salobreña.jpg"
   },
   {
    "name": "Cuarto Real de Santo Domingo",
@@ -741,7 +752,8 @@
    "address": "Castillo de San Miguel, Almuñécar",
    "hours": "Town and beaches always open; check the castle hours",
    "price": "Free to walk around; museums extra",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Almunecar3062611.JPG"
   },
   {
    "name": "Centro José Guerrero",
@@ -772,7 +784,8 @@
    "address": "Calle Rey Abu Said, 18006 Granada",
    "hours": "Mon-Fri about 9:00-14:00; closed weekends and holidays. Call before you go (unconfirmed; check before you go)",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Alcazar Genil DSCF9926.jpg"
   },
   {
    "name": "Lorca's birthplace in Fuente Vaqueros",

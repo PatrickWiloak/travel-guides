@@ -1,0 +1,352 @@
+{
+ "Hosier Lane Street Art": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hosier_Lane_Melbourne._(25242293926).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand"
+ },
+ "NGV International": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Victoria_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shkuru Afshar"
+ },
+ "Queen Victoria Market": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market,_Melbourne,_2017-10-29_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Crisco 1492"
+ },
+ "Royal Botanic Gardens": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Botanik_Garden_-_panoramio_(1).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Korkut Tas"
+ },
+ "Melbourne Cricket Ground": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_AFL_Grand_Final_panorama_during_national_anthem.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Flickerd"
+ },
+ "Great Ocean Road": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Ocean_Road,_Lorne,_Australia_-_Feb_2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "State Library Victoria": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:State_Library_of_Victoria_-_right_side.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Diliff"
+ },
+ "Penguin Parade, Phillip Island": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eudyptula_novaehollandiae_family_exiting_burrow.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)"
+ },
+ "Federation Square": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fed_Square,_Melbourne,_west_view_20230219_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DXR"
+ },
+ "Degraves Street and Centre Place": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Degraves_Street,_Melbourne,_February_2022.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Philip Mallis"
+ },
+ "Melbourne Museum": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2014_Triceratops_horridus_fossil.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ginkgoales"
+ },
+ "Shrine of Remembrance": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shrine_of_Rememberance_(11884180023).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jorge Láscar from Australia"
+ },
+ "Royal Exhibition Building": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_exhibition_building_tulips_straight.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Photograph taken by Diliff and straightened by Ian Fieggen"
+ },
+ "Ian Potter Centre: NGV Australia": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ian_Potter_Centre_NGV_Australia-Flinders_Street_and_Russel_Street_junction_view.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shkuru Afshar"
+ },
+ "ACMI": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Games_Lab_in_The_Story_of_the_Moving_Image_-_photo_by_Shannon_McGrath.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ravalight"
+ },
+ "Flinders Street Station": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Flinders_Station_and_trams.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Created by Philip Mallis in 2021; cropped by HappyWaldo"
+ },
+ "Block Arcade": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Block_Arcade_2014.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "a.canvas.of.light from Melbourne, Australia"
+ },
+ "Royal Arcade": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Block_Arcade_Melbourne.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Marc Dalmulder from Hamlyn Terrace, Australia"
+ },
+ "Brighton Bathing Boxes": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bathing_Boxes_Brighton_7_(8110486156).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand"
+ },
+ "Puffing Billy Railway": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Puffing-Billy-Lok_6A_(2).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Ralf 69"
+ },
+ "Healesville Sanctuary": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_-Healesville_Sanctuary-8a.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "arndbergmann"
+ },
+ "Old Melbourne Gaol": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Melbourne_Gaol_-_Melbourne_(76468479).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Charlie Brewer from Sydney, Australia"
+ },
+ "Brunswick Street, Fitzroy": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fitzroy_Melbourne.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Marcus Bichel Lindegaard"
+ },
+ "St Kilda Pier": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Kilda_Pier_%26_Kiosk.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Donaldytong"
+ },
+ "Lygon Street": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lygon_Street,_Carlton.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Tim J Keegan"
+ },
+ "Melbourne Skydeck": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eureka_Tower,_August_2010.png",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Phillip Capper"
+ },
+ "Yarra Valley Wineries": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yarra_Valley_(1).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Senning Luk"
+ },
+ "Melbourne Zoo": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Zoo_entrance_1a.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Commander Keane"
+ },
+ "Chinatown": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_bourke_st.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "User:Bmra73"
+ },
+ "Lune Croissanterie": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:APileOfCroissants.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Raysonho @ Open Grid Scheduler / Grid Engine"
+ },
+ "Luna Park": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Melbourne%27s_Luna_Park_2014.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MusikAnimal"
+ },
+ "South Melbourne Market": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:South_Melbourne_market_outside_1a.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Commander Keane"
+ },
+ "Abbotsford Convent": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Abbotsford_Convent_Looking_North.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Redtree21"
+ },
+ "Cooks' Cottage and Fitzroy Gardens": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Capt_Cooks_Cottage_-_outer00.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "CloudSurfer at English Wikipedia"
+ },
+ "Dandenong Ranges": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Autumn_in_the_Dandenong_Ranges.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Adrian Mohedano"
+ },
+ "Immigration Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Customs_House_Melbourne.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Kensarlance"
+ },
+ "St Paul's Cathedral": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Paul%27s_Cathedral_Tower.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Donaldytong"
+ },
+ "Pellegrini's Espresso Bar": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pellegrinis_at_dusk_December_2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nick-D"
+ },
+ "Arts Centre Melbourne": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arts_Centre_Spire.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Donaldytong"
+ },
+ "Parliament House": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Parliament_House_Melbourne_2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Elekhh"
+ },
+ "Sovereign Hill, Ballarat": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sovereign_Hill_-_Main_Street_shops_10-12.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Mike Lehmann, Mike Switzerland"
+ },
+ "Koorie Heritage Trust": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Koorie_Heritage_Trust_-_Yarra_Building,_Fed_Square.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Canley"
+ },
+ "City Circle Tram": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:City-Circle-Tram,-cnr-Flinders%26Elizabeth,-Melb,-12.08.2008.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "jjron"
+ },
+ "Yarra Bend Park": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dights_Falls,_Melbourne,_Australia.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Mat Connolley (Matnkat)"
+ },
+ "St Patrick's Cathedral": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Patrick%27s_Cathedral-Gothic_Revival_Style_(East_Side).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Donaldytong"
+ },
+ "Birrarung Marr": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Birrarung_Marr_pedestrian_bridge.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "R Jones at English Wikipedia"
+ },
+ "Rippon Lea Estate": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rippon_Lea_west_garden_front.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Rohanstorey"
+ },
+ "Williamstown": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_looking_south-east_towards_Williamstown_from_Altona_Coastal_Park_(51107567605).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Philip Mallis from Melbourne"
+ },
+ "Stalactites": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stalactites_Melbourne.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Orangesclub"
+ },
+ "Heide Museum of Modern Art": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Heide_I_front_2009.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nick carson at English Wikipedia"
+ }
+}

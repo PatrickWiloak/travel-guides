@@ -44,7 +44,8 @@
    "hours": "Always open; the aquarium and cafes keep their own hours",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://vancouver.ca/parks-recreation-culture/stanley-park.aspx"
+   "url": "https://vancouver.ca/parks-recreation-culture/stanley-park.aspx",
+   "image": "File:Totem Poles at Stanley Park, Vancouver, Canada (54881205823).jpg"
   },
   {
    "name": "Granville Island",
@@ -109,7 +110,8 @@
    "hours": "Path always open; this rental shop 9:30-17:30 with last rental 16:30 in winter, longer in summer (unconfirmed; check before you go)",
    "price": "Free to walk; bike hire about CAD 9 for 1 hour or CAD 25 for 3 hours (2025 guide price; check the site)",
    "booking": "Not needed",
-   "url": "https://spokesbicyclerentals.com/contact-us/"
+   "url": "https://spokesbicyclerentals.com/contact-us/",
+   "image": "File:Stanley Seawall.jpg"
   },
   {
    "name": "Grouse Mountain",
@@ -152,7 +154,7 @@
    "wiki": "Whistler, British Columbia",
    "why": "About 125 kilometers north of the city, this mountain resort hosted most of the alpine events of the 2010 Winter Olympics. Skiers fill its pedestrian village in winter and mountain bikers in summer, and the Peak 2 Peak Gondola links its two mountains.",
    "tip": "The PEAK 2 PEAK sightseeing ticket is expensive, but the village is free to walk around. Highway 99 passes the Sea to Sky Gondola (number 13) and Britannia Mine (number 41), so a car lets you stop on the way.",
-   "image": "File:Whistler Panorama 1.jpg",
+   "image": "File:View of whistler.jpg",
    "address": "Whistler Village, Whistler",
    "hours": "Village always open; gondola sightseeing daily to 18 April 2027, summer 2027 dates not published yet",
    "price": "PEAK 2 PEAK sightseeing CAD 158 online or CAD 163 at the window, CAD 117 in spring 2027; buses from Vancouver from about CAD 24 one way (check the site)",
@@ -219,7 +221,7 @@
    "wiki": "Kitsilano Beach",
    "why": "One of the city's most popular beaches, with volleyball courts, a playground and a view of the West End, Stanley Park and the North Shore mountains. Its 137-meter saltwater pool is the longest in Canada.",
    "tip": "The pool opened only from 17 June to 13 September in 2026 and is near the end of its life, so check before you plan a swim. Two museums (numbers 40 and 43) are in nearby Vanier Park.",
-   "image": "File:Fish-eye view of Kitsilano Beach.jpg",
+   "image": "File:Kits-Beach.jpg",
    "address": "Kitsilano Beach, Vancouver",
    "hours": "Beach always open; pool in summer only (2027 dates come out in spring)",
    "price": "Beach free; pool ticket extra",
@@ -322,7 +324,8 @@
    "price": "Main dishes about CAD 36-39 (older menu; check the site)",
    "booking": "Recommended",
    "book_how": "Reserve on the restaurant's website. Walk-ins are also welcome.",
-   "url": "https://www.vijs.ca/"
+   "url": "https://www.vijs.ca/",
+   "image": "File:The original Lamb curry.jpg"
   },
   {
    "name": "Victoria",
@@ -402,7 +405,8 @@
    "hours": "Mon and Wed-Sun from 11:00 to 20:00 or 21:00; closed Tuesdays (unconfirmed; check before you go)",
    "price": "Dishes about CAD 17-23 (delivery price; check the site)",
    "booking": "Not needed",
-   "url": "https://phnompenhrestaurant.ca/"
+   "url": "https://phnompenhrestaurant.ca/",
+   "image": "File:Hu-Tieu-Kho-2008.jpg"
   },
   {
    "name": "SeaBus to Lonsdale Quay",
@@ -466,7 +470,8 @@
    "hours": "Tue-Sat 10:00-17:00 from October to May, closed Sundays and Mondays; daily 10:00-17:00 in summer",
    "price": "CAD 15 plus tax; free 14:00-17:00 on the first Friday of the month",
    "booking": "Not needed",
-   "url": "https://www.billreidgallery.ca/pages/hours-admissions"
+   "url": "https://www.billreidgallery.ca/pages/hours-admissions",
+   "image": "File:Bill Reid Gallery (7823512984).jpg"
   },
   {
    "name": "Canucks game at Rogers Arena",
@@ -483,7 +488,8 @@
    "price": "From about CAD 83, more for popular opponents (2026-27 season)",
    "booking": "Recommended",
    "book_how": "Buy from the team's own ticket site. Games are sold in price tiers based on demand, so less popular opponents cost less.",
-   "url": "https://www.nhl.com/canucks/news/vancouver-canucks-single-game-tickets-on-sale-august-12-2026"
+   "url": "https://www.nhl.com/canucks/news/vancouver-canucks-single-game-tickets-on-sale-august-12-2026",
+   "image": "File:Rogers arena vancouver 2016.jpg"
   },
   {
    "name": "Vancouver Lookout",
@@ -515,7 +521,8 @@
    "hours": "Daily 10:00-20:30; can close earlier",
    "price": "From CAD 31 online, from CAD 39 at the gate",
    "booking": "Not needed",
-   "url": "https://www.experienceflyover.com/vancouver/tickets-prices/"
+   "url": "https://www.experienceflyover.com/vancouver/tickets-prices/",
+   "image": "File:Canada Place with Downtown Vancouver, British Columbia, Canada Masson.jpg"
   },
   {
    "name": "Lighthouse Park",
@@ -609,7 +616,8 @@
    "address": "Trail 6, NW Marine Drive, Vancouver",
    "hours": "Always open; best in summer daylight",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:BC Wreck Bay.jpg"
   },
   {
    "name": "Vancouver Public Library Central Branch",
@@ -621,7 +629,7 @@
    "wiki": "Vancouver Public Library",
    "why": "Moshe Safdie's library of 1995 looks like the Colosseum, with a curved outer wall and a tall glass-roofed concourse inside. Cornelia Oberlander designed the public garden on the roof.",
    "tip": "The roof garden is on level 9 and open whenever the library is. The concourse has shops and restaurants and is a good place to wait out rain.",
-   "image": "File:Vancouver Public Library Roof Garden 2018.jpg",
+   "image": "File:Vancouver Library on robson street.jpg",
    "address": "350 West Georgia Street, Vancouver",
    "hours": "Mon-Thu 9:30-20:30, Fri 9:30-18:00, Sat 10:00-18:00, Sun 11:00-18:00",
    "price": "Free",
@@ -787,7 +795,8 @@
    "address": "355 Burrard Street, Vancouver",
    "hours": "Outside always visible; lobby hours unconfirmed",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Marine Building Lobby 2018.jpg"
   },
   {
    "name": "Concert at the Orpheum",
@@ -821,7 +830,8 @@
    "price": "From about CAD 36 for a Fun Pass and CAD 47 for a Thrill Pass (group page price; check the site)",
    "booking": "Recommended",
    "book_how": "Buy passes online before you go. In 2026 the lowest prices were for orders before the season opened in May.",
-   "url": "https://www.pne.ca/playland/"
+   "url": "https://www.pne.ca/playland/",
+   "image": "File:EnterprisePlayland.JPG"
   },
   {
    "name": "Burnaby Village Museum",
@@ -924,6 +934,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

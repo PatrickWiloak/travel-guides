@@ -1,1 +1,352 @@
-{}
+{
+ "Bellagio Fountains and Conservatory": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bellagio_Fountains_at_night.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Photographersnature"
+ },
+ "Las Vegas Strip": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_09_2017_4897.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)"
+ },
+ "Sphere": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sphere-exosphere-on-Jan-26-2024.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Y2kcrazyjoker4"
+ },
+ "Fremont Street Experience": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LasVegas-FremontStreet.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Jean-Christophe BENOIST"
+ },
+ "Red Rock Canyon": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_hiker_at_Red_Rock_Canyon.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MJPlante1"
+ },
+ "Hoover Dam": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)"
+ },
+ "O by Cirque du Soleil": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bellagio_Casino_and_Hotel_at_Night.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Photographersnature"
+ },
+ "Neon Museum": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neon_Museum_-_Boneyard_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "APK"
+ },
+ "Mob Museum": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Mob_Museum_2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Wtstoffs"
+ },
+ "Valley of Fire State Park": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rock_Formations_in_the_Valley_of_Fire.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DylanMoz49"
+ },
+ "The Venetian and its Canals": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas-5603_(The_Venetian).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Frank Schulenburg"
+ },
+ "High Roller": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown,_Las_Vegas,_NV,_USA_-_panoramio_(6).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Roman Eugeniusz"
+ },
+ "Caesars Palace": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caesars_Palace_-_South_East_-_2010-12-12.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Cygnusloop99"
+ },
+ "Omega Mart": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Omega_mart_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Troutfarm27"
+ },
+ "Grand Canyon West": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Skywalk,_Arizona,_USA_(9536805526).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "l0da_ralta"
+ },
+ "Welcome to Fabulous Las Vegas Sign": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Welcome_to_Fabulous_Las_Vegas.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thomas Wolf, www.foto-tw.de"
+ },
+ "Eiffel Tower Viewing Deck": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_hotel_Paris_Las_Vegas_as_seen_from_the_hotel_The_Bellagio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jürgen Matern"
+ },
+ "Arts District": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:18b_Arts_District_sign_(2015).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Diandra Rodriguez"
+ },
+ "Atomic Museum": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AtomicTestingMuseumB53nuclearbomb.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "LanceBarber (talk)"
+ },
+ "SkyPod at the Strat": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_Casino_Stratosphere_LAS_09_2017_4912.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)"
+ },
+ "Death Valley National Park": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Sand_Dunes_in_Death_Valley.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Brocken Inaglory"
+ },
+ "Pinball Hall of Fame": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20080405-Vegas004-PinballHOF02.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bobak Ha'Eri"
+ },
+ "KÀ by Cirque du Soleil": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%A0_Theater_-_Elizabeth_K._Joseph.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Elizabeth K. Joseph"
+ },
+ "Peppermill": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fireside_Lounge_in_Las_Vegas_(2019).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "daryl_mitchell"
+ },
+ "Lotus of Siam": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:JOH_5231_-_Lotus_of_Siam.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "star5112"
+ },
+ "Flamingo Wildlife Habitat": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chilean_flamingo_-_Rene_Cortin_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rene Cortin"
+ },
+ "Hoover Dam Bridge Walkway": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mike_O%27Callaghan%E2%80%93Pat_Tillman_Memorial_Bridge_09_2017_4768.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)"
+ },
+ "Absinthe": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caesars_Palace_and_fountains,_Las_Vegas_-_April_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christian David"
+ },
+ "Big Apple Coaster": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2019.10.11_Las_Vegas_-_48955419271.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Max Richard"
+ },
+ "Golden Nugget": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Sign_of_the_Golden_Nugget_Casino_on_Fremont_Street.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Julian Lupyan"
+ },
+ "Golden Steer Steakhouse": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_picture_of_peach.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Geoffreyrabbit"
+ },
+ "Lake Mead": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:At-lake-mead-recreation-area-nevada_25674523003_o.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DylanMoz49"
+ },
+ "Seven Magic Mountains": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_rolling_dirt_and_sand_road_leading_to_Jean_Lake.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Thomas Farley"
+ },
+ "Atomic Liquors": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Atomic_Liquors_-_Dec_2019_-_Sarah_Stierch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Missvain"
+ },
+ "Chinatown": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LVChinatownPaifang.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Patebrims at English Wikipedia"
+ },
+ "Wynn": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wynn_2_(2).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Almc1217"
+ },
+ "Allegiant Stadium": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "U.S. Customs and Border Protection"
+ },
+ "Luxor": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_-_Luxor_Hotel.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "P. Hughes"
+ },
+ "Springs Preserve": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Springs_Preserve_(47980254981).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Renee Grayson from Las Vegas, USA"
+ },
+ "Shark Reef Aquarium": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shark_Reef_Aquarium_at_Mandalay_Bay_(12370496633).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "kennejima"
+ },
+ "Mount Charleston": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Charleston_and_Trout_Canyon_aerial.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dicklyon"
+ },
+ "El Cortez": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Cortez_(Las_Vegas,_Nevada).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Raul Jusinto"
+ },
+ "Golden Gate Casino": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Casino.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Toohool"
+ },
+ "Nevada State Railroad Museum": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%27Nevada_Southern_Railroad_Museum%27_41.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NearEMPTiness"
+ },
+ "Las Vegas Natural History Museum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Natural_History_Museum_(14479990133).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "kennejima"
+ },
+ "Old Las Vegas Mormon Fort": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_NV_-_Mormon_Fort_(1).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jrozwado"
+ },
+ "Clark County Wetlands Park": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Wash_wetlands_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stan Shebs"
+ },
+ "Spring Mountain Ranch": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spring_Mountain_Ranch_State_Park_field.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ZooFari"
+ },
+ "Adventuredome": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canyon_Blaster.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Nast89"
+ },
+ "Container Park": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Container_Park_shops_(2016).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Phil Guest"
+ }
+}

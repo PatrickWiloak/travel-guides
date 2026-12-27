@@ -106,7 +106,8 @@
    "hours": "Sun-Tue 10:00-18:00, Wed-Sat 10:00-20:00; later on event nights",
    "price": "Public areas free; guided tour ISK 5,200 adult, free for ages 12 and under (2026 price); concerts vary",
    "booking": "Not needed",
-   "url": "https://www.harpa.is/en"
+   "url": "https://www.harpa.is/en",
+   "image": "File:*Das Opern- und Konzerthaus in Reykjavik. 05.jpg"
   },
   {
    "name": "National Museum of Iceland",
@@ -139,7 +140,8 @@
    "price": "From ISK 12,990 with towel, mud mask and a drink; price changes with date and time (2026 price)",
    "booking": "Recommended",
    "book_how": "Entry is sold by date and time, and the price moves with demand, so compare slots online. In past eruptions only people with a booking were let through the checkpoints. No slot left? Try Sky Lagoon in Kópavogur.",
-   "url": "https://www.bluelagoon.com/"
+   "url": "https://www.bluelagoon.com/",
+   "image": "File:BlueLagoon Noface.jpg"
   },
   {
    "name": "Laugardalslaug",
@@ -170,7 +172,8 @@
    "address": "Sæbraut, 101 Reykjavík",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Bicycle and Pedestrian Paths Along Sæbraut (26328116445).jpg"
   },
   {
    "name": "Sky Lagoon",
@@ -187,7 +190,8 @@
    "price": "Saman pass with ritual and towel ISK 16,990 adult, ISK 8,495 youth",
    "booking": "Recommended",
    "book_how": "Tickets are sold online by date and time. If the evening is full, try the first slots of the day, or go to a city pool such as Laugardalslaug instead.",
-   "url": "https://www.skylagoon.com/"
+   "url": "https://www.skylagoon.com/",
+   "image": "File:Sky Lagoon Cold Plunge.jpg"
   },
   {
    "name": "Perlan",
@@ -204,7 +208,8 @@
    "price": "About ISK 7,100 online and ISK 7,500 at the door for adults in 2026 (check the site)",
    "booking": "Recommended",
    "book_how": "Tickets are for a set date and time slot, and buying online costs a little less than at the door. If your slot is gone, take one later the same day.",
-   "url": "https://perlan.is/"
+   "url": "https://perlan.is/",
+   "image": "File:Nautholsvik.lofti (cropped).jpg"
   },
   {
    "name": "Seljalandsfoss",
@@ -234,7 +239,8 @@
    "address": "Skógafoss car park, Skógar",
    "hours": "Always open",
    "price": "No entry fee; parking about ISK 1,000 through the Parka app (check the signs)",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Skógafoss - Front view.jpg"
   },
   {
    "name": "Tjörnin",
@@ -266,7 +272,8 @@
    "price": "Classic tour ISK 14,500 adult, ISK 7,250 ages 7-15, free under 7",
    "booking": "Recommended",
    "book_how": "Book online for a morning early in your stay, so there is time to move it if rough seas cancel the trip. Small-boat tours take only 12 people and run from April to October.",
-   "url": "https://elding.is/tours/whale-watching"
+   "url": "https://elding.is/tours/whale-watching",
+   "image": "File:Humpback whale (Megaptera novaeangliae) Eyjafjordur diving 12 of 27.jpg"
   },
   {
    "name": "Laugavegur",
@@ -281,7 +288,8 @@
    "address": "Laugavegur, 101 Reykjavík",
    "hours": "Street always open; shop hours vary",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:20190623 Centre 8959 (48468772657).jpg"
   },
   {
    "name": "Settlement Exhibition",
@@ -343,7 +351,8 @@
    "hours": "Open in daylight when conditions allow; closed at short notice in dangerous surf",
    "price": "No entry charge; parking about ISK 750-1,000, paid through Parka (check the site)",
    "booking": "Not needed",
-   "url": "https://parka.is/pay/reynisfjara/"
+   "url": "https://parka.is/pay/reynisfjara/",
+   "image": "File:Hálsanefshellir Cave at Reynisfjara Beach.jpg"
   },
   {
    "name": "Snæfellsnes and Snæfellsjökull",
@@ -422,7 +431,8 @@
    "hours": "Jun-Aug daily 10:00-17:00; Sep-May daily 13:00-17:00, guided tour 13:00; closed on some holidays",
    "price": "ISK 2,550 adult, ISK 1,550 students, free under 18 (2026 price)",
    "booking": "Not needed",
-   "url": "https://reykjavik.is/en/arbaer-open-air-museum"
+   "url": "https://reykjavik.is/en/arbaer-open-air-museum",
+   "image": "File:Lækjargata 4 á Árbæjarsafni.jpg"
   },
   {
    "name": "Viðey Island and Imagine Peace Tower",
@@ -455,7 +465,8 @@
    "price": "From about ISK 14,400 to 16,000 without pickup (2026 price)",
    "booking": "Required",
    "book_how": "You can only go in with a guide here, so reserve a tour online and fill in the medical form early, as some conditions need a doctor's note. If one operator is full, try another, as several work here.",
-   "url": "https://www.dive.is/diving-snorkeling-tours/group-tours/snorkeling-silfra-group-tour"
+   "url": "https://www.dive.is/diving-snorkeling-tours/group-tours/snorkeling-silfra-group-tour",
+   "image": "File:Silfra Lagoon.jpg"
   },
   {
    "name": "Einar Jónsson Museum",
@@ -471,7 +482,8 @@
    "hours": "Tue-Sun 10:00-17:00; closed Mondays",
    "price": "ISK 1,500 adult, ISK 1,000 students and seniors, free under 18",
    "booking": "Not needed",
-   "url": "https://www.lej.is/en/museum/"
+   "url": "https://www.lej.is/en/museum/",
+   "image": "File:Muzeo de Einar Jónsson.jpg"
   },
   {
    "name": "Sundhöllin",
@@ -630,7 +642,8 @@
    "hours": "Daily 10:00-19:00",
    "price": "ISK 3,900 adult",
    "booking": "Not needed",
-   "url": "https://www.phallus.is/"
+   "url": "https://www.phallus.is/",
+   "image": "File:Icelandic Phallological Museum visitors.jpg"
   },
   {
    "name": "Höfði House",
@@ -725,7 +738,8 @@
    "price": "Full tasting menu ISK 39,900, short menu ISK 19,950, drinks extra",
    "booking": "Required",
    "book_how": "Tables are reserved online and the menu is paid in advance, so choose your date with care. Reserve weeks ahead; if it is full, look at a Tuesday or Wednesday.",
-   "url": "https://www.dillrestaurant.is/en/food-wine/"
+   "url": "https://www.dillrestaurant.is/en/food-wine/",
+   "image": "File:DILL IMG 2911 (30924863540).jpg"
   },
   {
    "name": "Nordic House",
@@ -773,7 +787,8 @@
    "hours": "Daily 10:00-17:00; closed 25 Dec",
    "price": "ISK 4,000 adult, ISK 2,000 ages 7-15, free under 7",
    "booking": "Not needed",
-   "url": "https://www.whalesoficeland.is/"
+   "url": "https://www.whalesoficeland.is/",
+   "image": "File:Anim1754 - Flickr - NOAA Photo Library.jpg"
   },
   {
    "name": "Hafnarfjörður",
@@ -788,7 +803,8 @@
    "address": "Hellisgerði park, Hafnarfjörður",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Hafnarfj.jpg"
   },
   {
    "name": "Elliðaárdalur Valley",
@@ -911,6 +927,5 @@
    ]
   }
  ],
- "draft": true,
  "updated": "2026-12-27"
 }

@@ -43,7 +43,8 @@
    "address": "Hosier Lane, off Flinders Street, Melbourne VIC 3000",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Hosier Lane Melbourne. (25242293926).jpg"
   },
   {
    "name": "NGV International",
@@ -75,7 +76,8 @@
    "hours": "Tue, Thu and Fri 6:00-15:00, Sat 6:00-16:00, Sun 9:00-16:00; closed Mondays, Wednesdays and most public holidays",
    "price": "Free entry",
    "booking": "Not needed",
-   "url": "https://qvm.com.au/visit-us/"
+   "url": "https://qvm.com.au/visit-us/",
+   "image": "File:Queen Victoria Market, Melbourne, 2017-10-29 01.jpg"
   },
   {
    "name": "Royal Botanic Gardens",
@@ -91,7 +93,8 @@
    "hours": "Daily 7:30-19:30 October to March, 7:30-17:30 April to September",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://www.rbg.vic.gov.au/melbourne-gardens/"
+   "url": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+   "image": "File:Botanik Garden - panoramio (1).jpg"
   },
   {
    "name": "Melbourne Cricket Ground",
@@ -125,7 +128,8 @@
    "price": "Road free; Twelve Apostles free until 12 April 2027, then a fee, listed as AUD 23 adult",
    "booking": "Required",
    "book_how": "Only the Twelve Apostles need a booking. You can also book at the entrance gate, but may have to wait if the car park is full. Loch Ard Gorge and Gibson Steps are unchanged.",
-   "url": "https://www.greatoceanroadauthority.vic.gov.au/Stay-and-Explore/Keerray-Woorroong-Visitor-Centre-Twelve-Apostles"
+   "url": "https://www.greatoceanroadauthority.vic.gov.au/Stay-and-Explore/Keerray-Woorroong-Visitor-Centre-Twelve-Apostles",
+   "image": "File:Great Ocean Road, Lorne, Australia - Feb 2012.jpg"
   },
   {
    "name": "State Library Victoria",
@@ -158,7 +162,8 @@
    "price": "AUD 34 adult, general viewing (2026 price)",
    "booking": "Required",
    "book_how": "The park says bookings are essential, and it sells out at busy times. Seats are not guaranteed, so arrive at least an hour before the penguins.",
-   "url": "https://www.penguins.org.au/attractions/penguin-parade/"
+   "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+   "image": "File:Eudyptula novaehollandiae family exiting burrow.jpg"
   },
   {
    "name": "Federation Square",
@@ -205,7 +210,8 @@
    "hours": "Daily 9:00-17:00; closed Good Friday and 25 December",
    "price": "AUD 18 adult, free up to age 16 (2026 price)",
    "booking": "Not needed",
-   "url": "https://museumsvictoria.com.au/melbournemuseum/"
+   "url": "https://museumsvictoria.com.au/melbournemuseum/",
+   "image": "File:2014 Triceratops horridus fossil.jpg"
   },
   {
    "name": "Shrine of Remembrance",
@@ -270,7 +276,8 @@
    "hours": "Daily 10:00-17:00; from 13:00 on 25 April; closed 25 December",
    "price": "Free; temporary exhibitions and films charge",
    "booking": "Not needed",
-   "url": "https://www.acmi.net.au/plan-your-visit/"
+   "url": "https://www.acmi.net.au/plan-your-visit/",
+   "image": "File:Games Lab in The Story of the Moving Image - photo by Shannon McGrath.jpg"
   },
   {
    "name": "Flinders Street Station",
@@ -332,7 +339,8 @@
    "address": "Dendy Street Beach, The Esplanade, Brighton VIC 3186",
    "hours": "Always open",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Bathing Boxes Brighton 7 (8110486156).jpg"
   },
   {
    "name": "Puffing Billy Railway",
@@ -365,7 +373,8 @@
    "hours": "Daily 9:00-17:00",
    "price": "From AUD 58 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.zoo.org.au/healesville/"
+   "url": "https://www.zoo.org.au/healesville/",
+   "image": "File:Sarcophilus harrisii -Healesville Sanctuary-8a.jpg"
   },
   {
    "name": "Old Melbourne Gaol",
@@ -507,7 +516,8 @@
    "hours": "Mon-Fri 7:30-15:00, Sat-Sun 8:00-15:00, or until sold out (unconfirmed; check before you go)",
    "price": "Plain croissant about AUD 7 (check the site)",
    "booking": "Not needed",
-   "url": "https://lunecroissanterie.com/fitzroy-menu/"
+   "url": "https://lunecroissanterie.com/fitzroy-menu/",
+   "image": "File:APileOfCroissants.jpg"
   },
   {
    "name": "Luna Park",
@@ -556,7 +566,8 @@
    "hours": "Tue-Fri 10:00-16:00, Sat-Sun 10:00-17:00; closed Mondays except public holidays, Good Friday and 25 December",
    "price": "AUD 27 adult; gardens and sculpture park free",
    "booking": "Not needed",
-   "url": "https://www.heide.com.au/plan-your-visit/"
+   "url": "https://www.heide.com.au/plan-your-visit/",
+   "image": "File:Heide I front 2009.JPG"
   },
   {
    "name": "Abbotsford Convent",
@@ -603,7 +614,8 @@
    "address": "Sherbrooke Forest, Sherbrooke VIC",
    "hours": "Daylight hours are best; check for closures on days of high fire danger",
    "price": "Free",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Autumn in the Dandenong Ranges.jpg"
   },
   {
    "name": "Immigration Museum",
@@ -667,7 +679,8 @@
    "hours": "Hamer Hall Sun-Fri 10:00-18:00, Sat 9:00-18:00; theaters open for performances",
    "price": "Free to look around Hamer Hall; shows are ticketed",
    "booking": "Not needed",
-   "url": "https://www.artscentremelbourne.com.au/visit"
+   "url": "https://www.artscentremelbourne.com.au/visit",
+   "image": "File:Arts Centre Spire.jpg"
   },
   {
    "name": "Parliament House",
@@ -699,7 +712,8 @@
    "hours": "Tue-Sun 10:00-17:00; also Mondays in Victorian school holidays; closed 25 December",
    "price": "From AUD 68 adult (2026 price)",
    "booking": "Not needed",
-   "url": "https://www.sovereignhill.com.au/tickets/"
+   "url": "https://www.sovereignhill.com.au/tickets/",
+   "image": "File:Sovereign Hill - Main Street shops 10-12.jpg"
   },
   {
    "name": "Koorie Heritage Trust",
@@ -731,7 +745,8 @@
    "hours": "Daily 9:30-17:00, about every 12 minutes; not on Good Friday or 25 December",
    "price": "Free",
    "booking": "Not needed",
-   "url": "https://transport.vic.gov.au/route/15834/35-city-circle-free-tourist-tram"
+   "url": "https://transport.vic.gov.au/route/15834/35-city-circle-free-tourist-tram",
+   "image": "File:City-Circle-Tram,-cnr-Flinders&Elizabeth,-Melb,-12.08.2008.jpg"
   },
   {
    "name": "Yarra Bend Park",
@@ -809,7 +824,8 @@
    "address": "Gem Pier, Nelson Place, Williamstown VIC 3016",
    "hours": "Always open",
    "price": "Free; the ferry charges",
-   "booking": "Not needed"
+   "booking": "Not needed",
+   "image": "File:Aerial view looking south-east towards Williamstown from Altona Coastal Park (51107567605).jpg"
   },
   {
    "name": "Stalactites",
