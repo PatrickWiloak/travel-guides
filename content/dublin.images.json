@@ -1,0 +1,352 @@
+{
+ "Book of Kells and the Long Room": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diliff"
+ },
+ "Kilmainham Gaol": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kilmainham_Gaol_Main_Hall_2016-06-03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Colin"
+ },
+ "National Museum of Ireland: Archaeology": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Ireland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "Guinness Storehouse": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Guinness_Storehouse_exterior_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Steven Lek"
+ },
+ "Trad session at the Cobblestone": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Cobblestone_Pub_-_North_King_Street_-_panoramio_(2).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "William Murphy"
+ },
+ "Glendalough": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Kevin%27s_Kitchen,_Glendalough,_Co._Wicklow_(2023).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Denzillacey"
+ },
+ "National Gallery of Ireland": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Ireland,_Nov_2017.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "NTF30"
+ },
+ "EPIC The Irish Emigration Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Epic_Museum.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sheila1988"
+ },
+ "Newgrange and Brú na Bóinne": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Irelands_history.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tjp finn"
+ },
+ "St. Patrick's Cathedral": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Patrick%27s_Cathedral_Exterior,_Dublin,_Ireland_-_Diliff.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diliff"
+ },
+ "14 Henrietta Street": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Tenement_Museum_14_Henrietta_Street_(cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "William Murphy"
+ },
+ "St. Stephen's Green": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dublin_Stephen%27s_Green-44_edit.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Dronepicr, edited by King of Hearts"
+ },
+ "Dublin Castle": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Dubhlinn_Gardens_Dublin_Castle_01.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "J.-H. Janßen"
+ },
+ "Christ Church Cathedral": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christ_Church_Cathedral_(Dublin).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ingo Mehling"
+ },
+ "GPO Museum": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01_General_Post_Office,_Dublin.png",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "NateBergin"
+ },
+ "Glasnevin Cemetery": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dublin_Glasnevin_Cemetery_Chapel_NW_2012_09_28.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Andreas F. Borchert"
+ },
+ "Croke Park and the GAA Museum": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Croke_Park_from_the_Hill_-_2004_All-Ireland_Football_Championship_Final.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Photograph by John H. Nolan; original uploader was Hetch at en.wikipedia"
+ },
+ "Marsh's Library": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marsh%C2%B4s_Library.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Sitomon"
+ },
+ "Cliffs of Moher": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bjørn Christian Tørrissen"
+ },
+ "Ha'penny Bridge and the Liffey quays": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HalfPennyBridge.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown"
+ },
+ "Collins Barracks: Decorative Arts and History": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Art-Museum-01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Filip Scridon"
+ },
+ "Seafood on the West Pier, Howth": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Howth_-_aerial_-_2025-08-02_12.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "瑞丽江的河水"
+ },
+ "Malahide Castle and Gardens": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Malahide_Castle,_March_2011_(2).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "William Murphy from Dublin, Ireland"
+ },
+ "Jameson Distillery Bow St.": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jameson_distillery_2.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Lingual Friendulum"
+ },
+ "Fish and chips at Leo Burdock": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Burdock_-_an_institution_in_Dublin!_(oldest_fish_and_chip_shop).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "antonf"
+ },
+ "Jeanie Johnston Famine Ship": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeanie_Johnston.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Jnestorius"
+ },
+ "Grafton Street": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grafton_St,_Dublin.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Donaldytong"
+ },
+ "Iveagh Gardens": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Waterfall_in_Iveagh_Gardens.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Pilgab"
+ },
+ "Teeling Whiskey Distillery": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NEWMARKET_SQUARE_AND_NEARBY_(BLACKPITTS_AREA_OF_DUBLIN)-145753.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "William Murphy"
+ },
+ "Great South Wall and Poolbeg Lighthouse": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Poolbeg_Lighthouse_from_Sea.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "David Kernan"
+ },
+ "Powerscourt Estate": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Powerscourt_Fountain.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Amanda Susan Munroe"
+ },
+ "Dublinia": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dublinia,_Dublin,_Southeast_View_20150808_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "DXR"
+ },
+ "Abbey Theatre": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Abbey_Theatre_exterior.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Flickr user bjaglin"
+ },
+ "Boxty and coddle at Gallagher's Boxty House": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boxty_triangle.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "さえぼー"
+ },
+ "Toasted special at Grogan's": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ham_sandwich1.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Susan Lucas Hoffman from Charleston, United States"
+ },
+ "Áras an Uachtaráin Saturday tour": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%81ras_an_Uachtar%C3%A1in-2011_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Erin Costa"
+ },
+ "Howth cliff walk": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Baily_Lighthouse.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Paul O'Donnell"
+ },
+ "Chester Beatty": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Armenian_Gospel_Book_made_in_Isfahan_in_1655_(CBL_Arm_578).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Scribe: Yokob Illuminator:Hayrapet"
+ },
+ "Merrion Square": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_statue,_Merrion_Square_1998.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rodhullandemu"
+ },
+ "Phoenix Park": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wellington_obelisk_and_People%27s_Garden_pond.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Laurel Lodged"
+ },
+ "Temple Bar": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Temple_Bar,_Dublin_-_2024-12-04.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "瑞丽江的河水"
+ },
+ "Forty Foot and the James Joyce Tower": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:James_Joyce_Tower_and_Museum.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "William Murphy"
+ },
+ "MoLI: Museum of Literature Ireland": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Newman_House,_Dublin.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Michael Foley"
+ },
+ "National Botanic Gardens": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Curvilinear_range.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Folks at 137 at English Wikipedia"
+ },
+ "Irish Museum of Modern Art": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:RHKilmainhan.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "William Murphy"
+ },
+ "Seamus Heaney: Listen Now Again": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:College_Green_-_Parliament_Buildings_-_Bank_of_Ireland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shane Conneely"
+ },
+ "Little Museum of Dublin": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Inside_the_Little_Museum_-_ground_floor_view_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "The Little Museum of Dublin"
+ },
+ "Bewley's Café": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:At_Bewley%27s_Cafe_in_Dublin_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "BKP"
+ },
+ "Dublin Literary Pub Crawl": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gilligan%27s_The_Duke_-_geograph.org.uk_-_7534765.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Gerald England"
+ },
+ "A pint at The Long Hall": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stories_shared_over_pints_of_Guinness.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mollymaps"
+ }
+}

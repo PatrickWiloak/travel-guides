@@ -1,0 +1,352 @@
+{
+ "Berlin Wall Memorial": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mauer-Gedenkst%C3%A4tte.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "N-Lange.de"
+ },
+ "Brandenburg Gate": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Thomas Wolf, www.foto-tw.de"
+ },
+ "Memorial to the Murdered Jews of Europe": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europeabove.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexander Blum"
+ },
+ "Neues Museum": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin_Neues_Museum_001.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Janericloebe"
+ },
+ "East Side Gallery": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Lklundin"
+ },
+ "Pergamonmuseum (reopens 4 June 2027)": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pergamonmuseum_Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Raimond Spekking"
+ },
+ "Topography of Terror": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Topographie_des_Terrors_Neubau.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Stiftung Topographie des Terrors"
+ },
+ "Sanssouci Palace and Park": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ernstol"
+ },
+ "Berlin TV Tower": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berliner_Fernsehturm,_Sicht_vom_Neptunbrunnen_-_Berlin_Mitte.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Christian Wolf (www.c-w-design.de)"
+ },
+ "Alte Nationalgalerie": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AlteNationalgalerie_1a.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Manfred Brückels"
+ },
+ "Berlin Cathedral and its dome": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:141227_Berliner_Dom.jpg",
+  "license": "CC BY 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "artist": "Ansgar Koreng"
+ },
+ "Gemäldegalerie": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin_Kulturforum_2002a.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Andreas Praefcke"
+ },
+ "Charlottenburg Palace": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Hohenzollern_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ernstol"
+ },
+ "Döner at Mustafa's Gemüse Kebap": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebab_slicing.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "Tempelhofer Feld": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tempelhofer_Feld_May_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Coooohen"
+ },
+ "Sunday at Mauerpark": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mauerpark_1979.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Franz Richter (User:FRZ)"
+ },
+ "Hohenschönhausen Stasi prison": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HSH_Fence-Stannik.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nstannik"
+ },
+ "Hackesche Höfe and Haus Schwarzenberg": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hackesche_h%C3%B6fe_berlin.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Arne Müseler"
+ },
+ "Boat ride on the Spree": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin-_Bundestag_by_the_Spree_-_3570.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jorge Royan"
+ },
+ "Kaiser Wilhelm Memorial Church": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ged%C3%A4chtniskirche1.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "nl:User:GerardM"
+ },
+ "Gendarmenmarkt": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gendarmenmarkt_Panorama.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marek Heise Fotografie, Berlin"
+ },
+ "Currywurst at Konnopke's Imbiss": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20220430_currywurst.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ziko van Dijk"
+ },
+ "DDR Museum": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:DDR-Museum_(Berlin)_Schriftzug.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Maria Krüger"
+ },
+ "Soviet War Memorial, Treptower Park": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sowjetisches_Ehrendenkmal_Klemm_Russischer_Soldat.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Toniklemm"
+ },
+ "Stasi Museum": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_to_the_Stasi_Museum_October_2015.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nick-D"
+ },
+ "Checkpoint Charlie": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin_-_Checkpoint_Charlie_1963.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Roger Wollstadt"
+ },
+ "Teufelsberg listening station": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Funkturm_Berlin_View_13.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "A.Savin"
+ },
+ "House of the Wannsee Conference": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haus_der_Wannsee-Konferenz_02-2014.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "A.Savin"
+ },
+ "Humboldt Forum": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Humboldt_Forum_Foyer-002.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fridolin freudenfett"
+ },
+ "Natural History Museum": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Invalidenstrasse_43,_Museum_f%C3%BCr_Naturkunde.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jörg Zägel"
+ },
+ "KaDeWe food hall": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin,_Schoeneberg,_Tauentzienstrasse_21-24,_KaDeWe.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jörg Zägel"
+ },
+ "Clärchens Ballhaus": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Auguststrasse_24-25,_Claerchens_Ballhaus.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jörg Zägel"
+ },
+ "New Synagogue": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neue_Synagoge,_Berlin-Mitte,_160328,_ako.jpg",
+  "license": "CC BY 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "artist": "Ansgar Koreng"
+ },
+ "Museum Barberini and Potsdam's old center": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_Barberini_(von_der_Freundschaftsinsel_aus).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Daniel Naber"
+ },
+ "Deutsches Technikmuseum": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1238_Berlin.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Spyrosdrakopoulos"
+ },
+ "Punting in the Spreewald": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Im_Spreewald_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bomenius"
+ },
+ "Olympiastadion": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympiastadion_Berlin-Marathontor-msu-2020-3139.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Matthias Süßen"
+ },
+ "Berliner Unterwelten bunker tour": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berliner_Unterwelten.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Chrissie Sternschnuppe"
+ },
+ "Prater Garten": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pratergarten_Berlin_Kastanienallee.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Superbass"
+ },
+ "Jewish Museum Berlin": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jewish_Museum_Berlin_-_Garden_of_Exile.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Avi1111 dr. avishai teicher"
+ },
+ "Palace of Tears": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin_Traenenpalast_Dezember_2004.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sir James"
+ },
+ "Tiergarten and the Victory Column": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_en_agosto_de_2024_-_BugWarp_(255).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "BugWarp"
+ },
+ "Sachsenhausen Memorial": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Concentratiekamp_Sachsenhausen_Hoofdingang_Oranienburg,_Duitsland.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Roger Veringmeier"
+ },
+ "Unter den Linden and Bebelplatz": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Unter_den_Linden_Berlin2007.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "VollwertBIT"
+ },
+ "Neue Nationalgalerie": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neue_Nationalgalerie_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Evgenii Salganik"
+ },
+ "Free lunch concert at the Philharmonie": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berliner_Philharmonie_Concert_Hall.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Lombana"
+ },
+ "Reichstag dome": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Reichstag_building_dome.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "DaveLevy"
+ },
+ "Markthalle Neun": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Markthalle_(52064315549).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Daniel from Glasgow, United Kingdom"
+ },
+ "Turkish Market on Maybachufer": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neuk%C3%B6lln_Maybachufer_Markt-001.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fridolin freudenfett"
+ },
+ "Hamburger Bahnhof": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin-Hamburger_Bahnhof-06-2016-gje.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gerd Eichmann"
+ }
+}

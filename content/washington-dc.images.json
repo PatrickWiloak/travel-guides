@@ -1,0 +1,352 @@
+{
+ "Lincoln Memorial": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "National Air and Space Museum": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_(55256212753).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "U.S. Capitol": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "National Gallery of Art": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Art_-_2026_(55255088792).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Library of Congress": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Carol M. Highsmith"
+ },
+ "National Museum of Natural History": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_History_-_2026_(55255088887).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Vietnam Veterans Memorial": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vietnam_Veterans_Memorial_reflection_in_low_light.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "National Park Service"
+ },
+ "National Archives Museum": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "David Samuel, User:Hellodavey1902"
+ },
+ "Washington Monument": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Washington_Monument_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Greyfiveys"
+ },
+ "Jefferson Memorial and the Tidal Basin": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:JeffersonMemorialNightFB.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Brian Hamfeldt"
+ },
+ "National Museum of American History": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_National_Museum_of_American_History.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "Martin Luther King, Jr. Memorial": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr._Memorial_(b0cee633-6c18-4bf7-86c9-d830a55373f9).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Rachel Hendrix"
+ },
+ "Mount Vernon": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Face_of_Mansion,_Mount_Vernon,_Near_Alexandria,_Virginia_(2731038734).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Ken Lund from Reno, Nevada, USA"
+ },
+ "Georgetown": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Riggs_Bank,_Georgetown.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Ben Schumin"
+ },
+ "World War II Memorial": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_National_World_War_II_Memorial.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "Korean War Veterans Memorial": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Korean_War_Veterans_Memorial.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "Ford's Theatre and the Petersen House": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford%27s_Theatre_-_2026_(55266858418).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh"
+ },
+ "Ben's Chili Bowl": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ben%27s_Chili_Bowl.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Ben Schumin"
+ },
+ "Steven F. Udvar-Hazy Center": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:StevenFUdvarHazy.png",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Unknown"
+ },
+ "National Zoo": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Washington_Zoo_entrance.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Quadell"
+ },
+ "Eastern Market": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eastern_Market_-_facade.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "AgnosticPreachersKid"
+ },
+ "The Phillips Collection": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Phillips_Collection.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "APK"
+ },
+ "Washington National Cathedral": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:WashNatCathedralx1.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Duane Lempke"
+ },
+ "Old Town Alexandria": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexandria_City_Hall_-_south_fa%C3%A7ade.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "APK"
+ },
+ "Supreme Court": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Joe Ravi"
+ },
+ "Franklin Delano Roosevelt Memorial": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Franklin_Delano_Roosevelt_Memorial,_15635v.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "Hirshhorn Museum and Sculpture Garden": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hirshhorn_Museum_DC_2007.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Gryffindor"
+ },
+ "National Museum of Asian Art": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Freer_Gallery_of_Art_-_National_Museum_of_Asian_Art_(53832136335).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Dumbarton Oaks Gardens": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dumbarton_Oaks_-_house_photo_with_snow.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Boucher, Jack E. (as \"creator\" of the work), National Park Service, US Department of the Interior."
+ },
+ "U.S. Botanic Garden": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_United_States_Botanic_Garden.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Farragutful"
+ },
+ "Ethiopian dinner at Chercher": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Injera_with_eight_kinds_of_stew.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Artem.G"
+ },
+ "The Wharf and the Municipal Fish Market": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maine_Avenue_Fish_Market_general.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Ser Amantio di Nicolao"
+ },
+ "Great Falls Park": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Falls_Potomac_River_VA.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "NortyNort"
+ },
+ "Union Market": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Union_Market_DC_12.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Farragutful"
+ },
+ "National Building Museum": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Building_Museum_-_November_2023_-_2.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "APK"
+ },
+ "Frederick Douglass National Historic Site": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_House.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Walter Smalling for the Historic American Buildings Survey"
+ },
+ "Planet Word": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Franklin_School_2023.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "APK"
+ },
+ "Renwick Gallery": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Renwick_Gallery_(53844977480).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ajay_suresh"
+ },
+ "Oysters at Old Ebbitt Grill": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Ebbitt_Grill.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "dbking"
+ },
+ "U.S. National Arboretum": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Capitol_Columns_-_Washington,_D.C..jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "APK"
+ },
+ "Annapolis and the Naval Academy": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maryland_State_House_from_College_Ave.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner"
+ },
+ "A Nationals game": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nationals_Park_8.16.19_-_7.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "APK"
+ },
+ "Glenstone": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Glenstone-2018-10-13-courtyard-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fuzheado"
+ },
+ "Theodore Roosevelt Island": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_Statue_by_Paul_Manship.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Something Original"
+ },
+ "National Museum of African American History and Culture": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_in_February_2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Frank Schulenburg"
+ },
+ "Arlington National Cemetery": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arlington_House.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Protoant"
+ },
+ "Smithsonian American Art Museum and National Portrait Gallery": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Modern_and_Contemporary_Art_at_the_Smithsonian_American_Art_Museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Smithsonian American Art Museum"
+ },
+ "International Spy Museum": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_International_Spy_Museum_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Farragutful"
+ },
+ "The White House": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_White_House.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Carol M. Highsmith"
+ },
+ "United States Holocaust Memorial Museum": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:United_States_Holocaust_Memorial_Museum_interior.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "AgnosticPreachersKid"
+ }
+}

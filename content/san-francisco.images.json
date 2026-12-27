@@ -1,0 +1,352 @@
+{
+ "Golden Gate Bridge": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Frank Schulenburg"
+ },
+ "Alcatraz Island": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris6d"
+ },
+ "Cable Cars": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cable_car_19_on_Hyde_Street,_July_2023.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pi.1415926535"
+ },
+ "Golden Gate Park": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:California-06241_-_In_front_of_museum_(20449897948).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Dennis G. Jarvis"
+ },
+ "Ferry Building and Farmers Market": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_San_Francisco_from_Hyatt_Regency_with_R-Evolution_and_Bay_Bridge_2026_dllu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Daniel Lu (User:dllu)"
+ },
+ "Muir Woods": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Muir_Woods_National_Monument_(47879029461).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Matthew Dillon from Hollywood, CA, USA"
+ },
+ "Chinatown": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_China_Town_MC.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Christian Mehlführer, User:Chmehl"
+ },
+ "North Beach and City Lights": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Coolcaesar"
+ },
+ "California Academy of Sciences": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:California-06239_-_California_Academy_of_Sciences_(20449900470).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Dennis G. Jarvis"
+ },
+ "San Francisco Museum of Modern Art": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_SFMOMA_from_Yerba_Buena_Gardens.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Beyond My Ken"
+ },
+ "Twin Peaks": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Twin_Peaks_2022_Aerial.png",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "InvadingInvader"
+ },
+ "Palace of Fine Arts": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Fine_Arts_(16794p).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rhododendrites"
+ },
+ "Coit Tower": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coit_Tower_1.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ryan Schwark"
+ },
+ "Sausalito by Ferry": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sausalito.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "en:User:Squirrel 22"
+ },
+ "Dolores Park": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dolores_Park_May_2025.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Alexwennerberg"
+ },
+ "La Taqueria": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shredded_pork_burrito.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Swift Benjamin from Campbell, ca, United States"
+ },
+ "Alamo Square and the Painted Ladies": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "King of Hearts"
+ },
+ "Lombard Street": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street_2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Christopher Michel"
+ },
+ "Japanese Tea Garden": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Japanese_tea_garden_Golden_Gate_Park.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Asamudra (talk)"
+ },
+ "The Castro": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Castro,_San_Francisco,_CA.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Elisa.rolle"
+ },
+ "Haight-Ashbury": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SF_Haight_Ashbury_2_CA.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Daniel Schwen"
+ },
+ "Cable Car Museum": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Ferries_and_Cliff_House_Railway_Co._Building_Constructed_in_1887.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jaredzimmerman (WMF)"
+ },
+ "Baker Beach": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BakeBeachAtMidday.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "BradleyPelton"
+ },
+ "Tartine Bakery": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tartine_bakery_exterior_in_2006.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Carl Collins from Brooklyn, NY, USA"
+ },
+ "Fort Point": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_tower_views_07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ɱ"
+ },
+ "Asian Art Museum": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Terracotta_Warriors_Exhibition_San_Francisco_2013.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "LPS.1"
+ },
+ "Swan Oyster Depot": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Swan_Oyster_Depot_-_Outside.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rafaelquint99"
+ },
+ "Walt Disney Family Museum": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Family_Museum_by_Joy_of_Museums.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joyofmuseums"
+ },
+ "The Buena Vista": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Buena_Vista_Cafe,_exterior,_San_Francisco_(May_2025)_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "BriefEdits"
+ },
+ "Angel Island": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Angel_Island_(California).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Taras Bobrovytsky"
+ },
+ "Mission Dolores": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mission_Dolores_(1165072805).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "David Ohmer from Cincinnati, USA"
+ },
+ "Oracle Park": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Oracle_Park_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chris6d"
+ },
+ "Golden Gate Fortune Cookie Factory": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fortune_cookies.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Ksayer1"
+ },
+ "San Francisco Botanical Garden": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Botanical_Garden_Great_Lawn_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stan Shebs"
+ },
+ "Musée Mécanique": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_003.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "User:Piotrus"
+ },
+ "16th Avenue Tiled Steps": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Inner_Sunset,_San_Francisco,_CA,_USA_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Mickey Løgitmark"
+ },
+ "San Francisco City Hall": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_2.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sanfranman59"
+ },
+ "Japantown": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Japantown_at_Night_(3888292034).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Justin Ennis from Ridgecrest, US"
+ },
+ "Sonoma": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sonoma_Plaza_west_lawn_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Carlton A. Lear"
+ },
+ "Point Reyes National Seashore": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_panorama_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "King of Hearts"
+ },
+ "Ocean Beach": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cliff_House_from_Ocean_Beach.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Brocken Inaglory"
+ },
+ "Lands End and Sutro Baths": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lands_End_-_Sutro_Baths_-_March_2018_(4856).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gregory Varnum"
+ },
+ "Presidio Tunnel Tops": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tunnel_Tops_Park_with_Alcatraz.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dicklyon"
+ },
+ "de Young Museum": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:M._H._de_Young_Memorial_Museum.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Mark Miller"
+ },
+ "Exploratorium": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Web_Conference_2019_May_15,_5_43_10_PM.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Victor Grigas"
+ },
+ "Battery Spencer": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Battery_Spencer_Near_Golden_Gate_Bridge_(9313671924).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nan Palmero from San Antonio, TX, USA"
+ },
+ "Legion of Honor": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Legion_thinker2.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Brianlocicero"
+ },
+ "GLBT Historical Society Museum": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Visitors_Viewing_a_Photography_Exhibition_at_The_GLBT_History_Museum_(San_Francisco)..jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "GKoskovich"
+ },
+ "Mission Murals": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Balmy_Alley.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "DestinationFearFan"
+ },
+ "Pier 39 Sea Lions": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cal_Sea_Lions_on_Pier_39.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Reywas92 at English Wikipedia"
+ }
+}

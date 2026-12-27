@@ -1,0 +1,352 @@
+{
+ "Edinburgh Castle": {
+  "file": "1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "瑞丽江的河水"
+ },
+ "Royal Mile": {
+  "file": "2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:High_Street,_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "Arthur's Seat": {
+  "file": "3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arthur%27s_Seat,_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "National Museum of Scotland": {
+  "file": "4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Scotland.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Maccoinnich"
+ },
+ "Real Mary King's Close": {
+  "file": "5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marykingsclose006.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "The Real Mary King's Close at en.wikipedia"
+ },
+ "Palace of Holyroodhouse": {
+  "file": "6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Holyrood_Palace_-_aerial_-_2025-04-19_01_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "瑞丽江的河水"
+ },
+ "Calton Hill": {
+  "file": "7.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Calton_Hill.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Saffron Blaze"
+ },
+ "St Giles' Cathedral": {
+  "file": "8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Giles_Cathedral_-_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Carlos Delgado"
+ },
+ "Edinburgh Festival Fringe": {
+  "file": "9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Fringe_037.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Festival Fringe Society"
+ },
+ "National Gallery": {
+  "file": "11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scottish_National_Gallery_-_aerial_-_2025-04-19_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "瑞丽江的河水"
+ },
+ "Dean Village": {
+  "file": "13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dean_Village,_Edinburgh_(37952869852).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Gary Campbell-Hall from Edinburgh, UK"
+ },
+ "Greyfriars Kirkyard": {
+  "file": "14.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Greyfriars_Kirkyard_-_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Carlos Delgado"
+ },
+ "Rosslyn Chapel": {
+  "file": "15.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rosslyn_Chapel_(Mentioned_in_Dan_Brown%27s_DaVinci_Code).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sabine Perry"
+ },
+ "Royal Edinburgh Military Tattoo": {
+  "file": "16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Tattoo_2010_(4946272332).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "xlibber"
+ },
+ "Royal Botanic Garden Edinburgh": {
+  "file": "17.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palm_House,_Royal_Botanic_Garden_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ham"
+ },
+ "Princes Street Gardens": {
+  "file": "18.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Princes_Street_Gardens.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Ulayiti"
+ },
+ "Scottish National Portrait Gallery": {
+  "file": "19.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Scottish_National_Portrait_Gallery.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Kenneth C. Zirkel"
+ },
+ "Scott Monument": {
+  "file": "20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scott_monument_(4792908988).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Martin Abegglen from Bern, Switzerland"
+ },
+ "Stirling Castle": {
+  "file": "21.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stirling_Castle_Aerial_Photo.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "John McPake"
+ },
+ "Gladstone's Land": {
+  "file": "25.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gladstones_Land_(4530213293).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Hisgett from Birmingham, UK"
+ },
+ "South Queensferry and the Forth Bridge": {
+  "file": "26.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MrMasterKeyboard"
+ },
+ "Camera Obscura and World of Illusions": {
+  "file": "27.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Outlook_Tower,_Castlehill,_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "Sandy Bell's": {
+  "file": "28.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandy_Bells_(geograph_5580267).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Richard Webb"
+ },
+ "Stockbridge and Circus Lane": {
+  "file": "29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stockbridge,_Edinburgh_-_geograph.org.uk_-_4473495.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "wfmillar"
+ },
+ "Surgeons' Hall Museums": {
+  "file": "30.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Surgeons%27_Hall,_Nicolson_Street_Edinburgh.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "National Galleries Modern One and Two": {
+  "file": "31.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Modern_One_exterior._Photograph_Greg_Steadman.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "National Galleries of Scotland"
+ },
+ "Café Royal": {
+  "file": "32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_-_Edinburgh,_17_West_Register_Street,_Cafe_Royal_-_20140421203007.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Enric"
+ },
+ "Edinburgh's Hogmanay": {
+  "file": "34.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh,_UK_-_panoramio_(40).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Gyula Péter"
+ },
+ "North Berwick and the Bass Rock": {
+  "file": "35.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bass_rock_lighthouse.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ben Clarke"
+ },
+ "The Writers' Museum": {
+  "file": "37.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Scottish_Writers%27_Museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefan Schäfer, Lich"
+ },
+ "Scottish Parliament": {
+  "file": "38.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Holyrood_Parliament_Edinburgh_(6096619764).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "dun_deagh"
+ },
+ "Craigmillar Castle": {
+  "file": "40.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Craigmillar_Castle.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Photograph by Stuart Yeates, from en:Flickr"
+ },
+ "John Knox House and the Storytelling Centre": {
+  "file": "41.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Knox%27s_House,_High_Street,_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "Oink Hog Roast": {
+  "file": "42.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pig_roasting_on_a_spit.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jbarta"
+ },
+ "Linlithgow Palace": {
+  "file": "44.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Am_linlithgow_palace_south.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "AlistairMcMillan"
+ },
+ "Museum of Edinburgh": {
+  "file": "47.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Edinburgh.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefan Schäfer, Lich"
+ },
+ "Mary's Milk Bar": {
+  "file": "48.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "EquipmentAndConcepts"
+ },
+ "Cramond Island": {
+  "file": "49.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cramond_Island_from_air.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mtcv"
+ },
+ "Jupiter Artland": {
+  "file": "50.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CellsofLife_CharlesJencks_2005_Photo_AllanPollokMorris_CourtesyJupiterArtland_12.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jupiter Artland"
+ },
+ "Victoria Street and the Grassmarket": {
+  "file": "12.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2017-08-26_09-09_Schottland_093_Edinburgh,_Victoria_Street_(37361172830).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Allie_Caulfield"
+ },
+ "New Town Walk": {
+  "file": "22.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:40_to_45_Charlotte_Square,_Edinburgh.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Stephencdickson"
+ },
+ "Haggis at Makars Mash Bar": {
+  "file": "23.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haggis_neeps_and_tatties.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Biology Big Brother"
+ },
+ "Scotch Whisky Experience": {
+  "file": "24.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_scotch_whisky_experience_(Ank_Kumar,_infosys_limited_)_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ank Kumar"
+ },
+ "The Shore, Leith": {
+  "file": "33.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leith_(49374086962).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jorge Franganillo"
+ },
+ "Water of Leith Walkway": {
+  "file": "36.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:An_evening_stroll_-_geograph.org.uk_-_3644176.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Stephen Craven"
+ },
+ "Duddingston and the Sheep Heid Inn": {
+  "file": "39.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sheep_Heid_Inn,_Duddingston.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kim Traynor"
+ },
+ "Royal Yacht Britannia": {
+  "file": "10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Edinburgh,_Scotland_-_The_Royal_Yacht_Britannia_Ank_Kumar_Infosys_Limited_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ank Kumar"
+ },
+ "Portobello Beach": {
+  "file": "43.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Portobello_beach_and_Promenade_-_geograph.org.uk_-_5856744.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "M J Richardson"
+ },
+ "Valvona & Crolla": {
+  "file": "45.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elm_Row,_at_the_top_of_Leith_Walk_-_geograph.org.uk_-_3586994.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "M J Richardson"
+ },
+ "Johnnie Walker Princes Street": {
+  "file": "46.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_sculptures_on_the_Mound_in_Edinburgh,_Hogmanay_2018-2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Stephencdickson"
+ }
+}
