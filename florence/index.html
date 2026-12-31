@@ -547,4 +547,4 @@ function open(li,on){li.classList.toggle('open',on);li.querySelector('.tg').setA
 items.forEach(li=>li.querySelector('.tg').addEventListener('click',()=>open(li,!li.classList.contains('open'))));
 function hash(){const li=items.find(x=>'#'+x.id===location.hash);if(!li)return;if(li.hidden){st={};const h=location.hash;changed();history.replaceState(null,'',location.pathname+h)}open(li,true);li.scrollIntoView({behavior:'instant'})}
 apply();hash();addEventListener('hashchange',hash)})();
-</script></body></html>
+</script><script defer src="/site-analytics.js"></script></body></html>

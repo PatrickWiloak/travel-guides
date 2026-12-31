@@ -179,4 +179,4 @@ init();addEventListener('resize',()=>{size();if(R)draw(0)});addEventListener('mo
 const go=()=>{if(R){draw(0);return}if(!document.hidden)start();document.addEventListener('visibilitychange',()=>document.hidden?stop():start())};
 const idle=()=>('requestIdleCallback'in window?requestIdleCallback(go,{timeout:3000}):setTimeout(go,1200));document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})})();
 document.querySelector('.mode')?.addEventListener('click',()=>{const d=document.documentElement,n=d.dataset.mode==='light'?'dark':'light';d.dataset.mode=n;try{localStorage.setItem('mode',n)}catch(_){}});
-</script></body></html>
+</script><script defer src="/site-analytics.js"></script></body></html>
