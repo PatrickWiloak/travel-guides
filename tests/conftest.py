@@ -57,6 +57,8 @@ def fake_root(tmp_path):
     (root / "scripts" / "seo").mkdir(parents=True)
     (root / "scripts" / "seo" / "notify-search-engines.config.json").write_text(json.dumps({"indexNowKey": "abc123key"}))
     (root / "site.json").write_text((REPO / "site.json").read_text())
+    (root / "site").mkdir()
+    (root / "site" / "site-analytics.js").write_text("// analytics")
     return root
 
 

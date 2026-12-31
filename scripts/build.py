@@ -334,7 +334,7 @@ def page(title, description, path, body, guides, jsonld=None, script="", og_imag
 <footer><div class="wrap cols"><div><a class="brand" href="/">{SITE['brand_html']}</a><p>{SITE['footer']}</p><p><a class="report" href="{e(report_link(title))}">Report a mistake</a></p></div>
 <div><h3>Guides</h3><ul>{guide_links}</ul></div>
 <div><h3>More from Nobler Works</h3><ul><li><a href="https://gitgood.dev">gitGood.dev</a></li><li><a href="https://semantix.chat">Semantix</a></li><li><a href="https://noblerworks.com">noblerworks.com</a></li></ul></div></div></footer>
-</div><script>{BG_JS}{script}</script></body></html>
+</div><script>{BG_JS}{script}</script><script defer src="/site-analytics.js"></script></body></html>
 """
 
 
@@ -544,6 +544,7 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     (DIST / "index.html").write_text(home_page(guides))
+    shutil.copy(ROOT / "site" / "site-analytics.js", DIST)  # opt-in GA4 + cookie banner
     # `updated` (optional) = last edit; `checked` = the day all of the facts were checked, which visitors see
     changed = {g["slug"]: max(g["checked"], g.get("updated", "")) for g in guides}
     urls = [("/", max(changed.values()))]

@@ -25,6 +25,10 @@ Working task list for **travel-guides**. Read this at the start of a work sessio
 - [ ] Ads: only after ~10 guides and real traffic; decide network then (AdSense needs a consent banner for EU visitors)
 - [ ] 2027-02-06 Judge: Search Console impressions for the first guides, 60 days after launch. Near zero? Rethink before writing more.
 
+## Analytics (2026-12-31)
+- [x] 2026-12-31 Opt-in GA4 + cookie banner on every page (shared content-sites property 569180917); the site had no analytics before.
+- [ ] 2027-01-14 Claude: GA4 569180917 shows hostname travel.noblerworks.com, and the Growth Board has a Nobler Travel row with Search Console data.
+
 ## Tests (2026-12-14)
 - [x] 2026-12-14 pytest suite for scripts/*.py (`scripts/test.sh`, 67 tests), 100% line+branch floor in pyproject.toml, runs in the pre-push gate
 - [x] 2026-12-14 Bug: merge_research.py:24 reorder guard never ran. ✅ 2026-12-20 guard reads `name` too; 4 research names in rome/31-40.json aligned to item names; xfail removed (other 4 files carry no name, guard skips them)

@@ -16,3 +16,4 @@ Nobler Works free travel guides: ranked "Top 50 things to do in <city>" pages, a
 - Every item is a factual claim: check prices, fees and booking rules against an official source and bump `checked`. Prefer durable facts (cost tiers, "book ahead") over exact hours.
 - Rank for a first-time visitor; cross-references say "number N", so re-check them after reordering.
 - Never imitate another guide brand's name, look or text.
+- **Analytics + cookie banner**: `site/site-analytics.js` is a byte-identical copy of `engineering-standards/scripts/templates/site-analytics.js` (edit there, copy to all eight content sites). Nothing loads from Google before Accept; GA4 property 569180917, split by hostname.

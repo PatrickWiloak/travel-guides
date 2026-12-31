@@ -375,6 +375,10 @@ def test_main_writes_site_and_warns_on_gaps(b, fake_root, capsys):
     assert not (dist / "old.html").exists()  # dist/ is rebuilt from scratch
     assert (dist / "index.html").exists() and (dist / "testville" / "index.html").exists()
     assert (dist / "img" / "testville" / "1.jpg").read_bytes() == b"jpg"
+    # Opt-in analytics: the script ships and every page loads it
+    assert (dist / "site-analytics.js").exists()
+    for doc in dist.rglob("*.html"):
+        assert '<script defer src="/site-analytics.js"></script>' in doc.read_text(), doc
     sm = (dist / "sitemap.xml").read_text()
     assert "<loc>https://travel.noblerworks.com/</loc><lastmod>2026-12-06</lastmod>" in sm
     assert "<loc>https://travel.noblerworks.com/testville/</loc>" in sm
